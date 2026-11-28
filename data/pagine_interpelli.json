@@ -104,9 +104,9 @@
 "visto": "2026-11-28"
 },
 "https://convittonovara.edu.it/": {
-"codice": "NOPS07000Q",
+"codice": "NOVC010008",
 "comune": "Novara",
-"nome": "\"Carlo Alberto\"",
+"nome": "C. Alberto",
 "provincia": "Novara",
 "regione": "Piemonte",
 "visto": "2026-11-28"
@@ -117,6 +117,14 @@
 "nome": "C.P.I.A. 1 Bergamo",
 "provincia": "Bergamo",
 "regione": "Lombardia",
+"visto": "2026-11-28"
+},
+"https://cpiaferrara.edu.it/": {
+"codice": "FEMM07000R",
+"comune": "Ferrara",
+"nome": "CPIA Ferrara",
+"provincia": "Ferrara",
+"regione": "Emilia Romagna",
 "visto": "2026-11-28"
 },
 "https://davinciripamonti.edu.it/": {
@@ -1320,9 +1328,9 @@
 "visto": "2026-11-28"
 },
 "https://iosvizzini.edu.it/": {
-"codice": "CTIC85900R",
+"codice": "CTIS05600D",
 "comune": "Vizzini",
-"nome": "Istituto Comprensivo G.Verga",
+"nome": "Istituto Superiore Vizzini",
 "provincia": "Catania",
 "regione": "Sicilia",
 "visto": "2026-11-28"
@@ -2360,17 +2368,17 @@
 "visto": "2026-11-28"
 },
 "https://www.convittocolletta.edu.it/": {
-"codice": "AVEE007003",
+"codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-11-28"
 },
 "https://www.convittocolletta.edu.it/category/avvisi/": {
-"codice": "AVEE007003",
+"codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-11-28"
@@ -3063,6 +3071,46 @@
 "regione": "Lombardia",
 "visto": "2026-11-28"
 },
+"https://www.icdavidbertrand.edu.it/": {
+"codice": "TOIC8AD009",
+"comune": "Piossasco",
+"nome": "I.C. Piossasco Ii Bertrand",
+"provincia": "Torino",
+"regione": "Piemonte",
+"visto": "2026-11-28"
+},
+"https://www.icdavidbertrand.edu.it/argomento/albo-sindacale/": {
+"codice": "TOIC8AD009",
+"comune": "Piossasco",
+"nome": "I.C. Piossasco Ii Bertrand",
+"provincia": "Torino",
+"regione": "Piemonte",
+"visto": "2026-11-28"
+},
+"https://www.icdavidbertrand.edu.it/argomento/albo/": {
+"codice": "TOIC8AD009",
+"comune": "Piossasco",
+"nome": "I.C. Piossasco Ii Bertrand",
+"provincia": "Torino",
+"regione": "Piemonte",
+"visto": "2026-11-28"
+},
+"https://www.icdavidbertrand.edu.it/argomento/bacheca-sindacale/": {
+"codice": "TOIC8AD009",
+"comune": "Piossasco",
+"nome": "I.C. Piossasco Ii Bertrand",
+"provincia": "Torino",
+"regione": "Piemonte",
+"visto": "2026-11-28"
+},
+"https://www.icdavidbertrand.edu.it/novita/albo-online/": {
+"codice": "TOIC8AD009",
+"comune": "Piossasco",
+"nome": "I.C. Piossasco Ii Bertrand",
+"provincia": "Torino",
+"regione": "Piemonte",
+"visto": "2026-11-28"
+},
 "https://www.icdelianuova.edu.it/": {
 "codice": "RCIC817006",
 "comune": "Delianuova",
@@ -3485,7 +3533,7 @@
 "nome": "Giuseppe Montezemolo",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-11-27"
+"visto": "2026-11-28"
 },
 "https://www.icmorra.edu.it/": {
 "codice": "MTIC83400D",
@@ -3981,7 +4029,15 @@
 "nome": "I.C. Serra Ricco'",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-11-27"
+"visto": "2026-11-28"
+},
+"https://www.icsestu.edu.it/albo-online": {
+"codice": "CAIC89400B",
+"comune": "Sestu",
+"nome": "I.C.S. Gramsci+Rodari\" - Sestu",
+"provincia": "Cagliari",
+"regione": "Sardegna",
+"visto": "2026-11-28"
 },
 "https://www.icsfermi.edu.it/": {
 "codice": "MIIC89300A",
@@ -4536,9 +4592,9 @@
 "visto": "2026-11-28"
 },
 "https://www.ioleonardodavinci.it/": {
-"codice": "VTIC818007",
-"comune": "San Lorenzo Nuovo",
-"nome": "I.C. Acquapendente",
+"codice": "VTIS01100L",
+"comune": "Acquapendente",
+"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-11-28"
@@ -4549,6 +4605,14 @@
 "nome": "Ipssia A. Odero",
 "provincia": "Genova",
 "regione": "Liguria",
+"visto": "2026-11-28"
+},
+"https://www.isboma.edu.it/albo-online": {
+"codice": "MNIS014002",
+"comune": "Mantova",
+"nome": "Istituto Superiore Bonomi-Mazzolari",
+"provincia": "Mantova",
+"regione": "Lombardia",
 "visto": "2026-11-28"
 },
 "https://www.iscapitini.edu.it/": {
@@ -4733,7 +4797,7 @@
 "nome": "IC Biella Iii",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-11-27"
+"visto": "2026-11-28"
 },
 "https://www.istitutocomprensivoborsi.edu.it/": {
 "codice": "MIIC8C1003",
@@ -4941,6 +5005,14 @@
 "nome": "S.Martino Di Rosignano",
 "provincia": "Alessandria",
 "regione": "Piemonte",
+"visto": "2026-11-28"
+},
+"https://www.istitutomasotto.edu.it/": {
+"codice": "VIIS00400E",
+"comune": "Noventa Vicentina",
+"nome": "IIS U. Masotto",
+"provincia": "Vicenza",
+"regione": "Veneto",
 "visto": "2026-11-28"
 },
 "https://www.istitutonarcisi.edu.it/": {
@@ -5205,12 +5277,12 @@
 "nome": "IIS J. Linussio",
 "provincia": "Udine",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-11-27"
+"visto": "2026-11-28"
 },
 "https://www.luigidellerba.edu.it/": {
-"codice": "BAIS07900L",
-"comune": "Castellana Grotte",
-"nome": "I.I.S.S. \"Luigi Dell'Erba\"",
+"codice": "BAIS08600Q",
+"comune": "Bari",
+"nome": "I.I.S.S. \"G.Cesare-D. Romanazzi\"",
 "provincia": "Bari",
 "regione": "Puglia",
 "visto": "2026-11-28"
@@ -5272,11 +5344,11 @@
 "visto": "2026-11-28"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "RIPS070005",
-"comune": "Fara In Sabina",
-"nome": "Liceo Classico Scientifico L. Rocci",
-"provincia": "Rieti",
-"regione": "Lazio",
+"codice": "LEIC85600E",
+"comune": "Vernole",
+"nome": "I.C. \"A.Diaz\"",
+"provincia": "Lecce",
+"regione": "Puglia",
 "visto": "2026-11-28"
 },
 "https://www.modugno.edu.it/": {
@@ -5368,9 +5440,9 @@
 "visto": "2026-11-28"
 },
 "https://www.polocelli.edu.it": {
-"codice": "PSRH02000X",
-"comune": "Pesaro",
-"nome": "IPSSAR \"S.Marta\"",
+"codice": "PSIS00400V",
+"comune": "Piobbico",
+"nome": "Omnicomprensivo Celli-Michelini Tocci",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
 "visto": "2026-11-28"
@@ -5384,9 +5456,9 @@
 "visto": "2026-11-28"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VARFIU5007",
+"codice": "VAPS6M5003",
 "comune": "Saronno",
-"nome": "Istituto Professionale Settore Servizi \"Prealpi\"",
+"nome": "Liceo Scientifico Sezione Ad Indrizzo Sportivo \"Prealpi\"",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-11-28"
