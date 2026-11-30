@@ -43,6 +43,10 @@
 42.6901,
 12.5559
 ],
+"acqui terme|alessandria": [
+44.6812,
+8.464
+],
 "acri|cosenza": [
 39.4944,
 16.4283
@@ -294,6 +298,10 @@
 "asiago|vicenza": [
 45.9291,
 11.5071
+],
+"asigliano vercellese|vercelli": [
+45.2648,
+8.411
 ],
 "assisi|perugia": [
 43.0862,
@@ -603,6 +611,10 @@
 45.5526,
 9.3022
 ],
+"bruino|torino": [
+45.0143,
+7.4741
+],
 "bubbiano|milano": [
 45.3288,
 9.0037
@@ -686,6 +698,10 @@
 "calvizzano|napoli": [
 40.9092,
 14.1772
+],
+"cambiano|torino": [
+44.9785,
+7.7758
 ],
 "camerino|macerata": [
 43.1356,
@@ -1027,6 +1043,10 @@
 45.0583,
 9.4277
 ],
+"castel san niccolo'|arezzo": [
+43.7231,
+11.6594
+],
 "castel san pietro terme|bologna": [
 44.3964,
 11.5482
@@ -1074,6 +1094,10 @@
 "castellarano|reggio emilia": [
 44.5229,
 10.7019
+],
+"castelletto sopra ticino|novara": [
+45.7114,
+8.6209
 ],
 "castelnovo ne' monti|reggio emilia": [
 44.4386,
@@ -1554,6 +1578,10 @@
 "cuneo|cuneo": [
 44.4163,
 7.5529
+],
+"cuorgne'|torino": [
+45.3996,
+7.6326
 ],
 "cupra marittima|ascoli piceno": [
 43.0205,
@@ -2419,6 +2447,10 @@
 45.4997,
 10.3543
 ],
+"meana di susa|torino": [
+45.1001,
+7.0659
+],
 "medole|mantova": [
 45.329,
 10.5217
@@ -2530,6 +2562,10 @@
 "moio alcantara|messina": [
 37.9102,
 15.0403
+],
+"mola di bari|bari": [
+41.0396,
+17.0769
 ],
 "molfetta|bari": [
 41.1828,
@@ -2907,6 +2943,10 @@
 40.9824,
 14.2788
 ],
+"ortignano raggiolo|arezzo": [
+43.672,
+11.7218
+],
 "ortona|chieti": [
 42.3367,
 14.3726
@@ -3019,6 +3059,10 @@
 40.5914,
 9.1221
 ],
+"pavarolo|torino": [
+45.0769,
+7.8326
+],
 "pavia di udine|udine": [
 45.9817,
 13.2861
@@ -3038,6 +3082,10 @@
 "pelago|firenze": [
 43.774,
 11.5151
+],
+"perosa argentina|torino": [
+44.9822,
+7.188
 ],
 "pertica alta|brescia": [
 45.7411,
@@ -3183,6 +3231,10 @@
 40.9206,
 16.2496
 ],
+"poirino|torino": [
+44.9026,
+7.8427
+],
 "policoro|matera": [
 40.1967,
 16.6681
@@ -3242,6 +3294,10 @@
 "pordenone|pordenone": [
 45.9538,
 12.6572
+],
+"portici|napoli": [
+40.8188,
+14.3415
 ],
 "porto san giorgio|fermo": [
 43.1781,
@@ -3430,6 +3486,10 @@
 "rivolta d'adda|cremona": [
 45.4597,
 9.5133
+],
+"robilante|cuneo": [
+44.2826,
+7.517
 ],
 "rocca de' baldi|cuneo": [
 44.4383,
@@ -4430,6 +4490,10 @@
 "valsinni|matera": [
 40.158,
 16.4498
+],
+"varallo pombia|novara": [
+45.6683,
+8.6409
 ],
 "varallo|vercelli": [
 45.832,

@@ -56,8 +56,8 @@
  {
   "provincia": "Biella",
   "url": "https://www.istruzionepiemonte.it/biella/interpelli-supplenze/",
-  "esito": "ok",
-  "interpelli": 7
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Bologna",
@@ -123,7 +123,7 @@
   "provincia": "Cosenza",
   "url": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
   "esito": "ok",
-  "interpelli": 6
+  "interpelli": 7
  },
  {
   "provincia": "Cremona",
@@ -165,7 +165,7 @@
   "provincia": "Foggia",
   "url": "https://www.ustfoggia.it/",
   "esito": "ok",
-  "interpelli": 372
+  "interpelli": 374
  },
  {
   "provincia": "Frosinone",
@@ -189,7 +189,7 @@
   "provincia": "Grosseto",
   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
   "esito": "ok",
-  "interpelli": 5
+  "interpelli": 4
  },
  {
   "provincia": "Imperia",
@@ -249,7 +249,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 4
+  "interpelli": 2
  },
  {
   "provincia": "Macerata",
@@ -327,7 +327,7 @@
   "provincia": "Padova",
   "url": "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/",
   "esito": "ok",
-  "interpelli": 32
+  "interpelli": 33
  },
  {
   "provincia": "Palermo/Ragusa",
@@ -363,7 +363,7 @@
   "provincia": "Piacenza",
   "url": "https://pc.istruzioneer.gov.it/interpelli/",
   "esito": "ok",
-  "interpelli": 72
+  "interpelli": 74
  },
  {
   "provincia": "Pisa",
@@ -393,7 +393,7 @@
   "provincia": "Ravenna",
   "url": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
   "esito": "ok",
-  "interpelli": 163
+  "interpelli": 0
  },
  {
   "provincia": "Reggio Calabria",
@@ -429,7 +429,7 @@
   "provincia": "Rovigo",
   "url": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
   "esito": "ok",
-  "interpelli": 9
+  "interpelli": 8
  },
  {
   "provincia": "Salerno",
@@ -471,7 +471,7 @@
   "provincia": "Taranto",
   "url": "https://www.usptaranto.it/",
   "esito": "ok",
-  "interpelli": 9
+  "interpelli": 7
  },
  {
   "provincia": "Teramo",
@@ -524,7 +524,7 @@
  {
   "provincia": "Vercelli",
   "url": "https://www.istruzionepiemonte.it/vercelli/tag/interpelli-supplenze/",
-  "esito": "pagina non leggibile",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -549,18 +549,18 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 19
+  "interpelli": 22
  },
  {
   "provincia": "Bari",
   "url": "https://www.uspbari.it/usp/category/interpelli-della-provincia-di-bari",
   "esito": "ok",
-  "interpelli": 46
+  "interpelli": 45
  },
  {
   "provincia": "Catania",
   "url": "https://ct.usr.sicilia.it/category/aree-tematiche/interpelli/",
   "esito": "ok",
-  "interpelli": 4
+  "interpelli": 5
  }
 ]
