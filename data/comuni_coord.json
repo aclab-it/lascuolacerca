@@ -135,6 +135,10 @@
 46.13,
 12.3641
 ],
+"alpignano|torino": [
+45.1013,
+7.5167
+],
 "alseno|piacenza": [
 44.8868,
 9.9623
@@ -295,6 +299,10 @@
 43.2433,
 11.5229
 ],
+"ascoli piceno|ascoli piceno": [
+42.8515,
+13.5697
+],
 "asiago|vicenza": [
 45.9291,
 11.5071
@@ -431,6 +439,10 @@
 46.1406,
 12.2192
 ],
+"belpasso|catania": [
+37.529,
+14.9375
+],
 "belvedere marittimo|cosenza": [
 39.6396,
 15.8726
@@ -558,6 +570,10 @@
 "bovalino|reggio calabria": [
 38.1534,
 16.1586
+],
+"boves|cuneo": [
+44.3075,
+7.5596
 ],
 "bovezzo|brescia": [
 45.6009,
@@ -694,6 +710,10 @@
 "calusco d'adda|bergamo": [
 45.6868,
 9.4778
+],
+"caluso|torino": [
+45.2813,
+7.8826
 ],
 "calvi dell'umbria|terni": [
 42.4061,
@@ -991,6 +1011,10 @@
 45.8258,
 9.8711
 ],
+"casole d'elsa|siena": [
+43.3129,
+11.0754
+],
 "casoria|napoli": [
 40.9012,
 14.305
@@ -1251,6 +1275,10 @@
 45.8296,
 13.333
 ],
+"cesana torinese|torino": [
+44.9279,
+6.8202
+],
 "cesano maderno|monza e della brianza": [
 45.6285,
 9.1485
@@ -1378,6 +1406,10 @@
 "civitella del tronto|teramo": [
 42.7793,
 13.6594
+],
+"coassolo torinese|torino": [
+45.3253,
+7.4658
 ],
 "coccaglio|brescia": [
 45.5548,
@@ -1546,6 +1578,10 @@
 "covo|bergamo": [
 45.5054,
 9.7883
+],
+"cravagliana|vercelli": [
+45.866,
+8.1975
 ],
 "cravanzana|cuneo": [
 44.5705,
@@ -1855,6 +1891,10 @@
 39.4363,
 16.0405
 ],
+"gadesco-pieve delmona|cremona": [
+45.1641,
+10.1203
+],
 "gaeta|latina": [
 41.235,
 13.5403
@@ -1894,6 +1934,10 @@
 "gatteo|forli'-cesena": [
 44.1309,
 12.3916
+],
+"gattico-veruno|novara": [
+45.7052,
+8.527
 ],
 "gattinara|vercelli": [
 45.6046,
@@ -2691,6 +2735,10 @@
 43.1206,
 13.4854
 ],
+"montecarotto|ancona": [
+43.5414,
+13.0818
+],
 "montecassiano|macerata": [
 43.3624,
 13.4359
@@ -2739,6 +2787,10 @@
 43.7236,
 11.0249
 ],
+"montemagno|asti": [
+44.9739,
+8.3296
+],
 "montemarciano|ancona": [
 43.6419,
 13.306
@@ -2746,6 +2798,10 @@
 "monterenzio|bologna": [
 44.2967,
 11.4236
+],
+"monteroni d'arbia|siena": [
+43.2191,
+11.3896
 ],
 "monterotondo|roma": [
 42.0678,
@@ -3715,6 +3771,10 @@
 45.3207,
 7.7995
 ],
+"san giorgio delle pertiche|padova": [
+45.5366,
+11.8922
+],
 "san giorgio di piano|bologna": [
 44.6576,
 11.3748
@@ -4114,6 +4174,10 @@
 "sinalunga|siena": [
 43.2253,
 11.7373
+],
+"sinopoli|reggio calabria": [
+38.2192,
+15.8775
 ],
 "siracusa|siracusa": [
 37.0392,
