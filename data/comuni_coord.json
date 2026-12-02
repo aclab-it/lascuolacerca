@@ -387,6 +387,10 @@
 44.4815,
 10.6217
 ],
+"banchette|torino": [
+45.4581,
+7.8559
+],
 "barano d'ischia|napoli": [
 40.7166,
 13.9231
@@ -1163,6 +1167,10 @@
 44.1836,
 10.4497
 ],
+"castrezzato|brescia": [
+45.5089,
+9.9824
+],
 "castronuovo di sant'andrea|potenza": [
 40.1825,
 16.1739
@@ -1779,6 +1787,10 @@
 44.8231,
 11.6492
 ],
+"fiano|torino": [
+45.2121,
+7.5286
+],
 "filacciano|roma": [
 42.2567,
 12.5955
@@ -2103,6 +2115,10 @@
 43.6971,
 11.2465
 ],
+"induno olona|varese": [
+45.857,
+8.8359
+],
 "ischia|napoli": [
 40.7275,
 13.9476
@@ -2298,6 +2314,10 @@
 "longiano|forli'-cesena": [
 44.0825,
 12.342
+],
+"longobucco|cosenza": [
+39.4517,
+16.608
 ],
 "lonigo|vicenza": [
 45.3856,
@@ -2674,6 +2694,10 @@
 "monopoli|bari": [
 40.8983,
 17.2781
+],
+"monselice|padova": [
+45.2284,
+11.7569
 ],
 "monserrato|cagliari": [
 39.2658,
@@ -3075,6 +3099,10 @@
 44.6082,
 7.4282
 ],
+"paladina|bergamo": [
+45.7285,
+9.6106
+],
 "palazzo san gervasio|potenza": [
 40.9113,
 15.9523
@@ -3166,6 +3194,10 @@
 "pelago|firenze": [
 43.774,
 11.5151
+],
+"penna sant'andrea|teramo": [
+42.5854,
+13.7659
 ],
 "perosa argentina|torino": [
 44.9822,
@@ -3302,6 +3334,10 @@
 "pocenia|udine": [
 45.8524,
 13.1183
+],
+"podenzano|piacenza": [
+44.9706,
+9.7023
 ],
 "poggio mirteto|rieti": [
 42.2636,
@@ -3451,6 +3487,10 @@
 45.5154,
 9.005
 ],
+"presezzo|bergamo": [
+45.6927,
+9.5692
+],
 "priverno|latina": [
 41.4718,
 13.1662
@@ -3554,6 +3594,10 @@
 "riccia|campobasso": [
 41.4756,
 14.8474
+],
+"riccione|rimini": [
+43.9969,
+12.6462
 ],
 "rieti|rieti": [
 42.4017,
@@ -4087,6 +4131,10 @@
 43.1328,
 12.9529
 ],
+"selargius|cagliari": [
+39.2799,
+9.1401
+],
 "selvazzano dentro|padova": [
 45.3994,
 11.7894
@@ -4294,6 +4342,10 @@
 "suzzara|mantova": [
 45.004,
 10.7434
+],
+"taglio di po|rovigo": [
+44.9421,
+12.2563
 ],
 "talamello|rimini": [
 43.9134,

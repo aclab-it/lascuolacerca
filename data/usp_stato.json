@@ -57,7 +57,7 @@
   "provincia": "Biella",
   "url": "https://www.istruzionepiemonte.it/biella/interpelli-supplenze/",
   "esito": "ok",
-  "interpelli": 8
+  "interpelli": 6
  },
  {
   "provincia": "Bologna",
@@ -123,7 +123,7 @@
   "provincia": "Cosenza",
   "url": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
   "esito": "ok",
-  "interpelli": 7
+  "interpelli": 6
  },
  {
   "provincia": "Cremona",
@@ -165,7 +165,7 @@
   "provincia": "Foggia",
   "url": "https://www.ustfoggia.it/",
   "esito": "ok",
-  "interpelli": 378
+  "interpelli": 380
  },
  {
   "provincia": "Frosinone",
@@ -189,7 +189,7 @@
   "provincia": "Grosseto",
   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
   "esito": "ok",
-  "interpelli": 4
+  "interpelli": 5
  },
  {
   "provincia": "Imperia",
@@ -363,7 +363,7 @@
   "provincia": "Piacenza",
   "url": "https://pc.istruzioneer.gov.it/interpelli/",
   "esito": "ok",
-  "interpelli": 73
+  "interpelli": 74
  },
  {
   "provincia": "Pisa",
@@ -422,8 +422,8 @@
  {
   "provincia": "Roma",
   "url": "https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-  "esito": "ok",
-  "interpelli": 9
+  "esito": "pagina non leggibile",
+  "interpelli": 0
  },
  {
   "provincia": "Rovigo",
@@ -453,7 +453,7 @@
   "provincia": "Siena",
   "url": "https://www.uspsi.it/?cat=264",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 1
  },
  {
   "provincia": "Siracusa",
@@ -477,7 +477,7 @@
   "provincia": "Teramo",
   "url": "https://www.csateramo.it/wpusp/archive/category/news",
   "esito": "ok",
-  "interpelli": 3
+  "interpelli": 0
  },
  {
   "provincia": "Torino",
@@ -555,12 +555,12 @@
   "provincia": "Bari",
   "url": "https://www.uspbari.it/usp/category/interpelli-della-provincia-di-bari",
   "esito": "ok",
-  "interpelli": 45
+  "interpelli": 43
  },
  {
   "provincia": "Catania",
   "url": "https://ct.usr.sicilia.it/category/aree-tematiche/interpelli/",
   "esito": "ok",
-  "interpelli": 5
+  "interpelli": 4
  }
 ]
