@@ -189,7 +189,7 @@
   "provincia": "Grosseto",
   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
   "esito": "ok",
-  "interpelli": 5
+  "interpelli": 6
  },
  {
   "provincia": "Imperia",
@@ -303,7 +303,7 @@
   "provincia": "Napoli",
   "url": "https://www.uat-napoli.it/tag/interpelli-personale-docente/",
   "esito": "ok",
-  "interpelli": 12
+  "interpelli": 11
  },
  {
   "provincia": "Novara",
@@ -429,7 +429,7 @@
   "provincia": "Rovigo",
   "url": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
   "esito": "ok",
-  "interpelli": 8
+  "interpelli": 9
  },
  {
   "provincia": "Salerno",
@@ -471,7 +471,7 @@
   "provincia": "Taranto",
   "url": "https://www.usptaranto.it/",
   "esito": "ok",
-  "interpelli": 6
+  "interpelli": 5
  },
  {
   "provincia": "Teramo",
@@ -531,7 +531,7 @@
   "provincia": "Vibo Valentia",
   "url": "https://www.istruzione.calabria.it/vibovalentia/",
   "esito": "ok",
-  "interpelli": 3
+  "interpelli": 0
  },
  {
   "provincia": "Vicenza",
@@ -543,7 +543,7 @@
   "provincia": "Viterbo",
   "url": "http://www.provveditoratostudiviterbo.it/DOCENTI/interpelli/INTERPELLIDOC.htm",
   "esito": "ok",
-  "interpelli": 158
+  "interpelli": 159
  },
  {
   "provincia": "Arezzo",

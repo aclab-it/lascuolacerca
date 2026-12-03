@@ -1605,7 +1605,7 @@
 "nome": "Gorlago - Aldo Moro",
 "provincia": "Bergamo",
 "regione": "Lombardia",
-"visto": "2026-11-27"
+"visto": "2026-12-03"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BGIC85100N/1": {
 "codice": "BGIC85100N",
@@ -2450,7 +2450,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-03"
@@ -2925,7 +2925,7 @@
 "nome": "I.C. \"Bari Sardo Tertenia\"",
 "provincia": "Ogliastra",
 "regione": "Sardegna",
-"visto": "2026-12-02"
+"visto": "2026-12-03"
 },
 "https://www.icbattelli.edu.it/servizio/albo-online/": {
 "codice": "RNIC811008",
@@ -3117,7 +3117,7 @@
 "nome": "I.C. Certosa",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-02"
+"visto": "2026-12-03"
 },
 "https://www.iccervia2.edu.it/": {
 "codice": "RAIC829007",
@@ -3374,6 +3374,14 @@
 "provincia": "Cremona",
 "regione": "Lombardia",
 "visto": "2026-11-26"
+},
+"https://www.icfinaleligure.edu.it/albo-online": {
+"codice": "SVIC81800X",
+"comune": "Finale Ligure",
+"nome": "I. C. Finale Ligure",
+"provincia": "Savona",
+"regione": "Liguria",
+"visto": "2026-12-03"
 },
 "https://www.icfutura.edu.it/": {
 "codice": "MIIC8EL00X",
@@ -3749,6 +3757,14 @@
 "nome": "Minervini Sisti",
 "provincia": "Rieti",
 "regione": "Lazio",
+"visto": "2026-12-03"
+},
+"https://www.icmodigliana.edu.it/albo-online": {
+"codice": "FOIC81400X",
+"comune": "Modigliana",
+"nome": "IC Modigliana - Silvestro Lega",
+"provincia": "Forli'-Cesena",
+"regione": "Emilia Romagna",
 "visto": "2026-12-03"
 },
 "https://www.icmondragone2.edu.it/": {
@@ -4149,7 +4165,7 @@
 "nome": "IC S.Demetrio -Rocca Di Mezzo",
 "provincia": "L'Aquila",
 "regione": "Abruzzo",
-"visto": "2026-12-02"
+"visto": "2026-12-03"
 },
 "https://www.icsanfrancescopetrarca.edu.it/": {
 "codice": "FGIC892007",
@@ -4181,6 +4197,14 @@
 "nome": "Istituto Comprensivo San Giulio",
 "provincia": "Novara",
 "regione": "Piemonte",
+"visto": "2026-12-03"
+},
+"https://www.icsanmichele.edu.it/": {
+"codice": "VEIC832007",
+"comune": "San Michele Al Tagliamento",
+"nome": "Tito Livio S.Michele Al Tag.To",
+"provincia": "Venezia",
+"regione": "Veneto",
 "visto": "2026-12-03"
 },
 "https://www.icsanstino.edu.it/": {
@@ -4389,7 +4413,7 @@
 "nome": "I.C. Sigillo",
 "provincia": "Perugia",
 "regione": "Umbria",
-"visto": "2026-12-02"
+"visto": "2026-12-03"
 },
 "https://www.icsinopoliferrini.edu.it/": {
 "codice": "RMIC8EB00L",
@@ -5229,7 +5253,7 @@
 "nome": "I.C. Menaggio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-11-30"
+"visto": "2026-12-03"
 },
 "https://www.istitutocomprensivomontale.edu.it/": {
 "codice": "PTIC81700X",
@@ -5345,9 +5369,9 @@
 },
 "https://www.istitutoguala.edu.it/": {
 "codice": "",
-"comune": "Prato",
-"nome": "I. T. S. Tullio Buzzi",
-"provincia": "Prato",
+"comune": "Empoli",
+"nome": "Istituto Ferraris Brunelleschi",
+"provincia": "Firenze",
 "regione": "Toscana",
 "visto": "2026-12-03"
 },
@@ -5645,7 +5669,7 @@
 "nome": "IIS J. Linussio",
 "provincia": "Udine",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-02"
+"visto": "2026-12-03"
 },
 "https://www.luigidellerba.edu.it/": {
 "codice": "BAIS08600Q",
