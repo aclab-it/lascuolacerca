@@ -363,7 +363,7 @@
   "provincia": "Piacenza",
   "url": "https://pc.istruzioneer.gov.it/interpelli/",
   "esito": "ok",
-  "interpelli": 74
+  "interpelli": 73
  },
  {
   "provincia": "Pisa",
@@ -422,8 +422,8 @@
  {
   "provincia": "Roma",
   "url": "https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 9
  },
  {
   "provincia": "Rovigo",
@@ -471,7 +471,7 @@
   "provincia": "Taranto",
   "url": "https://www.usptaranto.it/",
   "esito": "ok",
-  "interpelli": 7
+  "interpelli": 6
  },
  {
   "provincia": "Teramo",
@@ -543,7 +543,7 @@
   "provincia": "Viterbo",
   "url": "http://www.provveditoratostudiviterbo.it/DOCENTI/interpelli/INTERPELLIDOC.htm",
   "esito": "ok",
-  "interpelli": 155
+  "interpelli": 158
  },
  {
   "provincia": "Arezzo",
