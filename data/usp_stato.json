@@ -189,7 +189,7 @@
   "provincia": "Grosseto",
   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
   "esito": "ok",
-  "interpelli": 8
+  "interpelli": 5
  },
  {
   "provincia": "Imperia",
@@ -327,7 +327,7 @@
   "provincia": "Padova",
   "url": "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/",
   "esito": "ok",
-  "interpelli": 34
+  "interpelli": 35
  },
  {
   "provincia": "Palermo/Ragusa",
@@ -363,7 +363,7 @@
   "provincia": "Piacenza",
   "url": "https://pc.istruzioneer.gov.it/interpelli/",
   "esito": "ok",
-  "interpelli": 73
+  "interpelli": 74
  },
  {
   "provincia": "Pisa",
@@ -561,6 +561,6 @@
   "provincia": "Catania",
   "url": "https://ct.usr.sicilia.it/category/aree-tematiche/interpelli/",
   "esito": "ok",
-  "interpelli": 4
+  "interpelli": 3
  }
 ]
