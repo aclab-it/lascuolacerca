@@ -1,12 +1,23 @@
 {
+  "id": "./",
   "name": "La Scuola Cerca",
-  "short_name": "La Scuola Cerca",
+  "short_name": "Scuola Cerca",
+  "description": "Avvisi delle scuole per esperti esterni e interpelli per docenti e ATA in tutta Italia. Gratis, senza registrazione.",
+  "lang": "it",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ],
   "start_url": "./",
-  "display": "browser",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#f6f5f1",
-  "theme_color": "#0f5c4d"
+  "theme_color": "#0f5c4d",
+  "shortcuts": [
+    {"name": "Interpelli docenti e ATA", "url": "interpelli.html", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Avvisi per esperti", "url": "./", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Mappa", "url": "mappa.html", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}
+  ]
 }

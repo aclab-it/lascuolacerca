@@ -99,5 +99,6 @@ Promise.all([fetch("data/stato.json",{cache:"no-store"}).then(r=>r.json()).catch
   });
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c80732ec638842438606fb0b7b7c47bd"}'></script><!-- End Cloudflare Web Analytics -->
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
 </body>
 </html>
