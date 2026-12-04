@@ -21,6 +21,7 @@
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin-bottom:10px}
   .tags{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
   .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:.75rem;font-weight:700;border-radius:6px;padding:2px 8px}
+  .tagn{font-weight:500}
   .tag.sost{background:#efe7f7;color:#5b2d8a}
   .tag.ata{background:#fdf0dc;color:#8a4b00}
   .tag.gr{background:#f1f0ec;color:#55555a;font-weight:600}
@@ -126,11 +127,31 @@ const oggiD = new Date(); const iso = d => d.toISOString().slice(0,10);
 const oggi = iso(oggiD), domani = iso(new Date(oggiD.getTime() + 864e5));
 const fmt = d => new Date(d + "T12:00").toLocaleDateString("it-IT", {day:"numeric", month:"short"});
 
+let CDC = {};
+const LINGUE = {A:"francese", B:"inglese", C:"spagnolo", D:"tedesco"};
+const STRUMENTI = {AA:"arpa", AB:"chitarra", AC:"clarinetto", AG:"flauto", AI:"percussioni", AJ:"pianoforte", AN:"violino", AR:"trombone"};
+// cosa vuol dire un codice: tabella ufficiale, piu' le varianti con le lettere (AB24 = inglese, AJ56 = pianoforte...)
+function nomeCdc(c){
+  if (CDC[c]) return CDC[c];
+  let m = c.match(/^A([A-D])(24|25)$/);
+  if (m) return `${m[2] === "24" ? "Lingua e cultura" : "Lingua"} ${LINGUE[m[1]]} (${m[2] === "24" ? "II" : "I"} grado)`;
+  m = c.match(/^B([A-D])02$/);
+  if (m) return `Conversazione in lingua ${LINGUE[m[1]]}`;
+  if (/^B[A-Z]02$/.test(c)) return "Conversazione in lingua straniera";
+  m = c.match(/^(A[A-Z])(55|56)$/);
+  if (m) return `Strumento musicale${STRUMENTI[m[1]] ? " – " + STRUMENTI[m[1]] : ""} (${m[2] === "55" ? "II" : "I"} grado)`;
+  m = c.match(/^A[A-Z](\d\d)$/);
+  if (m && CDC["A0" + m[1]]) return CDC["A0" + m[1]];
+  return "";
+}
+
 async function carica(){
   let stato = {};
+  CDC = await fetch("data/classi_concorso.json").then(r => r.json()).catch(() => ({}));
   try {
     const [a, s] = await Promise.all([fetch("data/interpelli.json",{cache:"no-store"}), fetch("data/interpelli_stato.json",{cache:"no-store"})]);
     tutti = await a.json(); stato = await s.json().catch(() => ({}));
+    tutti = tutti.filter(x => !x.scadenza || x.scadenza >= oggi);   // nascondi quelli scaduti dopo l'ultimo controllo
   } catch(e) { tutti = []; }
   $("stats").textContent = stato.aggiornato
     ? `${tutti.length} interpelli aperti · ultimo controllo ${new Date(stato.aggiornato).toLocaleString("it-IT",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}`
@@ -143,7 +164,7 @@ async function carica(){
   // prima i posti di infanzia/primaria/sostegno, poi le classi di concorso
   cdcTutte.filter(ePosto).sort((a, b) => (POSTI[a] ? 0 : 1) - (POSTI[b] ? 0 : 1) || a.localeCompare(b))
     .concat(cdcTutte.filter(c => !ePosto(c)).sort())
-    .forEach(c => $("cdc").add(new Option(POSTI[c] ? `${c} – ${POSTI[c]}` : c, c)));
+    .forEach(c => $("cdc").add(new Option(nomeCdc(c) ? `${c} – ${nomeCdc(c)}` : c, c)));
   const p = new URLSearchParams(location.search);
   if (p.get("regione")) $("regione").value = p.get("regione");
   aggiornaProvince();
@@ -166,7 +187,7 @@ function filtra(){
   filtrati = tutti.filter(a =>
     (!r || a.regione === r) && (!p || a.provincia === p) && (!c || (a.classi || []).includes(c)) &&
     (!tipo || (tipo === "sostegno" ? a.sostegno : tipo === "ata" ? !!a.ata : (a.gradi || []).includes(tipo))) &&
-    q.every(w => (a.titolo + " " + a.scuola + " " + a.comune + " " + a.provincia + " " + (a.classi || []).join(" ") + " " + (a.ata ? "ata " + a.ata : "")).toLowerCase().includes(w)));
+    q.every(w => (a.titolo + " " + a.scuola + " " + a.comune + " " + a.provincia + " " + (a.classi || []).map(c => c + " " + nomeCdc(c)).join(" ") + " " + (a.ata ? "ata " + a.ata : "")).toLowerCase().includes(w)));
   if ($("ordine").value === "nuovi") filtrati.sort((x, y) => (y.trovato_il || "").localeCompare(x.trovato_il || ""));
   else filtrati.sort((x, y) => (x.scadenza || "9999").localeCompare(y.scadenza || "9999"));
   const u = new URLSearchParams();
@@ -187,7 +208,7 @@ function badgeScadenza(a){
 function altri(){
   $("list").insertAdjacentHTML("beforeend", filtrati.slice(mostrati, mostrati + PAGINA).map(a => `
     <article class="card">
-      <div class="tags">${a.ata ? `<span class="tag ata">ATA · ${esc(a.ata)}</span>` : ""}${(a.classi || []).map(c => `<span class="tag">${esc(c)}</span>`).join("")}
+      <div class="tags">${a.ata ? `<span class="tag ata">ATA · ${esc(a.ata)}</span>` : ""}${(a.classi || []).map(c => `<span class="tag" title="${esc(nomeCdc(c))}">${esc(c)}${nomeCdc(c) ? `<span class="tagn"> · ${esc(nomeCdc(c))}</span>` : ""}</span>`).join("")}
         ${a.sostegno ? '<span class="tag sost">Sostegno</span>' : ""}
         ${(a.gradi || []).map(g => `<span class="tag gr">${esc(g)}</span>`).join("")}
         ${badgeScadenza(a)}</div>
