@@ -87,6 +87,14 @@
 "regione": "Marche",
 "visto": "2026-12-04"
 },
+"https://comprensivomoie.edu.it/bandi-erasmus/": {
+"codice": "ANIC83700Q",
+"comune": "Maiolati Spontini",
+"nome": "Moie \"Carlo Urbani\"",
+"provincia": "Ancona",
+"regione": "Marche",
+"visto": "2026-12-04"
+},
 "https://comprensivomoie.edu.it/novita/albo_online_portal/": {
 "codice": "ANIC83700Q",
 "comune": "Maiolati Spontini",
@@ -581,7 +589,7 @@
 "nome": "IST. Comprensivo Como Rebbio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://iccomprensivofucecchio.edu.it/": {
 "codice": "FIIC87700T",
@@ -3677,7 +3685,7 @@
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
-"visto": "2026-12-01"
+"visto": "2026-12-04"
 },
 "https://www.icluiginono.edu.it/": {
 "codice": "VEIC868002",
@@ -3725,7 +3733,7 @@
 "nome": "I.C. - G.Matteotti - Maerne",
 "provincia": "Venezia",
 "regione": "Veneto",
-"visto": "2026-12-02"
+"visto": "2026-12-04"
 },
 "https://www.icmede.edu.it/": {
 "codice": "PVIC80400C",
@@ -3781,7 +3789,7 @@
 "nome": "Giuseppe Montezemolo",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://www.icmorra.edu.it/": {
 "codice": "MTIC83400D",
@@ -3999,6 +4007,14 @@
 "regione": "Liguria",
 "visto": "2026-12-03"
 },
+"https://www.icpiolatorre.edu.it/": {
+"codice": "RMIC846009",
+"comune": "Roma",
+"nome": "\"Pio La Torre\"",
+"provincia": "Roma",
+"regione": "Lazio",
+"visto": "2026-12-04"
+},
 "https://www.icpontalpi.edu.it/novita/albo-pretorio": {
 "codice": "BLIC823004",
 "comune": "Ponte Nelle Alpi",
@@ -4029,7 +4045,7 @@
 "nome": "I.C. Quarto",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://www.icquarto.edu.it/albo-online": {
 "codice": "GEIC859005",
@@ -4069,7 +4085,7 @@
 "nome": "Reggiolo",
 "provincia": "Reggio Emilia",
 "regione": "Emilia Romagna",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://www.icrenatofucini.edu.it/": {
 "codice": "RMIC821001",
@@ -4133,6 +4149,22 @@
 "nome": "IC Rossano Ii",
 "provincia": "Cosenza",
 "regione": "Calabria",
+"visto": "2026-12-04"
+},
+"https://www.icrubano.it/albo-online": {
+"codice": "PDIC85100E",
+"comune": "Rubano",
+"nome": "IC Di Rubano \"Buonarroti\"",
+"provincia": "Padova",
+"regione": "Veneto",
+"visto": "2026-12-04"
+},
+"https://www.icrubano.it/amministrazione-trasparente": {
+"codice": "PDIC85100E",
+"comune": "Rubano",
+"nome": "IC Di Rubano \"Buonarroti\"",
+"provincia": "Padova",
+"regione": "Veneto",
 "visto": "2026-12-04"
 },
 "https://www.icruggieroterzocircolo.edu.it/": {
@@ -4525,7 +4557,7 @@
 "nome": "I.C. \"Carlo Levi\"",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-02"
+"visto": "2026-12-04"
 },
 "https://www.ictadini.edu.it/": {
 "codice": "NOIC81000E",
@@ -4904,9 +4936,9 @@
 "visto": "2026-12-04"
 },
 "https://www.ioleonardodavinci.it/": {
-"codice": "VTIS01100L",
-"comune": "Acquapendente",
-"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
+"codice": "VTIC818007",
+"comune": "San Lorenzo Nuovo",
+"nome": "I.C. Acquapendente",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-04"
@@ -5005,7 +5037,7 @@
 "nome": "I.I.S. Siniscola",
 "provincia": "Nuoro",
 "regione": "Sardegna",
-"visto": "2026-12-02"
+"visto": "2026-12-04"
 },
 "https://www.issfermiempoli.edu.it/": {
 "codice": "FIIS01600E",
@@ -5085,7 +5117,7 @@
 "nome": "IC Cavaglia'",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-11-30"
+"visto": "2026-12-04"
 },
 "https://www.istitutocomprensivo1alghero.edu.it/": {
 "codice": "SSIC84400P",
@@ -5141,7 +5173,7 @@
 "nome": "IC Biella Iii",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-02"
+"visto": "2026-12-04"
 },
 "https://www.istitutocomprensivobiellatre.edu.it/albo-online": {
 "codice": "BIIC81300G",
@@ -5149,7 +5181,7 @@
 "nome": "IC Biella Iii",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-02"
+"visto": "2026-12-04"
 },
 "https://www.istitutocomprensivobiellatre.edu.it/amministrazione-trasparente": {
 "codice": "BIIC81300G",
@@ -5581,7 +5613,15 @@
 "nome": "Itst Kennedy",
 "provincia": "Pordenone",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-11-30"
+"visto": "2026-12-04"
+},
+"https://www.itstkennedy.edu.it/albo-online": {
+"codice": "PNTF01000A",
+"comune": "Pordenone",
+"nome": "Itst Kennedy",
+"provincia": "Pordenone",
+"regione": "Friuli-Venezia G.",
+"visto": "2026-12-04"
 },
 "https://www.ittaltamuradavinci.edu.it/": {
 "codice": "FGTF13000C",
@@ -5669,7 +5709,7 @@
 "nome": "IIS J. Linussio",
 "provincia": "Udine",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://www.luigidellerba.edu.it/": {
 "codice": "BAIS08600Q",
@@ -5693,7 +5733,7 @@
 "nome": "A. Manzoni",
 "provincia": "Mantova",
 "regione": "Lombardia",
-"visto": "2026-11-30"
+"visto": "2026-12-04"
 },
 "https://www.marconiprato.edu.it/": {
 "codice": "PORI010006",
@@ -5736,11 +5776,11 @@
 "visto": "2026-12-04"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "RCIC812003",
-"comune": "Motta San Giovanni",
-"nome": "Montebello J.- Motta S.G.",
-"provincia": "Reggio Calabria",
-"regione": "Calabria",
+"codice": "ANIC80400C",
+"comune": "Ancona",
+"nome": "Ancona - Ancona Nord",
+"provincia": "Ancona",
+"regione": "Marche",
 "visto": "2026-12-04"
 },
 "https://www.modugno.edu.it/": {
@@ -5821,7 +5861,7 @@
 "nome": "Istituto D'Istruzione Superiore G. Peano",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-11-30"
+"visto": "2026-12-04"
 },
 "https://www.pertinivernio.edu.it/": {
 "codice": "POIC811007",
@@ -5848,12 +5888,12 @@
 "visto": "2026-12-04"
 },
 "https://www.polocelli.edu.it": {
-"codice": "PSRH02000X",
-"comune": "Pesaro",
-"nome": "IPSSAR \"S.Marta\"",
+"codice": "PSIS00400V",
+"comune": "Piobbico",
+"nome": "Omnicomprensivo Celli-Michelini Tocci",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://www.polocelli.edu.it/": {
 "codice": "PSIS00400V",
@@ -5864,9 +5904,9 @@
 "visto": "2026-12-04"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VARFIU5007",
+"codice": "VATN01500A",
 "comune": "Saronno",
-"nome": "Istituto Professionale Settore Servizi \"Prealpi\"",
+"nome": "Prealpi",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-04"
@@ -5909,7 +5949,7 @@
 "nome": "Vendramin Corner",
 "provincia": "Venezia",
 "regione": "Veneto",
-"visto": "2026-12-02"
+"visto": "2026-12-04"
 },
 "https://www.ramati.edu.it/servizio/albo-sindacale/": {
 "codice": "NOIC80900A",
@@ -5960,9 +6000,9 @@
 "visto": "2026-12-03"
 },
 "https://www.scuolesantateresa.it/": {
-"codice": "PI1A033009",
+"codice": "PI1E00300B",
 "comune": "Cascina",
-"nome": "Scuola Materna Santa Teresa Cif",
+"nome": "Scuola Elementare Santa Teresa",
 "provincia": "Pisa",
 "regione": "Toscana",
 "visto": "2026-12-04"
