@@ -1711,6 +1711,14 @@
 "regione": "Piemonte",
 "visto": "2026-12-04"
 },
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/COIC82200C/1/IN_PUBBLICAZIONE/0/show": {
+"codice": "COIC82200C",
+"comune": "Fenegro'",
+"nome": "I.C. Fenegro'",
+"provincia": "Como",
+"regione": "Lombardia",
+"visto": "2026-12-04"
+},
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/ENIC810007/1": {
 "codice": "ENIC810007",
 "comune": "Pietraperzia",
@@ -1879,6 +1887,14 @@
 "regione": "Veneto",
 "visto": "2026-12-04"
 },
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/ROIC82100G/3": {
+"codice": "ROIC82100G",
+"comune": "Rovigo",
+"nome": "IC Rovigo 2",
+"provincia": "Rovigo",
+"regione": "Veneto",
+"visto": "2026-12-04"
+},
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC819006/8/IN_PUBBLICAZIONE/0/show": {
 "codice": "SIIC819006",
 "comune": "Chianciano Terme",
@@ -1949,6 +1965,14 @@
 "nome": "Pasian Di Prato",
 "provincia": "Udine",
 "regione": "Friuli-Venezia G.",
+"visto": "2026-12-04"
+},
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/VIIC87300R/4": {
+"codice": "VIIC87300R",
+"comune": "Villaga",
+"nome": "Ic\"R. Fabiani\"Barbarano-Mossano",
+"provincia": "Vicenza",
+"regione": "Veneto",
 "visto": "2026-12-04"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/VIIC87300R/4/IN_PUBBLICAZIONE/0/show": {
@@ -2142,6 +2166,14 @@
 "provincia": "Brescia",
 "regione": "Lombardia",
 "visto": "2026-11-27"
+},
+"https://www.barbescuola.edu.it/": {
+"codice": "FIIC818002",
+"comune": "Barberino Di Mugello",
+"nome": "\"Stefano Catani\"",
+"provincia": "Firenze",
+"regione": "Toscana",
+"visto": "2026-12-04"
 },
 "https://www.bettyambiveri.edu.it/albo-online": {
 "codice": "BGIS00300C",
@@ -2458,7 +2490,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-04"
@@ -2466,7 +2498,7 @@
 "https://www.convittocolletta.edu.it/category/avvisi/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-04"
@@ -2677,7 +2709,7 @@
 "nome": "\"Ettore Majorana\"",
 "provincia": "Bergamo",
 "regione": "Lombardia",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://www.fermimattei.edu.it/": {
 "codice": "ISIS01300L",
@@ -3663,6 +3695,14 @@
 "regione": "Lombardia",
 "visto": "2026-12-04"
 },
+"https://www.iclongare.edu.it/albo-online": {
+"codice": "VIIC834006",
+"comune": "Longare",
+"nome": "IC Longare \"Bizio\"",
+"provincia": "Vicenza",
+"regione": "Veneto",
+"visto": "2026-12-04"
+},
 "https://www.iclongiano.edu.it/wp/": {
 "codice": "FOIC80700R",
 "comune": "Longiano",
@@ -4093,7 +4133,7 @@
 "nome": "Via R. Fucini 265",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://www.icriccardomassa.edu.it/": {
 "codice": "MIIC8C300P",
@@ -4197,7 +4237,7 @@
 "nome": "IC S.Demetrio -Rocca Di Mezzo",
 "provincia": "L'Aquila",
 "regione": "Abruzzo",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://www.icsanfrancescopetrarca.edu.it/": {
 "codice": "FGIC892007",
@@ -4445,7 +4485,7 @@
 "nome": "I.C. Sigillo",
 "provincia": "Perugia",
 "regione": "Umbria",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://www.icsinopoliferrini.edu.it/": {
 "codice": "RMIC8EB00L",
@@ -5336,7 +5376,7 @@
 "visto": "2026-12-03"
 },
 "https://www.istitutodelasalle.it/": {
-"codice": "BATD665005",
+"codice": "BAPS035008",
 "comune": "Santeramo In Colle",
 "nome": "San Giovanni Battista De La Salle",
 "provincia": "Bari",
@@ -5401,10 +5441,10 @@
 },
 "https://www.istitutoguala.edu.it/": {
 "codice": "",
-"comune": "Empoli",
-"nome": "Istituto Ferraris Brunelleschi",
-"provincia": "Firenze",
-"regione": "Toscana",
+"comune": "Avigliano",
+"nome": "I.C. SILVIO SPAVENTA FILIPPI",
+"provincia": "Potenza",
+"regione": "Basilicata",
 "visto": "2026-12-04"
 },
 "https://www.istitutoleardi.edu.it/": {
@@ -5607,6 +5647,14 @@
 "regione": "Campania",
 "visto": "2026-12-04"
 },
+"https://www.itismarconipadova.edu.it/": {
+"codice": "PDTF02000E",
+"comune": "Padova",
+"nome": "Iti Marconi-Padova",
+"provincia": "Padova",
+"regione": "Veneto",
+"visto": "2026-12-04"
+},
 "https://www.itstkennedy.edu.it/": {
 "codice": "PNTF01000A",
 "comune": "Pordenone",
@@ -5685,7 +5733,7 @@
 "nome": "Liceo Artistico E Linguistico Picasso",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 },
 "https://www.liceopaleocapa.edu.it/": {
 "codice": "ROPS01000P",

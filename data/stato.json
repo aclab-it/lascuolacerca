@@ -1,24 +1,24 @@
 {
- "aggiornato": "2026-12-04T09:19+00:00",
+ "aggiornato": "2026-12-04T15:15+00:00",
  "istituti_scansionati": 12802,
- "istituti_non_raggiungibili": 2378,
- "avvisi_totali": 1480,
- "nuovi_oggi": 38,
+ "istituti_non_raggiungibili": 2377,
+ "avvisi_totali": 1514,
+ "nuovi_oggi": 40,
  "regione": "TUTTE",
  "tipi_errore": {
-  "ConnectionError": 1157,
-  "HTTP 509": 754,
-  "HTTP 403": 197,
-  "ConnectTimeout": 87,
-  "HTTP 404": 66,
-  "HTTP 503": 19,
-  "HTTP 500": 18,
+  "ConnectionError": 1116,
+  "HTTP 509": 819,
+  "HTTP 403": 183,
+  "HTTP 404": 67,
+  "ConnectTimeout": 65,
+  "HTTP 503": 25,
+  "HTTP 500": 17,
   "SSLError": 17,
-  "HTTP 401": 15,
-  "ReadTimeout": 10,
+  "ReadTimeout": 15,
+  "HTTP 401": 14,
   "HTTP 502": 10,
   "HTTP 526": 6,
-  "HTTP 429": 5,
+  "HTTP 429": 6,
   "HTTP 400": 4,
   "HTTP 530": 2,
   "errore: ValueError": 2,
@@ -32,8 +32,8 @@
   "TooManyRedirects": 1
  },
  "copertura": {
-  "albo_letto": 6804,
-  "albo_non_trovato": 3620,
-  "non_raggiungibili": 2378
+  "albo_letto": 6784,
+  "albo_non_trovato": 3641,
+  "non_raggiungibili": 2377
  }
 }

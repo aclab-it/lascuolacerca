@@ -387,6 +387,10 @@
 44.4815,
 10.6217
 ],
+"balestrate|palermo": [
+38.0474,
+13.0097
+],
 "banchette|torino": [
 45.4581,
 7.8559
@@ -2347,6 +2351,10 @@
 45.4427,
 10.4999
 ],
+"longare|vicenza": [
+45.4713,
+11.6067
+],
 "longiano|forli'-cesena": [
 44.0825,
 12.342
@@ -3307,6 +3315,10 @@
 44.3765,
 11.3566
 ],
+"piansano|viterbo": [
+42.5104,
+11.8443
+],
 "piario|bergamo": [
 45.8927,
 9.9236
@@ -3498,6 +3510,10 @@
 "portomaggiore|ferrara": [
 44.6983,
 11.839
+],
+"potenza picena|macerata": [
+43.3706,
+13.6444
 ],
 "potenza|potenza": [
 40.6594,
@@ -5002,5 +5018,9 @@
 "zero branco|treviso": [
 45.6075,
 12.1416
+],
+"ziano piacentino|piacenza": [
+44.9909,
+9.3835
 ]
 }
