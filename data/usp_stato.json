@@ -182,7 +182,7 @@
  {
   "provincia": "Gorizia",
   "url": "https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-gorizia/index.html",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -380,7 +380,7 @@
  {
   "provincia": "Pordenone",
   "url": "https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -393,7 +393,7 @@
   "provincia": "Ravenna",
   "url": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 169
  },
  {
   "provincia": "Reggio Calabria",
@@ -500,7 +500,7 @@
  {
   "provincia": "Udine/Trieste",
   "url": "https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
