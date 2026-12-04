@@ -69,6 +69,9 @@ def classi_concorso(testo):
     for cod in RE_POSTO.findall(testo):
         if cod not in out:
             out.append(cod)
+    # educazione motoria alla primaria (EEEM) spesso scritta solo a parole
+    if "EEEM" not in out and re.search(r"(?i)\bed(?:\.|ucazione)\s*motoria\b", testo) and re.search(r"(?i)primaria", testo):
+        out.append("EEEM")
     return out[:6]
 
 

@@ -159,12 +159,14 @@ async function carica(){
   [...new Set(tutti.map(a => a.regione).filter(Boolean))].sort().forEach(r => $("regione").add(new Option(r, r)));
   const POSTI = {AAAA:"Infanzia – posto comune", EEEE:"Primaria – posto comune", ADAA:"Sostegno infanzia",
                  ADEE:"Sostegno primaria", ADMM:"Sostegno secondaria I grado", ADSS:"Sostegno secondaria II grado"};
-  const cdcTutte = [...new Set(tutti.flatMap(a => a.classi || []))];
+  // tutte le classi della tabella ufficiale, anche quelle senza interpelli aperti in questo momento
+  const conteggio = {}; tutti.forEach(a => (a.classi || []).forEach(c => conteggio[c] = (conteggio[c] || 0) + 1));
+  const cdcTutte = [...new Set([...Object.keys(conteggio), ...Object.keys(CDC)])];
   const ePosto = c => /^[A-Z]{4}$/.test(c);
   // prima i posti di infanzia/primaria/sostegno, poi le classi di concorso
   cdcTutte.filter(ePosto).sort((a, b) => (POSTI[a] ? 0 : 1) - (POSTI[b] ? 0 : 1) || a.localeCompare(b))
     .concat(cdcTutte.filter(c => !ePosto(c)).sort())
-    .forEach(c => $("cdc").add(new Option(nomeCdc(c) ? `${c} – ${nomeCdc(c)}` : c, c)));
+    .forEach(c => $("cdc").add(new Option((nomeCdc(c) ? `${c} – ${nomeCdc(c)}` : c) + ` (${conteggio[c] || 0})`, c)));
   const p = new URLSearchParams(location.search);
   if (p.get("regione")) $("regione").value = p.get("regione");
   aggiornaProvince();
