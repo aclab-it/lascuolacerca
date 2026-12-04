@@ -10163,50 +10163,6 @@
   "lon": 9.8511
  },
  {
-  "id": "ae43ff5c305feddc",
-  "titolo": "annotazione Interpello A041",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0010/9762ohp5gm",
-  "pagina_albo": "https://www.daronco.edu.it/albo-online",
-  "scuola": "D'Aronco",
-  "codice": "UDIS006007",
-  "comune": "Gemona Del Friuli",
-  "provincia": "Udine",
-  "regione": "Friuli-Venezia G.",
-  "data_atto": null,
-  "classi": [
-   "A041"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-29",
-  "lat": 46.2906,
-  "lon": 13.1578
- },
- {
-  "id": "f978edd2a005bc58",
-  "titolo": "annotazione Interpello A041",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0010/9762ohp5gm?download=1",
-  "pagina_albo": "https://www.daronco.edu.it/albo-online",
-  "scuola": "D'Aronco",
-  "codice": "UDIS006007",
-  "comune": "Gemona Del Friuli",
-  "provincia": "Udine",
-  "regione": "Friuli-Venezia G.",
-  "data_atto": null,
-  "classi": [
-   "A041"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-29",
-  "lat": 46.2906,
-  "lon": 13.1578
- },
- {
   "id": "a782704dc362560c",
   "titolo": "Interpello per supplenza Sostegno EH Scuola Primaria (ADEE)- 24,00 ore sett.li dal 01.12.2026 al 11.12.2026",
   "link": "https://www.icmondragone2.edu.it/categoria/le-notizie/2336/interpello-per-supplenza-sostegno-eh-scuola-primaria-adee-24-00-ore-sett-li-dal-01-12-2026-al-11-12-2026/",
@@ -10253,6 +10209,50 @@
   "trovato_il": "2026-11-29",
   "lat": 41.1099,
   "lon": 13.9148
+ },
+ {
+  "id": "ae43ff5c305feddc",
+  "titolo": "annotazione Interpello A041",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0010/9762ohp5gm",
+  "pagina_albo": "https://www.daronco.edu.it/albo-online",
+  "scuola": "D'Aronco",
+  "codice": "UDIS006007",
+  "comune": "Gemona Del Friuli",
+  "provincia": "Udine",
+  "regione": "Friuli-Venezia G.",
+  "data_atto": null,
+  "classi": [
+   "A041"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-29",
+  "lat": 46.2906,
+  "lon": 13.1578
+ },
+ {
+  "id": "f978edd2a005bc58",
+  "titolo": "annotazione Interpello A041",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0010/9762ohp5gm?download=1",
+  "pagina_albo": "https://www.daronco.edu.it/albo-online",
+  "scuola": "D'Aronco",
+  "codice": "UDIS006007",
+  "comune": "Gemona Del Friuli",
+  "provincia": "Udine",
+  "regione": "Friuli-Venezia G.",
+  "data_atto": null,
+  "classi": [
+   "A041"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-29",
+  "lat": 46.2906,
+  "lon": 13.1578
  },
  {
   "id": "83348c865d6bdeb5",
@@ -18940,10 +18940,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 14038 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4089 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 14073 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4109 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 4089 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 4109 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -22293,6 +22293,54 @@
   "lon": 10.738
  },
  {
+  "id": "bbe1064750b14a94",
+  "titolo": "annotazione Interpello ADMM 30 novembre",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/SOPS0002/dv1g0pba9l",
+  "pagina_albo": "https://www.cpia1sondrio.edu.it/albo-online",
+  "scuola": "CPIA 1 Sondrio",
+  "codice": "SOMM03300P",
+  "comune": "Morbegno",
+  "provincia": "Sondrio",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [
+   "ADMM"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "secondaria I grado"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-02",
+  "lat": 46.1335,
+  "lon": 9.587
+ },
+ {
+  "id": "175efdd41acaf7cb",
+  "titolo": "annotazione Interpello ADMM 30 novembre",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/SOPS0002/dv1g0pba9l?download=1",
+  "pagina_albo": "https://www.cpia1sondrio.edu.it/albo-online",
+  "scuola": "CPIA 1 Sondrio",
+  "codice": "SOMM03300P",
+  "comune": "Morbegno",
+  "provincia": "Sondrio",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [
+   "ADMM"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "secondaria I grado"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-02",
+  "lat": 46.1335,
+  "lon": 9.587
+ },
+ {
   "id": "659a1773ca1ff7cc",
   "titolo": "Leggi tutto about EVENTO con tutti i campi Valorizzati",
   "link": "https://www.dallachiesaspinelli.edu.it/la-scuola/documenti/aree-tematiche/interpelli/interpello-personale-ata-assistente-tecnico-ar22-36h",
@@ -23169,54 +23217,6 @@
   "lon": 11.245
  },
  {
-  "id": "bbe1064750b14a94",
-  "titolo": "annotazione Interpello ADMM 30 novembre",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/SOPS0002/dv1g0pba9l",
-  "pagina_albo": "https://www.cpia1sondrio.edu.it/albo-online",
-  "scuola": "CPIA 1 Sondrio",
-  "codice": "SOMM03300P",
-  "comune": "Morbegno",
-  "provincia": "Sondrio",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [
-   "ADMM"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "secondaria I grado"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-02",
-  "lat": 46.1335,
-  "lon": 9.587
- },
- {
-  "id": "175efdd41acaf7cb",
-  "titolo": "annotazione Interpello ADMM 30 novembre",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/SOPS0002/dv1g0pba9l?download=1",
-  "pagina_albo": "https://www.cpia1sondrio.edu.it/albo-online",
-  "scuola": "CPIA 1 Sondrio",
-  "codice": "SOMM03300P",
-  "comune": "Morbegno",
-  "provincia": "Sondrio",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [
-   "ADMM"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "secondaria I grado"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-02",
-  "lat": 46.1335,
-  "lon": 9.587
- },
- {
   "id": "fcb520daa512ae0f",
   "titolo": "Interpello n. 21 per il conferimento di supplenze brevi uguali o inferiori ai 10 gg- Scuola primaria e Infanzia - posto comune e sostegno - IC QUARTO - a.s. 2026 2027 NEWS",
   "link": "https://www.icquarto.edu.it/pagine/interpello-n-21-per-il-conferimento-di-supplenze-brevi-uguali-o-inferiori-ai-10-gg--scuola-primaria-e-infanzia---posto-comune-e-sostegno---ic-quarto---as-2026_2027",
@@ -23731,7 +23731,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 4797 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147078 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 4817 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147216 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -25702,6 +25702,26 @@
   "lon": 12.0864
  },
  {
+  "id": "3bbc5a7f7478c491",
+  "titolo": "Interpello per le Supplenze NEWS",
+  "link": "https://www.deamicis-manzoni.edu.it/pagine/interpello-per-le-supplenze",
+  "pagina_albo": "https://www.deamicis-manzoni.edu.it/",
+  "scuola": "Alessandria De Amicis/Manzoni",
+  "codice": "ALIC82700E",
+  "comune": "Alessandria",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-03",
+  "lat": 44.909,
+  "lon": 8.6446
+ },
+ {
   "id": "2828a194bf6fd8bf",
   "titolo": "Interpello per supplenza su classe di concorso AS12 Discipline letterarie negli istituti di istruzione secondaria di I grado e di II grado",
   "link": "https://www.fermimattei.edu.it/circolare/interpello-per-supplenza-su-classe-di-concorso-as12-discipline-letterarie-negli-istituti-di-istruzione-secondaria-di-i-grado-e-di-ii-grado/",
@@ -27159,26 +27179,6 @@
   "lon": 8.8419
  },
  {
-  "id": "3bbc5a7f7478c491",
-  "titolo": "Interpello per le Supplenze NEWS",
-  "link": "https://www.deamicis-manzoni.edu.it/pagine/interpello-per-le-supplenze",
-  "pagina_albo": "https://www.deamicis-manzoni.edu.it/",
-  "scuola": "Alessandria De Amicis/Manzoni",
-  "codice": "ALIC82700E",
-  "comune": "Alessandria",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-03",
-  "lat": 44.909,
-  "lon": 8.6446
- },
- {
   "id": "b6f6da56cb84c59f",
   "titolo": "Interpello per supplenze NEWS",
   "link": "https://www.mossotti.it/pagine/interpello-per-supplenze",
@@ -27756,7 +27756,7 @@
  },
  {
   "id": "3103ef71511b0689",
-  "titolo": "Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147082 Stampa Condividi Facebook Twitter Whatsapp Telegram Email Tabella degli avvisi di interpello O.M. n. 27/2026, art. 14, comma 22 In questa pagina è disponibile un riepilogo degli Istituti scolastici che pubblicano avvisi di interpello ai",
+  "titolo": "Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147219 Stampa Condividi Facebook Twitter Whatsapp Telegram Email Tabella degli avvisi di interpello O.M. n. 27/2026, art. 14, comma 22 In questa pagina è disponibile un riepilogo degli Istituti scolastici che pubblicano avvisi di interpello ai",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "scuola": "Ufficio scolastico di Arezzo",
@@ -29427,26 +29427,6 @@
   "lon": 12.4619
  },
  {
-  "id": "65dd39b5d965bbef",
-  "titolo": "Interpello finalizzato al reclutamento per supplenza NEWS",
-  "link": "https://www.icvalgimigli.edu.it/pagine/interpello",
-  "pagina_albo": "https://www.icvalgimigli.edu.it/",
-  "scuola": "I.C. \"M.Valgimigli\" - Mezzano",
-  "codice": "RAIC81900L",
-  "comune": "Ravenna",
-  "provincia": "Ravenna",
-  "regione": "Emilia Romagna",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 44.4127,
-  "lon": 12.193
- },
- {
   "id": "533d834873372096",
   "titolo": "Avviso Interpello Nazionale per supplenza su classe di concorso BA02- Conversazione Lingua Straniera ( Francese). A.S. 2026/2027. Liceo “Amaldi”, Bitetto",
   "link": "https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-lingua-straniera-francese-a-s-20262027-liceo-amaldi-bitetto.html",
@@ -29687,6 +29667,26 @@
   "trovato_il": "2026-12-04",
   "lat": 45.3698,
   "lon": 8.647
+ },
+ {
+  "id": "65dd39b5d965bbef",
+  "titolo": "Interpello finalizzato al reclutamento per supplenza NEWS",
+  "link": "https://www.icvalgimigli.edu.it/pagine/interpello",
+  "pagina_albo": "https://www.icvalgimigli.edu.it/",
+  "scuola": "I.C. \"M.Valgimigli\" - Mezzano",
+  "codice": "RAIC81900L",
+  "comune": "Ravenna",
+  "provincia": "Ravenna",
+  "regione": "Emilia Romagna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 44.4127,
+  "lon": 12.193
  },
  {
   "id": "20c3d3f5139b0064",

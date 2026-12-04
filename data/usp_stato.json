@@ -26,7 +26,7 @@
  {
   "provincia": "Avellino",
   "url": "https://atavellino.it/",
-  "esito": "indirizzo inesistente o sito spento",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -386,7 +386,7 @@
  {
   "provincia": "Prato",
   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/nomine-a-tempo-determinato/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
