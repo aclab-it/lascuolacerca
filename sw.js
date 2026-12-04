@@ -1,6 +1,6 @@
 // Service worker minimo: rende il sito installabile come app e lo apre anche offline
 // (mostra l'ultima versione vista). I dati vengono sempre presi prima dalla rete.
-const CACHE = "lsc-v1";
+const CACHE = "lsc-v2";
 const BASE = ["./", "index.html", "interpelli.html", "mappa.html", "favicon.svg", "icon-192.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting()));
