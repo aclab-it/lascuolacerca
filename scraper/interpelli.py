@@ -129,6 +129,9 @@ def pulisci(t):
     t = RE_DATA_INIZIO.sub("", t or "")
     t = re.sub(r"\.(pdf|docx?|odt)(\.pades|\.p7m)?\b.*$", "", t, flags=re.I)
     t = re.sub(r"[_]+|(?<=[A-Za-z])-(?=[A-Za-z])", " ", t)
+    # coda dei temi WordPress finita nel titolo: "... Categorie Albo Pretorio Comunicazioni Leggi di più"
+    t = re.sub(r"\s+Categorie\s+(Albo|Comunicazioni|News|Notizie)\b.*$", "", t)
+    t = re.sub(r"\s+(Leggi di più|Leggi tutto|Continua a leggere)\s*\W*$", "", t, flags=re.I)
     return " ".join(t.split())
 
 
