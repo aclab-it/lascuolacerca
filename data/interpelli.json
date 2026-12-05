@@ -24,7 +24,7 @@
  {
   "id": "a32300c054f8a7c9",
   "titolo": "Interpello Primaria – cattedra interna, annuale fino al 31 agosto",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4672",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4672",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
   "scuola": "Chiusa Di Pesio - Peveragno",
   "codice": "CNIC841005",
@@ -49,7 +49,7 @@
  {
   "id": "d08e4b88c0537fde",
   "titolo": "Interpello Primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4691",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4691",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Rivalta/Tetti Francesi",
   "codice": "TOIC84000T",
@@ -74,7 +74,7 @@
  {
   "id": "fa89eb1db08e2344",
   "titolo": "Interpello Infanzia – Spezzone per numero ore: 2, fino al 30 giugno",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4690",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4690",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Pinerolo 3-4",
   "codice": "TOIC8CK00V",
@@ -99,7 +99,7 @@
  {
   "id": "0757f4292ff25787",
   "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 15/12/2026",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4684",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4684",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "D.D. Oulx",
   "codice": "TOEE137001",
@@ -124,7 +124,7 @@
  {
   "id": "6645cc020279e67f",
   "titolo": "Interpello AB56 Strumento musicale nella scuola secondaria di i grado (chitarra) – cattedra interna, supplenza temporanea fino al 22/12/2026",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4683",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4683",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Rivoli/Levi",
   "codice": "TOIC872009",
@@ -213,7 +213,7 @@
  {
   "id": "28e6551d52da16af",
   "titolo": "Interpello A022 Italiano, storia, geografia, nella scuola secondaria di i grado – cattedra interna, supplenza temporanea fino al 22/12/2026",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4689",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4689",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Azeglio",
   "codice": "TOIC894006",
@@ -236,7 +236,7 @@
  {
   "id": "7e4fb54a7bde8d5c",
   "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4688",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4688",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Nichelino Iii",
   "codice": "TOIC8A700R",
@@ -423,7 +423,7 @@
  {
   "id": "252e1eab303864b1",
   "titolo": "Interpello A041 Scienze e tecnologie informatiche – Spezzone per numero ore: 7, supplenza temporanea fino al 18/12/2026",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4679",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4679",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.I.S. E. Majorana",
   "codice": "TOIS032003",
@@ -538,34 +538,9 @@
   "lon": 8.02
  },
  {
-  "id": "815b8703dcad5522",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 20/12/2026",
-  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4681",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vb.php",
-  "scuola": "IC \"Rina Monti Stella\"",
-  "codice": "VBIC813002",
-  "comune": "Verbania",
-  "provincia": "Verbano-Cusio-Ossola",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-04",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-09",
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 45.9351,
-  "lon": 8.5398
- },
- {
   "id": "bff4ae23971856b7",
   "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4687",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4687",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. San Maurizio C.Se",
   "codice": "TOIC831003",
@@ -590,7 +565,7 @@
  {
   "id": "fc9769712b072e02",
   "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4685",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4685",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Strambino",
   "codice": "TOIC89300A",
@@ -611,6 +586,31 @@
   "trovato_il": "2026-12-04",
   "lat": 45.3968,
   "lon": 7.809
+ },
+ {
+  "id": "815b8703dcad5522",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 20/12/2026",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4681",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vb.php",
+  "scuola": "IC \"Rina Monti Stella\"",
+  "codice": "VBIC813002",
+  "comune": "Verbania",
+  "provincia": "Verbano-Cusio-Ossola",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-04",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-09",
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 45.9351,
+  "lon": 8.5398
  },
  {
   "id": "4cd451c233c39fcf",
@@ -659,7 +659,7 @@
  {
   "id": "db2cd5be61e01851",
   "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=3572",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=3572",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Rivalta/Tetti Francesi",
   "codice": "TOIC84000T",
@@ -684,7 +684,7 @@
  {
   "id": "44c180c157009cda",
   "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=3121",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=3121",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Orbassano Ii",
   "codice": "TOIC8AJ00T",
@@ -992,7 +992,7 @@
  {
   "id": "86c194c27a2accae",
   "titolo": "Interpello Sostegno scuola primaria – cattedra interna, supplenza temporanea fino al 17/12/2026",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=3866",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=3866",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Chieri I",
   "codice": "TOIC8AV005",
@@ -1103,7 +1103,7 @@
  {
   "id": "a984c93f369dd621",
   "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=1759",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=1759",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
   "scuola": "Savigliano\"Papa Giovanni Xxiii\"",
   "codice": "CNIC85200G",
@@ -1128,7 +1128,7 @@
  {
   "id": "bd51dac105df76ae",
   "titolo": "Interpello Sostegno scuola primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=1758",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=1758",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
   "scuola": "Savigliano\"Papa Giovanni Xxiii\"",
   "codice": "CNIC85200G",
@@ -1153,7 +1153,7 @@
  {
   "id": "d3f6ae1ae8def050",
   "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=1757",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=1757",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
   "scuola": "Savigliano\"Papa Giovanni Xxiii\"",
   "codice": "CNIC85200G",
@@ -1178,7 +1178,7 @@
  {
   "id": "09c21456055fb56f",
   "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=1755",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=1755",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
   "scuola": "Savigliano\"Papa Giovanni Xxiii\"",
   "codice": "CNIC85200G",
@@ -1203,7 +1203,7 @@
  {
   "id": "97b261bf1e1d2b46",
   "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=508",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=508",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
   "scuola": "Mondovi' 1",
   "codice": "CNIC85800E",
@@ -1228,7 +1228,7 @@
  {
   "id": "dae3f05f6b653a7c",
   "titolo": "Interpello Sostegno scuola primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=506",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=506",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
   "scuola": "Mondovi' 1",
   "codice": "CNIC85800E",
@@ -1253,7 +1253,7 @@
  {
   "id": "f1a351e6919b66be",
   "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=505",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=505",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
   "scuola": "Mondovi' 1",
   "codice": "CNIC85800E",
@@ -1278,7 +1278,7 @@
  {
   "id": "b43211db768288a8",
   "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=502",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=502",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
   "scuola": "Mondovi' 1",
   "codice": "CNIC85800E",
@@ -1303,7 +1303,7 @@
  {
   "id": "3dd2cdf14381e6ae",
   "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=3574",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=3574",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Rivalta/Tetti Francesi",
   "codice": "TOIC84000T",
@@ -1328,7 +1328,7 @@
  {
   "id": "4a901c5547e06346",
   "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4635",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4635",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Brandizzo",
   "codice": "TOIC85300X",
@@ -1353,7 +1353,7 @@
  {
   "id": "e4c1bac050c0c46a",
   "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4631",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4631",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Brandizzo",
   "codice": "TOIC85300X",
@@ -1378,7 +1378,7 @@
  {
   "id": "b99af6f2ddb0461e",
   "titolo": "Interpello Sostegno scuola primaria – cattedra interna, supplenza temporanea fino al 01/12/2026",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4634",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4634",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Brandizzo",
   "codice": "TOIC85300X",
@@ -1403,7 +1403,7 @@
  {
   "id": "8c83bb76ef5b88ec",
   "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, supplenza temporanea fino al 01/12/2026",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4632",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4632",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Brandizzo",
   "codice": "TOIC85300X",
@@ -1677,6 +1677,131 @@
   "lon": 8.0594
  },
  {
+  "id": "c522b4da56dd152c",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, disponibile fino a 10 giorni",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=2863",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
+  "scuola": "Bra 2 \"Ilaria Alpi-Gino Strada\"",
+  "codice": "CNIC863002",
+  "comune": "Bra",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2026-10-08",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-22",
+  "ata": null,
+  "trovato_il": "2026-11-27",
+  "lat": 44.7069,
+  "lon": 7.8249
+ },
+ {
+  "id": "b84eb4936c6f492b",
+  "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=2862",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
+  "scuola": "Bra 2 \"Ilaria Alpi-Gino Strada\"",
+  "codice": "CNIC863002",
+  "comune": "Bra",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2026-10-08",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-22",
+  "ata": null,
+  "trovato_il": "2026-11-27",
+  "lat": 44.7069,
+  "lon": 7.8249
+ },
+ {
+  "id": "f654adffdb50d6da",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, disponibile fino a 10 giorni",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=2857",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
+  "scuola": "Bra 2 \"Ilaria Alpi-Gino Strada\"",
+  "codice": "CNIC863002",
+  "comune": "Bra",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2026-10-08",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-22",
+  "ata": null,
+  "trovato_il": "2026-11-27",
+  "lat": 44.7069,
+  "lon": 7.8249
+ },
+ {
+  "id": "f26417a7c120b432",
+  "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=2854",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
+  "scuola": "Bra 2 \"Ilaria Alpi-Gino Strada\"",
+  "codice": "CNIC863002",
+  "comune": "Bra",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2026-10-08",
+  "fonte": "USP",
+  "classi": [
+   "AAAA"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-22",
+  "ata": null,
+  "trovato_il": "2026-11-27",
+  "lat": 44.7069,
+  "lon": 7.8249
+ },
+ {
+  "id": "9cb6a8d2a66576ff",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 26/11/2026",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4478",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
+  "scuola": "Santa Vittoria D'Alba",
+  "codice": "CNIC820004",
+  "comune": "Monticello D'Alba",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2026-11-24",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-22",
+  "ata": null,
+  "trovato_il": "2026-11-27",
+  "lat": 44.7124,
+  "lon": 7.9467
+ },
+ {
   "id": "d6aaec951ea58b48",
   "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
   "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=2778",
@@ -1725,131 +1850,6 @@
   "trovato_il": "2026-11-27",
   "lat": 45.5578,
   "lon": 8.3675
- },
- {
-  "id": "c522b4da56dd152c",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=2863",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Bra 2 \"Ilaria Alpi-Gino Strada\"",
-  "codice": "CNIC863002",
-  "comune": "Bra",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-10-08",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-22",
-  "ata": null,
-  "trovato_il": "2026-11-27",
-  "lat": 44.7069,
-  "lon": 7.8249
- },
- {
-  "id": "b84eb4936c6f492b",
-  "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=2862",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Bra 2 \"Ilaria Alpi-Gino Strada\"",
-  "codice": "CNIC863002",
-  "comune": "Bra",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-10-08",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-22",
-  "ata": null,
-  "trovato_il": "2026-11-27",
-  "lat": 44.7069,
-  "lon": 7.8249
- },
- {
-  "id": "f654adffdb50d6da",
-  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=2857",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Bra 2 \"Ilaria Alpi-Gino Strada\"",
-  "codice": "CNIC863002",
-  "comune": "Bra",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-10-08",
-  "fonte": "USP",
-  "classi": [
-   "ADAA"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-22",
-  "ata": null,
-  "trovato_il": "2026-11-27",
-  "lat": 44.7069,
-  "lon": 7.8249
- },
- {
-  "id": "f26417a7c120b432",
-  "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=2854",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Bra 2 \"Ilaria Alpi-Gino Strada\"",
-  "codice": "CNIC863002",
-  "comune": "Bra",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-10-08",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-22",
-  "ata": null,
-  "trovato_il": "2026-11-27",
-  "lat": 44.7069,
-  "lon": 7.8249
- },
- {
-  "id": "9cb6a8d2a66576ff",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 26/11/2026",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4478",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Santa Vittoria D'Alba",
-  "codice": "CNIC820004",
-  "comune": "Monticello D'Alba",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-11-24",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-22",
-  "ata": null,
-  "trovato_il": "2026-11-27",
-  "lat": 44.7124,
-  "lon": 7.9467
  },
  {
   "id": "91292404fcd83cc1",
@@ -2179,7 +2179,7 @@
  {
   "id": "b34afdb01f6c173e",
   "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=3746",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=3746",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Azeglio",
   "codice": "TOIC894006",
@@ -2204,7 +2204,7 @@
  {
   "id": "18af254f6cec3263",
   "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=3738",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=3738",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "I.C. Azeglio",
   "codice": "TOIC894006",
@@ -8848,28 +8848,6 @@
   "lon": 7.6781
  },
  {
-  "id": "11f7197c307c0c8a",
-  "titolo": "Interpello n. 20 per il conferimento di supplenze - Scuola primaria - 1 posto comune 24 h dal 30.11.2026 all'8.06.2027 - IC QUARTO - a.s. 2026 2027 NEWS",
-  "link": "https://www.icquarto.edu.it/pagine/interpello-n-20-per-il-conferimento-di-supplenze---scuola-primaria---1-posto-comune-24-h-dal-30112026-all8062027---ic-quarto---as-2026_2027",
-  "pagina_albo": "https://www.icquarto.edu.it/",
-  "scuola": "I.C. Quarto",
-  "codice": "GEIC859005",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": "2027-06-08",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-27",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
   "id": "eb84711444f413b3",
   "titolo": "Interpello 013-2026/2027 posto comune scuola primaria EEEE supplenza oltre i 10 giorni - I.C. Villa Carcina (BS)",
   "link": "https://www.icsolivelli.edu.it/albo-pretorio/interpello-013-20262027-posto-comune-scuola-primaria-eeee-supplenza-oltre-i-10-giorni",
@@ -8958,6 +8936,28 @@
   "trovato_il": "2026-11-27",
   "lat": 40.7705,
   "lon": 15.7573
+ },
+ {
+  "id": "11f7197c307c0c8a",
+  "titolo": "Interpello n. 20 per il conferimento di supplenze - Scuola primaria - 1 posto comune 24 h dal 30.11.2026 all'8.06.2027 - IC QUARTO - a.s. 2026 2027 NEWS",
+  "link": "https://www.icquarto.edu.it/pagine/interpello-n-20-per-il-conferimento-di-supplenze---scuola-primaria---1-posto-comune-24-h-dal-30112026-all8062027---ic-quarto---as-2026_2027",
+  "pagina_albo": "https://www.icquarto.edu.it/",
+  "scuola": "I.C. Quarto",
+  "codice": "GEIC859005",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": "2027-06-08",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-27",
+  "lat": 44.4415,
+  "lon": 8.8927
  },
  {
   "id": "fa6df0fdbe9fc42a",
@@ -13164,6 +13164,26 @@
   "lon": 7.7731
  },
  {
+  "id": "15ee36c8a75acc51",
+  "titolo": "Interpello supplenze",
+  "link": "https://www.ettoremajorana.edu.it/servizi?id=543&&source=servizi-personale",
+  "pagina_albo": "https://www.ettoremajorana.edu.it/",
+  "scuola": "\"Ettore Majorana\"",
+  "codice": "BGIS01700A",
+  "comune": "Seriate",
+  "provincia": "Bergamo",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-30",
+  "lat": 45.6719,
+  "lon": 9.7332
+ },
+ {
   "id": "48b2a24bbf738dba",
   "titolo": "INTERPELLO SOSTEGNO SCUOLA PRIMARIA H11",
   "link": "https://www.gmarconi4.edu.it/interpello-sostegno-scuola-primaria-h11/",
@@ -16443,26 +16463,6 @@
   "lon": 8.918
  },
  {
-  "id": "15ee36c8a75acc51",
-  "titolo": "Interpello supplenze",
-  "link": "https://www.ettoremajorana.edu.it/servizi?id=543&&source=servizi-personale",
-  "pagina_albo": "https://www.ettoremajorana.edu.it/",
-  "scuola": "\"Ettore Majorana\"",
-  "codice": "BGIS01700A",
-  "comune": "Seriate",
-  "provincia": "Bergamo",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-30",
-  "lat": 45.6719,
-  "lon": 9.7332
- },
- {
   "id": "5cfe9f4c4a506ef1",
   "titolo": "Interpello per Supplenza NEWS",
   "link": "https://www.ispira.edu.it/pagine/interpello-per-supplenza",
@@ -17944,10 +17944,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 14255 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4185 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 14265 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4188 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 4185 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 4188 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -21771,140 +21771,6 @@
   "lon": 7.6781
  },
  {
-  "id": "fcb520daa512ae0f",
-  "titolo": "Interpello n. 21 per il conferimento di supplenze brevi uguali o inferiori ai 10 gg- Scuola primaria e Infanzia - posto comune e sostegno - IC QUARTO - a.s. 2026 2027 NEWS",
-  "link": "https://www.icquarto.edu.it/pagine/interpello-n-21-per-il-conferimento-di-supplenze-brevi-uguali-o-inferiori-ai-10-gg--scuola-primaria-e-infanzia---posto-comune-e-sostegno---ic-quarto---as-2026_2027",
-  "pagina_albo": "https://www.icquarto.edu.it/",
-  "scuola": "I.C. Quarto",
-  "codice": "GEIC859005",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "infanzia",
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-02",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
-  "id": "30dd3e3bbd503ba3",
-  "titolo": "Interpello n. 19 per il conferimento di supplenza - Scuola primaria - 2 posti sostegno 24 h dal 23.11.2026 al 30.06.2027 - IC QUARTO - a.s. 2026 2027 NEWS",
-  "link": "https://www.icquarto.edu.it/pagine/interpello-n-19-per-il-conferimento-di-supplenza---scuola-primaria---2-posti-sostegno-24-h-dal-23112026-al-30062027---ic-quarto---as-2026_2027",
-  "pagina_albo": "https://www.icquarto.edu.it/",
-  "scuola": "I.C. Quarto",
-  "codice": "GEIC859005",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": "2027-06-30",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-02",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
-  "id": "61b4cfadea4263b9",
-  "titolo": "Interpello n. 18 per il conferimento di supplenza - Scuola primaria - 1 posto sostegno 24 h dal 17.11.2026 al 30.11.2026 - IC QUARTO - a.s. 2026 2027 NEWS",
-  "link": "https://www.icquarto.edu.it/pagine/interpello-n-18-per-il-conferimento-di-supplenza---scuola-primaria---1-posto-sostegno-24-h-dal-17112026-al-30112026---ic-quarto---as-2026_2027",
-  "pagina_albo": "https://www.icquarto.edu.it/",
-  "scuola": "I.C. Quarto",
-  "codice": "GEIC859005",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": "2026-11-30",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-02",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
-  "id": "15aa2c91c62dc1c6",
-  "titolo": "Interpello n. 17 per il conferimento di supplenza - Scuola primaria - 1 posto sostegno 5 h dal 9.11.2026 al 22.12.2026 - IC QUARTO - a.s. 2026 2027 NEWS",
-  "link": "https://www.icquarto.edu.it/pagine/interpello-n-17-per-il-conferimento-di-supplenza---scuola-primaria---1-posto-sostegno-5-h-dal-9112026-al-22122026---ic-quarto---as-2026_2027",
-  "pagina_albo": "https://www.icquarto.edu.it/",
-  "scuola": "I.C. Quarto",
-  "codice": "GEIC859005",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": "2026-12-22",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-02",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
-  "id": "256bc8836e1ea9c9",
-  "titolo": "Interpello n. 16 per il conferimento di supplenza - Scuola primaria - 1 posto attività alternativa all' IRC 12 h dal 9.11.2026 al 30.06.2027- IC QUARTO - a.s. 2026 2027 NEWS",
-  "link": "https://www.icquarto.edu.it/pagine/interpello-n-16-per-il-conferimento-di-supplenza---scuola-primaria---1-posto-attivit-alternativa-all-irc-12-h-dal-9112026-al-30062027--ic-quarto---as-2026_2027",
-  "pagina_albo": "https://www.icquarto.edu.it/",
-  "scuola": "I.C. Quarto",
-  "codice": "GEIC859005",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": "2027-06-30",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-02",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
-  "id": "9fbe8b8e6a224eeb",
-  "titolo": "Interpello n. 15 per il conferimento di supplenze brevi inferiori ai 10 gg- Scuola primaria e Infanzia - posto comune e sostegno - IC QUARTO - a.s. 2026 2027 NEWS",
-  "link": "https://www.icquarto.edu.it/pagine/interpello-n-15-per-il-conferimento-di-supplenze-brevi-inferiori-ai-10-gg--scuola-primaria-e-infanzia---posto-comune-e-sostegno---ic-quarto---as-2026_2027",
-  "pagina_albo": "https://www.icquarto.edu.it/",
-  "scuola": "I.C. Quarto",
-  "codice": "GEIC859005",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "infanzia",
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-02",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
   "id": "ad85eb72451173d5",
   "titolo": "INTERPELLO SUPPLENZA SOSTEGNO PRIMARIA",
   "link": "https://www.ics88eduardodefilippo.edu.it/interpello-supplenza-sostegno-primaria-2/",
@@ -22193,6 +22059,140 @@
   "trovato_il": "2026-12-02",
   "lat": 40.3038,
   "lon": 16.5751
+ },
+ {
+  "id": "fcb520daa512ae0f",
+  "titolo": "Interpello n. 21 per il conferimento di supplenze brevi uguali o inferiori ai 10 gg- Scuola primaria e Infanzia - posto comune e sostegno - IC QUARTO - a.s. 2026 2027 NEWS",
+  "link": "https://www.icquarto.edu.it/pagine/interpello-n-21-per-il-conferimento-di-supplenze-brevi-uguali-o-inferiori-ai-10-gg--scuola-primaria-e-infanzia---posto-comune-e-sostegno---ic-quarto---as-2026_2027",
+  "pagina_albo": "https://www.icquarto.edu.it/",
+  "scuola": "I.C. Quarto",
+  "codice": "GEIC859005",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "infanzia",
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-02",
+  "lat": 44.4415,
+  "lon": 8.8927
+ },
+ {
+  "id": "30dd3e3bbd503ba3",
+  "titolo": "Interpello n. 19 per il conferimento di supplenza - Scuola primaria - 2 posti sostegno 24 h dal 23.11.2026 al 30.06.2027 - IC QUARTO - a.s. 2026 2027 NEWS",
+  "link": "https://www.icquarto.edu.it/pagine/interpello-n-19-per-il-conferimento-di-supplenza---scuola-primaria---2-posti-sostegno-24-h-dal-23112026-al-30062027---ic-quarto---as-2026_2027",
+  "pagina_albo": "https://www.icquarto.edu.it/",
+  "scuola": "I.C. Quarto",
+  "codice": "GEIC859005",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": "2027-06-30",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-02",
+  "lat": 44.4415,
+  "lon": 8.8927
+ },
+ {
+  "id": "61b4cfadea4263b9",
+  "titolo": "Interpello n. 18 per il conferimento di supplenza - Scuola primaria - 1 posto sostegno 24 h dal 17.11.2026 al 30.11.2026 - IC QUARTO - a.s. 2026 2027 NEWS",
+  "link": "https://www.icquarto.edu.it/pagine/interpello-n-18-per-il-conferimento-di-supplenza---scuola-primaria---1-posto-sostegno-24-h-dal-17112026-al-30112026---ic-quarto---as-2026_2027",
+  "pagina_albo": "https://www.icquarto.edu.it/",
+  "scuola": "I.C. Quarto",
+  "codice": "GEIC859005",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": "2026-11-30",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-02",
+  "lat": 44.4415,
+  "lon": 8.8927
+ },
+ {
+  "id": "15aa2c91c62dc1c6",
+  "titolo": "Interpello n. 17 per il conferimento di supplenza - Scuola primaria - 1 posto sostegno 5 h dal 9.11.2026 al 22.12.2026 - IC QUARTO - a.s. 2026 2027 NEWS",
+  "link": "https://www.icquarto.edu.it/pagine/interpello-n-17-per-il-conferimento-di-supplenza---scuola-primaria---1-posto-sostegno-5-h-dal-9112026-al-22122026---ic-quarto---as-2026_2027",
+  "pagina_albo": "https://www.icquarto.edu.it/",
+  "scuola": "I.C. Quarto",
+  "codice": "GEIC859005",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": "2026-12-22",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-02",
+  "lat": 44.4415,
+  "lon": 8.8927
+ },
+ {
+  "id": "256bc8836e1ea9c9",
+  "titolo": "Interpello n. 16 per il conferimento di supplenza - Scuola primaria - 1 posto attività alternativa all' IRC 12 h dal 9.11.2026 al 30.06.2027- IC QUARTO - a.s. 2026 2027 NEWS",
+  "link": "https://www.icquarto.edu.it/pagine/interpello-n-16-per-il-conferimento-di-supplenza---scuola-primaria---1-posto-attivit-alternativa-all-irc-12-h-dal-9112026-al-30062027--ic-quarto---as-2026_2027",
+  "pagina_albo": "https://www.icquarto.edu.it/",
+  "scuola": "I.C. Quarto",
+  "codice": "GEIC859005",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": "2027-06-30",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-02",
+  "lat": 44.4415,
+  "lon": 8.8927
+ },
+ {
+  "id": "9fbe8b8e6a224eeb",
+  "titolo": "Interpello n. 15 per il conferimento di supplenze brevi inferiori ai 10 gg- Scuola primaria e Infanzia - posto comune e sostegno - IC QUARTO - a.s. 2026 2027 NEWS",
+  "link": "https://www.icquarto.edu.it/pagine/interpello-n-15-per-il-conferimento-di-supplenze-brevi-inferiori-ai-10-gg--scuola-primaria-e-infanzia---posto-comune-e-sostegno---ic-quarto---as-2026_2027",
+  "pagina_albo": "https://www.icquarto.edu.it/",
+  "scuola": "I.C. Quarto",
+  "codice": "GEIC859005",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "infanzia",
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-02",
+  "lat": 44.4415,
+  "lon": 8.8927
  },
  {
   "id": "7191158a06b84d50",
@@ -22735,7 +22735,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 4914 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147715 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 4921 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147735 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -25657,26 +25657,6 @@
   "lon": 16.8458
  },
  {
-  "id": "b6f6da56cb84c59f",
-  "titolo": "Interpello per supplenze NEWS",
-  "link": "https://www.mossotti.it/pagine/interpello-per-supplenze",
-  "pagina_albo": "https://www.mossotti.it/",
-  "scuola": "I.T.E. \"Mossotti\"",
-  "codice": "NOTD09000R",
-  "comune": "Novara",
-  "provincia": "Novara",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-03",
-  "lat": 45.4394,
-  "lon": 8.6154
- },
- {
   "id": "5f7d68071b3316ab",
   "titolo": "Interpello per conferimento supplenza Docenti scuola Primaria posto Comune",
   "link": "https://www.pertinivernio.edu.it/interpello-per-conferimento-supplenza-docenti-scuola-primaria-posto-comune-2/",
@@ -25697,6 +25677,26 @@
   "trovato_il": "2026-12-03",
   "lat": 44.0673,
   "lon": 11.1517
+ },
+ {
+  "id": "b6f6da56cb84c59f",
+  "titolo": "Interpello per supplenze NEWS",
+  "link": "https://www.mossotti.it/pagine/interpello-per-supplenze",
+  "pagina_albo": "https://www.mossotti.it/",
+  "scuola": "I.T.E. \"Mossotti\"",
+  "codice": "NOTD09000R",
+  "comune": "Novara",
+  "provincia": "Novara",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-03",
+  "lat": 45.4394,
+  "lon": 8.6154
  },
  {
   "id": "10e1fedbdac5b49c",
@@ -26760,7 +26760,7 @@
  },
  {
   "id": "3103ef71511b0689",
-  "titolo": "Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147721 Stampa Condividi Facebook Twitter Whatsapp Telegram Email Tabella degli avvisi di interpello O.M. n. 27/2026, art. 14, comma 22 In questa pagina è disponibile un riepilogo degli Istituti scolastici che pubblicano avvisi di interpello ai",
+  "titolo": "Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147739 Stampa Condividi Facebook Twitter Whatsapp Telegram Email Tabella degli avvisi di interpello O.M. n. 27/2026, art. 14, comma 22 In questa pagina è disponibile un riepilogo degli Istituti scolastici che pubblicano avvisi di interpello ai",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "scuola": "Ufficio scolastico di Arezzo",
@@ -26893,7 +26893,7 @@
  {
   "id": "571aa4368d6ebda7",
   "titolo": "Interpello A038 Scienze e tecnologie delle costruzioni aeronautiche – cattedra interna, annuale fino al 31 agosto",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4323",
+  "link": "https://lascuolacerca.pages.dev/apri-piemonte.html?a=2026&p=4323",
   "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
   "scuola": "C. Grassi",
   "codice": "TOTF14000A",
@@ -28431,6 +28431,26 @@
   "lon": 12.4619
  },
  {
+  "id": "65dd39b5d965bbef",
+  "titolo": "Interpello finalizzato al reclutamento per supplenza NEWS",
+  "link": "https://www.icvalgimigli.edu.it/pagine/interpello",
+  "pagina_albo": "https://www.icvalgimigli.edu.it/",
+  "scuola": "I.C. \"M.Valgimigli\" - Mezzano",
+  "codice": "RAIC81900L",
+  "comune": "Ravenna",
+  "provincia": "Ravenna",
+  "regione": "Emilia Romagna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 44.4127,
+  "lon": 12.193
+ },
+ {
   "id": "533d834873372096",
   "titolo": "Avviso Interpello Nazionale per supplenza su classe di concorso BA02- Conversazione Lingua Straniera ( Francese). A.S. 2026/2027. Liceo “Amaldi”, Bitetto",
   "link": "https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-lingua-straniera-francese-a-s-20262027-liceo-amaldi-bitetto.html",
@@ -28867,26 +28887,6 @@
   "trovato_il": "2026-12-04",
   "lat": 45.4352,
   "lon": 11.802
- },
- {
-  "id": "65dd39b5d965bbef",
-  "titolo": "Interpello finalizzato al reclutamento per supplenza NEWS",
-  "link": "https://www.icvalgimigli.edu.it/pagine/interpello",
-  "pagina_albo": "https://www.icvalgimigli.edu.it/",
-  "scuola": "I.C. \"M.Valgimigli\" - Mezzano",
-  "codice": "RAIC81900L",
-  "comune": "Ravenna",
-  "provincia": "Ravenna",
-  "regione": "Emilia Romagna",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 44.4127,
-  "lon": 12.193
  },
  {
   "id": "3cb02f77dd143e14",
