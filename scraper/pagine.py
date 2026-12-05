@@ -16,8 +16,7 @@ from collections import defaultdict
 from pathlib import Path
 
 NOME_SITO = "La Scuola Cerca"
-CF_ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
-                "data-cf-beacon='{\"token\": \"c80732ec638842438606fb0b7b7c47bd\"}'></script><!-- End Cloudflare Web Analytics -->")
+CF_ANALYTICS = ""   # statistiche: le aggiunge Cloudflare Pages in automatico (Web Analytics attivo sul progetto)
 
 PLURALE = {
     "psicologo": "psicologi e sportello d'ascolto",
