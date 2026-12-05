@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "dev.pages.lascuolacerca.twa",
+    "sha256_cert_fingerprints": [
+      "B0:0F:83:B6:F4:74:F3:C3:B6:A9:A2:F8:FF:42:E4:BA:97:A6:15:98:C5:BF:D3:E2:BF:2F:C4:E0:B2:0E:CE:70"
+    ]
+  }
+}]
