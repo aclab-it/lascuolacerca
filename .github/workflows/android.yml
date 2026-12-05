@@ -1,0 +1,49 @@
+name: App Android (pacchetto)
+
+# Costruisce il pacchetto dell'app Android (Trusted Web Activity che apre il sito)
+# NON firmato: la firma si fa a parte con la chiave privata, che non sta mai nel repo pubblico.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pacchetto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Bubblewrap
+        run: |
+          npm install -g @bubblewrap/cli
+          mkdir -p ~/.bubblewrap
+          echo "{\"jdkPath\":\"$JAVA_HOME\",\"androidSdkPath\":\"$ANDROID_HOME\"}" > ~/.bubblewrap/config.json
+          cat ~/.bubblewrap/config.json
+      - name: Genera il progetto Android
+        working-directory: android
+        run: yes "" | bubblewrap update --skipVersionUpgrade --manifest=./twa-manifest.json
+      - name: Compila (non firmato)
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon bundleRelease assembleRelease
+          mkdir -p ../dist
+          cp app/build/outputs/bundle/release/*.aab ../dist/lascuolacerca-unsigned.aab
+          cp app/build/outputs/apk/release/*.apk ../dist/lascuolacerca-unsigned.apk
+          ls -la ../dist
+      - name: Pubblica sul ramo android-build
+        run: |
+          cd dist
+          git init -q -b android-build
+          git config user.name "aggiornamento-automatico"
+          git config user.email "actions@users.noreply.github.com"
+          git add . && git commit -qm "Pacchetto app non firmato"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" android-build
