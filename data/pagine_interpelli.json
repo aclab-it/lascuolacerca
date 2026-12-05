@@ -2522,7 +2522,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVMM007002",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Convitto Colletta Sec Di I Gr.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-05"
@@ -2530,7 +2530,7 @@
 "https://www.convittocolletta.edu.it/category/avvisi/": {
 "codice": "AVMM007002",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Convitto Colletta Sec Di I Gr.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-05"
@@ -3229,6 +3229,14 @@
 "nome": "I.C. Cervia 2",
 "provincia": "Ravenna",
 "regione": "Emilia Romagna",
+"visto": "2026-12-05"
+},
+"https://www.icchiusapeveragno.edu.it/albo-online": {
+"codice": "CNIC841005",
+"comune": "Peveragno",
+"nome": "Chiusa Di Pesio - Peveragno",
+"provincia": "Cuneo",
+"regione": "Piemonte",
 "visto": "2026-12-05"
 },
 "https://www.iccocchilicciananardi.it/": {
@@ -4311,6 +4319,14 @@
 "regione": "Veneto",
 "visto": "2026-12-05"
 },
+"https://www.icsannilo.edu.it/albo-online": {
+"codice": "RMIC8BU00G",
+"comune": "Grottaferrata",
+"nome": "Grottaferrata-San Nilo",
+"provincia": "Roma",
+"regione": "Lazio",
+"visto": "2026-12-05"
+},
 "https://www.icsanstino.edu.it/": {
 "codice": "VEIC86300V",
 "comune": "San Stino Di Livenza",
@@ -5381,7 +5397,7 @@
 "nome": "Baccio Da Montelupo",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-04"
+"visto": "2026-12-05"
 },
 "https://www.istitutocomprensivopetrarca.edu.it/": {
 "codice": "CTIC87500P",
@@ -5757,6 +5773,14 @@
 "nome": "\"Liceo Statale Comenio\"",
 "provincia": "Napoli",
 "regione": "Campania",
+"visto": "2026-12-05"
+},
+"https://www.liceoeleonoradarborea.edu.it/": {
+"codice": "CAPM02000C",
+"comune": "Cagliari",
+"nome": "I.M. \"D'Arborea\" Cagliari",
+"provincia": "Cagliari",
+"regione": "Sardegna",
 "visto": "2026-12-05"
 },
 "https://www.liceomoro.edu.it/": {
