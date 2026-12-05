@@ -490,31 +490,6 @@
   "lon": 13.6851
  },
  {
-  "id": "096da2d1e30620bc",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 19/01/2027",
-  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4682",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
-  "scuola": "Istituto Comprensivo S. Damiano",
-  "codice": "ATIC811002",
-  "comune": "Tigliole",
-  "provincia": "Asti",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-04",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-09",
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 44.8843,
-  "lon": 8.0845
- },
- {
   "id": "f6d3418788569552",
   "titolo": "Interpello A012 Discipline letterarie negli istituti di istruzione secondaria di ii grado – cattedra interna, supplenza temporanea fino al 22/12/2026",
   "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4686",
@@ -586,6 +561,31 @@
   "trovato_il": "2026-12-04",
   "lat": 45.3968,
   "lon": 7.809
+ },
+ {
+  "id": "096da2d1e30620bc",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 19/01/2027",
+  "link": "https://aclab-it.github.io/lascuolacerca/apri-piemonte.html?a=2026&p=4682",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
+  "scuola": "Istituto Comprensivo S. Damiano",
+  "codice": "ATIC811002",
+  "comune": "Tigliole",
+  "provincia": "Asti",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-04",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-09",
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 44.8843,
+  "lon": 8.0845
  },
  {
   "id": "815b8703dcad5522",
@@ -7863,30 +7863,6 @@
   "lon": 13.1678
  },
  {
-  "id": "4312134ca5a38f41",
-  "titolo": "0000029/2026 INTERPELLO PROVINCIALE - AVVISO FINALIZZATO AL RECLUTAMENTO DI N. 1 DOCENTE EEEE (POSTO COMUNE PRIMARIA) - N. 24 ORE SETTIMANALI - DAL 26/11/2026 AL 16/12/2026 25/11/2026 10/12/2026 Interpelli",
-  "link": "https://www.icscastenedolo.edu.it/novita/albo-online/?action=visatto&id=106",
-  "pagina_albo": "https://www.icscastenedolo.edu.it/novita/albo-online/",
-  "scuola": "IC L.Da Vinci Castenedolo",
-  "codice": "BSIC80400L",
-  "comune": "Castenedolo",
-  "provincia": "Brescia",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-16",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-25",
-  "lat": 45.4671,
-  "lon": 10.2955
- },
- {
   "id": "e0c31f27d9fa165d",
   "titolo": "Interpello ADEE – Sostegno scuola Primaria fino a 3 gennaio 2027",
   "link": "https://www.icviadellatecnica.edu.it/albo-online/257/interpello-adee-sostegno-scuola-primaria-fino-a-3-gennaio-2027/",
@@ -7909,6 +7885,30 @@
   "trovato_il": "2026-11-25",
   "lat": 41.6619,
   "lon": 12.5051
+ },
+ {
+  "id": "4312134ca5a38f41",
+  "titolo": "0000029/2026 INTERPELLO PROVINCIALE - AVVISO FINALIZZATO AL RECLUTAMENTO DI N. 1 DOCENTE EEEE (POSTO COMUNE PRIMARIA) - N. 24 ORE SETTIMANALI - DAL 26/11/2026 AL 16/12/2026 25/11/2026 10/12/2026 Interpelli",
+  "link": "https://www.icscastenedolo.edu.it/novita/albo-online/?action=visatto&id=106",
+  "pagina_albo": "https://www.icscastenedolo.edu.it/novita/albo-online/",
+  "scuola": "IC L.Da Vinci Castenedolo",
+  "codice": "BSIC80400L",
+  "comune": "Castenedolo",
+  "provincia": "Brescia",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-16",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-25",
+  "lat": 45.4671,
+  "lon": 10.2955
  },
  {
   "id": "71980f1422729dba",
@@ -14908,28 +14908,6 @@
   "lon": 9.005
  },
  {
-  "id": "05f59e3bc4d607fd",
-  "titolo": "Si comunica che, con riferimento all’interpello per supplenze brevi inferiori a 10 giorni su posto comune della Scuola dell’Infanzia, pubblicato da questa Istituzione scolastica in data 1° ottobre 2026, lo stesso deve intendersi privo di efficacia. A causa di un problema tecnico relativo alla pubbli",
-  "link": "https://www.icsvia4novembre.edu.it/categoria/le-notizie/2080/avviso-relativo-all-interpello-per-supplenze-brevi-scuola-dell-infanzia/",
-  "pagina_albo": "https://www.icsvia4novembre.edu.it/",
-  "scuola": "I.C. Via Iv Novembre",
-  "codice": "MIIC8FL00E",
-  "comune": "Cornaredo",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-30",
-  "lat": 45.4916,
-  "lon": 9.0236
- },
- {
   "id": "a488436d46ec7aeb",
   "titolo": "INTERPELLO SCUOLA INFANZIA POSTO COMUNE E POSTO SOSTEGNO – SUPPLENZE BREVI",
   "link": "https://www.ictinamerlin.edu.it/comunicazioni/interpello-scuola-infanzia-posto-comune-e-posto-sostegno-supplenze-brevi/",
@@ -15630,90 +15608,6 @@
   "lon": 14.2163
  },
  {
-  "id": "706fc8c54ab8f6bf",
-  "titolo": "annotazione INTERPELLO A041 - 4 ore fino al 30.06.27 - ITE Montale Tradate (VA)",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAII0016/2kjcdcn05m",
-  "pagina_albo": "https://www.isismontaletradate.com/albo-online",
-  "scuola": "Istituto Tecnico Economico - E. Montale",
-  "codice": "VATD22000N",
-  "comune": "Tradate",
-  "provincia": "Varese",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [
-   "A041"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-30",
-  "lat": 45.7152,
-  "lon": 8.918
- },
- {
-  "id": "0920dbeb59554a35",
-  "titolo": "annotazione INTERPELLO A041 - 4 ore fino al 30.06.27 - ITE Montale Tradate (VA)",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAII0016/2kjcdcn05m?download=1",
-  "pagina_albo": "https://www.isismontaletradate.com/albo-online",
-  "scuola": "Istituto Tecnico Economico - E. Montale",
-  "codice": "VATD22000N",
-  "comune": "Tradate",
-  "provincia": "Varese",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [
-   "A041"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-30",
-  "lat": 45.7152,
-  "lon": 8.918
- },
- {
-  "id": "7807b4da637d563e",
-  "titolo": "annotazione Interpello AS2I - CINESE - 18 ore fino al 30.06.27 - ITE Montale Tradate",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAII0016/dvhpvmstki",
-  "pagina_albo": "https://www.isismontaletradate.com/albo-online",
-  "scuola": "Istituto Tecnico Economico - E. Montale",
-  "codice": "VATD22000N",
-  "comune": "Tradate",
-  "provincia": "Varese",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-30",
-  "lat": 45.7152,
-  "lon": 8.918
- },
- {
-  "id": "083f99568f9c3e1d",
-  "titolo": "annotazione Interpello AS2I - CINESE - 18 ore fino al 30.06.27 - ITE Montale Tradate",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAII0016/dvhpvmstki?download=1",
-  "pagina_albo": "https://www.isismontaletradate.com/albo-online",
-  "scuola": "Istituto Tecnico Economico - E. Montale",
-  "codice": "VATD22000N",
-  "comune": "Tradate",
-  "provincia": "Varese",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-30",
-  "lat": 45.7152,
-  "lon": 8.918
- },
- {
   "id": "d85e3e4955c31503",
   "titolo": "Interpello Informatica – Classe di concorso A041",
   "link": "https://www.issfermiempoli.edu.it/interpello-informatica-classe-di-concorso-a041/",
@@ -15824,6 +15718,51 @@
   "trovato_il": "2026-11-30",
   "lat": 40.5999,
   "lon": 8.2992
+ },
+ {
+  "id": "80cce02c5b03fddd",
+  "titolo": "Interpello Scuola Primaria e Scuola dell'Infanzia INFO",
+  "link": "https://www.istitutocomprensivoborsi.edu.it/pagine/interpello-scuola-primaria-eeee",
+  "pagina_albo": "https://www.istitutocomprensivoborsi.edu.it/",
+  "scuola": "IC Borsi",
+  "codice": "MIIC8C1003",
+  "comune": "Milano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia",
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-30",
+  "lat": 45.4685,
+  "lon": 9.1734
+ },
+ {
+  "id": "a60ad616c52fc2da",
+  "titolo": "Interpello Scuola Secondaria I Grado INFO",
+  "link": "https://www.istitutocomprensivoborsi.edu.it/pagine/interpello-scuola-secondaria",
+  "pagina_albo": "https://www.istitutocomprensivoborsi.edu.it/",
+  "scuola": "IC Borsi",
+  "codice": "MIIC8C1003",
+  "comune": "Milano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "secondaria I grado"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-30",
+  "lat": 45.4685,
+  "lon": 9.1734
  },
  {
   "id": "1ae17d281e580757",
@@ -16376,6 +16315,112 @@
   "lon": 11.9043
  },
  {
+  "id": "05f59e3bc4d607fd",
+  "titolo": "Si comunica che, con riferimento all’interpello per supplenze brevi inferiori a 10 giorni su posto comune della Scuola dell’Infanzia, pubblicato da questa Istituzione scolastica in data 1° ottobre 2026, lo stesso deve intendersi privo di efficacia. A causa di un problema tecnico relativo alla pubbli",
+  "link": "https://www.icsvia4novembre.edu.it/categoria/le-notizie/2080/avviso-relativo-all-interpello-per-supplenze-brevi-scuola-dell-infanzia/",
+  "pagina_albo": "https://www.icsvia4novembre.edu.it/",
+  "scuola": "I.C. Via Iv Novembre",
+  "codice": "MIIC8FL00E",
+  "comune": "Cornaredo",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-30",
+  "lat": 45.4916,
+  "lon": 9.0236
+ },
+ {
+  "id": "706fc8c54ab8f6bf",
+  "titolo": "annotazione INTERPELLO A041 - 4 ore fino al 30.06.27 - ITE Montale Tradate (VA)",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAII0016/2kjcdcn05m",
+  "pagina_albo": "https://www.isismontaletradate.com/albo-online",
+  "scuola": "Istituto Tecnico Economico - E. Montale",
+  "codice": "VATD22000N",
+  "comune": "Tradate",
+  "provincia": "Varese",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [
+   "A041"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-30",
+  "lat": 45.7152,
+  "lon": 8.918
+ },
+ {
+  "id": "0920dbeb59554a35",
+  "titolo": "annotazione INTERPELLO A041 - 4 ore fino al 30.06.27 - ITE Montale Tradate (VA)",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAII0016/2kjcdcn05m?download=1",
+  "pagina_albo": "https://www.isismontaletradate.com/albo-online",
+  "scuola": "Istituto Tecnico Economico - E. Montale",
+  "codice": "VATD22000N",
+  "comune": "Tradate",
+  "provincia": "Varese",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [
+   "A041"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-30",
+  "lat": 45.7152,
+  "lon": 8.918
+ },
+ {
+  "id": "7807b4da637d563e",
+  "titolo": "annotazione Interpello AS2I - CINESE - 18 ore fino al 30.06.27 - ITE Montale Tradate",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAII0016/dvhpvmstki",
+  "pagina_albo": "https://www.isismontaletradate.com/albo-online",
+  "scuola": "Istituto Tecnico Economico - E. Montale",
+  "codice": "VATD22000N",
+  "comune": "Tradate",
+  "provincia": "Varese",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-30",
+  "lat": 45.7152,
+  "lon": 8.918
+ },
+ {
+  "id": "083f99568f9c3e1d",
+  "titolo": "annotazione Interpello AS2I - CINESE - 18 ore fino al 30.06.27 - ITE Montale Tradate",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAII0016/dvhpvmstki?download=1",
+  "pagina_albo": "https://www.isismontaletradate.com/albo-online",
+  "scuola": "Istituto Tecnico Economico - E. Montale",
+  "codice": "VATD22000N",
+  "comune": "Tradate",
+  "provincia": "Varese",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-30",
+  "lat": 45.7152,
+  "lon": 8.918
+ },
+ {
   "id": "15ee36c8a75acc51",
   "titolo": "Interpello supplenze",
   "link": "https://www.ettoremajorana.edu.it/servizi?id=543&&source=servizi-personale",
@@ -16416,51 +16461,6 @@
   "trovato_il": "2026-11-30",
   "lat": 45.5925,
   "lon": 8.02
- },
- {
-  "id": "80cce02c5b03fddd",
-  "titolo": "Interpello Scuola Primaria e Scuola dell'Infanzia INFO",
-  "link": "https://www.istitutocomprensivoborsi.edu.it/pagine/interpello-scuola-primaria-eeee",
-  "pagina_albo": "https://www.istitutocomprensivoborsi.edu.it/",
-  "scuola": "IC Borsi",
-  "codice": "MIIC8C1003",
-  "comune": "Milano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia",
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-30",
-  "lat": 45.4685,
-  "lon": 9.1734
- },
- {
-  "id": "a60ad616c52fc2da",
-  "titolo": "Interpello Scuola Secondaria I Grado INFO",
-  "link": "https://www.istitutocomprensivoborsi.edu.it/pagine/interpello-scuola-secondaria",
-  "pagina_albo": "https://www.istitutocomprensivoborsi.edu.it/",
-  "scuola": "IC Borsi",
-  "codice": "MIIC8C1003",
-  "comune": "Milano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "secondaria I grado"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-30",
-  "lat": 45.4685,
-  "lon": 9.1734
  },
  {
   "id": "5cfe9f4c4a506ef1",
@@ -17944,10 +17944,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 14194 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4157 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 14229 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4173 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 4157 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 4173 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -22735,7 +22735,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 4878 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147554 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 4896 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147652 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -25397,26 +25397,6 @@
   "lon": 14.6297
  },
  {
-  "id": "3ce91915df198e59",
-  "titolo": "Interpello supplenze personale docente a.s. 2026-2027 NEWS",
-  "link": "https://www.icsigillo.edu.it/pagine/interpello-supplenze-personale-docente-as-2026-2027",
-  "pagina_albo": "https://www.icsigillo.edu.it/",
-  "scuola": "I.C. Sigillo",
-  "codice": "PGIC82200Q",
-  "comune": "Sigillo",
-  "provincia": "Perugia",
-  "regione": "Umbria",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-03",
-  "lat": 43.3337,
-  "lon": 12.7372
- },
- {
   "id": "77e29836e5824a35",
   "titolo": "Interpelli Docenti - Personale ATA",
   "link": "https://www.icsinopoliferrini.edu.it/interpelli-docenti-personale-ata/",
@@ -25719,6 +25699,26 @@
   "trovato_il": "2026-12-03",
   "lat": 44.0673,
   "lon": 11.1517
+ },
+ {
+  "id": "3ce91915df198e59",
+  "titolo": "Interpello supplenze personale docente a.s. 2026-2027 NEWS",
+  "link": "https://www.icsigillo.edu.it/pagine/interpello-supplenze-personale-docente-as-2026-2027",
+  "pagina_albo": "https://www.icsigillo.edu.it/",
+  "scuola": "I.C. Sigillo",
+  "codice": "PGIC82200Q",
+  "comune": "Sigillo",
+  "provincia": "Perugia",
+  "regione": "Umbria",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-03",
+  "lat": 43.3337,
+  "lon": 12.7372
  },
  {
   "id": "10e1fedbdac5b49c",
@@ -26760,7 +26760,7 @@
  },
  {
   "id": "3103ef71511b0689",
-  "titolo": "Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147557 Stampa Condividi Facebook Twitter Whatsapp Telegram Email Tabella degli avvisi di interpello O.M. n. 27/2026, art. 14, comma 22 In questa pagina è disponibile un riepilogo degli Istituti scolastici che pubblicano avvisi di interpello ai",
+  "titolo": "Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 147655 Stampa Condividi Facebook Twitter Whatsapp Telegram Email Tabella degli avvisi di interpello O.M. n. 27/2026, art. 14, comma 22 In questa pagina è disponibile un riepilogo degli Istituti scolastici che pubblicano avvisi di interpello ai",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "scuola": "Ufficio scolastico di Arezzo",
@@ -28388,6 +28388,138 @@
   "lon": 12.0875
  },
  {
+  "id": "24617985aedd4b68",
+  "titolo": "annotazione Interpello supplenza breve sostegno P.Villaganzerla",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/qvs10iq34d",
+  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
+  "scuola": "IC Longare \"Bizio\"",
+  "codice": "VIIC834006",
+  "comune": "Longare",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 45.4713,
+  "lon": 11.6067
+ },
+ {
+  "id": "49f88bec4bfe8c22",
+  "titolo": "annotazione Interpello supplenza breve sostegno P.Villaganzerla",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/qvs10iq34d?download=1",
+  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
+  "scuola": "IC Longare \"Bizio\"",
+  "codice": "VIIC834006",
+  "comune": "Longare",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 45.4713,
+  "lon": 11.6067
+ },
+ {
+  "id": "bca6bf8034f9e6fe",
+  "titolo": "annotazione Interpello 2 Posti e 20 ore ADEE",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/aoj63nv2v8",
+  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
+  "scuola": "IC Longare \"Bizio\"",
+  "codice": "VIIC834006",
+  "comune": "Longare",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 45.4713,
+  "lon": 11.6067
+ },
+ {
+  "id": "fb121b3a859ac0a6",
+  "titolo": "annotazione Interpello 2 Posti e 20 ore ADEE",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/aoj63nv2v8?download=1",
+  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
+  "scuola": "IC Longare \"Bizio\"",
+  "codice": "VIIC834006",
+  "comune": "Longare",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 45.4713,
+  "lon": 11.6067
+ },
+ {
+  "id": "9b1879dfa242365f",
+  "titolo": "annotazione Interpello supplenza breve INFANZIA NANTO",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/9f7vbnet0k",
+  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
+  "scuola": "IC Longare \"Bizio\"",
+  "codice": "VIIC834006",
+  "comune": "Longare",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 45.4713,
+  "lon": 11.6067
+ },
+ {
+  "id": "e9e31547612f46da",
+  "titolo": "annotazione Interpello supplenza breve INFANZIA NANTO",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/9f7vbnet0k?download=1",
+  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
+  "scuola": "IC Longare \"Bizio\"",
+  "codice": "VIIC834006",
+  "comune": "Longare",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 45.4713,
+  "lon": 11.6067
+ },
+ {
   "id": "ea6f20243587d053",
   "titolo": "interpello posto sostegno scuola primaria Dettagli",
   "link": "https://www.icpalombarasabina.edu.it/view-pdf.php?file=%2Fwp-content%2Fuploads%2F2025%2F06%2Ftimbro_protocollo_MODULO_INTERPELLO_A.S._2026-2027_Interpello_supplenze_IC_Palombara_Sabina.pdf.pades_.pdf",
@@ -28907,138 +29039,6 @@
   "trovato_il": "2026-12-04",
   "lat": 45.4035,
   "lon": 11.8829
- },
- {
-  "id": "24617985aedd4b68",
-  "titolo": "annotazione Interpello supplenza breve sostegno P.Villaganzerla",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/qvs10iq34d",
-  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
-  "scuola": "IC Longare \"Bizio\"",
-  "codice": "VIIC834006",
-  "comune": "Longare",
-  "provincia": "Vicenza",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 45.4713,
-  "lon": 11.6067
- },
- {
-  "id": "49f88bec4bfe8c22",
-  "titolo": "annotazione Interpello supplenza breve sostegno P.Villaganzerla",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/qvs10iq34d?download=1",
-  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
-  "scuola": "IC Longare \"Bizio\"",
-  "codice": "VIIC834006",
-  "comune": "Longare",
-  "provincia": "Vicenza",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 45.4713,
-  "lon": 11.6067
- },
- {
-  "id": "bca6bf8034f9e6fe",
-  "titolo": "annotazione Interpello 2 Posti e 20 ore ADEE",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/aoj63nv2v8",
-  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
-  "scuola": "IC Longare \"Bizio\"",
-  "codice": "VIIC834006",
-  "comune": "Longare",
-  "provincia": "Vicenza",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 45.4713,
-  "lon": 11.6067
- },
- {
-  "id": "fb121b3a859ac0a6",
-  "titolo": "annotazione Interpello 2 Posti e 20 ore ADEE",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/aoj63nv2v8?download=1",
-  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
-  "scuola": "IC Longare \"Bizio\"",
-  "codice": "VIIC834006",
-  "comune": "Longare",
-  "provincia": "Vicenza",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 45.4713,
-  "lon": 11.6067
- },
- {
-  "id": "9b1879dfa242365f",
-  "titolo": "annotazione Interpello supplenza breve INFANZIA NANTO",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/9f7vbnet0k",
-  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
-  "scuola": "IC Longare \"Bizio\"",
-  "codice": "VIIC834006",
-  "comune": "Longare",
-  "provincia": "Vicenza",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 45.4713,
-  "lon": 11.6067
- },
- {
-  "id": "e9e31547612f46da",
-  "titolo": "annotazione Interpello supplenza breve INFANZIA NANTO",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/9f7vbnet0k?download=1",
-  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
-  "scuola": "IC Longare \"Bizio\"",
-  "codice": "VIIC834006",
-  "comune": "Longare",
-  "provincia": "Vicenza",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 45.4713,
-  "lon": 11.6067
  },
  {
   "id": "3f7d576cd00e2e40",
@@ -29810,6 +29810,94 @@
   "trovato_il": "2026-12-05",
   "lat": 44.5277,
   "lon": 10.4897
+ },
+ {
+  "id": "d94699b26f77d95b",
+  "titolo": "annotazione Interpello supplenze scuola primaria",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/jvdacp8p3n",
+  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
+  "scuola": "IC Longare \"Bizio\"",
+  "codice": "VIIC834006",
+  "comune": "Longare",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-05",
+  "lat": 45.4713,
+  "lon": 11.6067
+ },
+ {
+  "id": "5e1842425083c332",
+  "titolo": "annotazione Interpello supplenze scuola primaria",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/jvdacp8p3n?download=1",
+  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
+  "scuola": "IC Longare \"Bizio\"",
+  "codice": "VIIC834006",
+  "comune": "Longare",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-05",
+  "lat": 45.4713,
+  "lon": 11.6067
+ },
+ {
+  "id": "bcab1cf363693fbd",
+  "titolo": "annotazione Interpello Supplenze brevi Infanzia",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/38uojoe2t3",
+  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
+  "scuola": "IC Longare \"Bizio\"",
+  "codice": "VIIC834006",
+  "comune": "Longare",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-05",
+  "lat": 45.4713,
+  "lon": 11.6067
+ },
+ {
+  "id": "e438bd8234265a52",
+  "titolo": "annotazione Interpello Supplenze brevi Infanzia",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0032/38uojoe2t3?download=1",
+  "pagina_albo": "https://www.iclongare.edu.it/albo-online",
+  "scuola": "IC Longare \"Bizio\"",
+  "codice": "VIIC834006",
+  "comune": "Longare",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-05",
+  "lat": 45.4713,
+  "lon": 11.6067
  },
  {
   "id": "f501666da9e2c3e8",
