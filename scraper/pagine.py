@@ -83,7 +83,7 @@ def _pagina(base, profondita, titolo, descrizione, h1, intro, avvisi, correlati,
                 f'<a href="{su}{_e(href)}">{_e(testo)}</a>' for href, testo in links))
     canon = f'<link rel="canonical" href="{_e(base + url_canonico)}">' if base else ""
     return f"""<!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="it"><head><script>if(location.hostname.endsWith("github.io"))location.replace("https://lascuolacerca.pages.dev"+location.pathname.replace(/^\\/lascuolacerca/,"")+location.search+location.hash);</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{_e(titolo)}</title><meta name="description" content="{_e(descrizione)}">{canon}
 <link rel="icon" href="{su}favicon.ico" sizes="48x48"><link rel="icon" href="{su}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{su}apple-touch-icon.png"><link rel="manifest" href="{su}site.webmanifest"><meta name="theme-color" content="#0f5c4d"><meta property="og:site_name" content="{NOME_SITO}">
 <style>{CSS}</style></head><body>

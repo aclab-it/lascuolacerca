@@ -48,7 +48,7 @@ jobs:
           REGIONE: ${{ vars.REGIONE || 'TUTTE' }}
           MAX_ISTITUTI: ${{ vars.MAX_ISTITUTI || '0' }}
           THREADS: "12"
-          SITO_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          SITO_URL: https://lascuolacerca.pages.dev/
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python scraper/scan.py
 

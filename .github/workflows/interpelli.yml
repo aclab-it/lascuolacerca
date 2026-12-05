@@ -47,7 +47,7 @@ jobs:
           MODO: interpelli
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           THREADS: "16"
-          SITO_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          SITO_URL: https://lascuolacerca.pages.dev/
         run: python scraper/scan.py
 
       - name: Salva i risultati
