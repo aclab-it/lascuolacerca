@@ -2522,7 +2522,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-06"
@@ -4085,7 +4085,7 @@
 "nome": "I. C. Pietra Ligure",
 "provincia": "Savona",
 "regione": "Liguria",
-"visto": "2026-12-05"
+"visto": "2026-12-06"
 },
 "https://www.icpiolatorre.edu.it/": {
 "codice": "RMIC846009",
@@ -4645,7 +4645,7 @@
 "nome": "I.C. \"Carlo Levi\"",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-04"
+"visto": "2026-12-06"
 },
 "https://www.ictadini.edu.it/": {
 "codice": "NOIC81000E",
@@ -5381,7 +5381,7 @@
 "nome": "I.C. Menaggio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-05"
+"visto": "2026-12-06"
 },
 "https://www.istitutocomprensivomontale.edu.it/": {
 "codice": "PTIC81700X",
@@ -5711,6 +5711,14 @@
 "regione": "Veneto",
 "visto": "2026-12-06"
 },
+"https://www.ititortoli.edu.it/albo-online": {
+"codice": "NUIS007004",
+"comune": "Tortoli'",
+"nome": "Istituto D'Istruzione Superiore I.T.I.",
+"provincia": "Ogliastra",
+"regione": "Sardegna",
+"visto": "2026-12-06"
+},
 "https://www.itstkennedy.edu.it/": {
 "codice": "PNTF01000A",
 "comune": "Pordenone",
@@ -5821,7 +5829,7 @@
 "nome": "IIS J. Linussio",
 "provincia": "Udine",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-05"
+"visto": "2026-12-06"
 },
 "https://www.luigidellerba.edu.it/": {
 "codice": "BAIS08600Q",
@@ -6060,6 +6068,14 @@
 "comune": "Venezia",
 "nome": "Vendramin Corner",
 "provincia": "Venezia",
+"regione": "Veneto",
+"visto": "2026-12-06"
+},
+"https://www.quintoicpadova.edu.it/albo-online": {
+"codice": "PDIC882006",
+"comune": "Padova",
+"nome": "V IC Di Padova \"Donatello\"",
+"provincia": "Padova",
 "regione": "Veneto",
 "visto": "2026-12-06"
 },
