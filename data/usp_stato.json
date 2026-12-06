@@ -48,12 +48,6 @@
   "interpelli": 0
  },
  {
-  "provincia": "Bergamo",
-  "url": "https://bergamo.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
- },
- {
   "provincia": "Biella",
   "url": "https://www.istruzionepiemonte.it/biella/interpelli-supplenze/",
   "esito": "ok",
@@ -63,12 +57,6 @@
   "provincia": "Bologna",
   "url": "https://bo.istruzioneer.gov.it/tag/interpello/",
   "esito": "ok",
-  "interpelli": 0
- },
- {
-  "provincia": "Brescia",
-  "url": "https://brescia.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/",
-  "esito": "pagina non leggibile",
   "interpelli": 0
  },
  {
@@ -114,22 +102,10 @@
   "interpelli": 6
  },
  {
-  "provincia": "Como",
-  "url": "https://como.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
- },
- {
   "provincia": "Cosenza",
   "url": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
   "esito": "ok",
   "interpelli": 6
- },
- {
-  "provincia": "Cremona",
-  "url": "https://cremona.istruzionelombardia.gov.it/argomento/reclutamento-3/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
  },
  {
   "provincia": "Crotone",
@@ -228,22 +204,10 @@
   "interpelli": 0
  },
  {
-  "provincia": "Lecco",
-  "url": "https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
- },
- {
   "provincia": "Livorno",
   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
   "esito": "ok",
   "interpelli": 10
- },
- {
-  "provincia": "Lodi",
-  "url": "https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
  },
  {
   "provincia": "Lucca",
@@ -255,12 +219,6 @@
   "provincia": "Macerata",
   "url": "http://www.uspmc.sinp.net/documenti-uspmc-cms/?cat-documenti-uspmc=reclutamento-pd",
   "esito": "il sito non risponde (troppo lento)",
-  "interpelli": 0
- },
- {
-  "provincia": "Mantova",
-  "url": "https://mantova.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/",
-  "esito": "pagina non leggibile",
   "interpelli": 0
  },
  {
@@ -282,21 +240,9 @@
   "interpelli": 18
  },
  {
-  "provincia": "Milano",
-  "url": "https://milano.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
- },
- {
   "provincia": "Modena",
   "url": "https://mo.istruzioneer.gov.it/category/interpelli-personale-docente-2024-25/",
   "esito": "ok",
-  "interpelli": 0
- },
- {
-  "provincia": "Monza e della Brianza",
-  "url": "https://monza.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti",
-  "esito": "pagina non leggibile",
   "interpelli": 0
  },
  {
@@ -338,12 +284,6 @@
  {
   "provincia": "Parma",
   "url": "https://pr.istruzioneer.gov.it/interpelli-2/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
- },
- {
-  "provincia": "Pavia",
-  "url": "https://pavia.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti",
   "esito": "pagina non leggibile",
   "interpelli": 0
  },
@@ -462,12 +402,6 @@
   "interpelli": 0
  },
  {
-  "provincia": "Sondrio",
-  "url": "https://sondrio.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
- },
- {
   "provincia": "Taranto",
   "url": "https://www.usptaranto.it/",
   "esito": "ok",
@@ -501,12 +435,6 @@
   "provincia": "Udine/Trieste",
   "url": "https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/",
   "esito": "il sito non risponde (troppo lento)",
-  "interpelli": 0
- },
- {
-  "provincia": "Varese",
-  "url": "https://varese.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti-2/",
-  "esito": "pagina non leggibile",
   "interpelli": 0
  },
  {

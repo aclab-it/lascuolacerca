@@ -399,6 +399,10 @@
 40.7166,
 13.9231
 ],
+"baranzate|milano": [
+45.5284,
+9.1116
+],
 "barberino di mugello|firenze": [
 44.0208,
 11.2347
@@ -410,6 +414,10 @@
 "barge|cuneo": [
 44.7283,
 7.3477
+],
+"bargnano di corzano|brescia": [
+45.4316,
+10.0393
 ],
 "bari sardo|ogliastra": [
 39.8371,
@@ -426,6 +434,10 @@
 "barletta|barletta-andria-trani": [
 41.289,
 16.216
+],
+"basiano|milano": [
+45.5811,
+9.4636
 ],
 "bassano del grappa|vicenza": [
 45.7742,
@@ -738,6 +750,10 @@
 "calvi dell'umbria|terni": [
 42.4061,
 12.5502
+],
+"calvisano|brescia": [
+45.3524,
+10.3506
 ],
 "calvizzano|napoli": [
 40.9092,
@@ -1067,6 +1083,7 @@
 45.5269,
 9.5177
 ],
+"cassano dadda|milano": null,
 "cassano magnago|varese": [
 45.669,
 8.8291
@@ -1275,6 +1292,10 @@
 45.6837,
 12.6486
 ],
+"cellatica collebeato|brescia": [
+45.5789,
+10.1781
+],
 "cenadi|catanzaro": [
 38.7335,
 16.3908
@@ -1330,6 +1351,10 @@
 "cesana torinese|torino": [
 44.9279,
 6.8202
+],
+"cesano boscone|milano": [
+45.4414,
+9.0866
 ],
 "cesano maderno|monza e della brianza": [
 45.6285,
@@ -1502,6 +1527,10 @@
 "cologna veneta|verona": [
 45.3082,
 11.3979
+],
+"cologno monzese|milano": [
+45.5334,
+9.2804
 ],
 "colorno|parma": [
 44.9411,
@@ -1679,6 +1708,10 @@
 45.7397,
 9.0971
 ],
+"cuggiono|milano": [
+45.5044,
+8.7993
+],
 "cumiana|torino": [
 44.9677,
 7.3847
@@ -1775,6 +1808,10 @@
 38.012,
 12.6145
 ],
+"esine|brescia": [
+45.8907,
+10.2579
+],
 "eupilio|como": [
 45.8159,
 9.2671
@@ -1870,6 +1907,10 @@
 "fiumicino|roma": [
 41.8876,
 12.2282
+],
+"flero|brescia": [
+45.4804,
+10.1721
 ],
 "flumeri|avellino": [
 41.0761,
@@ -1987,6 +2028,10 @@
 45.5748,
 9.0773
 ],
+"gargnano|brescia": [
+45.7053,
+10.6422
+],
 "gasperina|catanzaro": [
 38.7368,
 16.5074
@@ -2002,6 +2047,10 @@
 "gattinara|vercelli": [
 45.6046,
 8.3571
+],
+"gavardo|brescia": [
+45.59,
+10.4404
 ],
 "gela|caltanissetta": [
 37.0942,
@@ -2155,6 +2204,37 @@
 45.5905,
 10.151
 ],
+"i.c. bellagio|como": [
+45.9222,
+9.2308
+],
+"i.c. capiago|como": [
+45.7751,
+9.1218
+],
+"i.c. porlezza|como": [
+46.042,
+9.1294
+],
+"i.c. rovellasca|como": [
+45.6608,
+9.0554
+],
+"i.c. san fedele|como": null,
+"i.c. turate|como": [
+45.6647,
+8.9888
+],
+"ic cantu' 2|como": null,
+"ic cantu' 3|como": null,
+"ic turate|como": [
+45.6551,
+9.0019
+],
+"idro|brescia": [
+45.7562,
+10.4976
+],
 "iglesias|sulcis iglesiente": [
 39.3181,
 8.5199
@@ -2195,6 +2275,15 @@
 45.6198,
 11.4519
 ],
+"istituto comprensivo cantu 1|como": null,
+"istituto comprensivo di uggiate trevano|como": null,
+"istituto comprensivo menaggio|como": null,
+"istituto comprensivo statale di fenegrò|como": [
+45.7012,
+8.9922
+],
+"istituto comprensivo statale “g. puecher”|como": null,
+"istituto comprensivo “don milani” di perticato di mariano comense|como": null,
 "itri|latina": [
 41.3048,
 13.5278
@@ -2282,6 +2371,10 @@
 "lecce|lecce": [
 40.403,
 18.1743
+],
+"lecco 3|lecco": [
+45.9151,
+9.331
 ],
 "lecco|lecco": [
 45.8576,
@@ -2939,6 +3032,10 @@
 44.7124,
 7.9467
 ],
+"monticello|lecco": [
+45.7132,
+9.3091
+],
 "montichiari|brescia": [
 45.4111,
 10.3821
@@ -3099,6 +3196,10 @@
 45.5968,
 8.6462
 ],
+"olginate|lecco": [
+45.7871,
+9.4121
+],
 "omegna|verbano-cusio-ossola": [
 45.8706,
 8.4178
@@ -3138,6 +3239,10 @@
 "orvieto|terni": [
 42.7342,
 12.1518
+],
+"orzinuovi|brescia": [
+45.3979,
+9.9363
 ],
 "osimo|ancona": [
 43.4844,
@@ -3299,6 +3404,10 @@
 42.4557,
 14.2036
 ],
+"peschiera borromeo|milano": [
+45.4422,
+9.3033
+],
 "pescorocchiano|rieti": [
 42.2143,
 13.1421
@@ -3316,6 +3425,10 @@
 9.7183
 ],
 "piadena drizzona|cremona": [
+45.1313,
+10.37
+],
+"piadena|cremona": [
 45.1313,
 10.37
 ],
@@ -3587,6 +3700,10 @@
 45.6927,
 9.5692
 ],
+"prevalle|brescia": [
+45.5443,
+10.4206
+],
 "priverno|latina": [
 41.4718,
 13.1662
@@ -3666,6 +3783,10 @@
 "reggio nell'emilia|reggio emilia": [
 44.6974,
 10.6345
+],
+"remedello|brescia": [
+45.2741,
+10.3692
 ],
 "rende|cosenza": [
 39.3478,
@@ -3767,6 +3888,10 @@
 41.8835,
 12.4619
 ],
+"roncadelle|brescia": [
+45.5346,
+10.142
+],
 "roncade|treviso": [
 45.6136,
 12.3951
@@ -3799,6 +3924,10 @@
 40.1814,
 16.5562
 ],
+"rovato|brescia": [
+45.5455,
+10.0107
+],
 "rovetta|bergamo": [
 45.9059,
 9.9923
@@ -3814,6 +3943,10 @@
 "rubano|padova": [
 45.4352,
 11.802
+],
+"rudiano|brescia": [
+45.4879,
+9.8929
 ],
 "russi|ravenna": [
 44.3728,
@@ -3886,6 +4019,10 @@
 "san cipirello|palermo": [
 37.9404,
 13.1819
+],
+"san colombano al lambro|milano": [
+45.1788,
+9.4882
 ],
 "san daniele del friuli|udine": [
 46.1567,
@@ -4259,6 +4396,15 @@
 37.7876,
 13.8349
 ],
+"scuola dell'infanzia|monza e della brianza": [
+45.6212,
+9.3124
+],
+"scuola primaria|monza e della brianza": [
+45.5849,
+9.2985
+],
+"scuola sec. di ii grado|monza e della brianza": null,
 "sedriano|milano": [
 45.4878,
 8.9749
@@ -4266,6 +4412,10 @@
 "sefro|macerata": [
 43.1328,
 12.9529
+],
+"segrate|milano": [
+45.4843,
+9.2857
 ],
 "selargius|cagliari": [
 39.2799,
@@ -4294,6 +4444,10 @@
 "seregno|monza e della brianza": [
 45.6496,
 9.2042
+],
+"sergnano|cremona": [
+45.4313,
+9.6894
 ],
 "seriate|bergamo": [
 45.6719,
@@ -4667,6 +4821,10 @@
 42.8814,
 12.7553
 ],
+"trezzano rosa|milano": [
+45.5843,
+9.4818
+],
 "trezzano sul naviglio|milano": [
 45.4212,
 9.0587
@@ -4798,6 +4956,10 @@
 "valsinni|matera": [
 40.158,
 16.4498
+],
+"vaprio d'adda|milano": [
+45.5741,
+9.521
 ],
 "varallo pombia|novara": [
 45.6683,
@@ -5026,6 +5188,10 @@
 "vo'|padova": [
 45.326,
 11.6464
+],
+"vobarno|brescia": [
+45.671,
+10.5009
 ],
 "voghera|pavia": [
 45.0083,
