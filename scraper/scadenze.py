@@ -114,10 +114,11 @@ def leggi_documento(sessione, url):
     return testo
 
 
-def completa(interpelli, sessione, cartella_dati, oggi=None):
-    """Aggiunge 'scadenza' (e 'scadenza_da'='documento') dove manca. Ritorna quanti ne ha trovati."""
+def completa(interpelli, sessione, cartella_dati, oggi=None, nome_cache="scadenze_doc.json", massimo=MAX_PER_GIRO):
+    """Aggiunge 'scadenza' (e 'scadenza_da'='documento') dove manca. Ritorna quanti ne ha trovati.
+    Serve sia per gli interpelli sia per gli avvisi esperti (con un file di cache diverso)."""
     oggi = oggi or dt.date.today().isoformat()
-    file = cartella_dati / "scadenze_doc.json"
+    file = cartella_dati / nome_cache
     try:
         cache = json.loads(file.read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
@@ -131,11 +132,16 @@ def completa(interpelli, sessione, cartella_dati, oggi=None):
             if c.get("s"):
                 it["scadenza"], it["scadenza_da"] = c["s"], "documento"
             continue
+        rif = it.get("data_atto") or it.get("trovato_il") or oggi
+        dal_titolo = trova_scadenza(it.get("titolo", ""), min(rif, oggi))
+        if dal_titolo:
+            it["scadenza"], it["scadenza_da"] = dal_titolo, "titolo"
+            continue
         if it.get("link"):
             da_fare.append(it)
     # prima i piu' recenti: sono quelli ancora aperti
     da_fare.sort(key=lambda x: x.get("trovato_il", ""), reverse=True)
-    da_fare = da_fare[:MAX_PER_GIRO]
+    da_fare = da_fare[:massimo]
     inizio = time.time()
 
     def uno(it):

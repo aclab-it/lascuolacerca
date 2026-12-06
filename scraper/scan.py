@@ -712,6 +712,16 @@ def main():
                 and len(it.get("titolo", "").strip()) >= 12
                 and classifica(it.get("titolo", "") + " " + it.get("link", ""))):  # riapplica le regole aggiornate
             trovati[id_] = it
+    try:  # scadenza dal titolo o dal documento; gli avvisi gia' scaduti si tolgono
+        import scadenze
+        lista = list(trovati.values())
+        scadenze.completa(lista, SESSION, DATA, oggi, nome_cache="scadenze_avvisi.json", massimo=500)
+        scaduti = [k for k, it in trovati.items() if it.get("scadenza") and it["scadenza"] < oggi]
+        for k in scaduti:
+            del trovati[k]
+        print(f"Avvisi esperti gia' scaduti tolti: {len(scaduti)}")
+    except Exception as e:
+        print(f"  [avvisi] scadenze non lette: {type(e).__name__}: {e}")
     tutti = sorted(trovati.values(), key=lambda a: (a["trovato_il"], a["scuola"]), reverse=True)
 
     try:

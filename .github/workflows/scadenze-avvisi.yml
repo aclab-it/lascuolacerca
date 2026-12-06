@@ -1,0 +1,37 @@
+name: Scadenze avvisi (una tantum)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4 pypdf
+      - working-directory: scraper
+        run: |
+          python - <<'P'
+          import json, datetime as dt, collections
+          from pathlib import Path
+          import urllib3, scan, scadenze
+          urllib3.disable_warnings()
+          scadenze.TEMPO_MAX = 600
+          oggi = dt.date.today().isoformat()
+          p = Path("../data/avvisi.json"); d = json.loads(p.read_text())
+          scadenze.completa(d, scan.SESSION, Path("../data"), oggi, nome_cache="scadenze_avvisi.json", massimo=2000)
+          tenuti = [a for a in d if not (a.get("scadenza") and a["scadenza"] < oggi)]
+          print("avvisi", len(d), "con scadenza", sum(1 for a in d if a.get("scadenza")), "scaduti tolti", len(d) - len(tenuti))
+          print(collections.Counter(a["scadenza"] for a in tenuti if a.get("scadenza")).most_common(10))
+          p.write_text(json.dumps(tenuti, ensure_ascii=False, indent=1), encoding="utf-8")
+          s = json.loads(Path("../data/stato.json").read_text()); s["avvisi_totali"] = len(tenuti)
+          Path("../data/stato.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
+          P
+      - run: |
+          git config user.name "aggiornamento-automatico"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data
+          git diff --cached --quiet || (git commit -m "Avvisi: scadenze lette dai documenti" && git pull --rebase -X theirs origin main && git push)
