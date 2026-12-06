@@ -1,9 +1,8 @@
 """
 Legge i messaggi scritti al bot (getUpdates) e gestisce le iscrizioni agli avvisi personali.
-Lanciato dal workflow "Comandi bot" ogni pochi minuti. Comandi:
-  /start [filtro]   iscrizione (il filtro arriva dal pulsante del sito)
-  testo libero      es. "interpelli Cuneo A022", "sostegno Torino", "esperti Piemonte psicologo"
-  /lista            i tuoi avvisi        /togli N   toglie l'avviso N        /stop   toglie tutto
+Lanciato dal workflow "Comandi bot" ogni pochi minuti.
+Niente comandi da imparare: ci si iscrive solo dal pulsante "Attiva" del sito (/start <filtro>);
+qualsiasi altro messaggio riceve la spiegazione. Per smettere si blocca il bot (o /stop, non pubblicizzato).
 """
 import csv
 import datetime as dt
@@ -22,16 +21,11 @@ TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 API = f"https://api.telegram.org/bot{TOKEN}/"
 
 AIUTO = (
-    "Ti avviso io quando esce un interpello o un avviso per esperti che fa per te. Gratis.\n\n"
-    "<b>Come iscriversi</b>\n"
-    "• dal sito: scegli provincia e classe di concorso e tocca <i>🔔 Avvisami su Telegram</i>\n"
-    "• oppure scrivimi qui, per esempio:\n"
-    "   <code>interpelli Cuneo A022</code>\n"
-    "   <code>sostegno Torino</code>\n"
-    "   <code>ATA Milano</code>\n"
-    "   <code>esperti Piemonte psicologo</code>\n\n"
-    "<b>Comandi</b>\n/lista – i tuoi avvisi\n/togli 2 – toglie l'avviso n. 2\n/stop – toglie tutto e cancella i tuoi dati\n\n"
-    f"Salvo solo l'id di questa chat e i filtri che scegli (cifrati): {SITO}privacy.html")
+    "Ti avviso io, in privato e gratis, quando esce un interpello o un avviso per esperti che fa per te.\n\n"
+    f"Per scegliere cosa ricevere vai su {SITO}interpelli.html (o sulla pagina Esperti), imposta provincia e "
+    "classe di concorso e tocca <i>🔔 Attiva</i>. Puoi attivare più avvisi.\n\n"
+    "Per smettere: blocca il bot (menu ⋮ → <i>Interrompi bot</i>) e i tuoi dati vengono cancellati.\n"
+    f"Privacy: {SITO}privacy.html")
 
 
 def nomi_luoghi():
@@ -106,48 +100,25 @@ def main():
         comando = testo.split()[0].split("@")[0].lower() if testo.startswith("/") else ""
         risposta, nuovo = None, None
 
-        if comando == "/start":
-            payload = testo.split(maxsplit=1)[1] if " " in testo else ""
-            nuovo = isc.da_payload(payload)
+        if comando == "/start" and " " in testo:
+            nuovo = isc.da_payload(testo.split(maxsplit=1)[1])
             if not nuovo:
-                risposta = "👋 Ciao! " + AIUTO
-        elif comando in ("/aiuto", "/help"):
-            risposta = AIUTO
-        elif comando == "/lista":
-            if utente["filtri"]:
-                risposta = "<b>I tuoi avvisi</b>\n" + "\n".join(
-                    f"{i}. {html.escape(isc.descrivi(f, nomi))}" for i, f in enumerate(utente["filtri"], 1)) + \
-                    "\n\nPer toglierne uno: /togli seguito dal numero. Per toglierli tutti: /stop"
-            else:
-                risposta = "Non hai avvisi attivi. " + AIUTO
-        elif comando == "/togli":
-            try:
-                i = int(testo.split()[1]) - 1
-                tolto = utente["filtri"].pop(i)
-                utente["agg"] = adesso
-                arch["utenti"][cid] = utente
-                risposta = f"Tolto: {html.escape(isc.descrivi(tolto, nomi))}"
-            except (IndexError, ValueError):
-                risposta = "Scrivi /togli seguito dal numero dell'avviso (lo vedi con /lista)."
+                risposta = AIUTO
         elif comando == "/stop":
             arch["utenti"].pop(cid, None)
             arch.setdefault("tolti", {})[cid] = adesso
-            risposta = "Fatto: non ti scrivo più. Se cambi idea, scrivimi di nuovo quando vuoi."
-        elif comando:
-            risposta = AIUTO
+            risposta = "Fatto: non ti scrivo più e ho cancellato i tuoi dati."
         else:
-            nuovo = isc.da_testo(testo, prov, reg)
-            if not (nuovo["prov"] or nuovo["reg"] or nuovo["cosa"]):
-                nuovo, risposta = None, "Non ho capito 🙈 " + AIUTO
+            risposta = ("👋 Ciao! " if comando == "/start" else "") + AIUTO
 
         if nuovo:
             nuovo["dal"] = oggi
             chiave = lambda f: (f["s"], f["prov"], f["reg"], f["cosa"])
             if any(chiave(f) == chiave(nuovo) for f in utente["filtri"]):
                 risposta = f"Questo avviso ce l'hai già: {html.escape(isc.descrivi(nuovo, nomi))}"
-            elif len(utente["filtri"]) >= isc.MAX_FILTRI:
-                risposta = f"Puoi avere al massimo {isc.MAX_FILTRI} avvisi: togline uno con /lista e /togli."
             else:
+                if len(utente["filtri"]) >= isc.MAX_FILTRI:
+                    utente["filtri"].pop(0)  # oltre il massimo: il piu' vecchio lascia il posto al nuovo
                 utente["filtri"].append(nuovo)
                 utente["agg"] = adesso
                 arch["utenti"][cid] = utente
@@ -161,7 +132,8 @@ def main():
                     risposta = isc._messaggio(intest + f"\n\n<b>Aperti adesso ({len(ora)}):</b>", ora, nuovo["s"], SITO, nuovo)
                 else:
                     risposta = intest + "\n\nIn questo momento non c'è niente di aperto."
-                risposta += f"\n\n/lista per vedere i tuoi avvisi · /stop per smettere\nPrivacy: {SITO}privacy.html"
+                risposta += ("\n\nPer smettere: blocca il bot (⋮ → <i>Interrompi bot</i>)."
+                             f"\nPrivacy: {SITO}privacy.html")
         if risposta:
             if isc._invia(TOKEN, cid, risposta) == "via":
                 arch["utenti"].pop(cid, None)
