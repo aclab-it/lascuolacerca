@@ -12,7 +12,7 @@
   body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
   main{max-width:860px;margin:auto;padding:16px}
   .filters{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:8px;position:sticky;top:0;z-index:5}
-  .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.row:has(#raggio[hidden]){grid-template-columns:1fr}
   input,select{width:100%;padding:10px 11px;border:1px solid var(--line);border-radius:10px;font-size:.96rem;background:#fff;color:var(--ink)}
   .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
   .chip{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:.84rem;cursor:pointer;white-space:nowrap}
@@ -99,8 +99,13 @@
       <select id="provincia"><option value="">Tutte le province</option></select>
     </div>
     <div class="row">
+      <input id="vicino" type="search" list="comuni-lista" placeholder="📍 Vicino a… (scrivi un comune)" autocomplete="off">
+      <select id="raggio" hidden><option value="10">entro 10 km</option><option value="20">entro 20 km</option><option value="30" selected>entro 30 km</option><option value="50">entro 50 km</option><option value="80">entro 80 km</option></select>
+    </div>
+    <datalist id="comuni-lista"></datalist>
+    <div class="row">
       <select id="cdc"><option value="">Tutte le classi di concorso</option></select>
-      <select id="ordine"><option value="scad">Prima quelli in scadenza</option><option value="nuovi">Prima i più recenti</option></select>
+      <select id="ordine"><option value="scad">Prima quelli in scadenza</option><option value="nuovi">Prima i più recenti</option><option value="vicini">Prima i più vicini</option></select>
     </div>
     <div class="scelte" id="scelte" hidden></div>
     <div class="chips" id="chips">
@@ -126,6 +131,7 @@
   <br>© 2026 La Scuola Cerca – tutti i diritti riservati
 </footer>
 
+<script src="vicino.js"></script>
 <script>
 const PAGINA = 30;
 let tutti = [], filtrati = [], mostrati = 0, tipi = [], scelte = [], canali = {};
@@ -147,8 +153,8 @@ function aggiornaPersonale(){
   const voci = [...scelte, ...tipi.map(t => TIPO[t] || t)];
   const cosa = voci.join("-");
   const cosaTxt = voci.length ? [...scelte, ...tipi.map(t => t === "ata" ? "personale ATA" : t)].join(", ") : "tutti gli interpelli";
-  const luogoTxt = p ? "provincia di " + p : r || "tutta Italia";
-  const payload = "i_" + (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it") + "_" + cosa;
+  const luogoTxt = VICINO.pos ? `entro ${VICINO.km} km da ${VICINO.nome}` : p ? "provincia di " + p : r || "tutta Italia";
+  const payload = "i_" + (luogoVicino() || (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it")) + "_" + cosa;
   if (payload.length > 64) {  // limite di Telegram per il link
     box.innerHTML = `<span>🔔 Per l'avviso su Telegram hai scelto troppe voci: togline qualcuna (al massimo 6–7).</span>`;
     box.hidden = false; return;
@@ -218,8 +224,14 @@ async function carica(){
   if (p.get("q")) $("q").value = p.get("q");
   if (p.get("tipo")) tipi = p.get("tipo").split(",").filter(Boolean);
   segna(); mostraScelte();
+  await initVicino(cambioVicino);
   filtra();
 }
+function cambioVicino(nuovo){
+  if (nuovo) { $("regione").value = ""; aggiornaProvince(); $("provincia").value = ""; }  // la distanza sostituisce regione/provincia
+  filtra();
+}
+const kmTxt = a => { const d = distanzaKm(a); return d == null ? "" : ` · ${d < 1 ? "<1" : Math.round(d)} km`; };
 
 function aggiornaProvince(){
   const r = $("regione").value, sel = $("provincia"); sel.length = 1;
@@ -242,14 +254,16 @@ function filtra(){
   // classi e tipi scelti: basta che l'interpello corrisponda a uno di essi
   const nessuna = !scelte.length && !tipi.length;
   filtrati = tutti.filter(a =>
-    (!r || a.regione === r) && (!p || a.provincia === p) &&
+    (!r || a.regione === r) && (!p || a.provincia === p) && entroRaggio(a) &&
     (nessuna || scelte.some(c => (a.classi || []).includes(c)) || tipi.some(t => vaTipo(t, a))) &&
     q.every(w => (a.titolo + " " + a.scuola + " " + a.comune + " " + a.provincia + " " + (a.classi || []).map(c => c + " " + nomeCdc(c)).join(" ") + " " + (a.ata ? "ata " + a.ata : "")).toLowerCase().includes(w)));
-  if ($("ordine").value === "nuovi") filtrati.sort((x, y) => (y.trovato_il || "").localeCompare(x.trovato_il || ""));
+  if ($("ordine").value === "vicini" && VICINO.pos) filtrati.sort((x, y) => (distanzaKm(x) ?? 1e9) - (distanzaKm(y) ?? 1e9));
+  else if ($("ordine").value === "nuovi") filtrati.sort((x, y) => (y.trovato_il || "").localeCompare(x.trovato_il || ""));
   else filtrati.sort((x, y) => (x.scadenza || "9999").localeCompare(y.scadenza || "9999"));
   const u = new URLSearchParams();
   if (r) u.set("regione", r); if (p) u.set("provincia", p); if (scelte.length) u.set("cdc", scelte.join(",")); if (tipi.length) u.set("tipo", tipi.join(","));
   if ($("q").value.trim()) u.set("q", $("q").value.trim());
+  if (VICINO.pos) { u.set("vicino", $("vicino").value); u.set("km", VICINO.km); }
   history.replaceState(null, "", u.toString() ? "?" + u : location.pathname);
   $("list").innerHTML = ""; mostrati = 0; altri(); aggiornaTelegram(); aggiornaPersonale();
   $("count").textContent = filtrati.length === 1 ? "1 interpello" : `${filtrati.length} interpelli`;
@@ -272,14 +286,14 @@ function rigaScad(a){
 function altri(){
   $("list").insertAdjacentHTML("beforeend", filtrati.slice(mostrati, mostrati + PAGINA).map(a => `
     <article class="card">
-      <div class="riga">${rigaScad(a)}<span class="r1">${esc(a.ata ? "ATA" : ((a.classi || []).join(", ") || (a.sostegno ? "Sostegno" : "Interpello")))}</span><span class="r2">${esc(a.comune || a.provincia || "")}${a.comune && a.provincia && a.provincia !== a.comune ? " (" + esc(a.provincia) + ")" : ""} · ${esc(a.ata || (a.classi || []).map(nomeCdc).filter(Boolean)[0] || a.scuola)}</span><span class="fr">›</span></div>
+      <div class="riga">${rigaScad(a)}<span class="r1">${esc(a.ata ? "ATA" : ((a.classi || []).join(", ") || (a.sostegno ? "Sostegno" : "Interpello")))}</span><span class="r2">${esc(a.comune || a.provincia || "")}${a.comune && a.provincia && a.provincia !== a.comune ? " (" + esc(a.provincia) + ")" : ""}${kmTxt(a)} · ${esc(a.ata || (a.classi || []).map(nomeCdc).filter(Boolean)[0] || a.scuola)}</span><span class="fr">›</span></div>
       <div class="det">
       <div class="tags">${a.ata ? `<span class="tag ata">ATA · ${esc(a.ata)}</span>` : ""}${(a.classi || []).map(c => `<span class="tag" title="${esc(nomeCdc(c))}">${esc(c)}${nomeCdc(c) ? `<span class="tagn"> · ${esc(nomeCdc(c))}</span>` : ""}</span>`).join("")}
         ${a.sostegno ? '<span class="tag sost">Sostegno</span>' : ""}
         ${(a.gradi || []).map(g => `<span class="tag gr">${esc(g)}</span>`).join("")}
         ${badgeScadenza(a)}</div>
       <h2>${esc(a.titolo)}</h2>
-      <div class="meta">🏫 ${esc(a.scuola)}<br>📍 ${a.comune ? esc(a.comune) + (a.provincia ? " (" + esc(a.provincia) + ")" : "") : "Provincia di " + esc(a.provincia)} · trovato il ${fmt(a.trovato_il)}${a.fonte === "USP" ? "<br>Segnalato dall'Ufficio scolastico provinciale" : ""}</div>
+      <div class="meta">🏫 ${esc(a.scuola)}<br>📍 ${a.comune ? esc(a.comune) + (a.provincia ? " (" + esc(a.provincia) + ")" : "") : "Provincia di " + esc(a.provincia)}${kmTxt(a)} · trovato il ${fmt(a.trovato_il)}${a.fonte === "USP" ? "<br>Segnalato dall'Ufficio scolastico provinciale" : ""}</div>
       <div class="links"><a href="${esc(a.link)}" target="_blank" rel="noopener nofollow">Apri l'interpello →</a><a href="${esc(a.pagina_albo)}" target="_blank" rel="noopener nofollow">${a.fonte === "USP" ? "Pagina dell'Ufficio scolastico" : "Albo della scuola"}</a></div>
       </div>
     </article>`).join(""));

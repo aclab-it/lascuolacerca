@@ -100,7 +100,10 @@ def da_payload(p):
     sez = "interpelli" if parti[0] == "i" else "esperti"
     luogo, cosa = parti[1], "_".join(parti[2:]).strip()
     f = {"s": sez, "prov": "", "reg": "", "cosa": ""}
-    if luogo.startswith("p-"):
+    m = re.fullmatch(r"g(\d{3,4})x(\d{2,4})x(\d{1,3})", luogo)
+    if m:  # entro N km da un punto (comune scelto sul sito)
+        f["geo"] = [int(m.group(1)) / 100, int(m.group(2)) / 100, min(int(m.group(3)), 200)]
+    elif luogo.startswith("p-"):
         f["prov"] = luogo[2:]
     elif luogo.startswith("r-"):
         f["reg"] = luogo[2:]
@@ -155,8 +158,36 @@ def _voci(f):
     return [c] if isinstance(c, str) else list(c)
 
 
+_comuni = []
+
+
+def _comune_vicino(lat, lon):
+    """Nome del comune piu' vicino al punto (per scrivere 'entro 30 km da Cuneo')."""
+    if not _comuni:
+        try:
+            j = json.loads((Path(__file__).resolve().parent.parent / "data" / "comuni_istat.json").read_text(encoding="utf-8"))
+            _comuni.extend((n, la, lo) for n, posti in j["comuni"].items() for la, lo, _ in posti)
+        except Exception:
+            return ""
+    n = min(_comuni, key=lambda c: (c[1] - lat) ** 2 + ((c[2] - lon) * 0.72) ** 2)[0]
+    return re.sub(r"(^|[\s'’-])(\w)", lambda m: m.group(1) + m.group(2).upper(), n)
+
+
+def km(a, lat, lon):
+    import math
+    if a.get("lat") is None or a.get("lon") is None:
+        return None
+    p1, p2 = math.radians(lat), math.radians(a["lat"])
+    h = math.sin((p2 - p1) / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(math.radians(a["lon"] - lon) / 2) ** 2
+    return 2 * 6371 * math.asin(math.sqrt(h))
+
+
 def descrivi(f, nomi):
-    luogo = (f"provincia di {nomi.get(f['prov'], f['prov'].replace('-', ' ').title())}" if f["prov"] else
+    if f.get("geo"):
+        luogo = f"entro {f['geo'][2]} km da {_comune_vicino(f['geo'][0], f['geo'][1])}"
+    else:
+        luogo = None
+    luogo = luogo or (f"provincia di {nomi.get(f['prov'], f['prov'].replace('-', ' ').title())}" if f["prov"] else
              nomi.get(f["reg"], f["reg"].replace("-", " ").title()) if f["reg"] else "tutta Italia")
     voci = _voci(f)
     if f["s"] == "interpelli":
@@ -168,6 +199,10 @@ def descrivi(f, nomi):
 def corrisponde(f, a, sezione):
     if f["s"] != sezione:
         return False
+    if f.get("geo"):
+        d = km(a, f["geo"][0], f["geo"][1])
+        if d is None or d > f["geo"][2]:
+            return False
     if f["prov"] and slug(a.get("provincia")) != f["prov"]:
         return False
     if f["reg"] and slug(a.get("regione")) != f["reg"]:

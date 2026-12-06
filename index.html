@@ -22,7 +22,7 @@
   body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
   main{max-width:860px;margin:auto;padding:16px}
   .filters{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:10px;position:sticky;top:0;z-index:5}
-  .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.row:has(#raggio[hidden]){grid-template-columns:1fr}
   input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-size:1rem;background:#fff;color:var(--ink)}
   .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
   .chip{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:.85rem;cursor:pointer;white-space:nowrap}
@@ -98,6 +98,11 @@
       <select id="regione"><option value="">Tutte le regioni</option></select>
       <select id="provincia"><option value="">Tutte le province</option></select>
     </div>
+    <div class="row">
+      <input id="vicino" type="search" list="comuni-lista" placeholder="📍 Vicino a… (scrivi un comune)" autocomplete="off">
+      <select id="raggio" hidden><option value="10">entro 10 km</option><option value="20">entro 20 km</option><option value="30" selected>entro 30 km</option><option value="50">entro 50 km</option><option value="80">entro 80 km</option></select>
+    </div>
+    <datalist id="comuni-lista"></datalist>
     <div class="chips" id="chips"></div>
   </div>
 
@@ -121,6 +126,7 @@
   <br>© 2026 La Scuola Cerca – tutti i diritti riservati
 </footer>
 
+<script src="vicino.js"></script>
 <script>
 /* ====== CONFIGURAZIONE ====== */
 const TELEGRAM_URL = "";        // es. "https://t.me/avvisiespertiscuola" – lascia vuoto se non hai il canale
@@ -180,8 +186,14 @@ async function carica(){
   if (p.get("provincia")) $("provincia").value = p.get("provincia");
   if (p.get("cat")) { cat = p.get("cat"); segnaChip(); }
   if (p.get("q")) $("q").value = p.get("q");
+  await initVicino(cambioVicino);
   filtra();
 }
+function cambioVicino(nuovo){
+  if (nuovo) { $("regione").value = ""; aggiornaProvince(); $("provincia").value = ""; }  // la distanza sostituisce regione/provincia
+  filtra();
+}
+const kmTxt = a => { const d = distanzaKm(a); return d == null ? "" : ` · ${d < 1 ? "<1" : Math.round(d)} km`; };
 
 function aggiornaProvince(){
   const r = $("regione").value, sel = $("provincia");
@@ -200,8 +212,8 @@ function aggiornaPersonale(){
   const box = $("tgp"); if (!BOT) { box.hidden = true; return; }
   const r = $("regione").value, p = $("provincia").value;
   const cosaTxt = cat ? (CAT[cat] || cat) : "tutti gli avvisi per esperti";
-  const luogoTxt = p ? "provincia di " + p : r || "tutta Italia";
-  const payload = ("e_" + (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it") + "_" + (cat || "")).slice(0, 64);
+  const luogoTxt = VICINO.pos ? `entro ${VICINO.km} km da ${VICINO.nome}` : p ? "provincia di " + p : r || "tutta Italia";
+  const payload = ("e_" + (luogoVicino() || (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it")) + "_" + (cat || "")).slice(0, 64);
   box.innerHTML = `<span>🔔 <b>Avvisami in privato su Telegram</b> quando esce qualcosa per: ${esc(cosaTxt)} · ${esc(luogoTxt)}</span><a href="https://t.me/${esc(BOT)}?start=${encodeURIComponent(payload)}" target="_blank" rel="noopener">Attiva</a>`;
   box.hidden = false;
 }
@@ -209,10 +221,11 @@ function filtra(){
   const q = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const r = $("regione").value, p = $("provincia").value;
   filtrati = tutti.filter(a =>
-    (!cat || a.categoria===cat) && (!r || a.regione===r) && (!p || a.provincia===p) &&
+    (!cat || a.categoria===cat) && (!r || a.regione===r) && (!p || a.provincia===p) && entroRaggio(a) &&
     q.every(w => (a.titolo+" "+a.scuola+" "+a.comune+" "+a.provincia).toLowerCase().includes(w)));
   const u = new URLSearchParams();
   if (r) u.set("regione", r); if (p) u.set("provincia", p); if (cat) u.set("cat", cat); if ($("q").value.trim()) u.set("q", $("q").value.trim());
+  if (VICINO.pos) { u.set("vicino", $("vicino").value); u.set("km", VICINO.km); filtrati.sort((x, y) => (distanzaKm(x) ?? 1e9) - (distanzaKm(y) ?? 1e9)); }
   history.replaceState(null, "", u.toString() ? "?"+u : location.pathname);
   aggiornaPersonale();
   $("list").innerHTML = ""; mostrati = 0; altri();
@@ -225,11 +238,11 @@ function altri(){
     const n = mostrati + i + 1;
     const nuovo = a.trovato_il === oggi;
     html.push(`<article class="card">
-      <div class="riga">${a.scadenza ? `<span class="rs${scadClasse(a)}">${scadTesto(a)}</span>` : (nuovo ? '<span class="rs dom">nuovo</span>' : "")}<span class="r1">${esc(CAT[a.categoria] || a.categoria_label)}</span><span class="r2">${esc(a.comune)}${a.provincia && a.provincia !== a.comune ? " (" + esc(a.provincia) + ")" : ""} · ${esc(a.titolo)}</span><span class="fr">›</span></div>
+      <div class="riga">${a.scadenza ? `<span class="rs${scadClasse(a)}">${scadTesto(a)}</span>` : (nuovo ? '<span class="rs dom">nuovo</span>' : "")}<span class="r1">${esc(CAT[a.categoria] || a.categoria_label)}</span><span class="r2">${esc(a.comune)}${a.provincia && a.provincia !== a.comune ? " (" + esc(a.provincia) + ")" : ""}${kmTxt(a)} · ${esc(a.titolo)}</span><span class="fr">›</span></div>
       <div class="det">
       <span class="tag">${esc(CAT[a.categoria] || a.categoria_label)}</span>${nuovo?'<span class="tag new">Nuovo</span>':""}${a.scadenza ? `<span class="tag scad${scadClasse(a)}">${scadTesto(a).replace(/^s/, "S")}</span>` : ""}
       <h2>${esc(a.titolo)}</h2>
-      <div class="meta">🏫 ${esc(a.scuola)}<br>📍 ${esc(a.comune)}${a.provincia?" ("+esc(a.provincia)+")":""} · trovato il ${fmt(a.trovato_il)}</div>
+      <div class="meta">🏫 ${esc(a.scuola)}<br>📍 ${esc(a.comune)}${a.provincia?" ("+esc(a.provincia)+")":""}${kmTxt(a)} · trovato il ${fmt(a.trovato_il)}</div>
       <div class="links"><a href="${esc(a.link)}" target="_blank" rel="noopener nofollow">Apri l'avviso →</a><a href="${esc(a.pagina_albo)}" target="_blank" rel="noopener nofollow">Albo della scuola</a></div>
       </div>
     </article>`);
