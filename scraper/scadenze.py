@@ -15,7 +15,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin
 
-MAX_PER_GIRO = 150
+MAX_PER_GIRO = 300
 TEMPO_MAX = 240          # secondi
 MAX_BYTE = 4_000_000
 
@@ -131,8 +131,7 @@ def completa(interpelli, sessione, cartella_dati, oggi=None):
             if c.get("s"):
                 it["scadenza"], it["scadenza_da"] = c["s"], "documento"
             continue
-        recente = it.get("trovato_il", oggi) >= (dt.date.fromisoformat(oggi) - dt.timedelta(days=10)).isoformat()
-        if it.get("link") and recente:
+        if it.get("link"):
             da_fare.append(it)
     # prima i piu' recenti: sono quelli ancora aperti
     da_fare.sort(key=lambda x: x.get("trovato_il", ""), reverse=True)

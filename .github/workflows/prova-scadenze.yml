@@ -13,22 +13,8 @@ jobs:
       - working-directory: scraper
         run: |
           python - <<'P'
-          import json, tempfile, collections, re
-          from pathlib import Path
-          import requests, urllib3, scadenze, ipa
-          import scan
+          import json, urllib3, scan
           urllib3.disable_warnings()
-          s = scan.SESSION
-          d = json.load(open("../data/interpelli.json"))
-          senza = [x for x in d if not x.get("scadenza")]
-          tmp = Path(tempfile.mkdtemp())
-          scadenze.completa(d, s, tmp, "2026-12-06")
-          trov = [x for x in senza if x.get("scadenza")]
-          print("senza scadenza:", len(senza), "trovate:", len(trov), "gia' scadute:", sum(1 for x in trov if x["scadenza"] < "2026-12-06"))
-          print(collections.Counter(x["scadenza"][:7] for x in trov).most_common())
-          lista = scan.carica_istituti()
-          print("istituti totali:", len(lista))
-          c = collections.Counter((x["regione"], x["provincia"]) for x in lista if x["codice"].startswith("IPA-") or x["regione"] in ("Trentino-Alto Adige", "Valle d'Aosta"))
-          print(c.most_common(10))
-          for x in [x for x in lista if x["regione"] in ("Trentino-Alto Adige", "Valle d'Aosta")][:12]: print("  ", x)
+          t = scan.leggi_mim_lombardia()
+          for x in t[:25]: print(x["provincia"], "|", x["data_atto"], "|", x["scuola"], "|", x["comune"], "|", x["titolo"][:90], "|", x["classi"])
           P

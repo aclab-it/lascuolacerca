@@ -31,8 +31,14 @@ def _comuni(sessione):
     return out
 
 
+_cache = {}
+
+
 def istituti(sessione, codici_noti, siti_noti, normalizza_url, titolo):
-    """Nuove scuole da aggiungere al giro (lista di dict come quelli di carica_istituti)."""
+    """Nuove scuole da aggiungere al giro (lista di dict come quelli di carica_istituti).
+    Scarica i dati una volta sola per esecuzione."""
+    if "lista" in _cache:
+        return [dict(x) for x in _cache["lista"]]
     comuni = _comuni(sessione)
     r = sessione.get(URL_IPA, timeout=120)
     r.raise_for_status()
@@ -61,4 +67,5 @@ def istituti(sessione, codici_noti, siti_noti, normalizza_url, titolo):
             "comune": comune, "provincia": provincia, "regione": regione, "sito": sito,
         })
         siti_noti.add(dominio)
+    _cache["lista"] = [dict(x) for x in nuove]
     return nuove

@@ -745,7 +745,7 @@ def main():
         print(f"  [pagine] generazione fallita: {type(e).__name__}: {e}")
     pubblica_telegram("esperti", tutti)
     (DATA / "albi.json").write_text(json.dumps(albi, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    salva_interpelli(unisci_fonti(tutti_interpelli, leggi_usp()[0] + leggi_piemonte()), len(istituti), completo=True)
+    salva_interpelli(unisci_fonti(tutti_interpelli, leggi_usp()[0] + leggi_piemonte() + leggi_mim_lombardia()), len(istituti), completo=True)
 
 
 # ---------------------------------------------------------------- interpelli
@@ -931,6 +931,84 @@ def leggi_usp():
     ok = sum(1 for e in stato if e["interpelli"])
     print(f"USP: {len(stato)} pagine, {ok} con interpelli, {len(trovati)} interpelli")
     return trovati, stato
+
+
+# ---- Lombardia: gli uffici provinciali pubblicano gli interpelli sul portale del Ministero (mim.gov.it/web/<ufficio>)
+MIM_LOMBARDIA = {"bergamo": "Bergamo", "brescia": "Brescia", "como": "Como", "cremona": "Cremona", "lecco": "Lecco",
+                 "lodi": "Lodi", "mantova": "Mantova", "milano": "Milano", "monza-brianza": "Monza e della Brianza",
+                 "pavia": "Pavia", "sondrio": "Sondrio", "varese": "Varese"}
+MIM_VISTI = DATA / "mim_visti.json"
+MESI_IT = {m: i for i, m in enumerate(("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre "
+                                         "ottobre novembre dicembre").split(), 1)}
+
+
+def leggi_mim_lombardia():
+    """Ogni voce dell'elenco e' una pagina con scuola, posto e date: si legge una volta sola (cache)."""
+    import interpelli as ip_mod
+    pr = province_regioni()
+    oggi = dt.date.today()
+    try:
+        visti = json.loads(MIM_VISTI.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        visti = {}
+    trovati, stato = [], []
+    for slug, nome_prov in MIM_LOMBARDIA.items():
+        provincia, regione = pr.get(nome_prov.lower(), (nome_prov, "Lombardia"))
+        url = f"https://www.mim.gov.it/web/{slug}/interpelli-ricerca-supplenti"
+        esito = {"provincia": nome_prov, "url": url, "esito": "ok", "interpelli": 0}
+        try:
+            r = scarica(url)
+            if not r:
+                esito["esito"] = "pagina non leggibile"
+                stato.append(esito)
+                continue
+            url_pagina, soup = r
+            voci = []
+            for a in soup.find_all("a", href=True):
+                link = urljoin(url_pagina, a["href"]).split("?")[0]
+                if f"/web/{slug}/-/" in link and link not in [v[0] for v in voci]:
+                    voci.append((link, " ".join(a.get_text(" ").split())))
+            for link, etichetta in voci[:40]:
+                if link not in visti:
+                    try:
+                        d = scarica(link)
+                    except requests.RequestException:
+                        continue
+                    if not d:
+                        continue
+                    testo = " ".join(d[1].get_text(" ").split())
+                    # "... Interpelli Ricerca Supplenti <titolo> <titolo> <descrizione>. Venerdì, 04 dicembre 2026 Interpello Categorie:"
+                    m = re.search(re.escape(etichetta) + r"\s+" + re.escape(etichetta) + r"\s+(.*?)\s*(?:\w+,\s*)?(\d{1,2})\s+("
+                                  + "|".join(MESI_IT) + r")\s+(20\d\d)", testo, re.I)
+                    if not m:
+                        visti[link] = {"no": 1, "il": oggi.isoformat()}
+                        continue
+                    data = dt.date(int(m.group(4)), MESI_IT[m.group(3).lower()], int(m.group(2))).isoformat()
+                    visti[link] = {"t": etichetta, "d": m.group(1)[:400], "data": data, "il": oggi.isoformat()}
+                v = visti[link]
+                if v.get("no") or (oggi - dt.date.fromisoformat(v["data"])).days > 15:
+                    continue
+                scuola, _, comune = v["t"].partition(" - ")
+                descr = v["d"].strip(" .")
+                ip = ip_mod.classifica("Interpello " + descr, "Interpello " + descr) or {}
+                cdc = ip.get("classi") or ip_mod.classi_concorso(descr)
+                trovati.append({
+                    "id": hashlib.sha1(link.encode()).hexdigest()[:16],
+                    "titolo": f"Interpello – {descr}", "link": link, "pagina_albo": url_pagina,
+                    "scuola": scuola.strip(), "codice": "", "comune": comune.strip().title(),
+                    "provincia": provincia, "regione": regione, "data_atto": v["data"], "fonte": "USP",
+                    "classi": cdc, "sostegno": ip.get("sostegno", any(c.startswith("AD") for c in cdc)),
+                    "gradi": ip.get("gradi", []), "scadenza": ip.get("scadenza"), "ata": ip.get("ata"),
+                })
+                esito["interpelli"] += 1
+        except requests.RequestException as e:
+            esito["esito"] = MOTIVI.get(type(e).__name__, type(e).__name__)
+        stato.append(esito)
+    limite = (oggi - dt.timedelta(days=60)).isoformat()
+    visti = {k: v for k, v in visti.items() if v.get("il", "") >= limite}
+    MIM_VISTI.write_text(json.dumps(visti, ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")
+    print(f"Lombardia (mim.gov.it): {len(trovati)} interpelli – " + ", ".join(f"{e['provincia']} {e['interpelli'] if e['esito'] == 'ok' else e['esito']}" for e in stato))
+    return trovati
 
 
 # ---- Piemonte: elenco ufficiale degli interpelli dell'USR, una tabella per provincia
@@ -1185,7 +1263,7 @@ def main_rapido():
     with cf.ThreadPoolExecutor(max_workers=THREADS) as ex:
         for lista in ex.map(leggi_albi, voci):
             trovati.extend(lista)
-    salva_interpelli(unisci_fonti(trovati, leggi_usp()[0] + leggi_piemonte()), len(voci), completo=False)
+    salva_interpelli(unisci_fonti(trovati, leggi_usp()[0] + leggi_piemonte() + leggi_mim_lombardia()), len(voci), completo=False)
 
 
 if __name__ == "__main__":

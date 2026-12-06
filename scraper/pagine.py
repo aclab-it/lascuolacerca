@@ -235,6 +235,9 @@ def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_n
                         prov.setdefault(slug(r["PROVINCIA"]), (_bel_nome(r["PROVINCIA"]), _bel_nome(r["REGIONE"])))
         except FileNotFoundError:
             pass
+    for k, n, r in (("aosta", "Aosta", "Valle d'Aosta"), ("trento", "Trento", "Trentino-Alto Adige"),
+                    ("bolzano", "Bolzano", "Trentino-Alto Adige")):
+        prov.setdefault(k, (n, r))
     per_prov, per_cl = defaultdict(list), defaultdict(list)
     filtro = {}  # slug -> nome provincia come nel filtro di interpelli.html
     for a in aperti:
