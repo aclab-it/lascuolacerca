@@ -988,13 +988,28 @@ def leggi_mim_lombardia():
                 v = visti[link]
                 if v.get("no") or (oggi - dt.date.fromisoformat(v["data"])).days > 15:
                     continue
-                scuola, _, comune = v["t"].partition(" - ")
-                descr = v["d"].strip(" .")
-                ip = ip_mod.classifica("Interpello " + descr, "Interpello " + descr) or {}
+                scuola, sep, comune = v["t"].partition(" - ")
+                descr = re.sub(r"^Si pubblica(?:no)?\s+(?:l['’]\s*|la |il |gli |le )?", "", v["d"].strip(" .")).strip()
+                descr = descr[:1].upper() + descr[1:]
+                if not sep:  # etichetta generica ("Avviso di interpello..."): scuola e comune dalla descrizione
+                    m = re.search(r"\bdell['’]\s*([^,;]{4,80}?)\s*(?:,|;|$)", descr) or RE_SCUOLA_TITOLO.search(descr)
+                    scuola = m.group(1).strip(" .") if m else f"Ufficio scolastico di {nome_prov}"
+                    mc = re.search(r"\b(?:di|a)\s+([A-Z][\w'’]+(?:\s+(?:di|del|sul|al|[A-Z][\w'’]+))*)\s*(?:,|\(|$)", descr)
+                    comune = mc.group(1) if mc else ""
+                titolo = descr if re.search(r"(?i)interpell", descr) else f"Interpello – {descr}"
+                ip = ip_mod.classifica(titolo, titolo) or {}
                 cdc = ip.get("classi") or ip_mod.classi_concorso(descr)
+                if not cdc:  # "1 posto comune, scuola primaria" -> EEEE; "posto sostegno, scuola dell'infanzia" -> ADAA
+                    t = descr.lower()
+                    grado = ("infanzia" if "infanzia" in t else "primaria" if "primaria" in t else
+                             "ii" if re.search(r"(ii|secondo) grado", t) else "i" if re.search(r"(\bi|primo) grado", t) else "")
+                    if "sostegno" in t:
+                        cdc = [{"infanzia": "ADAA", "primaria": "ADEE", "i": "ADMM", "ii": "ADSS"}.get(grado)] if grado else []
+                    elif "comune" in t and grado in ("infanzia", "primaria"):
+                        cdc = ["AAAA" if grado == "infanzia" else "EEEE"]
                 trovati.append({
                     "id": hashlib.sha1(link.encode()).hexdigest()[:16],
-                    "titolo": f"Interpello – {descr}", "link": link, "pagina_albo": url_pagina,
+                    "titolo": titolo[:220], "link": link, "pagina_albo": url_pagina,
                     "scuola": scuola.strip(), "codice": "", "comune": comune.strip().title(),
                     "provincia": provincia, "regione": regione, "data_atto": v["data"], "fonte": "USP",
                     "classi": cdc, "sostegno": ip.get("sostegno", any(c.startswith("AD") for c in cdc)),
