@@ -314,7 +314,7 @@
  {
   "provincia": "Nuoro",
   "url": "https://www.csanuoro.it/wp2019/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -363,7 +363,7 @@
   "provincia": "Piacenza",
   "url": "https://pc.istruzioneer.gov.it/interpelli/",
   "esito": "ok",
-  "interpelli": 74
+  "interpelli": 70
  },
  {
   "provincia": "Pisa",
