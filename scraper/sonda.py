@@ -4,7 +4,7 @@ import requests
 from bs4 import BeautifulSoup
 url = os.environ["URL"]
 s = requests.Session()
-s.headers.update({"User-Agent": "Mozilla/5.0 (compatible; LaScuolaCercaBot/1.0; +https://lascuolacerca.pages.dev/chi-siamo.html)",
+s.headers.update({"User-Agent": "Mozilla/5.0 (compatible; LaScuolaCercaBot/1.0; +https://lascuolacerca.it/chi-siamo.html)",
                   "Accept-Language": "it-IT,it;q=0.9"})
 try:
     r = s.get(url, timeout=30)

@@ -14,24 +14,24 @@
   "backgroundColor": "#F6F5F1",
   "enableNotifications": false,
   "startUrl": "/",
-  "iconUrl": "https://lascuolacerca.pages.dev/icon-512.png",
-  "maskableIconUrl": "https://lascuolacerca.pages.dev/icon-maskable-512.png",
+  "iconUrl": "https://lascuolacerca.it/icon-512.png",
+  "maskableIconUrl": "https://lascuolacerca.it/icon-maskable-512.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {"path": "./upload.keystore", "alias": "upload"},
   "appVersionName": "1.0.0",
   "appVersionCode": 1,
   "shortcuts": [
-    {"name": "Interpelli docenti e ATA", "shortName": "Interpelli", "url": "/interpelli.html", "chosenIconUrl": "https://lascuolacerca.pages.dev/icon-192.png"},
-    {"name": "Mappa", "shortName": "Mappa", "url": "/mappa.html", "chosenIconUrl": "https://lascuolacerca.pages.dev/icon-192.png"}
+    {"name": "Interpelli docenti e ATA", "shortName": "Interpelli", "url": "/interpelli.html", "chosenIconUrl": "https://lascuolacerca.it/icon-192.png"},
+    {"name": "Mappa", "shortName": "Mappa", "url": "/mappa.html", "chosenIconUrl": "https://lascuolacerca.it/icon-192.png"}
   ],
   "generatorApp": "bubblewrap-cli",
-  "webManifestUrl": "https://lascuolacerca.pages.dev/site.webmanifest",
+  "webManifestUrl": "https://lascuolacerca.it/site.webmanifest",
   "fallbackType": "customtabs",
   "features": {},
   "alphaDependencies": {"enabled": false},
   "enableSiteSettingsShortcut": true,
   "isChromeOSOnly": false,
   "isMetaQuest": false,
-  "fullScopeUrl": "https://lascuolacerca.pages.dev/",
+  "fullScopeUrl": "https://lascuolacerca.it/",
   "minSdkVersion": 21
 }

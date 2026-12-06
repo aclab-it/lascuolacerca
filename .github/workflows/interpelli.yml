@@ -47,7 +47,7 @@ jobs:
           MODO: interpelli
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           THREADS: "16"
-          SITO_URL: https://lascuolacerca.pages.dev/
+          SITO_URL: https://lascuolacerca.it/
         run: python scraper/scan.py
 
       - name: Salva i risultati
