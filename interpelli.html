@@ -78,6 +78,17 @@
   .scelte{display:flex;flex-wrap:wrap;gap:6px}.scelte[hidden]{display:none}
   .scelta{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:5px 10px;font-size:.82rem;font-family:inherit;cursor:pointer}
   .scelta b{font-weight:700}.scelta i{font-style:normal;opacity:.8}
+  .ftesta,.fvai{display:none}
+  @media(max-width:520px){
+    .filters{position:static}
+    .filters.chiusi{position:sticky;top:0;padding:8px 12px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+    .filters.chiusi > :not(.ftesta){display:none}
+    .ftesta{display:flex;align-items:center;gap:8px;width:100%;min-width:0;overflow:hidden;background:none;border:0;padding:2px;font:inherit;font-size:.9rem;color:var(--ink);text-align:left;cursor:pointer}
+    .ftesta span{flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .ftesta b{flex:none;white-space:nowrap;color:var(--accent);font-size:.85rem}
+    .fvai{display:block;width:100%;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:700;padding:11px;cursor:pointer}
+    .scelta span{display:none}
+  }
 </style>
 </head>
 <body>
@@ -132,6 +143,7 @@
 </footer>
 
 <script src="vicino.js"></script>
+<script src="filtri.js"></script>
 <script>
 const PAGINA = 30;
 let tutti = [], filtrati = [], mostrati = 0, tipi = [], scelte = [], canali = {};
@@ -194,6 +206,7 @@ function nomeCdc(c){
   return "";
 }
 
+let aggiornaFiltri = () => {};
 async function carica(){
   let stato = {};
   CDC = await fetch("data/classi_concorso.json").then(r => r.json()).catch(() => ({}));
@@ -224,6 +237,12 @@ async function carica(){
   if (p.get("q")) $("q").value = p.get("q");
   if (p.get("tipo")) tipi = p.get("tipo").split(",").filter(Boolean);
   segna(); mostraScelte();
+  aggiornaFiltri = initFiltriMobile(() => {
+    const luogo = VICINO.pos ? `${VICINO.nome} ${VICINO.km} km` : $("provincia").value || $("regione").value;
+    const cosa = [...scelte, ...tipi.map(t => t === "ata" ? "ATA" : t)];
+    const testo = [luogo, cosa.length > 4 ? cosa.slice(0, 4).join(", ") + ` +${cosa.length - 4}` : cosa.join(", "), $("q").value.trim() && `"${$("q").value.trim()}"`].filter(Boolean).join(" · ");
+    return { testo, n: filtrati.length };
+  });
   await initVicino(cambioVicino);
   filtra();
 }
@@ -267,6 +286,7 @@ function filtra(){
   history.replaceState(null, "", u.toString() ? "?" + u : location.pathname);
   $("list").innerHTML = ""; mostrati = 0; altri(); aggiornaTelegram(); aggiornaPersonale();
   $("count").textContent = filtrati.length === 1 ? "1 interpello" : `${filtrati.length} interpelli`;
+  aggiornaFiltri();
 }
 
 function badgeScadenza(a){

@@ -78,6 +78,17 @@
   .tgp{display:flex;align-items:center;gap:10px;background:#eaf6f2;border:1px solid #bfe3d7;color:#0f4f43;border-radius:12px;padding:10px 12px;margin-top:10px;font-size:.88rem;line-height:1.35}
   .tgp[hidden]{display:none}.tgp span{flex:1}
   .tgp a{flex:none;background:#229ed9;color:#fff;text-decoration:none;font-weight:700;border-radius:9px;padding:8px 12px;font-size:.85rem}
+  .ftesta,.fvai{display:none}
+  @media(max-width:520px){
+    .filters{position:static}
+    .filters.chiusi{position:sticky;top:0;padding:8px 12px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+    .filters.chiusi > :not(.ftesta){display:none}
+    .ftesta{display:flex;align-items:center;gap:8px;width:100%;min-width:0;overflow:hidden;background:none;border:0;padding:2px;font:inherit;font-size:.9rem;color:var(--ink);text-align:left;cursor:pointer}
+    .ftesta span{flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .ftesta b{flex:none;white-space:nowrap;color:var(--accent);font-size:.85rem}
+    .fvai{display:block;width:100%;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:700;padding:11px;cursor:pointer}
+    .scelta span{display:none}
+  }
 </style>
 </head>
 <body>
@@ -127,6 +138,7 @@
 </footer>
 
 <script src="vicino.js"></script>
+<script src="filtri.js"></script>
 <script>
 /* ====== CONFIGURAZIONE ====== */
 const TELEGRAM_URL = "";        // es. "https://t.me/avvisiespertiscuola" – lascia vuoto se non hai il canale
@@ -154,6 +166,7 @@ function scadTesto(a){ return !a.scadenza ? "" : a.scadenza === oggi ? "scade og
 function scadClasse(a){ return a.scadenza === oggi ? " oggi" : a.scadenza === domani ? " dom" : ""; }
 const fmt = d => { try { return new Date(d+"T12:00").toLocaleDateString("it-IT",{day:"numeric",month:"short"}); } catch(e){ return d; } };
 
+let aggiornaFiltri = () => {};
 async function carica(){
   let stato = {};
   try {
@@ -186,6 +199,11 @@ async function carica(){
   if (p.get("provincia")) $("provincia").value = p.get("provincia");
   if (p.get("cat")) { cat = p.get("cat"); segnaChip(); }
   if (p.get("q")) $("q").value = p.get("q");
+  aggiornaFiltri = initFiltriMobile(() => {
+    const luogo = VICINO.pos ? `${VICINO.nome} ${VICINO.km} km` : $("provincia").value || $("regione").value;
+    const testo = [luogo, cat && (CAT[cat] || cat), $("q").value.trim() && `"${$("q").value.trim()}"`].filter(Boolean).join(" · ");
+    return { testo, n: filtrati.length };
+  });
   await initVicino(cambioVicino);
   filtra();
 }
@@ -230,6 +248,7 @@ function filtra(){
   aggiornaPersonale();
   $("list").innerHTML = ""; mostrati = 0; altri();
   $("count").textContent = filtrati.length === 1 ? "1 avviso" : `${filtrati.length} avvisi`;
+  aggiornaFiltri();
 }
 
 function altri(){
