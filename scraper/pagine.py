@@ -95,6 +95,7 @@ def _pagina(base, profondita, titolo, descrizione, h1, intro, avvisi, correlati,
 <nav class="rel">{"".join(blocchi)}</nav></main>
 <footer>Avvisi raccolti automaticamente dagli albi online delle scuole: verifica sempre requisiti e scadenze sul documento ufficiale.
 Sito non affiliato al Ministero dell'Istruzione e del Merito. · <a href="{su}chi-siamo.html">Chi siamo</a> · <a href="{su}privacy.html">Privacy e cookie</a><br>© 2026 La Scuola Cerca – tutti i diritti riservati</footer>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(()=>{{}});</script><script src="/installa.js" defer></script>
 {CF_ANALYTICS}</body></html>"""
 
 
