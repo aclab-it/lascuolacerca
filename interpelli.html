@@ -75,6 +75,9 @@
   .tgp{display:flex;align-items:center;gap:10px;background:#eaf6f2;border:1px solid #bfe3d7;color:#0f4f43;border-radius:12px;padding:10px 12px;margin-top:10px;font-size:.88rem;line-height:1.35}
   .tgp[hidden]{display:none}.tgp span{flex:1}
   .tgp a{flex:none;background:#229ed9;color:#fff;text-decoration:none;font-weight:700;border-radius:9px;padding:8px 12px;font-size:.85rem}
+  .scelte{display:flex;flex-wrap:wrap;gap:6px}.scelte[hidden]{display:none}
+  .scelta{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:5px 10px;font-size:.82rem;font-family:inherit;cursor:pointer}
+  .scelta b{font-weight:700}.scelta i{font-style:normal;opacity:.8}
 </style>
 </head>
 <body>
@@ -99,6 +102,7 @@
       <select id="cdc"><option value="">Tutte le classi di concorso</option></select>
       <select id="ordine"><option value="scad">Prima quelli in scadenza</option><option value="nuovi">Prima i più recenti</option></select>
     </div>
+    <div class="scelte" id="scelte" hidden></div>
     <div class="chips" id="chips">
       <button class="chip on" data-k="">Tutti</button>
       <button class="chip" data-k="sostegno">Sostegno</button>
@@ -124,7 +128,7 @@
 
 <script>
 const PAGINA = 30;
-let tutti = [], filtrati = [], mostrati = 0, tipo = "", canali = {};
+let tutti = [], filtrati = [], mostrati = 0, tipi = [], scelte = [], canali = {};
 fetch("data/telegram_canali.csv", {cache:"no-store"}).then(r => r.text()).then(t => {
   t.split(/\r?\n/).slice(1).forEach(riga => { const [sez, reg, can] = riga.split(";");
     if (sez === "interpelli" && reg && can && can.trim()) canali[reg.trim()] = can.trim(); });
@@ -138,12 +142,17 @@ const slugJs = t => (t || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").
 fetch("data/telegram_bot.json", {cache: "no-store"}).then(r => r.json()).then(j => { BOT = j.username || ""; aggiornaPersonale(); }).catch(() => {});
 function aggiornaPersonale(){
   const box = $("tgp"); if (!BOT) { box.hidden = true; return; }
-  const r = $("regione").value, p = $("provincia").value, c = $("cdc").value;
+  const r = $("regione").value, p = $("provincia").value;
   const TIPO = {"secondaria I grado": "media", "secondaria II grado": "superiori"};
-  const cosa = c || TIPO[tipo] || tipo || "";
-  const cosaTxt = c ? c + (nomeCdc(c) ? " – " + nomeCdc(c) : "") : tipo ? (tipo === "ata" ? "personale ATA" : tipo) : "tutti gli interpelli";
+  const voci = [...scelte, ...tipi.map(t => TIPO[t] || t)];
+  const cosa = voci.join("-");
+  const cosaTxt = voci.length ? [...scelte, ...tipi.map(t => t === "ata" ? "personale ATA" : t)].join(", ") : "tutti gli interpelli";
   const luogoTxt = p ? "provincia di " + p : r || "tutta Italia";
-  const payload = ("i_" + (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it") + "_" + cosa).slice(0, 64);
+  const payload = "i_" + (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it") + "_" + cosa;
+  if (payload.length > 64) {  // limite di Telegram per il link
+    box.innerHTML = `<span>🔔 Per l'avviso su Telegram hai scelto troppe voci: togline qualcuna (al massimo 6–7).</span>`;
+    box.hidden = false; return;
+  }
   box.innerHTML = `<span>🔔 <b>Avvisami in privato su Telegram</b> quando esce qualcosa per: ${esc(cosaTxt)} · ${esc(luogoTxt)}</span><a href="https://t.me/${esc(BOT)}?start=${encodeURIComponent(payload)}" target="_blank" rel="noopener">Attiva</a>`;
   box.hidden = false;
 }
@@ -205,9 +214,10 @@ async function carica(){
   if (p.get("regione")) $("regione").value = p.get("regione");
   aggiornaProvince();
   if (p.get("provincia")) $("provincia").value = p.get("provincia");
-  if (p.get("cdc")) $("cdc").value = p.get("cdc");
+  if (p.get("cdc")) scelte = p.get("cdc").split(",").filter(Boolean);
   if (p.get("q")) $("q").value = p.get("q");
-  if (p.get("tipo")) { tipo = p.get("tipo"); segna(); }
+  if (p.get("tipo")) tipi = p.get("tipo").split(",").filter(Boolean);
+  segna(); mostraScelte();
   filtra();
 }
 
@@ -215,19 +225,30 @@ function aggiornaProvince(){
   const r = $("regione").value, sel = $("provincia"); sel.length = 1;
   [...new Set(tutti.filter(a => !r || a.regione === r).map(a => a.provincia).filter(Boolean))].sort().forEach(p => sel.add(new Option(p, p)));
 }
-function segna(){ document.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c.dataset.k === tipo)); }
+function segna(){ document.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c.dataset.k ? tipi.includes(c.dataset.k) : !tipi.length)); }
+// classi di concorso scelte (piu' di una): pastiglie rimovibili, il menu serve ad aggiungerne
+function mostraScelte(){
+  const box = $("scelte");
+  box.innerHTML = scelte.map(c => `<button class="scelta" data-c="${esc(c)}" title="Togli"><b>${esc(c)}</b>${nomeCdc(c) ? `<span>${esc(nomeCdc(c))}</span>` : ""}<i>✕</i></button>`).join("");
+  box.hidden = !scelte.length;
+  $("cdc").options[0].text = scelte.length ? "+ Aggiungi un'altra classe di concorso" : "Tutte le classi di concorso";
+  $("cdc").value = "";
+}
+const vaTipo = (t, a) => t === "sostegno" ? a.sostegno : t === "ata" ? !!a.ata : (a.gradi || []).includes(t);
 
 function filtra(){
   const q = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const r = $("regione").value, p = $("provincia").value, c = $("cdc").value;
+  const r = $("regione").value, p = $("provincia").value;
+  // classi e tipi scelti: basta che l'interpello corrisponda a uno di essi
+  const nessuna = !scelte.length && !tipi.length;
   filtrati = tutti.filter(a =>
-    (!r || a.regione === r) && (!p || a.provincia === p) && (!c || (a.classi || []).includes(c)) &&
-    (!tipo || (tipo === "sostegno" ? a.sostegno : tipo === "ata" ? !!a.ata : (a.gradi || []).includes(tipo))) &&
+    (!r || a.regione === r) && (!p || a.provincia === p) &&
+    (nessuna || scelte.some(c => (a.classi || []).includes(c)) || tipi.some(t => vaTipo(t, a))) &&
     q.every(w => (a.titolo + " " + a.scuola + " " + a.comune + " " + a.provincia + " " + (a.classi || []).map(c => c + " " + nomeCdc(c)).join(" ") + " " + (a.ata ? "ata " + a.ata : "")).toLowerCase().includes(w)));
   if ($("ordine").value === "nuovi") filtrati.sort((x, y) => (y.trovato_il || "").localeCompare(x.trovato_il || ""));
   else filtrati.sort((x, y) => (x.scadenza || "9999").localeCompare(y.scadenza || "9999"));
   const u = new URLSearchParams();
-  if (r) u.set("regione", r); if (p) u.set("provincia", p); if (c) u.set("cdc", c); if (tipo) u.set("tipo", tipo);
+  if (r) u.set("regione", r); if (p) u.set("provincia", p); if (scelte.length) u.set("cdc", scelte.join(",")); if (tipi.length) u.set("tipo", tipi.join(","));
   if ($("q").value.trim()) u.set("q", $("q").value.trim());
   history.replaceState(null, "", u.toString() ? "?" + u : location.pathname);
   $("list").innerHTML = ""; mostrati = 0; altri(); aggiornaTelegram(); aggiornaPersonale();
@@ -270,8 +291,11 @@ function altri(){
 let t;
 $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(filtra, 200); });
 $("regione").addEventListener("change", () => { aggiornaProvince(); filtra(); });
-["provincia", "cdc", "ordine"].forEach(id => $(id).addEventListener("change", filtra));
-$("chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; tipo = b.dataset.k; segna(); filtra(); });
+["provincia", "ordine"].forEach(id => $(id).addEventListener("change", filtra));
+$("cdc").addEventListener("change", () => { const c = $("cdc").value; if (c && !scelte.includes(c)) scelte.push(c); mostraScelte(); filtra(); });
+$("scelte").addEventListener("click", e => { const b = e.target.closest(".scelta"); if (!b) return; scelte = scelte.filter(c => c !== b.dataset.c); mostraScelte(); filtra(); });
+$("chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return;
+  const k = b.dataset.k; tipi = !k ? [] : tipi.includes(k) ? tipi.filter(x => x !== k) : [...tipi, k]; segna(); filtra(); });
 $("more").addEventListener("click", altri);
 // vista estesa / compatta (ricordata sul dispositivo)
 (function(){

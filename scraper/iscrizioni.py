@@ -104,10 +104,15 @@ def da_payload(p):
         f["prov"] = luogo[2:]
     elif luogo.startswith("r-"):
         f["reg"] = luogo[2:]
-    if sez == "interpelli":
-        f["cosa"] = cosa.upper() if re.fullmatch(r"[A-Za-z]{1,2}[A-Za-z0-9]{2,3}", cosa) and cosa.lower() not in TIPI else cosa.lower()
-    else:
-        f["cosa"] = cosa.lower() if cosa.lower() in CATEGORIE else ""
+    voci = []
+    for c in [x for x in cosa.split("-") if x]:
+        if sez == "interpelli":
+            v = c.lower() if c.lower() in TIPI else c.upper() if re.fullmatch(r"[A-Za-z0-9]{4}", c) else ""
+        else:
+            v = c.lower() if c.lower() in CATEGORIE else ""
+        if v and v not in voci:
+            voci.append(v)
+    f["cosa"] = voci
     return f
 
 
@@ -145,15 +150,19 @@ def da_testo(testo, province, regioni):
     return f
 
 
+def _voci(f):
+    c = f.get("cosa") or []
+    return [c] if isinstance(c, str) else list(c)
+
+
 def descrivi(f, nomi):
     luogo = (f"provincia di {nomi.get(f['prov'], f['prov'].replace('-', ' ').title())}" if f["prov"] else
              nomi.get(f["reg"], f["reg"].replace("-", " ").title()) if f["reg"] else "tutta Italia")
+    voci = _voci(f)
     if f["s"] == "interpelli":
-        cosa = f["cosa"]
-        cosa = ("tutte le classi" if not cosa else "sostegno" if cosa == "sostegno" else "personale ATA" if cosa == "ata"
-                else GRADI.get(cosa, cosa) if cosa in GRADI else cosa)
+        cosa = ", ".join("personale ATA" if c == "ata" else GRADI.get(c, c) for c in voci) or "tutte le classi"
         return f"Interpelli · {cosa} · {luogo}"
-    return f"Esperti · {CATEGORIE.get(f['cosa'], 'tutte le categorie')} · {luogo}"
+    return f"Esperti · {', '.join(CATEGORIE.get(c, c) for c in voci) or 'tutte le categorie'} · {luogo}"
 
 
 def corrisponde(f, a, sezione):
@@ -163,9 +172,13 @@ def corrisponde(f, a, sezione):
         return False
     if f["reg"] and slug(a.get("regione")) != f["reg"]:
         return False
-    c = f["cosa"]
-    if not c:
+    voci = _voci(f)
+    if not voci:
         return True
+    return any(_va(c, a, sezione) for c in voci)  # basta una delle scelte
+
+
+def _va(c, a, sezione):
     if sezione == "esperti":
         return a.get("categoria") == c
     if c == "sostegno":
@@ -214,8 +227,9 @@ def _messaggio(intest, lista, sezione, sito, f):
         righe.append(f"… e altri {len(lista) - MAX_RIGHE}")
     if sito:
         q = []
-        if sezione == "interpelli" and f["cosa"] and f["cosa"] not in TIPI:
-            q.append(f"cdc={f['cosa']}")
+        codici = [c for c in _voci(f) if c not in TIPI]
+        if sezione == "interpelli" and codici:
+            q.append("cdc=" + ",".join(codici))
         pag = "interpelli.html" if sezione == "interpelli" else ""
         righe += ["", f"<a href=\"{sito}{pag}{'?' + '&'.join(q) if q else ''}\">Vedi tutto su La Scuola Cerca</a>"]
     return "\n".join(righe)

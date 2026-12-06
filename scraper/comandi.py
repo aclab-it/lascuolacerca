@@ -119,7 +119,7 @@ def main():
 
         if nuovo:
             nuovo["dal"] = oggi
-            chiave = lambda f: (f["s"], f["prov"], f["reg"], f["cosa"])
+            chiave = lambda f: (f["s"], f["prov"], f["reg"], tuple(sorted(isc._voci(f))))
             if any(chiave(f) == chiave(nuovo) for f in utente["filtri"]):
                 risposta = f"Questo avviso ce l'hai già: {html.escape(isc.descrivi(nuovo, nomi))}"
             else:
