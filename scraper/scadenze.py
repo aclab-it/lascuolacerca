@@ -27,14 +27,15 @@ RE_SCAD_DOC = re.compile(
     r"[^0-9\n]{0,60}?"
     r"(?:(?:ore|h\.?)\s*\d{1,2}(?:[:.,]\d{2})?\s*(?:del(?:\s+giorno)?|di|,)?\s*)?"
     r"(?:(?:luned|marted|mercoled|gioved|venerd|sabato|domenica)\w*\s+)?"
-    r"(\d{1,2})\s*(?:[/.-]\s*(\d{1,2})\s*[/.-]\s*(20\d\d|\d{2})\b|\s+(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*\s+(20\d\d))",
+    r"(\d{1,2})\s*(?:[/.-]\s*(\d{1,2})\s*[/.-]\s*(20\d\d|\d{2})\b|\s+(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*\b(?:\s+(20\d\d))?)",
     re.I)
 # la durata della supplenza non e' una scadenza
 RE_DURATA = re.compile(r"(fino al|sino al|al termine delle|termine delle attivit|avente termine|con termine|dal \d)", re.I)
 
 
 def trova_scadenza(testo, rif):
-    """Prima data 'da scadenza' nel testo, tra 20 giorni prima e 40 giorni dopo la pubblicazione."""
+    """Prima data 'da scadenza' nel testo (fino a 3 anni prima e 40 giorni dopo la data di riferimento).
+    Una scadenza gia' passata e' utile: vuol dire che l'interpello e' chiuso e va tolto."""
     rif = dt.date.fromisoformat(rif)
     for m in RE_SCAD_DOC.finditer(testo or ""):
         if RE_DURATA.search(m.group(0)):
@@ -44,11 +45,15 @@ def trova_scadenza(testo, rif):
             if mm:
                 anno = int(a) + 2000 if len(a) == 2 else int(a)
                 d = dt.date(anno, int(mm), int(g))
-            else:
+            elif a2:
                 d = dt.date(int(a2), MESI[mtxt.lower()[:3]], int(g))
+            else:  # "scadenza sabato 7 novembre": l'anno e' quello piu' vicino alla data di riferimento
+                d = dt.date(rif.year, MESI[mtxt.lower()[:3]], int(g))
+                if d > rif + dt.timedelta(days=40):
+                    d = dt.date(rif.year - 1, d.month, d.day)
         except (ValueError, KeyError):
             continue
-        if rif - dt.timedelta(days=20) <= d <= rif + dt.timedelta(days=40):
+        if rif - dt.timedelta(days=1100) <= d <= rif + dt.timedelta(days=40):
             return d.isoformat()
     return None
 

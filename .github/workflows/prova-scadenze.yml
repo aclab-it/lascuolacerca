@@ -13,25 +13,22 @@ jobs:
       - working-directory: scraper
         run: |
           python - <<'P'
-          import json, tempfile, collections
+          import json, tempfile, collections, re
           from pathlib import Path
-          import requests, urllib3, scadenze
+          import requests, urllib3, scadenze, ipa
+          import scan
           urllib3.disable_warnings()
-          s = requests.Session(); s.headers["User-Agent"] = "LaScuolaCercaBot/1.0 (+https://lascuolacerca.it/)"
+          s = scan.SESSION
           d = json.load(open("../data/interpelli.json"))
           senza = [x for x in d if not x.get("scadenza")]
           tmp = Path(tempfile.mkdtemp())
-          scadenze.completa(d, s, tmp)
+          scadenze.completa(d, s, tmp, "2026-12-06")
           trov = [x for x in senza if x.get("scadenza")]
-          print("senza scadenza:", len(senza), "trovate:", len(trov))
-          for x in trov[:40]: print(x["scadenza"], x["trovato_il"], x["titolo"][:70], x["link"][:90])
-          cache = json.load(open(tmp/"scadenze_doc.json"))
-          nulli = [x for x in senza if x["id"] in cache and not cache[x["id"]]["s"]]
-          print("letti senza data:", len(nulli))
-          import re
-          for x in nulli[:25]:
-              t = scadenze.leggi_documento(s, x["link"])
-              print("==", x["link"][:100], len(t))
-              for m in list(re.finditer(r"(?i)(entro|scaden|non oltre|termine)", t))[:4]:
-                  print("     ", t[max(0, m.start()-40):m.start()+110])
+          print("senza scadenza:", len(senza), "trovate:", len(trov), "gia' scadute:", sum(1 for x in trov if x["scadenza"] < "2026-12-06"))
+          print(collections.Counter(x["scadenza"][:7] for x in trov).most_common())
+          lista = scan.carica_istituti()
+          print("istituti totali:", len(lista))
+          c = collections.Counter((x["regione"], x["provincia"]) for x in lista if x["codice"].startswith("IPA-") or x["regione"] in ("Trentino-Alto Adige", "Valle d'Aosta"))
+          print(c.most_common(10))
+          for x in [x for x in lista if x["regione"] in ("Trentino-Alto Adige", "Valle d'Aosta")][:12]: print("  ", x)
           P

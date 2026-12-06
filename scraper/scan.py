@@ -284,6 +284,22 @@ def carica_istituti():
                 istituti["EXTRA-" + sito] = {
                     "codice": "", "nome": p[1] or urlparse(sito).netloc,
                     "comune": p[2], "provincia": p[3], "regione": p[4], "sito": sito}
+    try:  # scuole in piu' dall'Indice PA: Trentino-Alto Adige, Valle d'Aosta, statali senza sito nell'anagrafe
+        import ipa
+        dom = lambda u: re.sub(r"^www\.", "", re.sub(r"^https?://", "", u).split("/")[0].lower())
+        nomi_prov = {}
+        for i in istituti.values():
+            nomi_prov.setdefault(i["provincia"].lower(), (i["provincia"], i["regione"]))
+        nuove = ipa.istituti(SESSION, set(istituti), {dom(i["sito"]) for i in istituti.values()},
+                             normalizza_url, titolo)
+        for n in nuove:  # stessi nomi di provincia e regione dell'anagrafe, quando ci sono
+            n["provincia"], n["regione"] = nomi_prov.get(n["provincia"].lower(), (n["provincia"], n["regione"]))
+            if REGIONE == "TUTTE" or n["regione"].upper() in REGIONE.split(","):
+                istituti.setdefault(n["codice"], n)
+        print(f"Scuole aggiunte dall'Indice PA: {len(nuove)} "
+              f"({sum(1 for n in nuove if n['regione'] in ('Trentino-Alto Adige', "Valle d'Aosta"))} in Trentino-Alto Adige e Valle d'Aosta)")
+    except Exception as e:
+        print(f"  [ipa] non letto: {type(e).__name__}: {e}")
     lista = list(istituti.values())
     if MAX_ISTITUTI:
         lista = lista[:MAX_ISTITUTI]
