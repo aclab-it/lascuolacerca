@@ -30,8 +30,8 @@ AIUTO = (
     "   <code>sostegno Torino</code>\n"
     "   <code>ATA Milano</code>\n"
     "   <code>esperti Piemonte psicologo</code>\n\n"
-    "<b>Comandi</b>\n/lista – i tuoi avvisi\n/togli 2 – toglie l'avviso n. 2\n/stop – toglie tutto\n\n"
-    f"{SITO}")
+    "<b>Comandi</b>\n/lista – i tuoi avvisi\n/togli 2 – toglie l'avviso n. 2\n/stop – toglie tutto e cancella i tuoi dati\n\n"
+    f"Salvo solo l'id di questa chat e i filtri che scegli (cifrati): {SITO}privacy.html")
 
 
 def nomi_luoghi():
@@ -161,7 +161,7 @@ def main():
                     risposta = isc._messaggio(intest + f"\n\n<b>Aperti adesso ({len(ora)}):</b>", ora, nuovo["s"], SITO, nuovo)
                 else:
                     risposta = intest + "\n\nIn questo momento non c'è niente di aperto."
-                risposta += "\n\n/lista per vedere i tuoi avvisi"
+                risposta += f"\n\n/lista per vedere i tuoi avvisi · /stop per smettere\nPrivacy: {SITO}privacy.html"
         if risposta:
             if isc._invia(TOKEN, cid, risposta) == "via":
                 arch["utenti"].pop(cid, None)
