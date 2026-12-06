@@ -223,9 +223,9 @@ function badgeScadenza(a){
 
 function rigaScad(a){
   if (!a.scadenza) return "";
-  if (a.scadenza === oggi) return `<span class="rs oggi">oggi</span>`;
-  if (a.scadenza === domani) return `<span class="rs dom">domani</span>`;
-  return `<span class="rs">${fmt(a.scadenza).replace(/ \d{4}$/, "")}</span>`;
+  if (a.scadenza === oggi) return `<span class="rs oggi">scade oggi</span>`;
+  if (a.scadenza === domani) return `<span class="rs dom">scade domani</span>`;
+  return `<span class="rs">scade ${fmt(a.scadenza).replace(/ \d{4}$/, "")}</span>`;
 }
 
 function altri(){
