@@ -1,0 +1,32 @@
+name: Prova scadenze
+on: workflow_dispatch
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4 pypdf
+      - working-directory: scraper
+        run: |
+          python - <<'P'
+          import json, tempfile, collections
+          from pathlib import Path
+          import requests, urllib3, scadenze
+          urllib3.disable_warnings()
+          s = requests.Session(); s.headers["User-Agent"] = "LaScuolaCercaBot/1.0 (+https://lascuolacerca.it/)"
+          d = json.load(open("../data/interpelli.json"))
+          senza = [x for x in d if not x.get("scadenza")]
+          tmp = Path(tempfile.mkdtemp())
+          scadenze.completa(d, s, tmp)
+          trov = [x for x in senza if x.get("scadenza")]
+          print("senza scadenza:", len(senza), "trovate:", len(trov))
+          for x in trov[:40]: print(x["scadenza"], x["trovato_il"], x["titolo"][:70], x["link"][:90])
+          cache = json.load(open(tmp/"scadenze_doc.json"))
+          nulli = [x for x in senza if x["id"] in cache and not cache[x["id"]]["s"]]
+          print("letti senza data:", len(nulli))
+          for x in nulli[:15]: print("  ", x["link"][:110])
+          P

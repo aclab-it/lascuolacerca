@@ -752,6 +752,11 @@ def salva_interpelli(trovati_lista, n_scuole, completo):
         nome_file = urlparse(it.get("link", "")).path.rsplit("/", 1)[-1]
         if id_ not in trovati and ip_mod.classifica(it.get("titolo", ""), it.get("titolo", "") + " " + nome_file):
             trovati[id_] = it
+    try:  # scadenza letta dal documento per chi non la ha nel titolo
+        import scadenze
+        scadenze.completa(list(trovati.values()), SESSION, DATA, oggi)
+    except Exception as e:
+        print(f"  [interpelli] scadenze dai documenti non lette: {type(e).__name__}: {e}")
     validi = togli_doppioni([rilocalizza(it) for it in trovati.values() if ip_mod.ancora_valido(it)])
     validi.sort(key=lambda a: (a.get("scadenza") or "9999", a["trovato_il"]))
     try:

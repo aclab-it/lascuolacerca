@@ -39,7 +39,7 @@ jobs:
 
       - name: Installa librerie
         if: steps.guardia.outputs.salta != '1'
-        run: pip install requests beautifulsoup4
+        run: pip install requests beautifulsoup4 pypdf
 
       - name: Rilegge gli albi noti
         if: steps.guardia.outputs.salta != '1'
@@ -56,7 +56,7 @@ jobs:
           git config user.name "aggiornamento-automatico"
           git config user.email "actions@users.noreply.github.com"
           git fetch -q origin main && python scraper/unisci_remoto.py
-          git add -A data
+          git add -A data interpelli-docenti sitemap.xml
           git diff --cached --quiet || git commit -m "Interpelli $(date +%F\ %H:%M)"
           git pull --rebase -X theirs origin main
           git push
