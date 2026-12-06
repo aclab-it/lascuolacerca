@@ -59,6 +59,20 @@
   .intro .stats{color:#6b6b70;font-size:.84rem;margin-top:6px}
   .intro .stats a{color:#0f5c4d;font-weight:600}
   @media(max-width:420px){header.sito nav a{font-size:.8rem;padding:9px 3px}}
+
+  .barra{display:flex;align-items:center;gap:8px;margin:12px 2px 8px}.barra .count{margin:0}
+  .vista{margin-left:auto;display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--card)}
+  .vista button{border:0;background:none;padding:5px 10px;font-size:.8rem;color:var(--muted);cursor:pointer;font-family:inherit}
+  .vista button.on{background:var(--ink);color:#fff}
+  #list:not(.compatta) .riga{display:none}
+  #list.compatta .card{padding:9px 12px;margin-bottom:6px;cursor:pointer}
+  #list.compatta .card:not(.aperta) .det{display:none}
+  #list.compatta .card.aperta .det{margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
+  .riga{display:flex;align-items:center;gap:8px;font-size:.88rem;min-width:0}
+  .riga .r1{font-weight:700;flex:none}.riga .r2{color:var(--muted);flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .riga .rs{flex:none;font-size:.74rem;font-weight:700;border-radius:6px;padding:2px 7px;background:#f1f0ec;color:#55555a}
+  .riga .rs.oggi{background:#fde8e6;color:#b42318}.riga .rs.dom{background:#fdf0dc;color:#a15c00}
+  .riga .fr{flex:none;color:var(--muted);transition:transform .15s}.card.aperta .riga .fr{transform:rotate(90deg)}
 </style>
 </head>
 <body>
@@ -84,7 +98,7 @@
 
   <div class="tg" id="tg">🔔 Ricevi i nuovi avvisi sul telefono: <a id="tglink" href="#" target="_blank" rel="noopener">unisciti al canale Telegram</a></div>
 
-  <div class="count" id="count"></div>
+  <div class="barra"><div class="count" id="count"></div><div class="vista" role="group" aria-label="Vista"><button data-v="estesa">Estesa</button><button data-v="compatta">Compatta</button></div></div>
   <div id="list"></div>
   <button class="more" id="more" hidden>Mostra altri</button>
 </main>
@@ -186,10 +200,13 @@ function altri(){
     const n = mostrati + i + 1;
     const nuovo = a.trovato_il === oggi;
     html.push(`<article class="card">
+      <div class="riga">${nuovo ? '<span class="rs dom">nuovo</span>' : ""}<span class="r1">${esc(CAT[a.categoria] || a.categoria_label)}</span><span class="r2">${esc(a.comune)}${a.provincia && a.provincia !== a.comune ? " (" + esc(a.provincia) + ")" : ""} · ${esc(a.titolo)}</span><span class="fr">›</span></div>
+      <div class="det">
       <span class="tag">${esc(CAT[a.categoria] || a.categoria_label)}</span>${nuovo?'<span class="tag new">Nuovo</span>':""}
       <h2>${esc(a.titolo)}</h2>
       <div class="meta">🏫 ${esc(a.scuola)}<br>📍 ${esc(a.comune)}${a.provincia?" ("+esc(a.provincia)+")":""} · trovato il ${fmt(a.trovato_il)}</div>
       <div class="links"><a href="${esc(a.link)}" target="_blank" rel="noopener nofollow">Apri l'avviso →</a><a href="${esc(a.pagina_albo)}" target="_blank" rel="noopener nofollow">Albo della scuola</a></div>
+      </div>
     </article>`);
     if (AD_OGNI && n % AD_OGNI === 0) html.push(`<div class="ad"><!-- spazio pubblicitario -->Spazio pubblicitario</div>`);
   });
@@ -205,6 +222,19 @@ $("regione").addEventListener("change", () => { aggiornaProvince(); filtra(); })
 $("provincia").addEventListener("change", filtra);
 $("chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; cat = b.dataset.k; segnaChip(); filtra(); });
 $("more").addEventListener("click", altri);
+// vista estesa / compatta (ricordata sul dispositivo)
+(function(){
+  let v = "estesa"; try { v = localStorage.getItem("lsc-vista") || "estesa"; } catch (e) {}
+  const lista = $("list");
+  function applica(){ lista.classList.toggle("compatta", v === "compatta");
+    document.querySelectorAll(".vista button").forEach(b => b.classList.toggle("on", b.dataset.v === v)); }
+  document.querySelector(".vista").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
+    v = b.dataset.v; try { localStorage.setItem("lsc-vista", v); } catch (e) {} applica(); });
+  lista.addEventListener("click", e => { if (!lista.classList.contains("compatta") || e.target.closest("a")) return;
+    const c = e.target.closest(".card"); if (c) c.classList.toggle("aperta"); });
+  applica();
+})();
+
 carica();
 </script>
 <script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
