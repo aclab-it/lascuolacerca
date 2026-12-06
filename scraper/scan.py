@@ -761,6 +761,13 @@ def salva_interpelli(trovati_lista, n_scuole, completo):
         print(f"  [interpelli] coordinate non aggiunte: {type(e).__name__}: {e}")
     INTERPELLI.write_text(json.dumps(validi, ensure_ascii=False, indent=1), encoding="utf-8")
     aggiorna_pagine_interpelli(trovati_lista, oggi)
+    try:  # pagine statiche per provincia e classe (SEO): non devono mai bloccare l'aggiornamento
+        import pagine
+        nomi = json.loads((DATA / "classi_concorso.json").read_text(encoding="utf-8"))
+        tot, cambiate = pagine.genera_interpelli(validi, ROOT, SITO_URL, oggi, nomi)
+        print(f"Pagine interpelli: {tot} ({cambiate} aggiornate)")
+    except Exception as e:
+        print(f"  [pagine] interpelli: generazione fallita: {type(e).__name__}: {e}")
     pubblica_telegram("interpelli", validi)
     (DATA / "interpelli_stato.json").write_text(json.dumps({
         "aggiornato": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),

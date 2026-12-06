@@ -63,18 +63,20 @@ def _data(iso):
         return iso or ""
 
 
-def _pagina(base, profondita, titolo, descrizione, h1, intro, avvisi, correlati, url_canonico):
+def _pagina(base, profondita, titolo, descrizione, h1, intro, avvisi, correlati, url_canonico,
+            righe=None, cta=("", "🔍 Cerca e filtra tutti gli avvisi"), vuoto=None):
     su = "../" * profondita
-    righe = []
-    for a in avvisi[:200]:
+    pronte = righe
+    righe = list(pronte or [])
+    for a in ([] if pronte is not None else avvisi[:200]):
         righe.append(
             f'<article class="card"><span class="tag">{_e(a.get("categoria_label"))}</span>'
             f'<h2><a href="{_e(a["link"])}" rel="nofollow noopener" target="_blank">{_e(a["titolo"])}</a></h2>'
             f'<div class="meta">🏫 {_e(a["scuola"])} · 📍 {_e(a["comune"])}'
             f'{" (" + _e(a["provincia"]) + ")" if a.get("provincia") else ""} · trovato il {_data(a.get("trovato_il"))}</div></article>')
     if not righe:
-        righe.append('<p class="vuoto">Al momento non ci sono avvisi aperti in questa sezione. '
-                     'La pagina si aggiorna ogni mattina.</p>')
+        righe.append(vuoto or ('<p class="vuoto">Al momento non ci sono avvisi aperti in questa sezione. '
+                               'La pagina si aggiorna ogni mattina.</p>'))
     blocchi = []
     for titolo_blocco, links in correlati:
         if links:
@@ -88,12 +90,26 @@ def _pagina(base, profondita, titolo, descrizione, h1, intro, avvisi, correlati,
 <style>{CSS}</style></head><body>
 <header><div class="w"><a href="{su}"><img src="{su}favicon.svg" width="20" height="20" alt="" style="vertical-align:-4px;margin-right:6px">{NOME_SITO}</a></div></header>
 <main><h1>{_e(h1)}</h1><p class="intro">{_e(intro)}</p>
-<a class="cta" href="{su}">🔍 Cerca e filtra tutti gli avvisi</a>
+<a class="cta" href="{su}{_e(cta[0])}">{_e(cta[1])}</a>
 {"".join(righe)}
 <nav class="rel">{"".join(blocchi)}</nav></main>
 <footer>Avvisi raccolti automaticamente dagli albi online delle scuole: verifica sempre requisiti e scadenze sul documento ufficiale.
 Sito non affiliato al Ministero dell'Istruzione e del Merito. · <a href="{su}chi-siamo.html">Chi siamo</a> · <a href="{su}privacy.html">Privacy e cookie</a><br>© 2026 La Scuola Cerca – tutti i diritti riservati</footer>
 {CF_ANALYTICS}</body></html>"""
+
+
+def scrivi_sitemap(root: Path, base: str, oggi: str):
+    """sitemap con le pagine principali + tutte le pagine statiche presenti su disco"""
+    if not base:
+        return
+    urls = ["", "interpelli.html", "mappa.html", "copertura.html", "chi-siamo.html"]
+    for cartella in ("avvisi", "interpelli-docenti"):
+        urls += sorted(str(f.parent.relative_to(root)) + "/" for f in (root / cartella).rglob("index.html"))
+    voci = "".join(f"<url><loc>{_e(base + u)}</loc><lastmod>{oggi}</lastmod></url>" for u in urls)
+    (root / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{voci}</urlset>\n', encoding="utf-8")
+    (root / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
 
 
 def genera(avvisi, root: Path, base_url: str, oggi: str):
@@ -176,14 +192,137 @@ def genera(avvisi, root: Path, base_url: str, oggi: str):
         f"{_n(len(avvisi))} raccolti dagli albi online delle scuole italiane.",
         [], [("Per regione", link_regioni), ("Per figura", link_figure)], "avvisi/"))
 
-    # sitemap + robots
-    if base:
-        urls = ["", "interpelli.html", "mappa.html", "copertura.html", "chi-siamo.html"] + pagine
-        voci = "".join(f"<url><loc>{_e(base + u)}</loc><lastmod>{oggi}</lastmod></url>" for u in urls)
-        (root / "sitemap.xml").write_text(
-            '<?xml version="1.0" encoding="UTF-8"?>\n'
-            f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{voci}</urlset>\n',
-            encoding="utf-8")
-        (root / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n",
-                                         encoding="utf-8")
+    scrivi_sitemap(root, base, oggi)
     return len(pagine)
+
+
+# ---------------------------------------------------------------- interpelli
+# interpelli-docenti/index.html, interpelli-docenti/<provincia>/, interpelli-docenti/classe/<codice>/
+# Pagine senza date "di oggi": se gli interpelli non cambiano, i file restano identici (niente commit inutili).
+PICCOLE = {"Nell'", "Di", "E", "Del", "Della", "D'", "In"}
+
+
+def _bel_nome(nome):
+    parti = re.split(r"(\s+|-)", nome.strip().title())
+    return "".join(p.lower() if i and p in PICCOLE else p for i, p in enumerate(parti)).replace("Nell'emilia", "nell'Emilia").replace("Forli'", "Forlì")
+
+
+def _riga_interpello(a, su):
+    cosa = ", ".join(a.get("classi") or []) or (a.get("ata") and "ATA – " + a["ata"]) or "Interpello"
+    if a.get("sostegno") and "sostegno" not in cosa.lower():
+        cosa += " · sostegno"
+    scad = f" · scade il {_data(a['scadenza'])}" if a.get("scadenza") else ""
+    return (f'<article class="card"><span class="tag">{_e(cosa)}</span>'
+            f'<h2><a href="{_e(a["link"])}" rel="nofollow noopener" target="_blank">{_e(a["titolo"][:180])}</a></h2>'
+            f'<div class="meta">🏫 {_e(a["scuola"])} · 📍 {_e(a.get("comune"))}'
+            f'{" (" + _e(a["provincia"]) + ")" if a.get("provincia") else ""}{scad}</div></article>')
+
+
+def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_nomi=None):
+    base = (base_url or "").rstrip("/") + "/" if base_url else ""
+    out = root / "interpelli-docenti"
+    classi_nomi = classi_nomi or {}
+    aperti = [a for a in interpelli if (a.get("scadenza") or "9999") >= oggi]
+    # elenco province fisso (da anagrafe scuole) + quelle viste negli interpelli: URL stabili
+    prov = {}  # slug -> (nome, regione)
+    import csv
+    for f in ("scuole.csv", "scuole_paritarie.csv"):
+        try:
+            with open(root / "data" / f, encoding="utf-8") as fh:
+                for r in csv.DictReader(fh):
+                    if r.get("PROVINCIA") and r.get("REGIONE"):
+                        prov.setdefault(slug(r["PROVINCIA"]), (_bel_nome(r["PROVINCIA"]), _bel_nome(r["REGIONE"])))
+        except FileNotFoundError:
+            pass
+    per_prov, per_cl = defaultdict(list), defaultdict(list)
+    filtro = {}  # slug -> nome provincia come nel filtro di interpelli.html
+    for a in aperti:
+        if a.get("provincia"):
+            k = slug(a["provincia"])
+            prov[k] = (prov.get(k, (_bel_nome(a["provincia"]),))[0], a.get("regione") or prov.get(k, ("", ""))[1])
+            filtro[k] = a["provincia"]
+            per_prov[k].append(a)
+        for c in a.get("classi") or []:
+            per_cl[c.upper()].append(a)
+    codici = sorted(set(classi_nomi) | set(per_cl))
+
+    nuovi = {}  # percorso relativo -> html
+
+    def nome_cl(c):
+        return f"{c} – {classi_nomi[c]}" if c in classi_nomi else c
+
+    per_regione = defaultdict(list)
+    for k, (n, r) in prov.items():
+        per_regione[r].append((k, n))
+    link_prov_reg = lambda r: [(f"interpelli-docenti/{k}/", n) for k, n in sorted(per_regione[r], key=lambda x: x[1])]
+    link_cl_top = [(f"interpelli-docenti/classe/{c.lower()}/", c) for c, _ in
+                   sorted(per_cl.items(), key=lambda x: -len(x[1]))[:30]]
+
+    for k, (n, r) in prov.items():
+        lista = per_prov.get(k, [])
+        cl_qui = sorted({c.upper() for a in lista for c in a.get("classi") or []})
+        nuovi[f"interpelli-docenti/{k}/"] = _pagina(
+            base, 2,
+            f"Interpelli {n} – supplenze docenti e ATA | {NOME_SITO}",
+            f"Interpelli aperti nelle scuole della provincia di {n} ({r}) per supplenze di docenti e personale ATA. "
+            f"Aggiornati più volte al giorno, gratis e senza registrazione.",
+            f"Interpelli nelle scuole della provincia di {n}",
+            f"Gli interpelli per supplenze pubblicati dalle scuole della provincia di {n} e dall'ufficio scolastico: "
+            f"posto comune, sostegno, classi di concorso e profili ATA. "
+            + (f"Ora ce ne sono {len(lista)} aperti." if lista else ""),
+            [], [("Classi di concorso richieste qui", [(f"interpelli-docenti/classe/{c.lower()}/", c) for c in cl_qui]),
+                 (f"Altre province – {r}", [x for x in link_prov_reg(r) if x[0] != f"interpelli-docenti/{k}/"]),
+                 ("Tutte le province", [("interpelli-docenti/", "Elenco completo")])],
+            f"interpelli-docenti/{k}/",
+            righe=[_riga_interpello(a, "../../") for a in lista[:200]],
+            cta=(f"interpelli.html?provincia={filtro.get(k, n)}", f"🔍 Filtra gli interpelli di {n} per classe di concorso"),
+            vuoto=f'<p class="vuoto">In questo momento non ci sono interpelli aperti nella provincia di {_e(n)}. '
+                  'La pagina si aggiorna più volte al giorno.</p>')
+
+    for c in codici:
+        lista = per_cl.get(c, [])
+        prov_qui = sorted({(slug(a["provincia"]), a["provincia"]) for a in lista if a.get("provincia")}, key=lambda x: x[1])
+        nuovi[f"interpelli-docenti/classe/{c.lower()}/"] = _pagina(
+            base, 3,
+            f"Interpelli {nome_cl(c)} – tutta Italia | {NOME_SITO}",
+            f"Interpelli aperti per {nome_cl(c)} nelle scuole italiane. Aggiornati più volte al giorno, gratis e senza registrazione.",
+            f"Interpelli per {nome_cl(c)}",
+            f"Gli interpelli per supplenze su {nome_cl(c)} pubblicati dalle scuole di tutta Italia. "
+            + (f"Ora ce ne sono {len(lista)} aperti." if lista else ""),
+            [], [("Province con interpelli per " + c, [(f"interpelli-docenti/{k}/", n) for k, n in prov_qui]),
+                 ("Altre classi di concorso", [x for x in link_cl_top if x[1] != c])],
+            f"interpelli-docenti/classe/{c.lower()}/",
+            righe=[_riga_interpello(a, "../../../") for a in lista[:200]],
+            cta=(f"interpelli.html?cdc={c}", f"🔍 Filtra gli interpelli {c} per regione e provincia"),
+            vuoto=f'<p class="vuoto">In questo momento non ci sono interpelli aperti per {_e(c)}. '
+                  'La pagina si aggiorna più volte al giorno.</p>')
+
+    nuovi["interpelli-docenti/"] = _pagina(
+        base, 1,
+        f"Interpelli docenti e ATA per provincia e classe di concorso | {NOME_SITO}",
+        "Interpelli per supplenze nelle scuole italiane divisi per provincia e classe di concorso. Gratis, senza registrazione.",
+        "Interpelli per provincia e classe di concorso",
+        f"{len(aperti)} interpelli aperti raccolti dagli albi delle scuole e dagli uffici scolastici.",
+        [], [(r, link_prov_reg(r)) for r in sorted(per_regione) if r]
+            + [("Classi di concorso più richieste", link_cl_top)],
+        "interpelli-docenti/", righe=[], cta=("interpelli.html", "🔍 Cerca e filtra tutti gli interpelli"),
+        vuoto=" ")
+
+    # scrive solo i file cambiati e toglie quelli spariti
+    scritti = 0
+    for rel, contenuto in nuovi.items():
+        f = root / rel / "index.html"
+        if not f.exists() or f.read_text(encoding="utf-8") != contenuto:
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(contenuto, encoding="utf-8")
+            scritti += 1
+    validi = {str((root / rel / "index.html")) for rel in nuovi}
+    if out.exists():
+        for f in out.rglob("index.html"):
+            if str(f) not in validi:
+                f.unlink()
+        for d in sorted(out.rglob("*"), reverse=True):
+            if d.is_dir() and not any(d.iterdir()):
+                d.rmdir()
+    scrivi_sitemap(root, base, oggi)
+    return len(nuovi), scritti
