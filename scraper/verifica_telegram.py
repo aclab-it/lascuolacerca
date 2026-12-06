@@ -20,6 +20,7 @@ for _x in _u.get("result", []):
     _chat = (_x[_tipo].get("chat") or {}) if isinstance(_x[_tipo], dict) else {}
     print(f"   - {_tipo}: {_chat.get('type')} '{_chat.get('title')}'")
 
+iscritti = {}
 canali = telegram.carica_canali(DATA)
 risolti = telegram.risolvi_privati(dict(canali), token, DATA)
 for (sezione, regione), originale in sorted(canali.items()):
@@ -36,5 +37,10 @@ for (sezione, regione), originale in sorted(canali.items()):
     stato = (m.get("result") or {}).get("status", m.get("description"))
     puo = (m.get("result") or {}).get("can_post_messages")
     ok = stato in ("administrator", "creator") and puo is not False
+    n = requests.get(api + "getChatMemberCount", params={"chat_id": c}, timeout=20).json().get("result", "?")
+    iscritti[nome] = n
     print(f"{'✅' if ok else '⚠️'} {nome:28} {originale}: '{g['result'].get('title')}' – bot: {stato}"
-          + ("" if puo is not False else " (senza permesso di pubblicare)"))
+          + ("" if puo is not False else " (senza permesso di pubblicare)") + f" – iscritti: {n}")
+print("\nISCRITTI (bot incluso):")
+for k, v in sorted(iscritti.items(), key=lambda x: -x[1] if isinstance(x[1], int) else 0):
+    print(f"  {k:28} {v}")
