@@ -26,7 +26,8 @@
 <main>
 <div class="box"><b>In breve:</b> questo sito non usa cookie, non richiede registrazione e non raccoglie dati personali
 tramite moduli. Alcuni servizi tecnici (hosting, mappa e statistiche anonime delle visite) ricevono l'indirizzo IP
-di chi visita le pagine, come avviene per qualsiasi sito web.</div>
+di chi visita le pagine, come avviene per qualsiasi sito web. Solo chi sceglie di attivare gli avvisi personali
+su Telegram ci affida un dato: l'identificativo della propria chat Telegram, insieme ai filtri scelti.</div>
 
 <h2>Titolare del trattamento</h2>
 <p>Andrea Carignano – contatto: <a href="mailto:lascuolacerca.info@gmail.com">lascuolacerca.info@gmail.com</a></p>
@@ -34,7 +35,11 @@ di chi visita le pagine, come avviene per qualsiasi sito web.</div>
 <h2>Cookie</h2>
 <p>Il sito non installa cookie, né tecnici né di profilazione, e non usa strumenti di tracciamento dei singoli utenti.
 Per questo non viene mostrato alcun banner di consenso. Le preferenze di ricerca (filtri) restano solo nell'indirizzo
-della pagina e non vengono memorizzate.</p>
+della pagina.</p>
+<p>Nella memoria del browser (localStorage) il sito salva soltanto, sul vostro dispositivo, due impostazioni scelte da voi:
+la vista preferita dell'elenco (estesa o compatta) e il fatto di aver chiuso l'invito a installare l'app, per non riproporlo
+per 30 giorni. Inoltre, per funzionare come app installabile, il browser conserva una copia delle pagine visitate
+(cache dell'app). Questi dati non vengono mai inviati a noi né a terzi e si possono cancellare dalle impostazioni del browser.</p>
 
 <h2>Dati trattati durante la navigazione</h2>
 <p>Per mostrare le pagine, i fornitori tecnici indicati sotto ricevono automaticamente i dati che ogni browser
@@ -42,8 +47,8 @@ trasmette quando visita un sito (indirizzo IP, tipo di browser e dispositivo, pa
 Questi dati servono solo a erogare il servizio e a garantirne la sicurezza; la base giuridica è il legittimo
 interesse a rendere disponibile il sito (art. 6.1.f GDPR).</p>
 <ul>
-  <li><b>GitHub Pages</b> (GitHub, Inc., USA), che ospita il sito. GitHub aderisce all'EU-U.S. Data Privacy Framework.
-    Informativa: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.</li>
+  <li><b>Cloudflare Pages</b> (Cloudflare, Inc., USA), che ospita il sito. Cloudflare aderisce all'EU-U.S. Data Privacy Framework.
+    Informativa: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a>.</li>
   <li><b>Pagina Mappa</b>: le immagini della cartina sono fornite da
     <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
     (<a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">informativa</a>)
@@ -55,6 +60,25 @@ interesse a rendere disponibile il sito (art. 6.1.f GDPR).</p>
     sul dispositivo e non crea profili dei singoli visitatori.
     Informativa: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a>.</li>
 </ul>
+
+<h2>Canali e avvisi personali su Telegram</h2>
+<p><b>Canali</b>: iscriversi ai canali Telegram del sito non ci comunica alcun dato. I canali funzionano come una
+bacheca: noi pubblichiamo, chi è iscritto legge, e non vediamo l'elenco degli iscritti.</p>
+<p><b>Avvisi personali</b> (bot @LaScuolaCercaBot): è un servizio facoltativo, attivato da voi premendo "Avvia" nel bot
+o scrivendogli. Per mandarvi solo gli annunci che vi interessano conserviamo:</p>
+<ul>
+  <li>l'identificativo numerico della vostra chat Telegram (non il nome, il numero di telefono o lo username);</li>
+  <li>i filtri scelti (es. "interpelli · A022 · provincia di Cuneo") e la data in cui li avete impostati;</li>
+  <li>l'elenco degli annunci già inviati, per non mandarli due volte (cancellato automaticamente dopo 90 giorni).</li>
+</ul>
+<p>I messaggi che scrivete al bot vengono letti solo per eseguire il comando e non vengono conservati.
+La base giuridica è l'esecuzione del servizio richiesto da voi (art. 6.1.b GDPR). I dati sono salvati in forma
+<b>cifrata</b> nell'archivio del sito su GitHub (GitHub, Inc., USA, aderente all'EU-U.S. Data Privacy Framework)
+ed elaborati dai server di GitHub Actions che eseguono gli aggiornamenti; i messaggi passano da Telegram,
+che li tratta secondo la propria <a href="https://telegram.org/privacy" target="_blank" rel="noopener">informativa</a>.</p>
+<p>Durata: finché il servizio resta attivo. Con il comando <b>/stop</b> (o bloccando il bot) i vostri dati vengono
+cancellati; l'identificativo resta solo in un elenco tecnico dei "disiscritti" per 30 giorni, per evitare che
+l'iscrizione venga ripristinata per errore, poi viene eliminato. Con /lista vedete in ogni momento cosa è salvato.</p>
 
 <h2>Contenuti pubblicati</h2>
 <p>Il sito raccoglie in automatico titoli e link degli avvisi e degli interpelli pubblicati dalle scuole e dagli
@@ -76,7 +100,7 @@ Avete anche il diritto di proporre reclamo al
 <h2>Modifiche</h2>
 <p>Se in futuro aggiungeremo pubblicità o altri servizi, questa pagina verrà aggiornata
 prima della loro attivazione e, dove la legge lo richiede, verrà chiesto il consenso.</p>
-<p class="agg">Ultimo aggiornamento: 24 novembre 2026</p>
+<p class="agg">Ultimo aggiornamento: 6 dicembre 2026</p>
 </main>
 <script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
 </body>

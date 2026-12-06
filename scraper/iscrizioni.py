@@ -68,6 +68,9 @@ def salva(data_dir: Path, token, arch):
     limite = (dt.date.today() - dt.timedelta(days=90)).isoformat()
     for u in arch["utenti"].values():
         u["inviati"] = {k: v for k, v in u.get("inviati", {}).items() if v >= limite}
+    # dopo /stop si ricorda l'id solo per 30 giorni (serve a non far "risorgere" l'iscrizione unendo due versioni)
+    soglia = (dt.datetime.now() - dt.timedelta(days=30)).isoformat(timespec="seconds")
+    arch["tolti"] = {k: v for k, v in arch.get("tolti", {}).items() if v >= soglia}
     (data_dir / FILE).write_bytes(_fernet(token).encrypt(json.dumps(arch, separators=(",", ":")).encode()))
 
 
