@@ -997,6 +997,8 @@ def leggi_mim_lombardia():
                     mc = re.search(r"\b(?:di|a)\s+([A-Z][\w'’]+(?:\s+(?:di|del|sul|al|[A-Z][\w'’]+))*)\s*(?:,|\(|$)", descr)
                     comune = mc.group(1) if mc else ""
                 titolo = descr if re.search(r"(?i)interpell", descr) else f"Interpello – {descr}"
+                if titolo.lower().startswith("tabella riassuntiva") and (oggi - dt.date.fromisoformat(v["data"])).days > 4:
+                    continue  # riepiloghi giornalieri (Bergamo): bastano gli ultimi
                 ip = ip_mod.classifica(titolo, titolo) or {}
                 cdc = ip.get("classi") or ip_mod.classi_concorso(descr)
                 if not cdc:  # "1 posto comune, scuola primaria" -> EEEE; "posto sostegno, scuola dell'infanzia" -> ADAA
