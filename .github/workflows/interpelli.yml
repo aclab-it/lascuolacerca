@@ -39,7 +39,7 @@ jobs:
 
       - name: Installa librerie
         if: steps.guardia.outputs.salta != '1'
-        run: pip install requests beautifulsoup4 pypdf
+        run: pip install requests beautifulsoup4 pypdf cryptography
 
       - name: Rilegge gli albi noti
         if: steps.guardia.outputs.salta != '1'
@@ -52,6 +52,8 @@ jobs:
 
       - name: Salva i risultati
         if: steps.guardia.outputs.salta != '1'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           git config user.name "aggiornamento-automatico"
           git config user.email "actions@users.noreply.github.com"

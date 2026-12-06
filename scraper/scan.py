@@ -648,6 +648,11 @@ def pubblica_telegram(sezione, elementi):
         telegram.pubblica(sezione, elementi, DATA, SITO_URL)
     except Exception as e:  # Telegram non deve mai bloccare l'aggiornamento
         print(f"  [telegram] errore: {type(e).__name__}: {e}")
+    try:  # avvisi personali in privato a chi si e' iscritto al bot
+        import iscrizioni
+        iscrizioni.notifica(sezione, elementi, DATA, os.environ.get("TELEGRAM_BOT_TOKEN", ""), SITO_URL)
+    except Exception as e:
+        print(f"  [avvisi personali] errore: {type(e).__name__}: {e}")
 
 
 # ---------------------------------------------------------------- main

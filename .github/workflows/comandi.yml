@@ -1,0 +1,41 @@
+name: Comandi bot
+
+# Legge i messaggi scritti al bot Telegram (iscrizioni agli avvisi personali) e risponde.
+# Gira ogni 10 minuti (GitHub puo' ritardare: per puntualita' si puo' lanciare anche da cron-job.org).
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comandi-bot
+  cancel-in-progress: false
+
+jobs:
+  comandi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests cryptography
+      - name: Legge i messaggi e risponde
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SITO_URL: https://lascuolacerca.it/
+        working-directory: scraper
+        run: python comandi.py
+      - name: Salva
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          git config user.name "aggiornamento-automatico"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch -q origin main && python scraper/unisci_remoto.py
+          git add data/iscrizioni.bin data/telegram_chat.json data/telegram_bot.json
+          git diff --cached --quiet || (git commit -m "Bot: iscrizioni" && git pull --rebase -X theirs origin main && git push)

@@ -74,6 +74,10 @@
   .riga .rs{flex:none;font-size:.74rem;font-weight:700;border-radius:6px;padding:2px 7px;background:#f1f0ec;color:#55555a}
   .riga .rs.oggi{background:#fde8e6;color:#b42318}.riga .rs.dom{background:#fdf0dc;color:#a15c00}
   .riga .fr{flex:none;color:var(--muted);transition:transform .15s}.card.aperta .riga .fr{transform:rotate(90deg)}
+
+  .tgp{display:flex;align-items:center;gap:10px;background:#eaf6f2;border:1px solid #bfe3d7;color:#0f4f43;border-radius:12px;padding:10px 12px;margin-top:10px;font-size:.88rem;line-height:1.35}
+  .tgp[hidden]{display:none}.tgp span{flex:1}
+  .tgp a{flex:none;background:#229ed9;color:#fff;text-decoration:none;font-weight:700;border-radius:9px;padding:8px 12px;font-size:.85rem}
 </style>
 </head>
 <body>
@@ -98,6 +102,7 @@
   </div>
 
   <div class="tg" id="tg">🔔 Ricevi i nuovi avvisi sul telefono: <a id="tglink" href="#" target="_blank" rel="noopener">unisciti al canale Telegram</a></div>
+  <div class="tgp" id="tgp" hidden></div>
 
   <div class="barra"><div class="count" id="count"></div><div class="vista" role="group" aria-label="Vista"><button data-v="estesa">Estesa</button><button data-v="compatta">Compatta</button></div></div>
   <div id="list"></div>
@@ -186,6 +191,20 @@ function aggiornaProvince(){
 }
 function segnaChip(){ document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on", c.dataset.k===cat)); }
 
+
+// avvisi personali: link al bot con i filtri scelti (provincia/regione + classe o categoria)
+let BOT = "";
+const slugJs = t => (t || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+fetch("data/telegram_bot.json", {cache: "no-store"}).then(r => r.json()).then(j => { BOT = j.username || ""; aggiornaPersonale(); }).catch(() => {});
+function aggiornaPersonale(){
+  const box = $("tgp"); if (!BOT) { box.hidden = true; return; }
+  const r = $("regione").value, p = $("provincia").value;
+  const cosaTxt = cat ? (CAT[cat] || cat) : "tutti gli avvisi per esperti";
+  const luogoTxt = p ? "provincia di " + p : r || "tutta Italia";
+  const payload = ("e_" + (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it") + "_" + (cat || "")).slice(0, 64);
+  box.innerHTML = `<span>🔔 <b>Avvisami in privato su Telegram</b> quando esce qualcosa per: ${esc(cosaTxt)} · ${esc(luogoTxt)}</span><a href="https://t.me/${esc(BOT)}?start=${encodeURIComponent(payload)}" target="_blank" rel="noopener">Attiva</a>`;
+  box.hidden = false;
+}
 function filtra(){
   const q = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const r = $("regione").value, p = $("provincia").value;
@@ -195,6 +214,7 @@ function filtra(){
   const u = new URLSearchParams();
   if (r) u.set("regione", r); if (p) u.set("provincia", p); if (cat) u.set("cat", cat); if ($("q").value.trim()) u.set("q", $("q").value.trim());
   history.replaceState(null, "", u.toString() ? "?"+u : location.pathname);
+  aggiornaPersonale();
   $("list").innerHTML = ""; mostrati = 0; altri();
   $("count").textContent = filtrati.length === 1 ? "1 avviso" : `${filtrati.length} avvisi`;
 }

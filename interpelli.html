@@ -71,6 +71,10 @@
   .riga .rs{flex:none;font-size:.74rem;font-weight:700;border-radius:6px;padding:2px 7px;background:#f1f0ec;color:#55555a}
   .riga .rs.oggi{background:#fde8e6;color:#b42318}.riga .rs.dom{background:#fdf0dc;color:#a15c00}
   .riga .fr{flex:none;color:var(--muted);transition:transform .15s}.card.aperta .riga .fr{transform:rotate(90deg)}
+
+  .tgp{display:flex;align-items:center;gap:10px;background:#eaf6f2;border:1px solid #bfe3d7;color:#0f4f43;border-radius:12px;padding:10px 12px;margin-top:10px;font-size:.88rem;line-height:1.35}
+  .tgp[hidden]{display:none}.tgp span{flex:1}
+  .tgp a{flex:none;background:#229ed9;color:#fff;text-decoration:none;font-weight:700;border-radius:9px;padding:8px 12px;font-size:.85rem}
 </style>
 </head>
 <body>
@@ -82,7 +86,7 @@
 <section class="intro"><h1>Interpelli docenti e ATA</h1>
   <p>Tutti gli interpelli per supplenze delle scuole italiane: docenti (classe di concorso, sostegno) e personale ATA. Ricerche illimitate, senza registrazione.</p>
   <div class="stats" id="stats">Caricamento…</div>
-  <div class="tg" id="tg" hidden></div></section>
+  <div class="tg" id="tg" hidden></div><div class="tgp" id="tgp" hidden></div></section>
 
 <main>
   <div class="filters">
@@ -127,6 +131,22 @@ fetch("data/telegram_canali.csv", {cache:"no-store"}).then(r => r.text()).then(t
   aggiornaTelegram();
 }).catch(() => {});
 function tgUrl(c){ return /^https?:\/\//.test(c) ? c : "https://t.me/" + c.replace(/^@/, ""); }
+
+// avvisi personali: link al bot con i filtri scelti (provincia/regione + classe o categoria)
+let BOT = "";
+const slugJs = t => (t || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+fetch("data/telegram_bot.json", {cache: "no-store"}).then(r => r.json()).then(j => { BOT = j.username || ""; aggiornaPersonale(); }).catch(() => {});
+function aggiornaPersonale(){
+  const box = $("tgp"); if (!BOT) { box.hidden = true; return; }
+  const r = $("regione").value, p = $("provincia").value, c = $("cdc").value;
+  const TIPO = {"secondaria I grado": "media", "secondaria II grado": "superiori"};
+  const cosa = c || TIPO[tipo] || tipo || "";
+  const cosaTxt = c ? c + (nomeCdc(c) ? " – " + nomeCdc(c) : "") : tipo ? (tipo === "ata" ? "personale ATA" : tipo) : "tutti gli interpelli";
+  const luogoTxt = p ? "provincia di " + p : r || "tutta Italia";
+  const payload = ("i_" + (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it") + "_" + cosa).slice(0, 64);
+  box.innerHTML = `<span>🔔 <b>Avvisami in privato su Telegram</b> quando esce qualcosa per: ${esc(cosaTxt)} · ${esc(luogoTxt)}</span><a href="https://t.me/${esc(BOT)}?start=${encodeURIComponent(payload)}" target="_blank" rel="noopener">Attiva</a>`;
+  box.hidden = false;
+}
 function aggiornaTelegram(){
   const box = document.getElementById("tg"), r = document.getElementById("regione").value, nomi = Object.keys(canali).sort();
   if (!nomi.length) { box.hidden = true; return; }
@@ -210,7 +230,7 @@ function filtra(){
   if (r) u.set("regione", r); if (p) u.set("provincia", p); if (c) u.set("cdc", c); if (tipo) u.set("tipo", tipo);
   if ($("q").value.trim()) u.set("q", $("q").value.trim());
   history.replaceState(null, "", u.toString() ? "?" + u : location.pathname);
-  $("list").innerHTML = ""; mostrati = 0; altri(); aggiornaTelegram();
+  $("list").innerHTML = ""; mostrati = 0; altri(); aggiornaTelegram(); aggiornaPersonale();
   $("count").textContent = filtrati.length === 1 ? "1 interpello" : `${filtrati.length} interpelli`;
 }
 
