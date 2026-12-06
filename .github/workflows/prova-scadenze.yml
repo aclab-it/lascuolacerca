@@ -28,5 +28,10 @@ jobs:
           cache = json.load(open(tmp/"scadenze_doc.json"))
           nulli = [x for x in senza if x["id"] in cache and not cache[x["id"]]["s"]]
           print("letti senza data:", len(nulli))
-          for x in nulli[:15]: print("  ", x["link"][:110])
+          import re
+          for x in nulli[:25]:
+              t = scadenze.leggi_documento(s, x["link"])
+              print("==", x["link"][:100], len(t))
+              for m in list(re.finditer(r"(?i)(entro|scaden|non oltre|termine)", t))[:4]:
+                  print("     ", t[max(0, m.start()-40):m.start()+110])
           P
