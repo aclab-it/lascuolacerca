@@ -91,6 +91,12 @@ def main():
         if chat.get("type") == "channel" and chat.get("title"):
             chat_noti[chat["title"]] = chat["id"]
             continue
+        mcm = u.get("my_chat_member") or {}
+        if (mcm.get("chat") or {}).get("type") == "private" and (mcm.get("new_chat_member") or {}).get("status") == "kicked":
+            cid = str(mcm["chat"]["id"])  # l'utente ha bloccato il bot: si cancella subito
+            arch["utenti"].pop(cid, None)
+            arch.setdefault("tolti", {})[cid] = adesso
+            continue
         msg = u.get("message") or {}
         if (msg.get("chat") or {}).get("type") != "private" or not msg.get("text"):
             continue
