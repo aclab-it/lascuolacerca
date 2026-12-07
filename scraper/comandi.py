@@ -78,8 +78,12 @@ def main():
     me = requests.get(API + "getMe", timeout=20).json().get("result", {})
     (DATA / "telegram_bot.json").write_text(json.dumps({"username": me.get("username", "")}), encoding="utf-8")
 
+    # allowed_updates va sempre indicato: Telegram ricorda l'ultima scelta, e in passato era limitato ai canali
+    tipi = json.dumps(["message", "my_chat_member", "channel_post", "edited_channel_post"])
     r = requests.get(API + "getUpdates", params={"offset": arch.get("offset", 0) + 1 if arch.get("offset") else None,
-                                                  "timeout": 0}, timeout=30).json()
+                                                  "timeout": 0, "allowed_updates": tipi}, timeout=30).json()
+    if not r.get("ok"):
+        print(f"getUpdates non riuscito: {r.get('description')}")
     aggiornamenti = r.get("result", [])
     adesso = dt.datetime.now().isoformat(timespec="seconds")
     oggi = dt.date.today().isoformat()
@@ -149,7 +153,7 @@ def main():
     if aggiornamenti:
         isc.salva(DATA, TOKEN, arch)
         # conferma a Telegram gli aggiornamenti letti
-        requests.get(API + "getUpdates", params={"offset": arch["offset"] + 1, "timeout": 0}, timeout=30)
+        requests.get(API + "getUpdates", params={"offset": arch["offset"] + 1, "timeout": 0, "allowed_updates": tipi}, timeout=30)
     elif not (DATA / isc.FILE).exists():
         isc.salva(DATA, TOKEN, arch)
     print(f"Bot @{me.get('username')}: {len(aggiornamenti)} aggiornamenti, {n_cmd} messaggi, "
