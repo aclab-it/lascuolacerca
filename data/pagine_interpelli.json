@@ -311,6 +311,14 @@
 "regione": "Lombardia",
 "visto": "2026-12-07"
 },
+"https://icadua.edu.it/servizio/interpello-supplenze-per-la-s-corrente/": {
+"codice": "MBIC86300B",
+"comune": "Seveso",
+"nome": "IC Via Adua-Seveso",
+"provincia": "Monza E Della Brianza",
+"regione": "Lombardia",
+"visto": "2026-12-07"
+},
 "https://icalbavilla.edu.it/": {
 "codice": "COIC816005",
 "comune": "Albavilla",
@@ -2578,7 +2586,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-07"
@@ -3685,7 +3693,7 @@
 "nome": "I.C. Induno Olona Passerini",
 "provincia": "Varese",
 "regione": "Lombardia",
-"visto": "2026-12-05"
+"visto": "2026-12-07"
 },
 "https://www.icivrea2.edu.it/": {
 "codice": "TOIC8AB00N",
@@ -4116,6 +4124,22 @@
 "comune": "Pomezia",
 "nome": "Enrico Pestalozzi",
 "provincia": "Roma",
+"regione": "Lazio",
+"visto": "2026-12-07"
+},
+"https://www.icpiazzamarconi.edu.it/": {
+"codice": "VTIC83600R",
+"comune": "Vetralla",
+"nome": "I.C. Piazza Marconi Vetralla",
+"provincia": "Viterbo",
+"regione": "Lazio",
+"visto": "2026-12-07"
+},
+"https://www.icpiazzamarconi.edu.it/albo-sindacale/": {
+"codice": "VTIC83600R",
+"comune": "Vetralla",
+"nome": "I.C. Piazza Marconi Vetralla",
+"provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-07"
 },
@@ -4613,7 +4637,7 @@
 "nome": "I.C. Sigillo",
 "provincia": "Perugia",
 "regione": "Umbria",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 },
 "https://www.icsinopoliferrini.edu.it/": {
 "codice": "RMIC8EB00L",
@@ -4992,6 +5016,30 @@
 "visto": "2026-12-07"
 },
 "https://www.iisfloriani.edu.it/": {
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
+"regione": "Lombardia",
+"visto": "2026-12-07"
+},
+"https://www.iisfloriani.edu.it/albo-pretorio/": {
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
+"regione": "Lombardia",
+"visto": "2026-12-07"
+},
+"https://www.iisfloriani.edu.it/novita/bacheca-sindacale/": {
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
+"regione": "Lombardia",
+"visto": "2026-12-07"
+},
+"https://www.iisfloriani.edu.it/tipologia-articolo/pon-fse-fesr-pnrr/": {
 "codice": "MIIS02600Q",
 "comune": "Milano",
 "nome": "L. Cremona",
@@ -5717,6 +5765,14 @@
 "nome": "Ita \"Alberto Trentin\"",
 "provincia": "Vicenza",
 "regione": "Veneto",
+"visto": "2026-12-07"
+},
+"https://www.itcattaneo.edu.it/": {
+"codice": "PITD070007",
+"comune": "San Miniato",
+"nome": "Carlo Cattaneo",
+"provincia": "Pisa",
+"regione": "Toscana",
 "visto": "2026-12-07"
 },
 "https://www.itealberti.edu.it/": {
