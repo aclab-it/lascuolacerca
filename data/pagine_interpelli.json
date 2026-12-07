@@ -1968,9 +1968,9 @@
 "visto": "2026-12-07"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/ROIC810005/5": {
-"codice": "ROIC810005",
-"comune": "San Bellino",
-"nome": "IC Fiesso Umbertiano-Stienta",
+"codice": "ROIC823007",
+"comune": "Stienta",
+"nome": "Istituto Comprensivo - IC Stienta",
 "provincia": "Rovigo",
 "regione": "Veneto",
 "visto": "2026-12-07"
@@ -2576,17 +2576,17 @@
 "visto": "2026-12-01"
 },
 "https://www.convittocolletta.edu.it/": {
-"codice": "AVEE007003",
+"codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-07"
 },
 "https://www.convittocolletta.edu.it/category/avvisi/": {
-"codice": "AVEE007003",
+"codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Scuola Prim. Annessa Conv. Naz.",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-07"
@@ -3064,6 +3064,14 @@
 "visto": "2026-12-07"
 },
 "https://www.icbarisardo.edu.it/": {
+"codice": "NUIC86200C",
+"comune": "Bari Sardo",
+"nome": "I.C. \"Bari Sardo Tertenia\"",
+"provincia": "Ogliastra",
+"regione": "Sardegna",
+"visto": "2026-12-07"
+},
+"https://www.icbarisardo.edu.it/albo-online": {
 "codice": "NUIC86200C",
 "comune": "Bari Sardo",
 "nome": "I.C. \"Bari Sardo Tertenia\"",
@@ -3837,7 +3845,7 @@
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 },
 "https://www.icluiginono.edu.it/": {
 "codice": "VEIC868002",
@@ -4157,7 +4165,7 @@
 "nome": "I. C. Pietra Ligure",
 "provincia": "Savona",
 "regione": "Liguria",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 },
 "https://www.icpiolatorre.edu.it/": {
 "codice": "RMIC846009",
@@ -4197,7 +4205,7 @@
 "nome": "I.C. Quarto",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-05"
+"visto": "2026-12-07"
 },
 "https://www.icquarto.edu.it/albo-online": {
 "codice": "GEIC859005",
@@ -4237,7 +4245,7 @@
 "nome": "Reggiolo",
 "provincia": "Reggio Emilia",
 "regione": "Emilia Romagna",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 },
 "https://www.icrenatofucini.edu.it/": {
 "codice": "RMIC821001",
@@ -4349,7 +4357,7 @@
 "nome": "IC S.Demetrio -Rocca Di Mezzo",
 "provincia": "L'Aquila",
 "regione": "Abruzzo",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 },
 "https://www.icsanfrancescopetrarca.edu.it/": {
 "codice": "FGIC892007",
@@ -4984,10 +4992,10 @@
 "visto": "2026-12-07"
 },
 "https://www.iisfloriani.edu.it/": {
-"codice": "MBIS024001",
-"comune": "Vimercate",
-"nome": "IIS \"Virgilio Floriani\"",
-"provincia": "Monza E Della Brianza",
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
 "regione": "Lombardia",
 "visto": "2026-12-07"
 },
@@ -5104,9 +5112,9 @@
 "visto": "2026-12-07"
 },
 "https://www.ioleonardodavinci.it/": {
-"codice": "VTIS01100L",
-"comune": "Acquapendente",
-"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
+"codice": "VTIC818007",
+"comune": "San Lorenzo Nuovo",
+"nome": "I.C. Acquapendente",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-07"
@@ -5797,7 +5805,7 @@
 "nome": "Itst Kennedy",
 "provincia": "Pordenone",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-05"
+"visto": "2026-12-07"
 },
 "https://www.itstkennedy.edu.it/albo-online": {
 "codice": "PNTF01000A",
@@ -5912,9 +5920,9 @@
 "visto": "2026-12-07"
 },
 "https://www.luigidellerba.edu.it/": {
-"codice": "BAIS08600Q",
-"comune": "Bari",
-"nome": "I.I.S.S. \"G.Cesare-D. Romanazzi\"",
+"codice": "BAIS07900L",
+"comune": "Castellana Grotte",
+"nome": "I.I.S.S. \"Luigi Dell'Erba\"",
 "provincia": "Bari",
 "regione": "Puglia",
 "visto": "2026-12-07"
@@ -5976,11 +5984,11 @@
 "visto": "2026-12-07"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "RIPS070005",
-"comune": "Fara In Sabina",
-"nome": "Liceo Classico Scientifico L. Rocci",
-"provincia": "Rieti",
-"regione": "Lazio",
+"codice": "CERH02000G",
+"comune": "Teano",
+"nome": "Istituto Professionale Per I Servizi Alberghieri E Ristorazione - Ipssart Teano",
+"provincia": "Caserta",
+"regione": "Campania",
 "visto": "2026-12-07"
 },
 "https://www.modugno.edu.it/": {
@@ -6088,9 +6096,9 @@
 "visto": "2026-12-07"
 },
 "https://www.polocelli.edu.it": {
-"codice": "PSRH02000X",
-"comune": "Pesaro",
-"nome": "IPSSAR \"S.Marta\"",
+"codice": "PSIS00400V",
+"comune": "Piobbico",
+"nome": "Omnicomprensivo Celli-Michelini Tocci",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
 "visto": "2026-12-07"
@@ -6104,9 +6112,9 @@
 "visto": "2026-12-07"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VARH025001",
+"codice": "VAPS6M5003",
 "comune": "Saronno",
-"nome": "Prealpi",
+"nome": "Liceo Scientifico Sezione Ad Indrizzo Sportivo \"Prealpi\"",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-07"
@@ -6208,9 +6216,9 @@
 "visto": "2026-12-03"
 },
 "https://www.scuolesantateresa.it/": {
-"codice": "PI1A033009",
+"codice": "PI1E00300B",
 "comune": "Cascina",
-"nome": "Scuola Materna Santa Teresa Cif",
+"nome": "Scuola Elementare Santa Teresa",
 "provincia": "Pisa",
 "regione": "Toscana",
 "visto": "2026-12-07"
