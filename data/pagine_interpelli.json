@@ -2586,7 +2586,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-08"
@@ -2789,7 +2789,7 @@
 "nome": "I.I.S.S. Einaudi-Casaregis-Galilei",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-07"
+"visto": "2026-12-08"
 },
 "https://www.emartinet.edu.it/": {
 "codice": "AOIP005000",
@@ -3493,7 +3493,7 @@
 "nome": "Istituto Comprensivo Delianuova",
 "provincia": "Reggio Calabria",
 "regione": "Calabria",
-"visto": "2026-12-06"
+"visto": "2026-12-08"
 },
 "https://www.icdelianuova.edu.it/albo-online": {
 "codice": "RCIC817006",
@@ -3991,14 +3991,6 @@
 "regione": "Sicilia",
 "visto": "2026-12-08"
 },
-"https://www.icnegliasavarese.edu.it/amministrazione-trasparente/": {
-"codice": "ENIC82000T",
-"comune": "Enna",
-"nome": "I.C. \"Neglia-Savarese\"",
-"provincia": "Enna",
-"regione": "Sicilia",
-"visto": "2026-12-08"
-},
 "https://www.icnegliasavarese.edu.it/argomento/albo-sindacale/": {
 "codice": "ENIC82000T",
 "comune": "Enna",
@@ -4245,7 +4237,7 @@
 "nome": "I.C. Quarto",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-07"
+"visto": "2026-12-08"
 },
 "https://www.icquarto.edu.it/albo-online": {
 "codice": "GEIC859005",
@@ -4357,7 +4349,7 @@
 "nome": "IC Di Rubano \"Buonarroti\"",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-06"
+"visto": "2026-12-08"
 },
 "https://www.icrubano.it/amministrazione-trasparente": {
 "codice": "PDIC85100E",
@@ -5885,7 +5877,7 @@
 "nome": "Istituto D'Istruzione Superiore I.T.I.",
 "provincia": "Ogliastra",
 "regione": "Sardegna",
-"visto": "2026-12-07"
+"visto": "2026-12-08"
 },
 "https://www.itstkennedy.edu.it/": {
 "codice": "PNTF01000A",
