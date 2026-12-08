@@ -1464,9 +1464,9 @@
 "visto": "2026-12-08"
 },
 "https://iosvizzini.edu.it/": {
-"codice": "CTIS05600D",
+"codice": "CTIC85900R",
 "comune": "Vizzini",
-"nome": "Istituto Superiore Vizzini",
+"nome": "Istituto Comprensivo G.Verga",
 "provincia": "Catania",
 "regione": "Sicilia",
 "visto": "2026-12-08"
@@ -1976,9 +1976,9 @@
 "visto": "2026-12-08"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/ROIC810005/5": {
-"codice": "ROIC823007",
-"comune": "Stienta",
-"nome": "Istituto Comprensivo - IC Stienta",
+"codice": "ROIC810005",
+"comune": "San Bellino",
+"nome": "IC Fiesso Umbertiano-Stienta",
 "provincia": "Rovigo",
 "regione": "Veneto",
 "visto": "2026-12-08"
@@ -2586,7 +2586,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-08"
@@ -4357,7 +4357,7 @@
 "nome": "IC Di Rubano \"Buonarroti\"",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-05"
+"visto": "2026-12-08"
 },
 "https://www.icruggieroterzocircolo.edu.it/": {
 "codice": "CEIC8A000N",
@@ -5365,7 +5365,7 @@
 "nome": "IC Cavaglia'",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-05"
+"visto": "2026-12-08"
 },
 "https://www.istitutocomprensivo1alghero.edu.it/": {
 "codice": "SSIC84400P",
@@ -5807,6 +5807,14 @@
 "regione": "Veneto",
 "visto": "2026-12-08"
 },
+"https://www.itis.biella.it/": {
+"codice": "BITF01000Q",
+"comune": "Biella",
+"nome": "Q. Sella - Iti",
+"provincia": "Biella",
+"regione": "Piemonte",
+"visto": "2026-12-08"
+},
 "https://www.itisfermiroma.edu.it/": {
 "codice": "RMTF040002",
 "comune": "Roma",
@@ -5973,7 +5981,7 @@
 "nome": "Liceo Artistico E Linguistico Picasso",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-07"
+"visto": "2026-12-08"
 },
 "https://www.liceopaleocapa.edu.it/": {
 "codice": "ROPS01000P",
@@ -5982,6 +5990,14 @@
 "provincia": "Rovigo",
 "regione": "Veneto",
 "visto": "2026-11-24"
+},
+"https://www.liceopierogobetti.edu.it/": {
+"codice": "VBIS00100X",
+"comune": "Omegna",
+"nome": "IS \"Gobetti\"",
+"provincia": "Verbano-Cusio-Ossola",
+"regione": "Piemonte",
+"visto": "2026-12-08"
 },
 "https://www.liceoscientificogalilei.edu.it/": {
 "codice": "RMPS130006",
@@ -6000,9 +6016,9 @@
 "visto": "2026-12-08"
 },
 "https://www.luigidellerba.edu.it/": {
-"codice": "BAIS07900L",
-"comune": "Castellana Grotte",
-"nome": "I.I.S.S. \"Luigi Dell'Erba\"",
+"codice": "BAIS08600Q",
+"comune": "Bari",
+"nome": "I.I.S.S. \"G.Cesare-D. Romanazzi\"",
 "provincia": "Bari",
 "regione": "Puglia",
 "visto": "2026-12-08"
@@ -6296,9 +6312,9 @@
 "visto": "2026-12-03"
 },
 "https://www.scuolesantateresa.it/": {
-"codice": "PI1E00300B",
+"codice": "PI1A033009",
 "comune": "Cascina",
-"nome": "Scuola Elementare Santa Teresa",
+"nome": "Scuola Materna Santa Teresa Cif",
 "provincia": "Pisa",
 "regione": "Toscana",
 "visto": "2026-12-08"
