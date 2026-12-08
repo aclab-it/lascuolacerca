@@ -570,56 +570,6 @@
   "lon": 8.02
  },
  {
-  "id": "096da2d1e30620bc",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 19/01/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4682",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
-  "scuola": "Istituto Comprensivo S. Damiano",
-  "codice": "ATIC811002",
-  "comune": "Tigliole",
-  "provincia": "Asti",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-04",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-09",
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 44.8843,
-  "lon": 8.0845
- },
- {
-  "id": "815b8703dcad5522",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 20/12/2026",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4681",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vb.php",
-  "scuola": "IC \"Rina Monti Stella\"",
-  "codice": "VBIC813002",
-  "comune": "Verbania",
-  "provincia": "Verbano-Cusio-Ossola",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-04",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-09",
-  "ata": null,
-  "trovato_il": "2026-12-04",
-  "lat": 45.9351,
-  "lon": 8.5398
- },
- {
   "id": "bff4ae23971856b7",
   "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
   "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4687",
@@ -668,6 +618,56 @@
   "trovato_il": "2026-12-04",
   "lat": 45.3968,
   "lon": 7.809
+ },
+ {
+  "id": "096da2d1e30620bc",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 19/01/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4682",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
+  "scuola": "Istituto Comprensivo S. Damiano",
+  "codice": "ATIC811002",
+  "comune": "Tigliole",
+  "provincia": "Asti",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-04",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-09",
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 44.8843,
+  "lon": 8.0845
+ },
+ {
+  "id": "815b8703dcad5522",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 20/12/2026",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4681",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vb.php",
+  "scuola": "IC \"Rina Monti Stella\"",
+  "codice": "VBIC813002",
+  "comune": "Verbania",
+  "provincia": "Verbano-Cusio-Ossola",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-04",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-09",
+  "ata": null,
+  "trovato_il": "2026-12-04",
+  "lat": 45.9351,
+  "lon": 8.5398
  },
  {
   "id": "b196a2de8bf0a8dc",
@@ -2233,56 +2233,6 @@
   "lon": 8.0594
  },
  {
-  "id": "d6aaec951ea58b48",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=2778",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vc.php",
-  "scuola": "Di Baraggia Arborio E Gattinara",
-  "codice": "VCIC815008",
-  "comune": "Lenta",
-  "provincia": "Vercelli",
-  "regione": "Piemonte",
-  "data_atto": "2026-10-06",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-22",
-  "ata": null,
-  "trovato_il": "2026-11-27",
-  "lat": 45.5578,
-  "lon": 8.3675
- },
- {
-  "id": "b9d994d7dfa26f20",
-  "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 22/12/2026",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=2777",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vc.php",
-  "scuola": "Di Baraggia Arborio E Gattinara",
-  "codice": "VCIC815008",
-  "comune": "Lenta",
-  "provincia": "Vercelli",
-  "regione": "Piemonte",
-  "data_atto": "2026-10-06",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-22",
-  "ata": null,
-  "trovato_il": "2026-11-27",
-  "lat": 45.5578,
-  "lon": 8.3675
- },
- {
   "id": "c522b4da56dd152c",
   "titolo": "Interpello Sostegno scuola primaria – cattedra interna, disponibile fino a 10 giorni",
   "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=2863",
@@ -2406,6 +2356,56 @@
   "trovato_il": "2026-11-27",
   "lat": 44.7124,
   "lon": 7.9467
+ },
+ {
+  "id": "d6aaec951ea58b48",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=2778",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vc.php",
+  "scuola": "Di Baraggia Arborio E Gattinara",
+  "codice": "VCIC815008",
+  "comune": "Lenta",
+  "provincia": "Vercelli",
+  "regione": "Piemonte",
+  "data_atto": "2026-10-06",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-22",
+  "ata": null,
+  "trovato_il": "2026-11-27",
+  "lat": 45.5578,
+  "lon": 8.3675
+ },
+ {
+  "id": "b9d994d7dfa26f20",
+  "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 22/12/2026",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=2777",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vc.php",
+  "scuola": "Di Baraggia Arborio E Gattinara",
+  "codice": "VCIC815008",
+  "comune": "Lenta",
+  "provincia": "Vercelli",
+  "regione": "Piemonte",
+  "data_atto": "2026-10-06",
+  "fonte": "USP",
+  "classi": [
+   "AAAA"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-22",
+  "ata": null,
+  "trovato_il": "2026-11-27",
+  "lat": 45.5578,
+  "lon": 8.3675
  },
  {
   "id": "91292404fcd83cc1",
@@ -13128,10 +13128,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 14783 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4420 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 14824 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4435 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 4420 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 4435 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -16316,6 +16316,70 @@
   "lon": 16.042
  },
  {
+  "id": "992848d79895aeb2",
+  "titolo": "allegato interpello AT AR04",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/BAII0031/3lh7lgnp1o",
+  "pagina_albo": "https://www.iissvespuccimolfetta.edu.it/albo-online",
+  "scuola": "I.I.S.S. \"Amerigo Vespucci\"",
+  "codice": "BAIS042002",
+  "comune": "Molfetta",
+  "provincia": "Bari",
+  "regione": "Puglia",
+  "data_atto": null,
+  "classi": [
+   "AR04"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "Assistente tecnico",
+  "trovato_il": "2026-12-08",
+  "lat": 41.1828,
+  "lon": 16.5702
+ },
+ {
+  "id": "e1095804671eba4a",
+  "titolo": "allegato interpello AT AR04",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/BAII0031/3lh7lgnp1o?download=1",
+  "pagina_albo": "https://www.iissvespuccimolfetta.edu.it/albo-online",
+  "scuola": "I.I.S.S. \"Amerigo Vespucci\"",
+  "codice": "BAIS042002",
+  "comune": "Molfetta",
+  "provincia": "Bari",
+  "regione": "Puglia",
+  "data_atto": null,
+  "classi": [
+   "AR04"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "Assistente tecnico",
+  "trovato_il": "2026-12-08",
+  "lat": 41.1828,
+  "lon": 16.5702
+ },
+ {
+  "id": "8e1032fd3057f3b9",
+  "titolo": "Interpelli Elenco interpelli del personale docente e personale ATA",
+  "link": "https://www.itealberti.edu.it/servizio/interpelli/",
+  "pagina_albo": "https://www.itealberti.edu.it/",
+  "scuola": "Leon Battista Alberti",
+  "codice": "VETD030001",
+  "comune": "San Dona' Di Piave",
+  "provincia": "Venezia",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "ATA",
+  "trovato_il": "2026-12-08",
+  "lat": 45.6273,
+  "lon": 12.5971
+ },
+ {
   "id": "706fc8c54ab8f6bf",
   "titolo": "annotazione INTERPELLO A041 - 4 ore fino al 30.06.27 - ITE Montale Tradate (VA)",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/VAII0016/2kjcdcn05m",
@@ -16400,72 +16464,8 @@
   "lon": 8.918
  },
  {
-  "id": "8e1032fd3057f3b9",
-  "titolo": "Interpelli Elenco interpelli del personale docente e personale ATA",
-  "link": "https://www.itealberti.edu.it/servizio/interpelli/",
-  "pagina_albo": "https://www.itealberti.edu.it/",
-  "scuola": "Leon Battista Alberti",
-  "codice": "VETD030001",
-  "comune": "San Dona' Di Piave",
-  "provincia": "Venezia",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "ATA",
-  "trovato_il": "2026-12-08",
-  "lat": 45.6273,
-  "lon": 12.5971
- },
- {
-  "id": "992848d79895aeb2",
-  "titolo": "allegato interpello AT AR04",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/BAII0031/3lh7lgnp1o",
-  "pagina_albo": "https://www.iissvespuccimolfetta.edu.it/albo-online",
-  "scuola": "I.I.S.S. \"Amerigo Vespucci\"",
-  "codice": "BAIS042002",
-  "comune": "Molfetta",
-  "provincia": "Bari",
-  "regione": "Puglia",
-  "data_atto": null,
-  "classi": [
-   "AR04"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "Assistente tecnico",
-  "trovato_il": "2026-12-08",
-  "lat": 41.1828,
-  "lon": 16.5702
- },
- {
-  "id": "e1095804671eba4a",
-  "titolo": "allegato interpello AT AR04",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/BAII0031/3lh7lgnp1o?download=1",
-  "pagina_albo": "https://www.iissvespuccimolfetta.edu.it/albo-online",
-  "scuola": "I.I.S.S. \"Amerigo Vespucci\"",
-  "codice": "BAIS042002",
-  "comune": "Molfetta",
-  "provincia": "Bari",
-  "regione": "Puglia",
-  "data_atto": null,
-  "classi": [
-   "AR04"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "Assistente tecnico",
-  "trovato_il": "2026-12-08",
-  "lat": 41.1828,
-  "lon": 16.5702
- },
- {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 5158 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 149408 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 5170 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 149487 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
