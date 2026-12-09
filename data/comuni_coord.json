@@ -123,6 +123,10 @@
 37.9637,
 12.974
 ],
+"alessandria del carretto|cosenza": [
+39.965,
+16.3922
+],
 "alessandria|alessandria": [
 44.909,
 8.6446
@@ -552,6 +556,10 @@
 45.6314,
 9.819
 ],
+"bollate|milano": [
+45.5503,
+9.1151
+],
 "bologna|bologna": [
 44.498,
 11.3332
@@ -756,9 +764,17 @@
 45.6207,
 9.7909
 ],
+"calenzano|firenze": [
+43.9014,
+11.1942
+],
 "calestano|parma": [
 44.5902,
 10.1306
+],
+"caltagirone|catania": [
+37.1909,
+14.5122
 ],
 "caltanissetta|caltanissetta": [
 37.4695,
@@ -811,6 +827,10 @@
 "campegine|reggio emilia": [
 44.779,
 10.5249
+],
+"campi bisenzio|firenze": [
+43.8226,
+11.1286
 ],
 "campiglia dei berici|vicenza": [
 45.3332,
@@ -871,6 +891,10 @@
 "cantello|varese": [
 45.8265,
 8.892
+],
+"cantu'|como": [
+45.7392,
+9.1398
 ],
 "caorle|venezia": [
 45.6428,
@@ -1003,6 +1027,10 @@
 "carugate|milano": [
 45.5514,
 9.343
+],
+"casabona|crotone": [
+39.2437,
+16.9525
 ],
 "casalbordino|chieti": [
 42.1635,
@@ -1193,6 +1221,10 @@
 45.6667,
 11.9345
 ],
+"castellabate|salerno": [
+40.2794,
+14.951
+],
 "castellalto|teramo": [
 42.6662,
 13.8367
@@ -1216,6 +1248,10 @@
 "castelletto sopra ticino|novara": [
 45.7114,
 8.6209
+],
+"castelnovo bariano|rovigo": [
+45.0556,
+11.3074
 ],
 "castelnovo ne' monti|reggio emilia": [
 44.4386,
@@ -1441,6 +1477,10 @@
 45.2179,
 12.2464
 ],
+"chiusdino|siena": [
+43.1699,
+11.1285
+],
 "chivasso|torino": [
 45.206,
 7.8958
@@ -1661,6 +1701,10 @@
 45.4333,
 9.1019
 ],
+"corteno golgi|brescia": [
+46.1392,
+10.2203
+],
 "cortona|arezzo": [
 43.2618,
 12.0001
@@ -1732,6 +1776,10 @@
 "crevoladossola|verbano-cusio-ossola": [
 46.1652,
 8.2793
+],
+"crognaleto|teramo": [
+42.567,
+13.4724
 ],
 "cropalati|cosenza": [
 39.5232,
@@ -1849,6 +1897,10 @@
 45.8907,
 10.2579
 ],
+"esperia|frosinone": [
+41.3776,
+13.648
+],
 "eupilio|como": [
 45.8159,
 9.2671
@@ -1884,6 +1936,10 @@
 "farra di soligo|treviso": [
 45.9023,
 12.1175
+],
+"fasano|brindisi": [
+40.8252,
+17.405
 ],
 "fauglia|pisa": [
 43.5635,
@@ -2301,6 +2357,7 @@
 45.857,
 8.8359
 ],
+"interpello adaa posto in deroga sostegno scuola infanzia 12, 5 ore fino al 30-06-2027|varese": null,
 "ischia|napoli": [
 40.7275,
 13.9476
@@ -2365,6 +2422,10 @@
 "la spezia|la spezia": [
 44.1099,
 9.8212
+],
+"la valletta brianza|lecco": [
+45.7309,
+9.3655
 ],
 "ladispoli|roma": [
 41.9537,
@@ -2554,6 +2615,10 @@
 43.8647,
 10.4734
 ],
+"lucera|foggia": [
+41.4977,
+15.3516
+],
 "lugo|ravenna": [
 44.4777,
 11.9068
@@ -2625,6 +2690,10 @@
 "maiolo|rimini": [
 43.8801,
 12.314
+],
+"maiori|salerno": [
+40.6551,
+14.6615
 ],
 "malalbergo|bologna": [
 44.6877,
@@ -2729,6 +2798,10 @@
 "massa lubrense|napoli": [
 40.598,
 14.353
+],
+"massa marittima|grosseto": [
+43.0456,
+10.9011
 ],
 "massarosa|lucca": [
 43.87,
@@ -3134,9 +3207,17 @@
 46.1335,
 9.587
 ],
+"morgex|aosta": [
+45.7538,
+7.0193
+],
 "mormanno|cosenza": [
 39.8763,
 15.9965
+],
+"mosciano sant'angelo|teramo": [
+42.7421,
+13.888
 ],
 "motta visconti|milano": [
 45.2841,
@@ -3442,6 +3523,10 @@
 40.5914,
 9.1221
 ],
+"paullo|milano": [
+45.417,
+9.4042
+],
 "pavarolo|torino": [
 45.0769,
 7.8326
@@ -3598,6 +3683,10 @@
 45.4913,
 9.3233
 ],
+"piombino|livorno": [
+42.9752,
+10.6038
+],
 "piossasco|torino": [
 44.9867,
 7.4495
@@ -3669,6 +3758,10 @@
 "pompei|napoli": [
 40.748,
 14.496
+],
+"ponte di piave|treviso": [
+45.7321,
+12.4667
 ],
 "ponte in valtellina|sondrio": [
 46.1398,
@@ -4246,6 +4339,10 @@
 39.0877,
 16.9325
 ],
+"san mauro torinese|torino": [
+45.1038,
+7.7657
+],
 "san michele al tagliamento|venezia": [
 45.7084,
 13.0024
@@ -4374,6 +4471,10 @@
 37.5955,
 14.0902
 ],
+"santa croce sull'arno|pisa": [
+43.723,
+10.7688
+],
 "santa giustina|belluno": [
 46.0929,
 12.0325
@@ -4433,6 +4534,10 @@
 "sarezzo|brescia": [
 45.6652,
 10.2015
+],
+"sarmato|piacenza": [
+45.0653,
+9.4981
 ],
 "sarno|salerno": [
 40.8182,
@@ -4771,6 +4876,10 @@
 39.6264,
 16.2727
 ],
+"tarvisio|udine": [
+46.4781,
+13.5854
+],
 "tavernerio|como": [
 45.813,
 9.1403
@@ -5010,6 +5119,10 @@
 "valdagno|vicenza": [
 45.6469,
 11.2844
+],
+"valdengo|biella": [
+45.5673,
+8.1374
 ],
 "valdobbiadene|treviso": [
 45.913,
@@ -5270,6 +5383,10 @@
 "villar perosa|torino": [
 44.9191,
 7.2595
+],
+"villata|vercelli": [
+45.387,
+8.425
 ],
 "villorba|treviso": [
 45.7294,
