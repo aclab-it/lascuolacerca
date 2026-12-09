@@ -44,12 +44,15 @@ def istituti(sessione, codici_noti, siti_noti, normalizza_url, titolo):
     r.raise_for_status()
     testo = r.content.decode("utf-8-sig", errors="replace")
     nuove = []
+    _cache["siti"] = {}
     for row in csv.DictReader(io.StringIO(testo)):
         if row.get("Codice_Categoria") != "L33":   # istituti di istruzione statale di ogni ordine e grado
             continue
         sito = normalizza_url(row.get("Sito_istituzionale") or "")
         if not sito:
             continue
+        if (row.get("Codice_MIUR") or "").strip():
+            _cache["siti"][row["Codice_MIUR"].strip().upper()] = sito
         dominio = re.sub(r"^www\.", "", re.sub(r"^https?://", "", sito).split("/")[0].lower())
         if dominio in siti_noti:
             continue
@@ -69,3 +72,8 @@ def istituti(sessione, codici_noti, siti_noti, normalizza_url, titolo):
         siti_noti.add(dominio)
     _cache["lista"] = [dict(x) for x in nuove]
     return nuove
+
+
+def siti_per_codice():
+    """codice meccanografico -> sito secondo l'Indice PA (dopo una chiamata a istituti())."""
+    return dict(_cache.get("siti", {}))

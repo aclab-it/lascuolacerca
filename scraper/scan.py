@@ -240,6 +240,52 @@ def scarica_anagrafe():
                   f"caricalo a mano in data/{nome}")
 
 
+CORREZIONI = DATA / "siti_corretti.csv"
+
+
+def applica_correzioni(istituti, siti_ipa):
+    """Siti corretti per le scuole il cui indirizzo nell'anagrafe non funziona.
+    data/siti_corretti.csv: codice;url;fonte  (fonte: IPA = Indice PA, ricerca = trovato a mano, '-' = da non usare)
+    Le correzioni restano valide finche' funzionano; le nuove vengono dall'Indice PA."""
+    dom = lambda u: re.sub(r"^www\.", "", re.sub(r"^https?://", "", u or "").split("/")[0].lower())
+    corr = {}
+    if CORREZIONI.exists():
+        for riga in CORREZIONI.read_text(encoding="utf-8").splitlines()[1:]:
+            p = (riga.split(";") + ["", "", ""])[:3]
+            if p[0].strip():
+                corr[p[0].strip().upper()] = [p[1].strip(), p[2].strip()]
+    try:
+        cop = json.loads((DATA / "copertura.json").read_text(encoding="utf-8")).get("scuole", [])
+    except (FileNotFoundError, json.JSONDecodeError):
+        cop = []
+    rotti = {x["c"]: x.get("s", "") for x in cop
+             if x.get("e") == "err" and re.search(r"inesistente|404|410|certificato", x.get("x", ""))}
+    nuove = 0
+    for cod in rotti:
+        i = istituti.get(cod)
+        if not i:
+            continue
+        if cod in corr:
+            if corr[cod][1] == "IPA" and corr[cod][0] and dom(rotti[cod]) == dom(corr[cod][0]):
+                # provato nell'ultimo giro anche il sito dell'Indice PA, e non va: non riprovarlo
+                corr[cod] = ["", "IPA-no"]
+            continue
+        alt = siti_ipa.get(cod)
+        if alt and dom(alt) != dom(i["sito"]):
+            corr[cod] = [alt, "IPA"]
+            nuove += 1
+    usate = 0
+    for cod, (url, fonte) in corr.items():
+        url = normalizza_url(url) if url else ""
+        if url and cod in istituti:
+            istituti[cod]["sito_anagrafe"], istituti[cod]["sito"] = istituti[cod]["sito"], url
+            usate += 1
+    righe = ["codice;url;fonte"] + [f"{c};{u};{f}" for c, (u, f) in sorted(corr.items())]
+    CORREZIONI.write_text("\n".join(righe) + "\n", encoding="utf-8")
+    print(f"Siti corretti: {usate} in uso ({nuove} nuovi dall'Indice PA, {len(rotti)} siti non trovati nell'ultimo giro)")
+
+
+
 def carica_istituti():
     scarica_anagrafe()
     istituti, senza_sito = {}, {}
@@ -296,10 +342,12 @@ def carica_istituti():
             n["provincia"], n["regione"] = nomi_prov.get(n["provincia"].lower(), (n["provincia"], n["regione"]))
             if REGIONE == "TUTTE" or n["regione"].upper() in REGIONE.split(","):
                 istituti.setdefault(n["codice"], n)
+        siti_ipa = ipa.siti_per_codice()
         print(f"Scuole aggiunte dall'Indice PA: {len(nuove)} "
               f"({sum(1 for n in nuove if n['regione'] in ('Trentino-Alto Adige', "Valle d'Aosta"))} in Trentino-Alto Adige e Valle d'Aosta)")
     except Exception as e:
         print(f"  [ipa] non letto: {type(e).__name__}: {e}")
+    applica_correzioni(istituti, locals().get("siti_ipa") or {})
     lista = list(istituti.values())
     if MAX_ISTITUTI:
         lista = lista[:MAX_ISTITUTI]
