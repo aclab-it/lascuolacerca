@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 3
+  "interpelli": 5
  },
  {
   "provincia": "Macerata",
@@ -315,7 +315,7 @@
   "provincia": "Pistoia",
   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
   "esito": "ok",
-  "interpelli": 8
+  "interpelli": 7
  },
  {
   "provincia": "Pordenone",
@@ -333,7 +333,7 @@
   "provincia": "Ravenna",
   "url": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
   "esito": "ok",
-  "interpelli": 169
+  "interpelli": 170
  },
  {
   "provincia": "Reggio Calabria",
@@ -387,7 +387,7 @@
   "provincia": "Savona",
   "url": "https://www.istruzionesavona.gov.it/",
   "esito": "ok",
-  "interpelli": 1
+  "interpelli": 0
  },
  {
   "provincia": "Siena",
@@ -477,7 +477,7 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 19
+  "interpelli": 20
  },
  {
   "provincia": "Bari",
