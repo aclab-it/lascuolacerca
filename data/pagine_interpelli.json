@@ -7,6 +7,14 @@
 "regione": "Lombardia",
 "visto": "2026-12-09"
 },
+"http://www.istitutopisacaneponza.edu.it/": {
+"codice": "LTIC826001",
+"comune": "Ponza",
+"nome": "I.C. Pisacane",
+"provincia": "Latina",
+"regione": "Lazio",
+"visto": "2026-12-09"
+},
 "http://www.vallauri.edu/public/ita/pagina.asp?pagina=AlboPretorio24": {
 "codice": "CNIS01700C",
 "comune": "Fossano",
@@ -1591,6 +1599,14 @@
 "regione": "Lazio",
 "visto": "2026-12-09"
 },
+"https://icviavallettafogliano.edu.it/": {
+"codice": "PVIC830001",
+"comune": "Vigevano",
+"nome": "IC Vigevano V.Valletta Fogliano",
+"provincia": "Pavia",
+"regione": "Lombardia",
+"visto": "2026-12-09"
+},
 "https://icvillorbapovegliano.edu.it/": {
 "codice": "TVIC876001",
 "comune": "Povegliano",
@@ -1702,6 +1718,14 @@
 "provincia": "Terni",
 "regione": "Umbria",
 "visto": "2026-11-26"
+},
+"https://itstkennedy.edu.it/": {
+"codice": "PNTF01000A",
+"comune": "Pordenone",
+"nome": "Itst Kennedy",
+"provincia": "Pordenone",
+"regione": "Friuli-Venezia G.",
+"visto": "2026-12-09"
 },
 "https://liceocafiero.edu.it/": {
 "codice": "BTPS15000X",
@@ -2423,6 +2447,14 @@
 "regione": "Campania",
 "visto": "2026-12-09"
 },
+"https://varese2pellico.edu.it/": {
+"codice": "VAIC873003",
+"comune": "Varese",
+"nome": "IC Varese 2 Pellico",
+"provincia": "Varese",
+"regione": "Lombardia",
+"visto": "2026-12-09"
+},
 "https://www.aldomorosaronno.edu.it/": {
 "codice": "VAIC84800A",
 "comune": "Saronno",
@@ -2786,7 +2818,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVMM007002",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Convitto Colletta Sec Di I Gr.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-09"
@@ -3263,11 +3295,43 @@
 "regione": "Emilia Romagna",
 "visto": "2026-12-01"
 },
+"https://www.icalvaromegali.edu.it/": {
+"codice": "RCIC841003",
+"comune": "Roghudi",
+"nome": "IC Corrado Alvaro-P. Megali",
+"provincia": "Reggio Calabria",
+"regione": "Calabria",
+"visto": "2026-12-09"
+},
+"https://www.icalvaromegali.edu.it/argomento/bacheca-sindacale/": {
+"codice": "RCIC841003",
+"comune": "Roghudi",
+"nome": "IC Corrado Alvaro-P. Megali",
+"provincia": "Reggio Calabria",
+"regione": "Calabria",
+"visto": "2026-12-09"
+},
+"https://www.icalvaromegali.edu.it/argomento/bandi-e-avvisi/": {
+"codice": "RCIC841003",
+"comune": "Roghudi",
+"nome": "IC Corrado Alvaro-P. Megali",
+"provincia": "Reggio Calabria",
+"regione": "Calabria",
+"visto": "2026-12-09"
+},
 "https://www.icamricci.edu.it/": {
 "codice": "RIIC81600V",
 "comune": "Rieti",
 "nome": "IC A.M.Ricci",
 "provincia": "Rieti",
+"regione": "Lazio",
+"visto": "2026-12-09"
+},
+"https://www.icaspri.edu.it/": {
+"codice": "LTIC85700L",
+"comune": "Fondi",
+"nome": "Sottotenente Alfredo Aspri",
+"provincia": "Latina",
 "regione": "Lazio",
 "visto": "2026-12-09"
 },
@@ -3325,6 +3389,14 @@
 "nome": "Barsanti",
 "provincia": "Firenze",
 "regione": "Toscana",
+"visto": "2026-12-09"
+},
+"https://www.icbasiano.edu.it/": {
+"codice": "MIIC8CK007",
+"comune": "Basiano",
+"nome": "IC Basiano",
+"provincia": "Milano",
+"regione": "Lombardia",
 "visto": "2026-12-09"
 },
 "https://www.icbattelli.edu.it/servizio/albo-online/": {
@@ -4021,6 +4093,14 @@
 "nome": "IC Gussago",
 "provincia": "Brescia",
 "regione": "Lombardia",
+"visto": "2026-12-09"
+},
+"https://www.icimprunetaprimolevi.edu.it/": {
+"codice": "FIIC824009",
+"comune": "Impruneta",
+"nome": "Primo Levi",
+"provincia": "Firenze",
+"regione": "Toscana",
 "visto": "2026-12-09"
 },
 "https://www.icimprunetaprimolevi.edu.it/servizio/albo-online/": {
@@ -4751,6 +4831,14 @@
 "regione": "Campania",
 "visto": "2026-12-09"
 },
+"https://www.icsaldamerini.edu.it/albo-online": {
+"codice": "MIIC8C6006",
+"comune": "Milano",
+"nome": "IC Alda Merini",
+"provincia": "Milano",
+"regione": "Lombardia",
+"visto": "2026-12-09"
+},
 "https://www.icsandemetrio-roccadimezzo.edu.it/": {
 "codice": "AQIC82700A",
 "comune": "Rocca Di Mezzo",
@@ -5111,6 +5199,14 @@
 "regione": "Veneto",
 "visto": "2026-12-09"
 },
+"https://www.icsorisole.edu.it/novita/albo-pretorio": {
+"codice": "BGIC87700T",
+"comune": "Sorisole",
+"nome": "Sorisole \"A. Lanfranchi\"",
+"provincia": "Bergamo",
+"regione": "Lombardia",
+"visto": "2026-12-09"
+},
 "https://www.icsrizzoli.edu.it/": {
 "codice": "MIIC810002",
 "comune": "Pregnana Milanese",
@@ -5245,7 +5341,7 @@
 "nome": "I.C. \"M.Valgimigli\" - Mezzano",
 "provincia": "Ravenna",
 "regione": "Emilia Romagna",
-"visto": "2026-12-06"
+"visto": "2026-12-09"
 },
 "https://www.icvenasca-costigliole.edu.it/albo-online": {
 "codice": "CNIC826003",
@@ -5575,6 +5671,14 @@
 "regione": "Lazio",
 "visto": "2026-12-09"
 },
+"https://www.ioleonardodavinci.it/albo-sindacale/": {
+"codice": "VTIC818007",
+"comune": "San Lorenzo Nuovo",
+"nome": "I.C. Acquapendente",
+"provincia": "Viterbo",
+"regione": "Lazio",
+"visto": "2026-12-09"
+},
 "https://www.ipsiaodero.edu.it/albo-online": {
 "codice": "GERI02000N",
 "comune": "Genova",
@@ -5622,6 +5726,14 @@
 "provincia": "Firenze",
 "regione": "Toscana",
 "visto": "2026-12-04"
+},
+"https://www.isisfermosolari.edu.it/albo-online": {
+"codice": "UDIS014006",
+"comune": "Tolmezzo",
+"nome": "F.Solari",
+"provincia": "Udine",
+"regione": "Friuli-Venezia G.",
+"visto": "2026-12-09"
 },
 "https://www.isisforesi.edu.it/": {
 "codice": "LIIS00100T",
@@ -5949,6 +6061,14 @@
 "nome": "I.C. A.Doria Vallecrosia",
 "provincia": "Imperia",
 "regione": "Liguria",
+"visto": "2026-12-09"
+},
+"https://www.istitutocomprensivovillasor.edu.it/": {
+"codice": "CAIC840003",
+"comune": "Villasor",
+"nome": "Villasor \"E.Puxeddu\"",
+"provincia": "Cagliari",
+"regione": "Sardegna",
 "visto": "2026-12-09"
 },
 "https://www.istitutodante.it/": {
@@ -6279,6 +6399,30 @@
 "regione": "Sardegna",
 "visto": "2026-12-09"
 },
+"https://www.itncarnarobrindisi.edu.it/": {
+"codice": "BRTH020006",
+"comune": "Brindisi",
+"nome": "I.T.E.T\"Carnaro-Marconi-Flacco-Belluzzi\"",
+"provincia": "Brindisi",
+"regione": "Puglia",
+"visto": "2026-12-09"
+},
+"https://www.itncarnarobrindisi.edu.it/argomento/albo-sindacale/": {
+"codice": "BRTH020006",
+"comune": "Brindisi",
+"nome": "I.T.E.T\"Carnaro-Marconi-Flacco-Belluzzi\"",
+"provincia": "Brindisi",
+"regione": "Puglia",
+"visto": "2026-12-09"
+},
+"https://www.itncarnarobrindisi.edu.it/argomento/bacheca-sindacale/": {
+"codice": "BRTH020006",
+"comune": "Brindisi",
+"nome": "I.T.E.T\"Carnaro-Marconi-Flacco-Belluzzi\"",
+"provincia": "Brindisi",
+"regione": "Puglia",
+"visto": "2026-12-09"
+},
 "https://www.itstkennedy.edu.it/": {
 "codice": "PNTF01000A",
 "comune": "Pordenone",
@@ -6389,7 +6533,7 @@
 "nome": "IS \"Gobetti\"",
 "provincia": "Verbano-Cusio-Ossola",
 "regione": "Piemonte",
-"visto": "2026-12-08"
+"visto": "2026-12-09"
 },
 "https://www.liceoscientificogalilei.edu.it/": {
 "codice": "RMPS130006",
