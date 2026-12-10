@@ -23,6 +23,10 @@
 37.5954,
 15.1078
 ],
+"aci sant'antonio|catania": [
+37.6238,
+15.1179
+],
 "acireale|catania": [
 37.6344,
 15.1608
@@ -310,6 +314,10 @@
 "artogne|brescia": [
 45.8389,
 10.1968
+],
+"arzachena|gallura nord-est sardegna": [
+41.0908,
+9.4117
 ],
 "ascea|salerno": [
 40.1578,
@@ -1169,6 +1177,10 @@
 45.5578,
 10.1129
 ],
+"castel del piano|grosseto": [
+42.926,
+11.5093
+],
 "castel di casio|bologna": [
 44.1593,
 11.0225
@@ -1801,6 +1813,10 @@
 "cropalati|cosenza": [
 39.5232,
 16.7202
+],
+"crosia|cosenza": [
+39.5868,
+16.7786
 ],
 "crotone|crotone": [
 39.0929,
@@ -2500,6 +2516,10 @@
 38.4956,
 16.0647
 ],
+"lavello|potenza": [
+41.0752,
+15.8393
+],
 "laveno-mombello|varese": [
 45.9069,
 8.6128
@@ -2532,6 +2552,10 @@
 45.5934,
 8.9072
 ],
+"leni|messina": [
+38.5564,
+14.827
+],
 "leno|brescia": [
 45.3611,
 10.2186
@@ -2543,6 +2567,10 @@
 "lenta|vercelli": [
 45.5578,
 8.3675
+],
+"lentini|siracusa": [
+37.3318,
+14.917
 ],
 "leonforte|enna": [
 37.6444,
@@ -3267,6 +3295,10 @@
 "motta visconti|milano": [
 45.2841,
 8.9891
+],
+"muggia|trieste": [
+45.5965,
+13.7759
 ],
 "muggio'|monza e della brianza": [
 45.5888,
@@ -4916,6 +4948,10 @@
 "stresa|verbano-cusio-ossola": [
 45.8869,
 8.5259
+],
+"strona|biella": [
+45.6231,
+8.1719
 ],
 "strongoli|crotone": [
 39.2409,

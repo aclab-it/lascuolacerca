@@ -2215,6 +2215,22 @@
 "regione": "Toscana",
 "visto": "2026-12-10"
 },
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/1/IN_PUBBLICAZIONE/0/show": {
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
+"provincia": "Siena",
+"regione": "Toscana",
+"visto": "2026-12-10"
+},
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
+"provincia": "Siena",
+"regione": "Toscana",
+"visto": "2026-12-10"
+},
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SVIC810009/5": {
 "codice": "SVIC810009",
 "comune": "Vado Ligure",
@@ -2629,6 +2645,14 @@
 "nome": "S.M. La Carita - E. De Filippo",
 "provincia": "Napoli",
 "regione": "Campania",
+"visto": "2026-12-10"
+},
+"https://www.comprensivoarzachena1.edu.it/": {
+"codice": "SSIC83200C",
+"comune": "Arzachena",
+"nome": "I. C. Arzachena N. 1 - 2",
+"provincia": "Gallura Nord-Est Sardegna",
+"regione": "Sardegna",
 "visto": "2026-12-10"
 },
 "https://www.comprensivocarpicentro.edu.it/": {
@@ -3749,7 +3773,7 @@
 "nome": "IC Carlo Collodi S. Angelo L.No",
 "provincia": "Lodi",
 "regione": "Lombardia",
-"visto": "2026-12-01"
+"visto": "2026-12-10"
 },
 "https://www.iccolozzabonfiglio.edu.it/": {
 "codice": "PAIC85100P",
@@ -4079,6 +4103,30 @@
 "regione": "Lazio",
 "visto": "2026-12-10"
 },
+"https://www.icgiuseppegaribaldi.it/amministrazione-digitale/albo-pubblicita-legale/": {
+"codice": "RMIC8AH005",
+"comune": "Guidonia Montecelio",
+"nome": "Giuseppe Garibaldi",
+"provincia": "Roma",
+"regione": "Lazio",
+"visto": "2026-12-10"
+},
+"https://www.icgiuseppegaribaldi.it/la-scuola/albo-sindacale/": {
+"codice": "RMIC8AH005",
+"comune": "Guidonia Montecelio",
+"nome": "Giuseppe Garibaldi",
+"provincia": "Roma",
+"regione": "Lazio",
+"visto": "2026-12-10"
+},
+"https://www.icgiuseppegaribaldi.it/tipologia-documento/albo-online/": {
+"codice": "RMIC8AH005",
+"comune": "Guidonia Montecelio",
+"nome": "Giuseppe Garibaldi",
+"provincia": "Roma",
+"regione": "Lazio",
+"visto": "2026-12-10"
+},
 "https://www.icgpagoto.edu.it/": {
 "codice": "TPIC835008",
 "comune": "Erice",
@@ -4325,7 +4373,7 @@
 "nome": "Manzoni",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.icmarinadicerveteri.edu.it/": {
 "codice": "RMIC891007",
@@ -4413,7 +4461,7 @@
 "nome": "Giuseppe Montezemolo",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.icmorra.edu.it/": {
 "codice": "MTIC83400D",
@@ -4925,7 +4973,7 @@
 "nome": "I.C. Rita Levi Montalcini",
 "provincia": "Venezia",
 "regione": "Veneto",
-"visto": "2026-12-08"
+"visto": "2026-12-10"
 },
 "https://www.icscanzorosciate.edu.it/": {
 "codice": "BGIC86300X",
@@ -5149,7 +5197,7 @@
 "nome": "Giorgio La Pira",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.icsmameli.edu.it/": {
 "codice": "NAIC8AP00V",
@@ -5773,7 +5821,7 @@
 "nome": "F.Solari",
 "provincia": "Udine",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.isisforesi.edu.it/": {
 "codice": "LIIS00100T",
@@ -6085,7 +6133,7 @@
 "nome": "Baccio Da Montelupo",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.istitutocomprensivonovi2.edu.it/albo-online": {
 "codice": "ALIC83000A",
@@ -6437,7 +6485,7 @@
 "nome": "Iti Marconi-Padova",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.ititortoli.edu.it/albo-online": {
 "codice": "NUIS007004",
@@ -6621,7 +6669,7 @@
 "nome": "A. Manzoni",
 "provincia": "Mantova",
 "regione": "Lombardia",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.marconiprato.edu.it/": {
 "codice": "PORI010006",
@@ -6792,9 +6840,9 @@
 "visto": "2026-12-10"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VAPS6M5003",
+"codice": "VARFIU5007",
 "comune": "Saronno",
-"nome": "Liceo Scientifico Sezione Ad Indrizzo Sportivo \"Prealpi\"",
+"nome": "Istituto Professionale Settore Servizi \"Prealpi\"",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-10"
@@ -6821,6 +6869,14 @@
 "nome": "1' IC Desenzano",
 "provincia": "Brescia",
 "regione": "Lombardia",
+"visto": "2026-12-10"
+},
+"https://www.primoicsantanastasia.edu.it/": {
+"codice": "NAIC8AL00B",
+"comune": "Sant'Anastasia",
+"nome": "S. Anastasia I.C. 1 Ten.De Rosa",
+"provincia": "Napoli",
+"regione": "Campania",
 "visto": "2026-12-10"
 },
 "https://www.professionalevillaputzu.edu.it/": {
