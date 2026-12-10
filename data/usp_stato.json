@@ -51,7 +51,7 @@
   "provincia": "Biella",
   "url": "https://www.istruzionepiemonte.it/biella/interpelli-supplenze/",
   "esito": "ok",
-  "interpelli": 6
+  "interpelli": 7
  },
  {
   "provincia": "Bologna",
@@ -141,7 +141,7 @@
   "provincia": "Foggia",
   "url": "https://www.ustfoggia.it/",
   "esito": "ok",
-  "interpelli": 150
+  "interpelli": 152
  },
  {
   "provincia": "Frosinone",
@@ -165,7 +165,7 @@
   "provincia": "Grosseto",
   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
   "esito": "ok",
-  "interpelli": 6
+  "interpelli": 7
  },
  {
   "provincia": "Imperia",
@@ -393,7 +393,7 @@
   "provincia": "Siena",
   "url": "https://www.uspsi.it/?cat=264",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 2
  },
  {
   "provincia": "Siracusa",
@@ -477,7 +477,7 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 22
+  "interpelli": 25
  },
  {
   "provincia": "Bari",

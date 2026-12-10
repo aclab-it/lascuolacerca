@@ -1345,6 +1345,10 @@
 45.281,
 9.5925
 ],
+"cavour|torino": [
+44.7946,
+7.3886
+],
 "cavriago|reggio emilia": [
 44.7034,
 10.5274
@@ -1589,6 +1593,7 @@
 45.9589,
 12.9858
 ],
+"coic823008 - i.c.cantu' 1|como": null,
 "colico|lecco": [
 46.1266,
 9.3677
@@ -2339,8 +2344,16 @@
 45.6647,
 8.9888
 ],
+"ic bossi busto arsizio|varese": [
+45.6286,
+8.8468
+],
 "ic cantu' 2|como": null,
 "ic cantu' 3|como": null,
+"ic cermenate|como": [
+45.7001,
+9.0801
+],
 "ic turate|como": [
 45.6551,
 9.0019
@@ -2427,6 +2440,10 @@
 42.3962,
 13.4253
 ],
+"la loggia|torino": [
+44.9534,
+7.6758
+],
 "la maddalena|gallura nord-est sardegna": [
 41.2329,
 9.4115
@@ -2490,6 +2507,10 @@
 "lecce|lecce": [
 40.403,
 18.1743
+],
+"lecco 1|lecco": [
+45.8112,
+9.4293
 ],
 "lecco 3|lecco": [
 45.9151,
@@ -3399,6 +3420,10 @@
 45.8706,
 8.4178
 ],
+"ome|brescia": [
+45.6298,
+10.1242
+],
 "orbassano|torino": [
 45.0057,
 7.5558
@@ -4178,6 +4203,10 @@
 "russi|ravenna": [
 44.3728,
 12.0469
+],
+"sabbio chiese|brescia": [
+45.6443,
+10.4317
 ],
 "saccolongo|padova": [
 45.4081,
@@ -5075,6 +5104,10 @@
 "trecastelli|ancona": [
 43.6863,
 13.1072
+],
+"trecate|novara": [
+45.4322,
+8.7396
 ],
 "trenzano|brescia": [
 45.4781,
