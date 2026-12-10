@@ -2834,7 +2834,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVPC040003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Lc Cl.Annesso Conv.Naz.Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-10"
@@ -2981,7 +2981,7 @@
 "nome": "D'Aronco",
 "provincia": "Udine",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-06"
+"visto": "2026-12-10"
 },
 "https://www.daronco.edu.it/amministrazione-trasparente": {
 "codice": "UDIS006007",
@@ -3069,7 +3069,7 @@
 "nome": "\"Ettore Majorana\"",
 "provincia": "Bergamo",
 "regione": "Lombardia",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.fermimattei.edu.it/": {
 "codice": "ISIS01300L",
@@ -3661,7 +3661,7 @@
 "nome": "I.C. Certosa",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-03"
+"visto": "2026-12-10"
 },
 "https://www.iccervia2.edu.it/": {
 "codice": "RAIC829007",
@@ -4645,7 +4645,7 @@
 "nome": "I. C. Pietra Ligure",
 "provincia": "Savona",
 "regione": "Liguria",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.icpiolatorre.edu.it/": {
 "codice": "RMIC846009",
@@ -4741,7 +4741,7 @@
 "nome": "Reggiolo",
 "provincia": "Reggio Emilia",
 "regione": "Emilia Romagna",
-"visto": "2026-12-08"
+"visto": "2026-12-10"
 },
 "https://www.icrenatofucini.edu.it/": {
 "codice": "RMIC821001",
@@ -5125,7 +5125,7 @@
 "nome": "I.C. Sigillo",
 "provincia": "Perugia",
 "regione": "Umbria",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.icsinopoliferrini.edu.it/": {
 "codice": "RMIC8EB00L",
@@ -5468,6 +5468,22 @@
 "comune": "Ceccano",
 "nome": "I.I.S. Ceccano",
 "provincia": "Frosinone",
+"regione": "Lazio",
+"visto": "2026-12-10"
+},
+"https://www.iisbraschiquarenghi.edu.it/": {
+"codice": "RMIS051001",
+"comune": "Subiaco",
+"nome": "Braschi-Quarenghi",
+"provincia": "Roma",
+"regione": "Lazio",
+"visto": "2026-12-10"
+},
+"https://www.iisbraschiquarenghi.edu.it/bacheca-sindacale/sciopero-4-dicembre/": {
+"codice": "RMIS051001",
+"comune": "Subiaco",
+"nome": "Braschi-Quarenghi",
+"provincia": "Roma",
 "regione": "Lazio",
 "visto": "2026-12-10"
 },
@@ -5941,7 +5957,7 @@
 "nome": "IC Biella Iii",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.istitutocomprensivobiellatre.edu.it/albo-online": {
 "codice": "BIIC81300G",
@@ -5965,7 +5981,7 @@
 "nome": "IC Borsi",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.istitutocomprensivobosa.edu.it/": {
 "codice": "ORIC82800C",
@@ -6213,7 +6229,7 @@
 "nome": "IIS U. Masotto",
 "provincia": "Vicenza",
 "regione": "Veneto",
-"visto": "2026-12-02"
+"visto": "2026-12-10"
 },
 "https://www.istitutonarcisi.edu.it/": {
 "codice": "MIIC8CZ00E",
@@ -6709,7 +6725,7 @@
 "nome": "I.T.E. \"Mossotti\"",
 "provincia": "Novara",
 "regione": "Piemonte",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.nuovadirezionedidatticavasto.edu.it/": {
 "codice": "CHEE07200Q",
@@ -6733,7 +6749,7 @@
 "nome": "Istituto D'Istruzione Superiore G. Peano",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-09"
+"visto": "2026-12-10"
 },
 "https://www.pertinivernio.edu.it/": {
 "codice": "POIC811007",
