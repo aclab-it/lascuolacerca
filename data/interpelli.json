@@ -513,6 +513,56 @@
   "scadenza_da": "documento"
  },
  {
+  "id": "1dfe5da97c02b753",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, supplenza temporanea fino al 18/12/2026",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4710",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Alessandria \"G.Galilei\"",
+  "codice": "ALIC82500V",
+  "comune": "Alessandria",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-09",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-10",
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 44.909,
+  "lon": 8.6446
+ },
+ {
+  "id": "c471912a0069649b",
+  "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 11/12/2026",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4703",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Novi Ligure 2 - IST. Compr.",
+  "codice": "ALIC83000A",
+  "comune": "Basaluzzo",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-09",
+  "fonte": "USP",
+  "classi": [
+   "AAAA"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-10",
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 44.7674,
+  "lon": 8.7136
+ },
+ {
   "id": "e3fa69692b498578",
   "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 15/12/2026",
   "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4711",
@@ -981,56 +1031,6 @@
   "scadenza_da": "titolo",
   "lat": 45.5849,
   "lon": 9.2985
- },
- {
-  "id": "1dfe5da97c02b753",
-  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, supplenza temporanea fino al 18/12/2026",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4710",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Alessandria \"G.Galilei\"",
-  "codice": "ALIC82500V",
-  "comune": "Alessandria",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-09",
-  "fonte": "USP",
-  "classi": [
-   "ADAA"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-10",
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 44.909,
-  "lon": 8.6446
- },
- {
-  "id": "c471912a0069649b",
-  "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 11/12/2026",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4703",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Novi Ligure 2 - IST. Compr.",
-  "codice": "ALIC83000A",
-  "comune": "Basaluzzo",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-09",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-10",
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 44.7674,
-  "lon": 8.7136
  },
  {
   "id": "71d087b419867256",
@@ -1518,6 +1518,31 @@
   "lon": 9.4117
  },
  {
+  "id": "3fc3c24e5c24d4b4",
+  "titolo": "Interpello per nomine ADMM – c/o Istituto Comprensivo PERTINI",
+  "link": "https://re.istruzioneer.gov.it/2026/12/10/interpello-per-nomine-admm-c-o-istituto-comprensivo-pertini/",
+  "pagina_albo": "https://www.iccarpineticasina.edu.it/",
+  "scuola": "Carpineti-Casina",
+  "codice": "REIC826006",
+  "comune": "Casina",
+  "provincia": "Reggio Emilia",
+  "regione": "Emilia Romagna",
+  "data_atto": "2026-12-28",
+  "classi": [
+   "ADMM"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "secondaria I grado"
+  ],
+  "scadenza": "2026-12-11",
+  "ata": null,
+  "trovato_il": "2026-12-10",
+  "scadenza_da": "documento",
+  "lat": 44.5277,
+  "lon": 10.4897
+ },
+ {
   "id": "ba3b8e4212e639f9",
   "titolo": "INTERPELLO PER SUPPLENZE - posto comune scuola primaria - scad. 11-12-2026",
   "link": "https://www.iccermenate.edu.it/albo-pretorio/interpello-supplenze-posto-comune-scuola-primaria-scad-11-12-2026",
@@ -1561,6 +1586,31 @@
   "trovato_il": "2026-12-10",
   "lat": 45.8243,
   "lon": 12.4588
+ },
+ {
+  "id": "bf7ccd045c5aaeb9",
+  "titolo": "INTERPELLO – EEEE COMUNE PRIMARIA – I.C. 3 Forlì",
+  "link": "https://fc.istruzioneer.gov.it/2026/12/10/interpello-eeee-comune-primaria-i-c-3-forli-2/",
+  "pagina_albo": "https://www.iclongiano.edu.it/wp/",
+  "scuola": "IC Longiano",
+  "codice": "FOIC80700R",
+  "comune": "Longiano",
+  "provincia": "Forli'-Cesena",
+  "regione": "Emilia Romagna",
+  "data_atto": "2026-12-28",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-11",
+  "ata": null,
+  "trovato_il": "2026-12-10",
+  "scadenza_da": "documento",
+  "lat": 44.0825,
+  "lon": 12.342
  },
  {
   "id": "6d9097e97c3544ba",
@@ -1723,54 +1773,6 @@
   "scadenza_da": "documento"
  },
  {
-  "id": "35ee5257d6080f91",
-  "titolo": "INTERPELLO ICS BONACCORSO DA MONTEMAGNO-24 ORE SETT. DAL 14.12.26 AL 30.06.27 – CLASSE DI CONCORSO ADEE",
-  "link": "https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-bonaccorso-da-montemagno-24-ore-sett-dal-14-12-26-al-30-06-27-classe-di-concorso-adee/",
-  "pagina_albo": "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
-  "scuola": "Ufficio scolastico di Pistoia",
-  "codice": "",
-  "comune": "",
-  "provincia": "Pistoia",
-  "regione": "Toscana",
-  "data_atto": "2026-12-10",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-11",
-  "ata": null,
-  "trovato_il": "2026-12-10",
-  "scadenza_da": "documento"
- },
- {
-  "id": "3c193fd40d298dd3",
-  "titolo": "INTERPELLO ICS BONACCORSO DA MONTEMAGNO-12 ORE SETT. DAL 14.12.26 AL 30.06.27 – CLASSE DI CONCORSO ADEE",
-  "link": "https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-bonaccorso-da-montemagno-12-ore-sett-dal-14-12-26-al-30-06-27-classe-di-concorso-adee/",
-  "pagina_albo": "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
-  "scuola": "Ufficio scolastico di Pistoia",
-  "codice": "",
-  "comune": "",
-  "provincia": "Pistoia",
-  "regione": "Toscana",
-  "data_atto": "2026-12-10",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-11",
-  "ata": null,
-  "trovato_il": "2026-12-10",
-  "scadenza_da": "documento"
- },
- {
   "id": "04862e66ab75d8fe",
   "titolo": "Interpello Sostegno Infanzia – IC Rovigo Due",
   "link": "https://rovigo.istruzioneveneto.gov.it/2026/12/10/interpello-sostegno-infanzia-ic-rovigo-due/",
@@ -1815,6 +1817,31 @@
   "ata": null,
   "trovato_il": "2026-12-10",
   "scadenza_da": "documento"
+ },
+ {
+  "id": "18f0f6bb4c542165",
+  "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 18/12/2026",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4725",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Alessandria \"G.Galilei\"",
+  "codice": "ALIC82500V",
+  "comune": "Alessandria",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "fonte": "USP",
+  "classi": [
+   "AAAA"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-11",
+  "ata": null,
+  "trovato_il": "2026-12-10",
+  "lat": 44.909,
+  "lon": 8.6446
  },
  {
   "id": "1d970a4f637ae4ca",
@@ -2656,29 +2683,52 @@
   "lon": 9.3124
  },
  {
-  "id": "18f0f6bb4c542165",
-  "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 18/12/2026",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4725",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Alessandria \"G.Galilei\"",
-  "codice": "ALIC82500V",
-  "comune": "Alessandria",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": null,
+  "id": "35ee5257d6080f91",
+  "titolo": "INTERPELLO ICS BONACCORSO DA MONTEMAGNO-24 ORE SETT. DAL 14.12.26 AL 30.06.27 – CLASSE DI CONCORSO ADEE",
+  "link": "https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-bonaccorso-da-montemagno-24-ore-sett-dal-14-12-26-al-30-06-27-classe-di-concorso-adee/",
+  "pagina_albo": "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
+  "scuola": "Ufficio scolastico di Pistoia",
+  "codice": "",
+  "comune": "",
+  "provincia": "Pistoia",
+  "regione": "Toscana",
+  "data_atto": "2026-12-10",
   "fonte": "USP",
   "classi": [
-   "AAAA"
+   "ADEE"
   ],
-  "sostegno": false,
+  "sostegno": true,
   "gradi": [
-   "infanzia"
+   "primaria"
   ],
   "scadenza": "2026-12-11",
   "ata": null,
   "trovato_il": "2026-12-10",
-  "lat": 44.909,
-  "lon": 8.6446
+  "scadenza_da": "documento"
+ },
+ {
+  "id": "3c193fd40d298dd3",
+  "titolo": "INTERPELLO ICS BONACCORSO DA MONTEMAGNO-12 ORE SETT. DAL 14.12.26 AL 30.06.27 – CLASSE DI CONCORSO ADEE",
+  "link": "https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-bonaccorso-da-montemagno-12-ore-sett-dal-14-12-26-al-30-06-27-classe-di-concorso-adee/",
+  "pagina_albo": "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
+  "scuola": "Ufficio scolastico di Pistoia",
+  "codice": "",
+  "comune": "",
+  "provincia": "Pistoia",
+  "regione": "Toscana",
+  "data_atto": "2026-12-10",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-11",
+  "ata": null,
+  "trovato_il": "2026-12-10",
+  "scadenza_da": "documento"
  },
  {
   "id": "9ae6fbbaa38a2d3e",
@@ -13116,10 +13166,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 15532 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4653 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 15565 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4666 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 4653 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 4666 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -15478,7 +15528,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 5426 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 152864 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 5447 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 153018 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -16532,26 +16582,6 @@
   "lon": 13.0024
  },
  {
-  "id": "3ce91915df198e59",
-  "titolo": "Interpello supplenze personale docente a.s. 2026-2027 NEWS",
-  "link": "https://www.icsigillo.edu.it/pagine/interpello-supplenze-personale-docente-as-2026-2027",
-  "pagina_albo": "https://www.icsigillo.edu.it/",
-  "scuola": "I.C. Sigillo",
-  "codice": "PGIC82200Q",
-  "comune": "Sigillo",
-  "provincia": "Perugia",
-  "regione": "Umbria",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 43.3337,
-  "lon": 12.7372
- },
- {
   "id": "141618b6175a92a6",
   "titolo": "Interpello n. 1 scuola secondaria 26-27",
   "link": "https://www.ictreviolo.edu.it/interpello-n-1-scuola-secondaria-26-27/",
@@ -16592,94 +16622,6 @@
   "trovato_il": "2026-12-09",
   "lat": 41.5665,
   "lon": 13.3315
- },
- {
-  "id": "d0a597a119721a60",
-  "titolo": "A051 CANDIDATURA INTERPELLO",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0005/jj7u8l8ibb",
-  "pagina_albo": "https://www.isisfermosolari.edu.it/albo-online",
-  "scuola": "F.Solari",
-  "codice": "UDIS014006",
-  "comune": "Tolmezzo",
-  "provincia": "Udine",
-  "regione": "Friuli-Venezia G.",
-  "data_atto": null,
-  "classi": [
-   "A051"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 46.425,
-  "lon": 13.0361
- },
- {
-  "id": "910cb1df77cea9be",
-  "titolo": "A051 CANDIDATURA INTERPELLO",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0005/jj7u8l8ibb?download=1",
-  "pagina_albo": "https://www.isisfermosolari.edu.it/albo-online",
-  "scuola": "F.Solari",
-  "codice": "UDIS014006",
-  "comune": "Tolmezzo",
-  "provincia": "Udine",
-  "regione": "Friuli-Venezia G.",
-  "data_atto": null,
-  "classi": [
-   "A051"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 46.425,
-  "lon": 13.0361
- },
- {
-  "id": "51763ed860426638",
-  "titolo": "A020 CANDIDATURA INTERPELLO",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0005/oorh08rqcd",
-  "pagina_albo": "https://www.isisfermosolari.edu.it/albo-online",
-  "scuola": "F.Solari",
-  "codice": "UDIS014006",
-  "comune": "Tolmezzo",
-  "provincia": "Udine",
-  "regione": "Friuli-Venezia G.",
-  "data_atto": null,
-  "classi": [
-   "A020"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 46.425,
-  "lon": 13.0361
- },
- {
-  "id": "ee11727254e7e9fb",
-  "titolo": "A020 CANDIDATURA INTERPELLO",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0005/oorh08rqcd?download=1",
-  "pagina_albo": "https://www.isisfermosolari.edu.it/albo-online",
-  "scuola": "F.Solari",
-  "codice": "UDIS014006",
-  "comune": "Tolmezzo",
-  "provincia": "Udine",
-  "regione": "Friuli-Venezia G.",
-  "data_atto": null,
-  "classi": [
-   "A020"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 46.425,
-  "lon": 13.0361
  },
  {
   "id": "80b546c749220576",
@@ -16814,6 +16756,114 @@
   "trovato_il": "2026-12-09",
   "lat": 40.6061,
   "lon": 17.899
+ },
+ {
+  "id": "3ce91915df198e59",
+  "titolo": "Interpello supplenze personale docente a.s. 2026-2027 NEWS",
+  "link": "https://www.icsigillo.edu.it/pagine/interpello-supplenze-personale-docente-as-2026-2027",
+  "pagina_albo": "https://www.icsigillo.edu.it/",
+  "scuola": "I.C. Sigillo",
+  "codice": "PGIC82200Q",
+  "comune": "Sigillo",
+  "provincia": "Perugia",
+  "regione": "Umbria",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 43.3337,
+  "lon": 12.7372
+ },
+ {
+  "id": "d0a597a119721a60",
+  "titolo": "A051 CANDIDATURA INTERPELLO",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0005/jj7u8l8ibb",
+  "pagina_albo": "https://www.isisfermosolari.edu.it/albo-online",
+  "scuola": "F.Solari",
+  "codice": "UDIS014006",
+  "comune": "Tolmezzo",
+  "provincia": "Udine",
+  "regione": "Friuli-Venezia G.",
+  "data_atto": null,
+  "classi": [
+   "A051"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 46.425,
+  "lon": 13.0361
+ },
+ {
+  "id": "910cb1df77cea9be",
+  "titolo": "A051 CANDIDATURA INTERPELLO",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0005/jj7u8l8ibb?download=1",
+  "pagina_albo": "https://www.isisfermosolari.edu.it/albo-online",
+  "scuola": "F.Solari",
+  "codice": "UDIS014006",
+  "comune": "Tolmezzo",
+  "provincia": "Udine",
+  "regione": "Friuli-Venezia G.",
+  "data_atto": null,
+  "classi": [
+   "A051"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 46.425,
+  "lon": 13.0361
+ },
+ {
+  "id": "51763ed860426638",
+  "titolo": "A020 CANDIDATURA INTERPELLO",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0005/oorh08rqcd",
+  "pagina_albo": "https://www.isisfermosolari.edu.it/albo-online",
+  "scuola": "F.Solari",
+  "codice": "UDIS014006",
+  "comune": "Tolmezzo",
+  "provincia": "Udine",
+  "regione": "Friuli-Venezia G.",
+  "data_atto": null,
+  "classi": [
+   "A020"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 46.425,
+  "lon": 13.0361
+ },
+ {
+  "id": "ee11727254e7e9fb",
+  "titolo": "A020 CANDIDATURA INTERPELLO",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/UDII0005/oorh08rqcd?download=1",
+  "pagina_albo": "https://www.isisfermosolari.edu.it/albo-online",
+  "scuola": "F.Solari",
+  "codice": "UDIS014006",
+  "comune": "Tolmezzo",
+  "provincia": "Udine",
+  "regione": "Friuli-Venezia G.",
+  "data_atto": null,
+  "classi": [
+   "A020"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 46.425,
+  "lon": 13.0361
  },
  {
   "id": "4b6bd121a131afb3",
@@ -18683,48 +18733,6 @@
   "lon": 8.3643
  },
  {
-  "id": "341221786d105b77",
-  "titolo": "Interpello preventivo per le supplenze brevi (MAX 10 gg) a.s. 2026/2027",
-  "link": "https://www.icsanfrancescodassisibiella.it/pagine/interpello-preventivo-per-le-supplenze-brevi-max-10-gg-as-20262027-1",
-  "pagina_albo": "https://www.icsanfrancescodassisibiella.it/",
-  "scuola": "\"San Francesco D'Assisi\"",
-  "codice": "BIIC815007",
-  "comune": "Biella",
-  "provincia": "Biella",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-10",
-  "lat": 45.5925,
-  "lon": 8.02
- },
- {
-  "id": "28c41f90d83ccba5",
-  "titolo": "CHIUSO Interpello per supplenze scuola primaria su posto sostegno Piazzo fino al 10-06-2027 NEWS",
-  "link": "https://www.icsanfrancescodassisibiella.it/pagine/interpello-per-supplenze-scuola-primaria-su-posto-sostegno-piazzo-fino-al-10-06-2027",
-  "pagina_albo": "https://www.icsanfrancescodassisibiella.it/",
-  "scuola": "\"San Francesco D'Assisi\"",
-  "codice": "BIIC815007",
-  "comune": "Biella",
-  "provincia": "Biella",
-  "regione": "Piemonte",
-  "data_atto": "2027-06-10",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-10",
-  "lat": 45.5925,
-  "lon": 8.02
- },
- {
   "id": "efab59f0e28d8ee3",
   "titolo": "Interpello A041",
   "link": "https://www.iisbraschiquarenghi.edu.it/a-s-2026-2027/interpello-a041-4/",
@@ -18853,50 +18861,6 @@
   "lon": 15.881
  },
  {
-  "id": "1705cc96fbb1ee1d",
-  "titolo": "annotazione Interpello 1 posto suppl breve comune infanzia scad 10 12 ore 13 00",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/ALME0027/pcdj3dvsh7",
-  "pagina_albo": "https://www.istitutocomprensivonovi2.edu.it/albo-online",
-  "scuola": "Novi Ligure 2 - IST. Compr.",
-  "codice": "ALIC83000A",
-  "comune": "Basaluzzo",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-10",
-  "lat": 44.7674,
-  "lon": 8.7136
- },
- {
-  "id": "9b6a3211e28a4765",
-  "titolo": "annotazione Interpello 1 posto suppl breve comune infanzia scad 10 12 ore 13 00",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/ALME0027/pcdj3dvsh7?download=1",
-  "pagina_albo": "https://www.istitutocomprensivonovi2.edu.it/albo-online",
-  "scuola": "Novi Ligure 2 - IST. Compr.",
-  "codice": "ALIC83000A",
-  "comune": "Basaluzzo",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-10",
-  "lat": 44.7674,
-  "lon": 8.7136
- },
- {
   "id": "273014750a6f4ee6",
   "titolo": "EMANAZIONE AVVISO DI INTERPELLO PREVENTIVO NAZIONALE PER IL CONFERIMENTO DI SUPPLENZA BREVE A TD SU POSTO DI SOSTEGNO ADEE Dettagli",
   "link": "https://www.portaleargo.it/albopretorio/online/#/SC8838/atti/4831359",
@@ -19004,6 +18968,92 @@
   "trovato_il": "2026-12-10",
   "lat": 45.3698,
   "lon": 8.647
+ },
+ {
+  "id": "341221786d105b77",
+  "titolo": "Interpello preventivo per le supplenze brevi (MAX 10 gg) a.s. 2026/2027",
+  "link": "https://www.icsanfrancescodassisibiella.it/pagine/interpello-preventivo-per-le-supplenze-brevi-max-10-gg-as-20262027-1",
+  "pagina_albo": "https://www.icsanfrancescodassisibiella.it/",
+  "scuola": "\"San Francesco D'Assisi\"",
+  "codice": "BIIC815007",
+  "comune": "Biella",
+  "provincia": "Biella",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-10",
+  "lat": 45.5925,
+  "lon": 8.02
+ },
+ {
+  "id": "28c41f90d83ccba5",
+  "titolo": "CHIUSO Interpello per supplenze scuola primaria su posto sostegno Piazzo fino al 10-06-2027 NEWS",
+  "link": "https://www.icsanfrancescodassisibiella.it/pagine/interpello-per-supplenze-scuola-primaria-su-posto-sostegno-piazzo-fino-al-10-06-2027",
+  "pagina_albo": "https://www.icsanfrancescodassisibiella.it/",
+  "scuola": "\"San Francesco D'Assisi\"",
+  "codice": "BIIC815007",
+  "comune": "Biella",
+  "provincia": "Biella",
+  "regione": "Piemonte",
+  "data_atto": "2027-06-10",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-10",
+  "lat": 45.5925,
+  "lon": 8.02
+ },
+ {
+  "id": "1705cc96fbb1ee1d",
+  "titolo": "annotazione Interpello 1 posto suppl breve comune infanzia scad 10 12 ore 13 00",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/ALME0027/pcdj3dvsh7",
+  "pagina_albo": "https://www.istitutocomprensivonovi2.edu.it/albo-online",
+  "scuola": "Novi Ligure 2 - IST. Compr.",
+  "codice": "ALIC83000A",
+  "comune": "Basaluzzo",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-10",
+  "lat": 44.7674,
+  "lon": 8.7136
+ },
+ {
+  "id": "9b6a3211e28a4765",
+  "titolo": "annotazione Interpello 1 posto suppl breve comune infanzia scad 10 12 ore 13 00",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/ALME0027/pcdj3dvsh7?download=1",
+  "pagina_albo": "https://www.istitutocomprensivonovi2.edu.it/albo-online",
+  "scuola": "Novi Ligure 2 - IST. Compr.",
+  "codice": "ALIC83000A",
+  "comune": "Basaluzzo",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-10",
+  "lat": 44.7674,
+  "lon": 8.7136
  },
  {
   "id": "bc3e3e6557a39b53",
@@ -20162,6 +20212,25 @@
   "gradi": [
    "primaria"
   ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-10"
+ },
+ {
+  "id": "fe96a8e6517effdf",
+  "titolo": "Interpello – ",
+  "link": "https://www.mim.gov.it/web/varese/-/interpello-n-1-posto-comune-scuola-primaria-24-ore-sett-li-fino-al-21-12-2026",
+  "pagina_albo": "https://www.mim.gov.it/web/varese/interpelli-ricerca-supplenti",
+  "scuola": "Ufficio scolastico di Varese",
+  "codice": "",
+  "comune": "",
+  "provincia": "Varese",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-10",
+  "fonte": "USP",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
   "scadenza": null,
   "ata": null,
   "trovato_il": "2026-12-10"
