@@ -337,7 +337,7 @@ def carica_istituti():
         for i in istituti.values():
             nomi_prov.setdefault(i["provincia"].lower(), (i["provincia"], i["regione"]))
         nuove = ipa.istituti(SESSION, set(istituti), {dom(i["sito"]) for i in istituti.values()},
-                             normalizza_url, titolo)
+                             normalizza_url, titolo, esistenti=set(senza_sito))
         for n in nuove:  # stessi nomi di provincia e regione dell'anagrafe, quando ci sono
             n["provincia"], n["regione"] = nomi_prov.get(n["provincia"].lower(), (n["provincia"], n["regione"]))
             if REGIONE == "TUTTE" or n["regione"].upper() in REGIONE.split(","):

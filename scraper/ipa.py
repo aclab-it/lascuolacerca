@@ -34,7 +34,7 @@ def _comuni(sessione):
 _cache = {}
 
 
-def istituti(sessione, codici_noti, siti_noti, normalizza_url, titolo):
+def istituti(sessione, codici_noti, siti_noti, normalizza_url, titolo, esistenti=None):
     """Nuove scuole da aggiungere al giro (lista di dict come quelli di carica_istituti).
     Scarica i dati una volta sola per esecuzione."""
     if "lista" in _cache:
@@ -60,6 +60,10 @@ def istituti(sessione, codici_noti, siti_noti, normalizza_url, titolo):
         miur = (row.get("Codice_MIUR") or "").strip().upper()
         autonoma = cod_comune[:3] in AUTONOME
         if not autonoma and (not miur or miur in codici_noti):
+            continue
+        # l'Indice PA tiene anche le scuole soppresse o accorpate: fuori da Trentino-Alto Adige e Valle d'Aosta
+        # si aggiungono solo quelle che l'anagrafe del Ministero elenca ancora (senza sito)
+        if not autonoma and esistenti is not None and miur not in esistenti:
             continue
         comune, provincia, regione = comuni.get(cod_comune, ("", "", AUTONOME.get(cod_comune[:3], "")))
         provincia = "Aosta" if cod_comune[:3] == "007" else provincia.split("/")[0].strip()
