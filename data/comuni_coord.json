@@ -1974,6 +1974,10 @@
 42.1863,
 12.697
 ],
+"fara novarese|novara": [
+45.5594,
+8.4581
+],
 "farigliano|cuneo": [
 44.51,
 7.923
@@ -2366,11 +2370,16 @@
 45.9222,
 9.2308
 ],
+"i.c. cantu' 3|como": null,
 "i.c. capiago|como": [
 45.7751,
 9.1218
 ],
 "i.c. i. militi - saronno|varese": null,
+"i.c. menaggio|como": [
+46.0229,
+9.2333
+],
 "i.c. porlezza|como": [
 46.042,
 9.1294
@@ -3123,6 +3132,10 @@
 "montalbano jonico|matera": [
 40.3038,
 16.5751
+],
+"montale|pistoia": [
+43.9604,
+11.0249
 ],
 "montalto uffugo|cosenza": [
 39.4019,
@@ -4969,6 +4982,7 @@
 44.9584,
 11.5316
 ],
+"storia geografia italiano secondaria di primo grado - fino al 23-12-2026|varese": null,
 "stornara|foggia": [
 41.2929,
 15.7775
