@@ -63,7 +63,7 @@
   "provincia": "Brindisi",
   "url": "https://www.istruzionebrindisi.it/category/interpelli/",
   "esito": "ok",
-  "interpelli": 26
+  "interpelli": 25
  },
  {
   "provincia": "Cagliari/Medio Campidano",
@@ -141,7 +141,7 @@
   "provincia": "Foggia",
   "url": "https://www.ustfoggia.it/",
   "esito": "ok",
-  "interpelli": 152
+  "interpelli": 154
  },
  {
   "provincia": "Frosinone",
@@ -314,8 +314,8 @@
  {
   "provincia": "Pistoia",
   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
-  "esito": "il sito non risponde (troppo lento)",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 7
  },
  {
   "provincia": "Pordenone",
@@ -332,7 +332,7 @@
  {
   "provincia": "Ravenna",
   "url": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -344,7 +344,7 @@
  {
   "provincia": "Reggio Emilia",
   "url": "https://re.istruzioneer.gov.it/category/docenti/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
