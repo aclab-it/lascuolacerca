@@ -1425,6 +1425,10 @@
 45.7006,
 9.082
 ],
+"cernusco lombardone|lecco": [
+45.6908,
+9.3936
+],
 "cernusco sul naviglio|milano": [
 45.5259,
 9.3326
@@ -2461,6 +2465,7 @@
 ],
 "istituto comprensivo statale “g. puecher”|como": null,
 "istituto comprensivo “don milani” di perticato di mariano comense|como": null,
+"istituto tecnico industriale statale magistri cumacini|como": null,
 "itri|latina": [
 41.3048,
 13.5278
@@ -4508,6 +4513,10 @@
 "san nicola arcella|cosenza": [
 39.8493,
 15.7993
+],
+"san paolo|brescia": [
+45.3745,
+10.028
 ],
 "san pellegrino terme|bergamo": [
 45.8402,

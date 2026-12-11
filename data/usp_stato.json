@@ -93,7 +93,7 @@
   "provincia": "Catanzaro",
   "url": "https://www.istruzione.calabria.it/catanzaro/category/nca/",
   "esito": "ok",
-  "interpelli": 1
+  "interpelli": 0
  },
  {
   "provincia": "Chieti/Pescara",
@@ -141,7 +141,7 @@
   "provincia": "Foggia",
   "url": "https://www.ustfoggia.it/",
   "esito": "ok",
-  "interpelli": 156
+  "interpelli": 158
  },
  {
   "provincia": "Frosinone",
@@ -315,7 +315,7 @@
   "provincia": "Pistoia",
   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
   "esito": "ok",
-  "interpelli": 7
+  "interpelli": 8
  },
  {
   "provincia": "Pordenone",
@@ -393,7 +393,7 @@
   "provincia": "Siena",
   "url": "https://www.uspsi.it/?cat=264",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 3
  },
  {
   "provincia": "Siracusa",
@@ -405,7 +405,7 @@
   "provincia": "Taranto",
   "url": "https://www.usptaranto.it/",
   "esito": "ok",
-  "interpelli": 6
+  "interpelli": 5
  },
  {
   "provincia": "Teramo",
@@ -477,13 +477,13 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 25
+  "interpelli": 27
  },
  {
   "provincia": "Bari",
   "url": "https://www.uspbari.it/usp/category/interpelli-della-provincia-di-bari",
   "esito": "ok",
-  "interpelli": 42
+  "interpelli": 43
  },
  {
   "provincia": "Catania",
