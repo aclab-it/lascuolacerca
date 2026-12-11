@@ -580,6 +580,10 @@
 44.498,
 11.3332
 ],
+"bolzano|bolzano": [
+46.4859,
+11.3485
+],
 "bondeno|ferrara": [
 44.9032,
 11.3737
@@ -1734,6 +1738,10 @@
 45.6163,
 11.349
 ],
+"corneliano d'alba|cuneo": [
+44.7368,
+7.9614
+],
 "correggio|reggio emilia": [
 44.7627,
 10.7654
@@ -2034,6 +2042,10 @@
 45.6331,
 9.551
 ],
+"filottrano|ancona": [
+43.4391,
+13.3481
+],
 "finale emilia|modena": [
 44.8493,
 11.2669
@@ -2141,6 +2153,10 @@
 "fucecchio|firenze": [
 43.7647,
 10.7779
+],
+"furci|chieti": [
+42.0297,
+14.6063
 ],
 "fuscaldo|cosenza": [
 39.4363,
@@ -2918,6 +2934,7 @@
 44.0551,
 10.1613
 ],
+"matematica e fisica|cremona": null,
 "matera|matera": [
 40.6698,
 16.5785
@@ -3713,6 +3730,10 @@
 "pescorocchiano|rieti": [
 42.2143,
 13.1421
+],
+"pessano con bornago|milano": [
+45.5507,
+9.3901
 ],
 "petilia policastro|crotone": [
 39.1139,

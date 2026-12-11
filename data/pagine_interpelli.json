@@ -143,6 +143,14 @@
 "regione": "Veneto",
 "visto": "2026-12-11"
 },
+"https://comprensivocherasco.edu.it/": {
+"codice": "CNIC825007",
+"comune": "Narzole",
+"nome": "Cherasco \"Sebastiano Taricco\"",
+"provincia": "Cuneo",
+"regione": "Piemonte",
+"visto": "2026-12-11"
+},
 "https://comprensivodante.edu.it/": {
 "codice": "MIIC8C800T",
 "comune": "Sesto San Giovanni",
@@ -1703,6 +1711,14 @@
 "regione": "Lazio",
 "visto": "2026-12-11"
 },
+"https://istitutocomprensivodipray.edu.it/": {
+"codice": "BIIC802005",
+"comune": "Crevacuore",
+"nome": "IC Pray",
+"provincia": "Biella",
+"regione": "Piemonte",
+"visto": "2026-12-11"
+},
 "https://istitutocomprensivoprimosora.edu.it/": {
 "codice": "FRIC849002",
 "comune": "Sora",
@@ -1991,6 +2007,14 @@
 "regione": "Lombardia",
 "visto": "2026-12-11"
 },
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/CNIC825007/1": {
+"codice": "CNIC825007",
+"comune": "Narzole",
+"nome": "Cherasco \"Sebastiano Taricco\"",
+"provincia": "Cuneo",
+"regione": "Piemonte",
+"visto": "2026-12-11"
+},
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CNIC825007/3": {
 "codice": "CNIC825007",
 "comune": "Narzole",
@@ -2043,6 +2067,14 @@
 "codice": "GRIC81800E",
 "comune": "Gavorrano",
 "nome": "IC \"G. Falcone E P. Borsellino\"",
+"provincia": "Grosseto",
+"regione": "Toscana",
+"visto": "2026-12-11"
+},
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/GRIC829001/5": {
+"codice": "GRIC829001",
+"comune": "Grosseto",
+"nome": "IC Grosseto 2 - O. Orsini",
 "provincia": "Grosseto",
 "regione": "Toscana",
 "visto": "2026-12-11"
@@ -2389,6 +2421,14 @@
 "nome": "Francesco Cilea",
 "provincia": "Roma",
 "regione": "Lazio",
+"visto": "2026-12-11"
+},
+"https://scuolafilottrano.edu.it/": {
+"codice": "ANIC80700X",
+"comune": "Filottrano",
+"nome": "Filottrano \"Beltrami\"",
+"provincia": "Ancona",
+"regione": "Marche",
 "visto": "2026-12-11"
 },
 "https://scuolafoiano.edu.it/": {
@@ -2874,7 +2914,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVMM007002",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Convitto Colletta Sec Di I Gr.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-11"
@@ -3069,7 +3109,7 @@
 "nome": "I.C. \"E. Montale\" Di Gattico",
 "provincia": "Novara",
 "regione": "Piemonte",
-"visto": "2026-12-02"
+"visto": "2026-12-11"
 },
 "https://www.ecg-genova.edu.it/": {
 "codice": "GEIS004005",
@@ -3518,6 +3558,14 @@
 "provincia": "Bergamo",
 "regione": "Lombardia",
 "visto": "2026-12-02"
+},
+"https://www.icbucine.it/": {
+"codice": "ARIC825009",
+"comune": "Bucine",
+"nome": "IC Bucine",
+"provincia": "Arezzo",
+"regione": "Toscana",
+"visto": "2026-12-11"
 },
 "https://www.icbuonocorefiengameta.edu.it/": {
 "codice": "NAIC871003",
@@ -4357,7 +4405,7 @@
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
-"visto": "2026-12-10"
+"visto": "2026-12-11"
 },
 "https://www.icluiginono.edu.it/": {
 "codice": "VEIC868002",
@@ -4709,7 +4757,7 @@
 "nome": "I. C. Pietra Ligure",
 "provincia": "Savona",
 "regione": "Liguria",
-"visto": "2026-12-10"
+"visto": "2026-12-11"
 },
 "https://www.icpiolatorre.edu.it/": {
 "codice": "RMIC846009",
@@ -5741,7 +5789,7 @@
 "nome": "Piero Calamandrei",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-10"
+"visto": "2026-12-11"
 },
 "https://www.iissvespuccimolfetta.edu.it/albo-online": {
 "codice": "BAIS042002",
@@ -6136,6 +6184,14 @@
 "visto": "2026-12-11"
 },
 "https://www.istitutocomprensivoguspini.edu.it/": {
+"codice": "CAIC88400R",
+"comune": "Guspini",
+"nome": "I.C. Fermi - Da Vinci",
+"provincia": "Medio Campidano",
+"regione": "Sardegna",
+"visto": "2026-12-11"
+},
+"https://www.istitutocomprensivoguspini.edu.it/avvisi-di-selezione-alunni-per-lammissione-al-percorso-formativo-dei-moduli-del-pn-fse-2021-2027-scuola-e-competenze_-agenda-sud-2/": {
 "codice": "CAIC88400R",
 "comune": "Guspini",
 "nome": "I.C. Fermi - Da Vinci",
@@ -6813,7 +6869,7 @@
 "nome": "I.T.E. \"Mossotti\"",
 "provincia": "Novara",
 "regione": "Piemonte",
-"visto": "2026-12-10"
+"visto": "2026-12-11"
 },
 "https://www.nuovadirezionedidatticavasto.edu.it/": {
 "codice": "CHEE07200Q",
