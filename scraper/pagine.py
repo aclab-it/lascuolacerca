@@ -103,7 +103,7 @@ def scrivi_sitemap(root: Path, base: str, oggi: str):
     """sitemap con le pagine principali + tutte le pagine statiche presenti su disco"""
     if not base:
         return
-    urls = ["", "interpelli.html", "mappa.html", "copertura.html", "chi-siamo.html"]
+    urls = ["", "interpelli", "mappa", "copertura", "chi-siamo"]  # indirizzi finali: Cloudflare Pages toglie ".html" con un 308
     for cartella in ("avvisi", "interpelli-docenti"):
         urls += sorted(str(f.parent.relative_to(root)) + "/" for f in (root / cartella).rglob("index.html"))
     voci = "".join(f"<url><loc>{_e(base + u)}</loc><lastmod>{oggi}</lastmod></url>" for u in urls)
