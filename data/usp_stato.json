@@ -332,7 +332,7 @@
  {
   "provincia": "Ravenna",
   "url": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -344,7 +344,7 @@
  {
   "provincia": "Reggio Emilia",
   "url": "https://re.istruzioneer.gov.it/category/docenti/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -477,7 +477,7 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 26
+  "interpelli": 24
  },
  {
   "provincia": "Bari",
