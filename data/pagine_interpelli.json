@@ -1,4 +1,12 @@
 {
+"http://davinciripamonti.edu.it/": {
+"codice": "COIS009006",
+"comune": "Como",
+"nome": "Leonardo Da Vinci - Ripamonti",
+"provincia": "Como",
+"regione": "Lombardia",
+"visto": "2026-12-12"
+},
 "http://www.halleyweb.com/c017085/mc/mc_p_ricerca.php": {
 "codice": "BS1A252006",
 "comune": "Iseo",
@@ -1751,6 +1759,14 @@
 "regione": "Umbria",
 "visto": "2026-11-26"
 },
+"https://iti-marconi.edu.it/": {
+"codice": "CBIS02700B",
+"comune": "Campobasso",
+"nome": "Istituto Tecnico G. Marconi L. Pilla",
+"provincia": "Campobasso",
+"regione": "Molise",
+"visto": "2026-12-12"
+},
 "https://itstkennedy.edu.it/": {
 "codice": "PNTF01000A",
 "comune": "Pordenone",
@@ -2946,7 +2962,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-12"
@@ -3269,7 +3285,7 @@
 "nome": "Giovanni Falcone",
 "provincia": "Mantova",
 "regione": "Lombardia",
-"visto": "2026-12-10"
+"visto": "2026-12-12"
 },
 "https://www.gmarconi4.edu.it/servizio/albo-online/": {
 "codice": "NAEE332005",
@@ -4453,7 +4469,7 @@
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.icluiginono.edu.it/": {
 "codice": "VEIC868002",
@@ -5445,7 +5461,7 @@
 "nome": "I.C. \"Carlo Levi\"",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.ictadini.edu.it/": {
 "codice": "NOIC81000E",
@@ -5967,6 +5983,14 @@
 "regione": "Toscana",
 "visto": "2026-12-12"
 },
+"https://www.isismajoranafascitelli.edu.it/": {
+"codice": "ISIS01200R",
+"comune": "Isernia",
+"nome": "ISIS \"Majorana/Fascitelli\" Isernia",
+"provincia": "Isernia",
+"regione": "Molise",
+"visto": "2026-12-12"
+},
 "https://www.isismontaletradate.com/albo-online": {
 "codice": "VATD22000N",
 "comune": "Tradate",
@@ -6261,7 +6285,7 @@
 "nome": "I.C. Menaggio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-10"
+"visto": "2026-12-12"
 },
 "https://www.istitutocomprensivomontale.edu.it/": {
 "codice": "PTIC81700X",
