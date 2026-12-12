@@ -2295,6 +2295,29 @@
   "lon": 9.3124
  },
  {
+  "id": "be687128c77cbc67",
+  "titolo": "PUBBLICAZIONE INTERPELLO SCUOLA INFANZIA POSTO SOSTEGNO",
+  "link": "https://icscastelfocognano.edu.it/notizie/100-pubblicazione-interpello-scuola-infanzia-posto-sostegno",
+  "pagina_albo": "https://icscastelfocognano.edu.it/",
+  "scuola": "G. Monaco",
+  "codice": "ARIC82900L",
+  "comune": "Castel Focognano",
+  "provincia": "Arezzo",
+  "regione": "Toscana",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-14",
+  "ata": null,
+  "trovato_il": "2026-12-12",
+  "scadenza_da": "documento",
+  "lat": 43.6416,
+  "lon": 11.7827
+ },
+ {
   "id": "85f5e5ca6f27c070",
   "titolo": "Interpello per nomine EEEE – c/o ISTITUTO COMPRENSIVO “M.E. LEPIDO”",
   "link": "https://re.istruzioneer.gov.it/2026/12/11/interpello-per-nomine-eeee-c-o-istituto-comprensivo-m-e-lepido-4/",
@@ -10605,7 +10628,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 5594 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 155041 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 5601 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 155240 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -11383,28 +11406,6 @@
   "lon": 11.245
  },
  {
-  "id": "f7b26d3e7efec815",
-  "titolo": "Servizi Web - Interpello - interpello per supplenza n. 1 posto comune scuola infanzia dal 11-12-2026 al 15-02-2027",
-  "link": "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/",
-  "pagina_albo": "https://www.icbasiano.edu.it/",
-  "scuola": "IC Basiano",
-  "codice": "MIIC8CK007",
-  "comune": "Basiano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": "2027-12-09",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 45.5811,
-  "lon": 9.4636
- },
- {
   "id": "34f94a18c14fa334",
   "titolo": "Interpello classe di concorso ADAA – infanzia sostegno",
   "link": "https://www.icbosso.edu.it/interpello-classe-di-concorso-adaa-infanzia-sostegno/",
@@ -11811,6 +11812,28 @@
   "trovato_il": "2026-12-09",
   "lat": 40.6061,
   "lon": 17.899
+ },
+ {
+  "id": "f7b26d3e7efec815",
+  "titolo": "Servizi Web - Interpello - interpello per supplenza n. 1 posto comune scuola infanzia dal 11-12-2026 al 15-02-2027",
+  "link": "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/",
+  "pagina_albo": "https://www.icbasiano.edu.it/",
+  "scuola": "IC Basiano",
+  "codice": "MIIC8CK007",
+  "comune": "Basiano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": "2027-12-09",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 45.5811,
+  "lon": 9.4636
  },
  {
   "id": "3ce91915df198e59",
@@ -15311,28 +15334,6 @@
   "trovato_il": "2026-12-10"
  },
  {
-  "id": "097607566b62b168",
-  "titolo": "Interpello personale docente primaria sostegno",
-  "link": "https://dd4cesena.edu.it/notizie/328-interpello-personale-docente-primaria-sostegno",
-  "pagina_albo": "https://dd4cesena.edu.it/",
-  "scuola": "Cd Cesena 4",
-  "codice": "FOEE020009",
-  "comune": "Montiano",
-  "provincia": "Forli'-Cesena",
-  "regione": "Emilia Romagna",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-11",
-  "lat": 44.0734,
-  "lon": 12.2987
- },
- {
   "id": "cd57a5199c5d08ab",
   "titolo": "INTERPELLO PER LA SUPPLENZA – –ADEE – POSTO SOSTEGNO SCUOLA PRIMARIA MONTAGNOLA - GRAMSCI DAL 14-12-2026 al 30-06-2027 - 24 H",
   "link": "https://icmontagnolagramsci.edu.it/notizie/310-interpello-per-la-supplenza-adee-posto-sostegno-scuola-primaria-montagnola-gramsci-dal-14-12-2026-al-30-06-2027-24-h",
@@ -15568,6 +15569,28 @@
   "lon": 10.2955
  },
  {
+  "id": "241a6871c0a4f5e7",
+  "titolo": "Interpelli INFO",
+  "link": "https://www.icserrariccosantolcese.edu.it/pagine/interpello-primaria-posto-sostegno",
+  "pagina_albo": "https://www.icserrariccosantolcese.edu.it/",
+  "scuola": "I.C. Serra Ricco'",
+  "codice": "GEIC804001",
+  "comune": "Serra Ricco'",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-11",
+  "lat": 44.5138,
+  "lon": 8.9463
+ },
+ {
   "id": "54d83e797087c555",
   "titolo": "Interpello nazionale per supplenza su classe di concorso bb02 (conversazione inglese) per uno spezzone di n. 1 ora.",
   "link": "https://www.isisrosmini.edu.it/categoria/le-notizie/1883/interpello-nazionale-per-supplenza-su-classe-di-concorso-bb02-conversazione-inglese-per-uno-spezzone-di-n-1-ora-/",
@@ -15670,6 +15693,28 @@
   "trovato_il": "2026-12-11",
   "lat": 39.2246,
   "lon": 9.0882
+ },
+ {
+  "id": "097607566b62b168",
+  "titolo": "Interpello personale docente primaria sostegno",
+  "link": "https://dd4cesena.edu.it/notizie/328-interpello-personale-docente-primaria-sostegno",
+  "pagina_albo": "https://dd4cesena.edu.it/",
+  "scuola": "Cd Cesena 4",
+  "codice": "FOEE020009",
+  "comune": "Montiano",
+  "provincia": "Forli'-Cesena",
+  "regione": "Emilia Romagna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-11",
+  "lat": 44.0734,
+  "lon": 12.2987
  },
  {
   "id": "b6f6da56cb84c59f",
@@ -15932,28 +15977,6 @@
   "trovato_il": "2026-12-11",
   "lat": 45.7052,
   "lon": 8.527
- },
- {
-  "id": "241a6871c0a4f5e7",
-  "titolo": "Interpelli INFO",
-  "link": "https://www.icserrariccosantolcese.edu.it/pagine/interpello-primaria-posto-sostegno",
-  "pagina_albo": "https://www.icserrariccosantolcese.edu.it/",
-  "scuola": "I.C. Serra Ricco'",
-  "codice": "GEIC804001",
-  "comune": "Serra Ricco'",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-11",
-  "lat": 44.5138,
-  "lon": 8.9463
  },
  {
   "id": "fdaddfa07f66b387",
@@ -18280,29 +18303,6 @@
   "lon": 9.1221
  },
  {
-  "id": "433e2e8da58e3992",
-  "titolo": "AVVISO INTERPELLO PER BACINO ANNUALE A. S. 26-27 INFANZIA PRIMARIA - POSTO COMUNE E SOSTEGNO NEWS",
-  "link": "https://www.istitutocomprensivomontelupo.edu.it/pvw2/app/default/index.php?id=202&tipo=pagine&",
-  "pagina_albo": "https://www.istitutocomprensivomontelupo.edu.it/",
-  "scuola": "Baccio Da Montelupo",
-  "codice": "FIIC811007",
-  "comune": "Montelupo Fiorentino",
-  "provincia": "Firenze",
-  "regione": "Toscana",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "infanzia",
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-12",
-  "lat": 43.7236,
-  "lon": 11.0249
- },
- {
   "id": "1d9171fd5a04cb72",
   "titolo": "Avviso Interpello per Supplenze AAAA – ADAA – ADEE – EEEE a. s. 2026/2027",
   "link": "https://www.istitutogiorgi.edu.it/avviso-interpello-per-supplenze-aaaa-adaa-adee-eeee-a-s-2026-2027/",
@@ -18487,6 +18487,29 @@
   "trovato_il": "2026-12-12",
   "lat": 43.664,
   "lon": 10.4988
+ },
+ {
+  "id": "433e2e8da58e3992",
+  "titolo": "AVVISO INTERPELLO PER BACINO ANNUALE A. S. 26-27 INFANZIA PRIMARIA - POSTO COMUNE E SOSTEGNO NEWS",
+  "link": "https://www.istitutocomprensivomontelupo.edu.it/pvw2/app/default/index.php?id=202&tipo=pagine&",
+  "pagina_albo": "https://www.istitutocomprensivomontelupo.edu.it/",
+  "scuola": "Baccio Da Montelupo",
+  "codice": "FIIC811007",
+  "comune": "Montelupo Fiorentino",
+  "provincia": "Firenze",
+  "regione": "Toscana",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "infanzia",
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-12",
+  "lat": 43.7236,
+  "lon": 11.0249
  },
  {
   "id": "64c3ac0d1f1dcc6d",
@@ -18962,10 +18985,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 15931 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4792 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 15969 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4806 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 4792 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 4806 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
