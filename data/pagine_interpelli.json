@@ -224,9 +224,9 @@
 "visto": "2026-12-12"
 },
 "https://convittonovara.edu.it/": {
-"codice": "NOVC010008",
+"codice": "NOMM00800G",
 "comune": "Novara",
-"nome": "C. Alberto",
+"nome": "\"Carlo Alberto\"",
 "provincia": "Novara",
 "regione": "Piemonte",
 "visto": "2026-12-12"
@@ -725,7 +725,7 @@
 "nome": "IST. Comprensivo Como Rebbio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://iccomprensivofucecchio.edu.it/": {
 "codice": "FIIC87700T",
@@ -1656,9 +1656,9 @@
 "visto": "2026-12-12"
 },
 "https://iosvizzini.edu.it/": {
-"codice": "CTIS05600D",
+"codice": "CTIC85900R",
 "comune": "Vizzini",
-"nome": "Istituto Superiore Vizzini",
+"nome": "Istituto Comprensivo G.Verga",
 "provincia": "Catania",
 "regione": "Sicilia",
 "visto": "2026-12-12"
@@ -2343,6 +2343,14 @@
 "regione": "Friuli-Venezia G.",
 "visto": "2026-12-12"
 },
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/VIIC81600L/1": {
+"codice": "VIIC81600L",
+"comune": "Costabissara",
+"nome": "IC Costabissara \"Ungaretti\"",
+"provincia": "Vicenza",
+"regione": "Veneto",
+"visto": "2026-12-12"
+},
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/VIIC87300R/4": {
 "codice": "VIIC87300R",
 "comune": "Villaga",
@@ -2775,6 +2783,14 @@
 "regione": "Lazio",
 "visto": "2026-12-12"
 },
+"https://www.comprensivomorosini.it/": {
+"codice": "VEIC841002",
+"comune": "Venezia",
+"nome": "Francesco Morosini",
+"provincia": "Venezia",
+"regione": "Veneto",
+"visto": "2026-12-12"
+},
 "https://www.comprensivonurri.edu.it/servizio/albo-pretorio/": {
 "codice": "CAIC8AC00P",
 "comune": "Nurri",
@@ -2847,6 +2863,22 @@
 "regione": "Sardegna",
 "visto": "2026-12-12"
 },
+"https://www.comprensivoturbigo.edu.it/": {
+"codice": "MIIC836006",
+"comune": "Turbigo",
+"nome": "IC Don Lorenzo Milani",
+"provincia": "Milano",
+"regione": "Lombardia",
+"visto": "2026-12-12"
+},
+"https://www.comprensivoturbigo.edu.it/index.php/novita/albo-pretorio": {
+"codice": "MIIC836006",
+"comune": "Turbigo",
+"nome": "IC Don Lorenzo Milani",
+"provincia": "Milano",
+"regione": "Lombardia",
+"visto": "2026-12-12"
+},
 "https://www.comprensivovaiano.it/": {
 "codice": "POIC80700G",
 "comune": "Vaiano",
@@ -2912,17 +2944,17 @@
 "visto": "2026-12-01"
 },
 "https://www.convittocolletta.edu.it/": {
-"codice": "AVMM007002",
+"codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-12"
 },
 "https://www.convittocolletta.edu.it/category/avvisi/": {
-"codice": "AVMM007002",
+"codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-12"
@@ -2973,7 +3005,7 @@
 "nome": "CPIA 1 Sondrio",
 "provincia": "Sondrio",
 "regione": "Lombardia",
-"visto": "2026-12-10"
+"visto": "2026-12-12"
 },
 "https://www.cpia1varese.edu.it/": {
 "codice": "VAMM325009",
@@ -3071,13 +3103,21 @@
 "regione": "Friuli-Venezia G.",
 "visto": "2026-12-10"
 },
+"https://www.davincisomma.edu.it/albo-online": {
+"codice": "VAIC83800Q",
+"comune": "Somma Lombardo",
+"nome": "I.C. L. Da Vinci Somma Lombardo",
+"provincia": "Varese",
+"regione": "Lombardia",
+"visto": "2026-12-12"
+},
 "https://www.deamicis-manzoni.edu.it/": {
 "codice": "ALIC82700E",
 "comune": "Alessandria",
 "nome": "Alessandria De Amicis/Manzoni",
 "provincia": "Alessandria",
 "regione": "Piemonte",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.defranceschipacinotti.edu.it/": {
 "codice": "PTRA010008",
@@ -3117,7 +3157,7 @@
 "nome": "I.I.S.S. Einaudi-Casaregis-Galilei",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-10"
+"visto": "2026-12-12"
 },
 "https://www.emartinet.edu.it/": {
 "codice": "AOIP005000",
@@ -3141,7 +3181,7 @@
 "nome": "Istituto Tecnico E Liceo - E. Conti",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.ettoremajorana.edu.it/": {
 "codice": "BGIS01700A",
@@ -3149,7 +3189,7 @@
 "nome": "\"Ettore Majorana\"",
 "provincia": "Bergamo",
 "regione": "Lombardia",
-"visto": "2026-12-10"
+"visto": "2026-12-12"
 },
 "https://www.fermimattei.edu.it/": {
 "codice": "ISIS01300L",
@@ -3469,7 +3509,7 @@
 "nome": "I.C. \"Bari Sardo Tertenia\"",
 "provincia": "Ogliastra",
 "regione": "Sardegna",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.icbarisardo.edu.it/albo-online": {
 "codice": "NUIC86200C",
@@ -3749,7 +3789,7 @@
 "nome": "I.C. Certosa",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-10"
+"visto": "2026-12-12"
 },
 "https://www.iccervia2.edu.it/": {
 "codice": "RAIC829007",
@@ -3837,7 +3877,7 @@
 "nome": "IC Carlo Collodi S. Angelo L.No",
 "provincia": "Lodi",
 "regione": "Lombardia",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.iccolozzabonfiglio.edu.it/": {
 "codice": "PAIC85100P",
@@ -3957,7 +3997,7 @@
 "nome": "Istituto Comprensivo Delianuova",
 "provincia": "Reggio Calabria",
 "regione": "Calabria",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.icdelianuova.edu.it/albo-online": {
 "codice": "RCIC817006",
@@ -4343,6 +4383,14 @@
 "regione": "Veneto",
 "visto": "2026-12-12"
 },
+"https://www.iclocchiperco.edu.it/albo-online": {
+"codice": "GOIC814004",
+"comune": "Gorizia",
+"nome": "IC Locchi-Perco",
+"provincia": "Gorizia",
+"regione": "Friuli-Venezia G.",
+"visto": "2026-12-12"
+},
 "https://www.iclodiprimo.edu.it/": {
 "codice": "LOIC81100D",
 "comune": "Lodi",
@@ -4437,7 +4485,7 @@
 "nome": "Manzoni",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.icmarinadicerveteri.edu.it/": {
 "codice": "RMIC891007",
@@ -4525,7 +4573,7 @@
 "nome": "Giuseppe Montezemolo",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.icmorra.edu.it/": {
 "codice": "MTIC83400D",
@@ -4757,7 +4805,7 @@
 "nome": "I. C. Pietra Ligure",
 "provincia": "Savona",
 "regione": "Liguria",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.icpiolatorre.edu.it/": {
 "codice": "RMIC846009",
@@ -4797,7 +4845,7 @@
 "nome": "I.C. Quarto",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-10"
+"visto": "2026-12-12"
 },
 "https://www.icquarto.edu.it/albo-online": {
 "codice": "GEIC859005",
@@ -4853,7 +4901,7 @@
 "nome": "Reggiolo",
 "provincia": "Reggio Emilia",
 "regione": "Emilia Romagna",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.icrenatofucini.edu.it/": {
 "codice": "RMIC821001",
@@ -4981,7 +5029,7 @@
 "nome": "\"San Francesco D'Assisi\"",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.icsanfrancescopetrarca.edu.it/": {
 "codice": "FGIC892007",
@@ -5006,6 +5054,14 @@
 "provincia": "Padova",
 "regione": "Veneto",
 "visto": "2026-12-02"
+},
+"https://www.icsangiovannibattista.edu.it/albo-online": {
+"codice": "GEIC838004",
+"comune": "Genova",
+"nome": "I.C. San Giovanni Battista",
+"provincia": "Genova",
+"regione": "Liguria",
+"visto": "2026-12-12"
 },
 "https://www.icsangiulio.edu.it/": {
 "codice": "NOIC804007",
@@ -5112,25 +5168,25 @@
 "visto": "2026-12-12"
 },
 "https://www.icsenatoremdu.it/": {
-"codice": "SAIC8CE00A",
-"comune": "Salerno",
-"nome": "IC \"Barra - Mari\" Salerno",
+"codice": "SAIC8CA003",
+"comune": "Scafati",
+"nome": "IC \"Senatore Martiri\" Scafati",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-12"
 },
 "https://www.icsenatoremdu.it/albo-sindacale/": {
-"codice": "SAIC8CE00A",
-"comune": "Salerno",
-"nome": "IC \"Barra - Mari\" Salerno",
+"codice": "SAIC8CA003",
+"comune": "Scafati",
+"nome": "IC \"Senatore Martiri\" Scafati",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-12"
 },
 "https://www.icsenatoremdu.it/servizio/la-segreteria-comunica/": {
-"codice": "SAIC8CE00A",
-"comune": "Salerno",
-"nome": "IC \"Barra - Mari\" Salerno",
+"codice": "SAIC8CA003",
+"comune": "Scafati",
+"nome": "IC \"Senatore Martiri\" Scafati",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-12"
@@ -5245,7 +5301,7 @@
 "nome": "I.C. Sigillo",
 "provincia": "Perugia",
 "regione": "Umbria",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.icsinopoliferrini.edu.it/": {
 "codice": "RMIC8EB00L",
@@ -5680,34 +5736,34 @@
 "visto": "2026-12-12"
 },
 "https://www.iisfloriani.edu.it/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-12"
 },
 "https://www.iisfloriani.edu.it/albo-pretorio/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-12"
 },
 "https://www.iisfloriani.edu.it/novita/bacheca-sindacale/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-12"
 },
 "https://www.iisfloriani.edu.it/tipologia-articolo/pon-fse-fesr-pnrr/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-12"
 },
@@ -5832,17 +5888,17 @@
 "visto": "2026-12-12"
 },
 "https://www.ioleonardodavinci.it/": {
-"codice": "VTIC818007",
-"comune": "San Lorenzo Nuovo",
-"nome": "I.C. Acquapendente",
+"codice": "VTIS01100L",
+"comune": "Acquapendente",
+"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-12"
 },
 "https://www.ioleonardodavinci.it/albo-sindacale/": {
-"codice": "VTIC818007",
-"comune": "San Lorenzo Nuovo",
-"nome": "I.C. Acquapendente",
+"codice": "VTIS01100L",
+"comune": "Acquapendente",
+"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-12"
@@ -6085,7 +6141,7 @@
 "nome": "IC Biella Iii",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.istitutocomprensivobiellatre.edu.it/albo-online": {
 "codice": "BIIC81300G",
@@ -6573,7 +6629,7 @@
 "nome": "Iti Marconi-Padova",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.ititortoli.edu.it/albo-online": {
 "codice": "NUIS007004",
@@ -6717,7 +6773,7 @@
 "nome": "Liceo \"Caterina Percoto\"",
 "provincia": "Udine",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.liceopierogobetti.edu.it/": {
 "codice": "VBIS00100X",
@@ -6741,7 +6797,7 @@
 "nome": "IIS J. Linussio",
 "provincia": "Udine",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.luigidellerba.edu.it/": {
 "codice": "BAIS08600Q",
@@ -6765,7 +6821,7 @@
 "nome": "A. Manzoni",
 "provincia": "Mantova",
 "regione": "Lombardia",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.marconiprato.edu.it/": {
 "codice": "PORI010006",
@@ -6808,11 +6864,11 @@
 "visto": "2026-12-12"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "RCIC812003",
-"comune": "Motta San Giovanni",
-"nome": "Montebello J.- Motta S.G.",
-"provincia": "Reggio Calabria",
-"regione": "Calabria",
+"codice": "ANIC80400C",
+"comune": "Ancona",
+"nome": "Ancona - Ancona Nord",
+"provincia": "Ancona",
+"regione": "Marche",
 "visto": "2026-12-12"
 },
 "https://www.modugno.edu.it/": {
@@ -6869,7 +6925,7 @@
 "nome": "I.T.E. \"Mossotti\"",
 "provincia": "Novara",
 "regione": "Piemonte",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.nuovadirezionedidatticavasto.edu.it/": {
 "codice": "CHEE07200Q",
@@ -6920,12 +6976,12 @@
 "visto": "2026-12-12"
 },
 "https://www.polocelli.edu.it": {
-"codice": "PSIS00400V",
-"comune": "Piobbico",
-"nome": "Omnicomprensivo Celli-Michelini Tocci",
+"codice": "PSRH02000X",
+"comune": "Pesaro",
+"nome": "IPSSAR \"S.Marta\"",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "https://www.polocelli.edu.it/": {
 "codice": "PSIS00400V",
