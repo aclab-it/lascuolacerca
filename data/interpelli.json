@@ -9995,50 +9995,6 @@
   "lon": 7.5236
  },
  {
-  "id": "767fd0daf8d5ed95",
-  "titolo": "annotazione INTERPELLO N. 1 SUPPLENZE SCUOLA PRIMARIA",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/NUME0044/touucb4nla",
-  "pagina_albo": "https://www.icbarisardo.edu.it/albo-online",
-  "scuola": "I.C. \"Bari Sardo Tertenia\"",
-  "codice": "NUIC86200C",
-  "comune": "Bari Sardo",
-  "provincia": "Ogliastra",
-  "regione": "Sardegna",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-07",
-  "lat": 39.8371,
-  "lon": 9.6551
- },
- {
-  "id": "3bfb7ba4e1dc63ad",
-  "titolo": "annotazione INTERPELLO N. 1 SUPPLENZE SCUOLA PRIMARIA",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/NUME0044/touucb4nla?download=1",
-  "pagina_albo": "https://www.icbarisardo.edu.it/albo-online",
-  "scuola": "I.C. \"Bari Sardo Tertenia\"",
-  "codice": "NUIC86200C",
-  "comune": "Bari Sardo",
-  "provincia": "Ogliastra",
-  "regione": "Sardegna",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-07",
-  "lat": 39.8371,
-  "lon": 9.6551
- },
- {
   "id": "dbbd5f44e8b99c0e",
   "titolo": "Interpello per supplenze personale Docente",
   "link": "https://www.icdarfo2.edu.it/servizio/mad-messa-a-disposizione/",
@@ -10101,6 +10057,50 @@
   "trovato_il": "2026-12-07",
   "lat": 44.6974,
   "lon": 10.6345
+ },
+ {
+  "id": "767fd0daf8d5ed95",
+  "titolo": "annotazione INTERPELLO N. 1 SUPPLENZE SCUOLA PRIMARIA",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/NUME0044/touucb4nla",
+  "pagina_albo": "https://www.icbarisardo.edu.it/albo-online",
+  "scuola": "I.C. \"Bari Sardo Tertenia\"",
+  "codice": "NUIC86200C",
+  "comune": "Bari Sardo",
+  "provincia": "Ogliastra",
+  "regione": "Sardegna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-07",
+  "lat": 39.8371,
+  "lon": 9.6551
+ },
+ {
+  "id": "3bfb7ba4e1dc63ad",
+  "titolo": "annotazione INTERPELLO N. 1 SUPPLENZE SCUOLA PRIMARIA",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/NUME0044/touucb4nla?download=1",
+  "pagina_albo": "https://www.icbarisardo.edu.it/albo-online",
+  "scuola": "I.C. \"Bari Sardo Tertenia\"",
+  "codice": "NUIC86200C",
+  "comune": "Bari Sardo",
+  "provincia": "Ogliastra",
+  "regione": "Sardegna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-07",
+  "lat": 39.8371,
+  "lon": 9.6551
  },
  {
   "id": "14a545aeb024d773",
@@ -10697,7 +10697,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 5629 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 155503 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 5650 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 155575 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -11683,6 +11683,50 @@
   "lon": 12.8558
  },
  {
+  "id": "b77ee19ccbfacfe0",
+  "titolo": "annotazione Interpello INFANZIA SOSTEGNO FINO AL 11 05 27",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0079/2leo1hirbs",
+  "pagina_albo": "https://www.icsaldamerini.edu.it/albo-online",
+  "scuola": "IC Alda Merini",
+  "codice": "MIIC8C6006",
+  "comune": "Milano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 45.4685,
+  "lon": 9.1734
+ },
+ {
+  "id": "a18837f9fc1e05fc",
+  "titolo": "annotazione Interpello INFANZIA SOSTEGNO FINO AL 11 05 27",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0079/2leo1hirbs?download=1",
+  "pagina_albo": "https://www.icsaldamerini.edu.it/albo-online",
+  "scuola": "IC Alda Merini",
+  "codice": "MIIC8C6006",
+  "comune": "Milano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 45.4685,
+  "lon": 9.1734
+ },
+ {
   "id": "18776df7bf605274",
   "titolo": "Interpello per 1 posto Sostegno – supplenza breve – Scuola Primaria IC “Tito Livio”",
   "link": "https://www.icsanmichele.edu.it/interpello-per-1-posto-sostegno-supplenza-breve-scuola-primaria-ic-tito-livio/",
@@ -11899,50 +11943,6 @@
   "trovato_il": "2026-12-09",
   "lat": 45.7497,
   "lon": 7.3013
- },
- {
-  "id": "b77ee19ccbfacfe0",
-  "titolo": "annotazione Interpello INFANZIA SOSTEGNO FINO AL 11 05 27",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0079/2leo1hirbs",
-  "pagina_albo": "https://www.icsaldamerini.edu.it/albo-online",
-  "scuola": "IC Alda Merini",
-  "codice": "MIIC8C6006",
-  "comune": "Milano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 45.4685,
-  "lon": 9.1734
- },
- {
-  "id": "a18837f9fc1e05fc",
-  "titolo": "annotazione Interpello INFANZIA SOSTEGNO FINO AL 11 05 27",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0079/2leo1hirbs?download=1",
-  "pagina_albo": "https://www.icsaldamerini.edu.it/albo-online",
-  "scuola": "IC Alda Merini",
-  "codice": "MIIC8C6006",
-  "comune": "Milano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 45.4685,
-  "lon": 9.1734
  },
  {
   "id": "3ce91915df198e59",
@@ -13858,6 +13858,28 @@
   "lon": 8.3643
  },
  {
+  "id": "efab59f0e28d8ee3",
+  "titolo": "Interpello A041",
+  "link": "https://www.iisbraschiquarenghi.edu.it/a-s-2026-2027/interpello-a041-4/",
+  "pagina_albo": "https://www.iisbraschiquarenghi.edu.it/",
+  "scuola": "Braschi-Quarenghi",
+  "codice": "RMIS051001",
+  "comune": "Subiaco",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": null,
+  "classi": [
+   "A041"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-10",
+  "lat": 41.9354,
+  "lon": 13.1159
+ },
+ {
   "id": "a8ae0c89c153d9a5",
   "titolo": "Interpello per supplenza breve c.c. A020-Fisica Autore: Giovanni Andrea Lucaferri 30 Novembre 2026 Interpello A020 MODULO INTERPELLO Circolari , Comunicazioni ai Docenti",
   "link": "https://www.iisdevilla.edu.it/wp-content/uploads/2026/12/MODULO-INTERPELLO.docx",
@@ -14071,28 +14093,6 @@
   "trovato_il": "2026-12-10",
   "lat": 45.3698,
   "lon": 8.647
- },
- {
-  "id": "efab59f0e28d8ee3",
-  "titolo": "Interpello A041",
-  "link": "https://www.iisbraschiquarenghi.edu.it/a-s-2026-2027/interpello-a041-4/",
-  "pagina_albo": "https://www.iisbraschiquarenghi.edu.it/",
-  "scuola": "Braschi-Quarenghi",
-  "codice": "RMIS051001",
-  "comune": "Subiaco",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": null,
-  "classi": [
-   "A041"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-10",
-  "lat": 41.9354,
-  "lon": 13.1159
  },
  {
   "id": "5769f44be0869136",
@@ -15638,6 +15638,50 @@
   "lon": 10.2955
  },
  {
+  "id": "0c8715c5c20f15f5",
+  "titolo": "annotazione Interpello A021 6h",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/PDII0010/u4orrap6lm",
+  "pagina_albo": "https://www.iiskennedy.edu.it/albo-online",
+  "scuola": "IIS \"Kennedy\"-Monselice",
+  "codice": "PDIS00700L",
+  "comune": "Monselice",
+  "provincia": "Padova",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [
+   "A021"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-11",
+  "lat": 45.2284,
+  "lon": 11.7569
+ },
+ {
+  "id": "ed182ac7f8a12b79",
+  "titolo": "annotazione Interpello A021 6h",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/PDII0010/u4orrap6lm?download=1",
+  "pagina_albo": "https://www.iiskennedy.edu.it/albo-online",
+  "scuola": "IIS \"Kennedy\"-Monselice",
+  "codice": "PDIS00700L",
+  "comune": "Monselice",
+  "provincia": "Padova",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [
+   "A021"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-11",
+  "lat": 45.2284,
+  "lon": 11.7569
+ },
+ {
   "id": "54d83e797087c555",
   "titolo": "Interpello nazionale per supplenza su classe di concorso bb02 (conversazione inglese) per uno spezzone di n. 1 ora.",
   "link": "https://www.isisrosmini.edu.it/categoria/le-notizie/1883/interpello-nazionale-per-supplenza-su-classe-di-concorso-bb02-conversazione-inglese-per-uno-spezzone-di-n-1-ora-/",
@@ -15740,6 +15784,26 @@
   "trovato_il": "2026-12-11",
   "lat": 39.2246,
   "lon": 9.0882
+ },
+ {
+  "id": "fbc75c8e644f1b66",
+  "titolo": "Interpelli ATA",
+  "link": "https://www.linussio.edu.it/servizi?id=1503&&source=servizi-personale",
+  "pagina_albo": "https://www.linussio.edu.it/",
+  "scuola": "IIS J. Linussio",
+  "codice": "UDIS01100P",
+  "comune": "Codroipo",
+  "provincia": "Udine",
+  "regione": "Friuli-Venezia G.",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "ATA",
+  "trovato_il": "2026-12-11",
+  "lat": 45.9589,
+  "lon": 12.9858
  },
  {
   "id": "1414a75c1256c94d",
@@ -15876,26 +15940,6 @@
   "lon": 8.6154
  },
  {
-  "id": "fbc75c8e644f1b66",
-  "titolo": "Interpelli ATA",
-  "link": "https://www.linussio.edu.it/servizi?id=1503&&source=servizi-personale",
-  "pagina_albo": "https://www.linussio.edu.it/",
-  "scuola": "IIS J. Linussio",
-  "codice": "UDIS01100P",
-  "comune": "Codroipo",
-  "provincia": "Udine",
-  "regione": "Friuli-Venezia G.",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "ATA",
-  "trovato_il": "2026-12-11",
-  "lat": 45.9589,
-  "lon": 12.9858
- },
- {
   "id": "5a117435eebe5813",
   "titolo": "annotazione 27 10 Interpello posto comune primaria",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0127/87ucvils9d",
@@ -15938,50 +15982,6 @@
   "trovato_il": "2026-12-11",
   "lat": 45.4685,
   "lon": 9.1734
- },
- {
-  "id": "0c8715c5c20f15f5",
-  "titolo": "annotazione Interpello A021 6h",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/PDII0010/u4orrap6lm",
-  "pagina_albo": "https://www.iiskennedy.edu.it/albo-online",
-  "scuola": "IIS \"Kennedy\"-Monselice",
-  "codice": "PDIS00700L",
-  "comune": "Monselice",
-  "provincia": "Padova",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [
-   "A021"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-11",
-  "lat": 45.2284,
-  "lon": 11.7569
- },
- {
-  "id": "ed182ac7f8a12b79",
-  "titolo": "annotazione Interpello A021 6h",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/PDII0010/u4orrap6lm?download=1",
-  "pagina_albo": "https://www.iiskennedy.edu.it/albo-online",
-  "scuola": "IIS \"Kennedy\"-Monselice",
-  "codice": "PDIS00700L",
-  "comune": "Monselice",
-  "provincia": "Padova",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [
-   "A021"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-11",
-  "lat": 45.2284,
-  "lon": 11.7569
  },
  {
   "id": "5ecb5b8aefee2080",
@@ -17461,70 +17461,6 @@
   "lon": 7.7731
  },
  {
-  "id": "6bf3ee6d713397a1",
-  "titolo": "annotazione Interpello IC Somma PRIMARIA posto sostegno",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAME0024/u23ln1mq8o",
-  "pagina_albo": "https://www.davincisomma.edu.it/albo-online",
-  "scuola": "I.C. L. Da Vinci Somma Lombardo",
-  "codice": "VAIC83800Q",
-  "comune": "Somma Lombardo",
-  "provincia": "Varese",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-12",
-  "lat": 45.6686,
-  "lon": 8.6989
- },
- {
-  "id": "72d128b2845d8291",
-  "titolo": "annotazione Interpello IC Somma PRIMARIA posto sostegno",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAME0024/u23ln1mq8o?download=1",
-  "pagina_albo": "https://www.davincisomma.edu.it/albo-online",
-  "scuola": "I.C. L. Da Vinci Somma Lombardo",
-  "codice": "VAIC83800Q",
-  "comune": "Somma Lombardo",
-  "provincia": "Varese",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-12",
-  "lat": 45.6686,
-  "lon": 8.6989
- },
- {
-  "id": "15ee36c8a75acc51",
-  "titolo": "Interpello supplenze",
-  "link": "https://www.ettoremajorana.edu.it/servizi?id=543&&source=servizi-personale",
-  "pagina_albo": "https://www.ettoremajorana.edu.it/",
-  "scuola": "\"Ettore Majorana\"",
-  "codice": "BGIS01700A",
-  "comune": "Seriate",
-  "provincia": "Bergamo",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-12",
-  "lat": 45.6719,
-  "lon": 9.7332
- },
- {
   "id": "d38d50438bde5959",
   "titolo": "DOMANDE INTERPELLO PER SUPPLENZE Dettagli",
   "link": "https://madinterpello.portaleargo.it/#/",
@@ -18666,6 +18602,70 @@
   "lon": 10.4988
  },
  {
+  "id": "6bf3ee6d713397a1",
+  "titolo": "annotazione Interpello IC Somma PRIMARIA posto sostegno",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAME0024/u23ln1mq8o",
+  "pagina_albo": "https://www.davincisomma.edu.it/albo-online",
+  "scuola": "I.C. L. Da Vinci Somma Lombardo",
+  "codice": "VAIC83800Q",
+  "comune": "Somma Lombardo",
+  "provincia": "Varese",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-12",
+  "lat": 45.6686,
+  "lon": 8.6989
+ },
+ {
+  "id": "72d128b2845d8291",
+  "titolo": "annotazione Interpello IC Somma PRIMARIA posto sostegno",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAME0024/u23ln1mq8o?download=1",
+  "pagina_albo": "https://www.davincisomma.edu.it/albo-online",
+  "scuola": "I.C. L. Da Vinci Somma Lombardo",
+  "codice": "VAIC83800Q",
+  "comune": "Somma Lombardo",
+  "provincia": "Varese",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-12",
+  "lat": 45.6686,
+  "lon": 8.6989
+ },
+ {
+  "id": "15ee36c8a75acc51",
+  "titolo": "Interpello supplenze",
+  "link": "https://www.ettoremajorana.edu.it/servizi?id=543&&source=servizi-personale",
+  "pagina_albo": "https://www.ettoremajorana.edu.it/",
+  "scuola": "\"Ettore Majorana\"",
+  "codice": "BGIS01700A",
+  "comune": "Seriate",
+  "provincia": "Bergamo",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-12",
+  "lat": 45.6719,
+  "lon": 9.7332
+ },
+ {
   "id": "3290554a56ea9f25",
   "titolo": "annotazione InterpelloPROT.nr.7657 1posto primaria comune+IC MODIGLIANA",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/FOME0007/iddqrvohbb",
@@ -19142,10 +19142,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 16034 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4832 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 16059 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 4843 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 4832 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 4843 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
