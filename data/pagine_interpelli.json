@@ -4949,7 +4949,7 @@
 "nome": "Via R. Fucini 265",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-12"
+"visto": "2026-12-13"
 },
 "https://www.icriccardomassa.edu.it/": {
 "codice": "MIIC8C300P",
@@ -5133,7 +5133,7 @@
 "nome": "I.C. Rita Levi Montalcini",
 "provincia": "Venezia",
 "regione": "Veneto",
-"visto": "2026-12-11"
+"visto": "2026-12-13"
 },
 "https://www.icscanzorosciate.edu.it/": {
 "codice": "BGIC86300X",
@@ -5245,7 +5245,7 @@
 "nome": "I.C. Donna Lelia Caetani",
 "provincia": "Latina",
 "regione": "Lazio",
-"visto": "2026-12-11"
+"visto": "2026-12-13"
 },
 "https://www.icserrariccosantolcese.edu.it/": {
 "codice": "GEIC804001",
@@ -6007,6 +6007,14 @@
 "regione": "Toscana",
 "visto": "2026-12-13"
 },
+"https://www.isisluino.edu.it/albo-online": {
+"codice": "VAIS003001",
+"comune": "Luino",
+"nome": "Citta' Di Luino - Carlo Volonte'",
+"provincia": "Varese",
+"regione": "Lombardia",
+"visto": "2026-12-13"
+},
 "https://www.isismajoranafascitelli.edu.it/": {
 "codice": "ISIS01200R",
 "comune": "Isernia",
@@ -6245,6 +6253,14 @@
 "nome": "I.C. Carducci S.Maria A Monte",
 "provincia": "Pisa",
 "regione": "Toscana",
+"visto": "2026-12-13"
+},
+"https://www.istitutocomprensivocavaria.edu.it/albo-online": {
+"codice": "VAIC84100G",
+"comune": "Jerago Con Orago",
+"nome": "I.C. Cavaria \"Fermi\"",
+"provincia": "Varese",
+"regione": "Lombardia",
 "visto": "2026-12-13"
 },
 "https://www.istitutocomprensivocavaria.edu.it/amministrazione-trasparente": {
@@ -6981,7 +6997,7 @@
 "nome": "I.T.E. \"Mossotti\"",
 "provincia": "Novara",
 "regione": "Piemonte",
-"visto": "2026-12-12"
+"visto": "2026-12-13"
 },
 "https://www.nuovadirezionedidatticavasto.edu.it/": {
 "codice": "CHEE07200Q",

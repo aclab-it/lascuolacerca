@@ -1,5 +1,41 @@
 [
  {
+  "id": "6b3ff2dc54dfb3fb",
+  "titolo": "allegato 2_GRIGLIA DI VALUTAZIONE AVVISO TUTOR ED ESPERTO INTERNO_ESTERNO AGENDA NORD.docx",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/ALME0001/4juc103g03",
+  "pagina_albo": "https://www.istitutocomprensivospigno.edu.it/albo-online",
+  "scuola": "Spigno Monf. - IST. Compr.",
+  "codice": "ALIC810005",
+  "comune": "Bistagno",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-12-13",
+  "visto_il": "2026-12-13",
+  "lat": 44.6705,
+  "lon": 8.3746
+ },
+ {
+  "id": "67bf0c781fcf43c6",
+  "titolo": "allegato 2_GRIGLIA DI VALUTAZIONE AVVISO TUTOR ED ESPERTO INTERNO_ESTERNO AGENDA NORD.docx",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/ALME0001/4juc103g03?download=1",
+  "pagina_albo": "https://www.istitutocomprensivospigno.edu.it/albo-online",
+  "scuola": "Spigno Monf. - IST. Compr.",
+  "codice": "ALIC810005",
+  "comune": "Bistagno",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-12-13",
+  "visto_il": "2026-12-13",
+  "lat": 44.6705,
+  "lon": 8.3746
+ },
+ {
   "id": "2dd43d1ef51884b2",
   "titolo": "allegato A avviso 2 OO.CC TUTOR BEYOND THE BORDERS.docx",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/TSME0015/oq51tpb747",
@@ -971,7 +1007,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-11",
+  "visto_il": "2026-12-13",
   "lat": 45.3077,
   "lon": 8.8683
  },
@@ -989,7 +1025,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-11",
+  "visto_il": "2026-12-13",
   "lat": 45.3077,
   "lon": 8.8683
  },
@@ -1007,7 +1043,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-11",
+  "visto_il": "2026-12-13",
   "lat": 45.3077,
   "lon": 8.8683
  },
@@ -1025,7 +1061,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-11",
+  "visto_il": "2026-12-13",
   "lat": 45.3077,
   "lon": 8.8683
  },
@@ -1757,7 +1793,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 43.3312,
   "lon": 12.5466
  },
@@ -1775,7 +1811,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 43.3312,
   "lon": 12.5466
  },
@@ -3351,7 +3387,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-10",
+  "visto_il": "2026-12-13",
   "lat": 40.9657,
   "lon": 14.3873
  },
@@ -5195,7 +5231,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-06",
-  "visto_il": "2026-12-06",
+  "visto_il": "2026-12-13",
   "lat": 44.6705,
   "lon": 8.3746
  },
@@ -5213,7 +5249,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-06",
-  "visto_il": "2026-12-06",
+  "visto_il": "2026-12-13",
   "lat": 44.6705,
   "lon": 8.3746
  },
@@ -5231,7 +5267,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-06",
-  "visto_il": "2026-12-11",
+  "visto_il": "2026-12-13",
   "lat": 43.873,
   "lon": 12.8557
  },
@@ -5249,7 +5285,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-06",
-  "visto_il": "2026-12-11",
+  "visto_il": "2026-12-13",
   "lat": 43.873,
   "lon": 12.8557
  },
@@ -5267,7 +5303,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-06",
-  "visto_il": "2026-12-11",
+  "visto_il": "2026-12-13",
   "scadenza": "2026-12-18",
   "scadenza_da": "documento",
   "lat": 43.873,
@@ -6061,7 +6097,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-05",
-  "visto_il": "2026-12-08",
+  "visto_il": "2026-12-13",
   "lat": 45.6496,
   "lon": 9.2042
  },
@@ -6079,7 +6115,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-05",
-  "visto_il": "2026-12-08",
+  "visto_il": "2026-12-13",
   "lat": 45.6496,
   "lon": 9.2042
  },
@@ -7859,7 +7895,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 45.7569,
   "lon": 12.8518
  },
@@ -7877,7 +7913,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 45.7569,
   "lon": 12.8518
  },
@@ -11961,7 +11997,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-28",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 45.6064,
   "lon": 8.8417
  },
@@ -12915,7 +12951,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-11",
+  "visto_il": "2026-12-13",
   "lat": 43.873,
   "lon": 12.8557
  },
@@ -15471,7 +15507,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 40.9564,
   "lon": 14.1528
  },
@@ -15489,7 +15525,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 40.9564,
   "lon": 14.1528
  },
@@ -15507,7 +15543,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 40.9564,
   "lon": 14.1528
  },
@@ -15525,7 +15561,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 40.9564,
   "lon": 14.1528
  },
@@ -15543,7 +15579,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 40.9564,
   "lon": 14.1528
  },
@@ -15857,7 +15893,7 @@
   "id": "94af631b5bc2713d",
   "titolo": "annotazione_Avviso_interno_esperti_tutor_Piano_Estate_Trilussa.pdf",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/RMDD0233/ttuoiattpa",
-  "pagina_albo": "https://www.cdtrilussapomezia.edu.it/amministrazione-trasparente",
+  "pagina_albo": "https://www.cdtrilussapomezia.edu.it/albo-online",
   "scuola": "CPIA 1",
   "codice": "RMMM67000C",
   "comune": "Roma",
@@ -15875,7 +15911,7 @@
   "id": "326576fe0368dd5b",
   "titolo": "annotazione_Avviso_interno_esperti_tutor_Piano_Estate_Trilussa.pdf",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/RMDD0233/ttuoiattpa?download=1",
-  "pagina_albo": "https://www.cdtrilussapomezia.edu.it/amministrazione-trasparente",
+  "pagina_albo": "https://www.cdtrilussapomezia.edu.it/albo-online",
   "scuola": "CPIA 1",
   "codice": "RMMM67000C",
   "comune": "Roma",
@@ -16353,7 +16389,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 45.5887,
   "lon": 9.1966
  },
@@ -16371,7 +16407,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 45.5887,
   "lon": 9.1966
  },
@@ -16389,7 +16425,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 45.5887,
   "lon": 9.1966
  },
@@ -16877,7 +16913,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 44.4415,
   "lon": 8.8927
  },
@@ -18317,7 +18353,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-25",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 44.6878,
   "lon": 8.0304
  },
@@ -20987,7 +21023,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-23",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 38.1303,
   "lon": 13.331
  },
@@ -21005,7 +21041,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-23",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 38.1303,
   "lon": 13.331
  },
@@ -21221,7 +21257,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-23",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 45.6964,
   "lon": 9.6641
  },
@@ -21741,7 +21777,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 38.1303,
   "lon": 13.331
  },
@@ -22008,7 +22044,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 41.8835,
   "lon": 12.4619
  },
@@ -22211,8 +22247,8 @@
   "titolo": "Avviso pubblico esperti tutor in movimento",
   "link": "https://www.scuolapiccolifans.it/files/AVVISO-PUBBLICO-ESPERTi_TUTOR-IN-MOVIMENTO.pdf",
   "pagina_albo": "https://www.scuolapiccolifans.it/amministrazione-trasparente.html",
-  "scuola": "Picoli Fans Sas Di Esposito Pelella Vincenzo Impresa Sociale",
-  "codice": "NA1E242005",
+  "scuola": "Piccoli Fans Sas Di Esposito Pelella Vincenzo Impresa Sociale",
+  "codice": "NA1A420004",
   "comune": "Afragola",
   "provincia": "Napoli",
   "regione": "Campania",
@@ -22229,8 +22265,8 @@
   "titolo": "Avviso pubblico esperti tutor studio emozionale",
   "link": "https://www.scuolapiccolifans.it/files/AVVISO-PUBBLICO-ESPERTi_TUTOR-STUDIO-EMOZIONALE.pdf",
   "pagina_albo": "https://www.scuolapiccolifans.it/amministrazione-trasparente.html",
-  "scuola": "Picoli Fans Sas Di Esposito Pelella Vincenzo Impresa Sociale",
-  "codice": "NA1E242005",
+  "scuola": "Piccoli Fans Sas Di Esposito Pelella Vincenzo Impresa Sociale",
+  "codice": "NA1A420004",
   "comune": "Afragola",
   "provincia": "Napoli",
   "regione": "Campania",
@@ -22974,7 +23010,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 45.4534,
   "lon": 8.8624
  },
@@ -22992,7 +23028,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 45.4534,
   "lon": 8.8624
  },
@@ -23010,7 +23046,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-12",
+  "visto_il": "2026-12-13",
   "lat": 45.4534,
   "lon": 8.8624
  },
