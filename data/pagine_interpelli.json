@@ -2288,17 +2288,17 @@
 "visto": "2026-12-13"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/1/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-13"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-13"
@@ -2736,9 +2736,9 @@
 "visto": "2026-12-13"
 },
 "https://www.comprensivo2poggibonsi.edu.it/": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-13"
@@ -2986,7 +2986,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-13"
@@ -4501,7 +4501,7 @@
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
-"visto": "2026-12-12"
+"visto": "2026-12-13"
 },
 "https://www.icluiginono.edu.it/": {
 "codice": "VEIC868002",
@@ -4533,7 +4533,7 @@
 "nome": "Manzoni",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-12"
+"visto": "2026-12-13"
 },
 "https://www.icmarinadicerveteri.edu.it/": {
 "codice": "RMIC891007",
@@ -5703,6 +5703,14 @@
 "regione": "Lazio",
 "visto": "2026-12-13"
 },
+"https://www.iisalbertibormio.edu.it/albo-online": {
+"codice": "SOIS002006",
+"comune": "Bormio",
+"nome": "I.I.S. Alberti",
+"provincia": "Sondrio",
+"regione": "Lombardia",
+"visto": "2026-12-13"
+},
 "https://www.iisbraschiquarenghi.edu.it/": {
 "codice": "RMIS051001",
 "comune": "Subiaco",
@@ -6341,7 +6349,7 @@
 "nome": "I.C. Menaggio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-12"
+"visto": "2026-12-13"
 },
 "https://www.istitutocomprensivomontale.edu.it/": {
 "codice": "PTIC81700X",
