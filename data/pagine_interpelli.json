@@ -1783,6 +1783,14 @@
 "regione": "Puglia",
 "visto": "2026-12-13"
 },
+"https://liceocafiero.edu.it/albo-sindacale/": {
+"codice": "BTPS15000X",
+"comune": "Barletta",
+"nome": "Liceo \"Carlo Cafiero\"",
+"provincia": "Barletta-Andria-Trani",
+"regione": "Puglia",
+"visto": "2026-12-13"
+},
 "https://liceocavalleri.edu.it/": {
 "codice": "MIPS290006",
 "comune": "Parabiago",
@@ -2978,7 +2986,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-13"
@@ -2986,7 +2994,7 @@
 "https://www.convittocolletta.edu.it/category/avvisi/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-13"
@@ -6829,7 +6837,7 @@
 "nome": "Liceo Artistico E Linguistico Picasso",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-11"
+"visto": "2026-12-13"
 },
 "https://www.liceopaleocapa.edu.it/": {
 "codice": "ROPS01000P",
@@ -6853,7 +6861,7 @@
 "nome": "IS \"Gobetti\"",
 "provincia": "Verbano-Cusio-Ossola",
 "regione": "Piemonte",
-"visto": "2026-12-12"
+"visto": "2026-12-13"
 },
 "https://www.liceoscientificogalilei.edu.it/": {
 "codice": "RMPS130006",
@@ -7117,7 +7125,7 @@
 "nome": "Vendramin Corner",
 "provincia": "Venezia",
 "regione": "Veneto",
-"visto": "2026-12-12"
+"visto": "2026-12-13"
 },
 "https://www.quintoicpadova.edu.it/albo-online": {
 "codice": "PDIC882006",
