@@ -93,7 +93,7 @@
   "provincia": "Catanzaro",
   "url": "https://www.istruzione.calabria.it/catanzaro/category/nca/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 1
  },
  {
   "provincia": "Chieti/Pescara",
@@ -141,7 +141,7 @@
   "provincia": "Foggia",
   "url": "https://www.ustfoggia.it/",
   "esito": "ok",
-  "interpelli": 162
+  "interpelli": 164
  },
  {
   "provincia": "Frosinone",
@@ -165,7 +165,7 @@
   "provincia": "Grosseto",
   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
   "esito": "ok",
-  "interpelli": 10
+  "interpelli": 5
  },
  {
   "provincia": "Imperia",
@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 3
  },
  {
   "provincia": "Macerata",
@@ -273,7 +273,7 @@
   "provincia": "Padova",
   "url": "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/",
   "esito": "ok",
-  "interpelli": 35
+  "interpelli": 34
  },
  {
   "provincia": "Palermo/Ragusa",
@@ -315,7 +315,7 @@
   "provincia": "Pistoia",
   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
   "esito": "ok",
-  "interpelli": 10
+  "interpelli": 9
  },
  {
   "provincia": "Pordenone",
@@ -333,7 +333,7 @@
   "provincia": "Ravenna",
   "url": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
   "esito": "ok",
-  "interpelli": 173
+  "interpelli": 174
  },
  {
   "provincia": "Reggio Calabria",
@@ -405,7 +405,7 @@
   "provincia": "Taranto",
   "url": "https://www.usptaranto.it/",
   "esito": "ok",
-  "interpelli": 5
+  "interpelli": 6
  },
  {
   "provincia": "Teramo",
