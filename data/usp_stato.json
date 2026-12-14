@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 3
+  "interpelli": 0
  },
  {
   "provincia": "Macerata",
@@ -393,7 +393,7 @@
   "provincia": "Siena",
   "url": "https://www.uspsi.it/?cat=264",
   "esito": "ok",
-  "interpelli": 4
+  "interpelli": 3
  },
  {
   "provincia": "Siracusa",
@@ -477,7 +477,7 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 31
+  "interpelli": 32
  },
  {
   "provincia": "Bari",

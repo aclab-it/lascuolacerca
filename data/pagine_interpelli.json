@@ -2994,7 +2994,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVMM007002",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Convitto Colletta Sec Di I Gr.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-14"
@@ -3605,6 +3605,14 @@
 "nome": "IC \"Filippo Maria Beltrami\"",
 "provincia": "Verbano-Cusio-Ossola",
 "regione": "Piemonte",
+"visto": "2026-12-14"
+},
+"https://www.icbonatibondeno.edu.it/amministrazione-trasparente": {
+"codice": "FEIC802005",
+"comune": "Bondeno",
+"nome": "I.C. \"T.Bonati\" - Bondeno",
+"provincia": "Ferrara",
+"regione": "Emilia Romagna",
 "visto": "2026-12-14"
 },
 "https://www.icborgosangiuseppe.edu.it/": {
@@ -4879,6 +4887,22 @@
 "regione": "Lazio",
 "visto": "2026-12-14"
 },
+"https://www.icpiossasco1.edu.it/": {
+"codice": "TOIC8AE005",
+"comune": "Piossasco",
+"nome": "I.C. Piossasco I",
+"provincia": "Torino",
+"regione": "Piemonte",
+"visto": "2026-12-14"
+},
+"https://www.icpiossasco1.edu.it/#view-primo-livello-didattica--view-display-id-block-didattica--pane-scuola-primaria-g-ungaretti-scuola-primaria-gramsci": {
+"codice": "TOIC8AE005",
+"comune": "Piossasco",
+"nome": "I.C. Piossasco I",
+"provincia": "Torino",
+"regione": "Piemonte",
+"visto": "2026-12-14"
+},
 "https://www.icpontalpi.edu.it/novita/albo-pretorio": {
 "codice": "BLIC823004",
 "comune": "Ponte Nelle Alpi",
@@ -5437,7 +5461,7 @@
 "nome": "IC Di Mestrino",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-12"
+"visto": "2026-12-14"
 },
 "https://www.icsmorantefilzi.edu.it/amministrazione-trasparente": {
 "codice": "MIIC80900T",
@@ -5613,7 +5637,7 @@
 "nome": "I.C. \"M.Valgimigli\" - Mezzano",
 "provincia": "Ravenna",
 "regione": "Emilia Romagna",
-"visto": "2026-12-13"
+"visto": "2026-12-14"
 },
 "https://www.icvenasca-costigliole.edu.it/albo-online": {
 "codice": "CNIC826003",
@@ -6045,7 +6069,7 @@
 "nome": "Citta' Di Luino - Carlo Volonte'",
 "provincia": "Varese",
 "regione": "Lombardia",
-"visto": "2026-12-13"
+"visto": "2026-12-14"
 },
 "https://www.isismajoranafascitelli.edu.it/": {
 "codice": "ISIS01200R",
@@ -6381,7 +6405,7 @@
 "nome": "I.C. Menaggio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-13"
+"visto": "2026-12-14"
 },
 "https://www.istitutocomprensivomontale.edu.it/": {
 "codice": "PTIC81700X",
@@ -7117,6 +7141,14 @@
 "nome": "Liceo Scientifico Sezione Ad Indrizzo Sportivo \"Prealpi\"",
 "provincia": "Varese",
 "regione": "Lombardia",
+"visto": "2026-12-14"
+},
+"https://www.primocolle.edu.it/": {
+"codice": "SIIC827005",
+"comune": "Colle Di Val D'Elsa",
+"nome": "1 - Antonio Salvetti Colle V.E.",
+"provincia": "Siena",
+"regione": "Toscana",
 "visto": "2026-12-14"
 },
 "https://www.primoicdesenzano.edu.it/": {
