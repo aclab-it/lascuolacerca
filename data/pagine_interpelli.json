@@ -807,6 +807,14 @@
 "regione": "Toscana",
 "visto": "2026-12-14"
 },
+"https://icdovizibibbiena.edu.it/": {
+"codice": "ARIC82800R",
+"comune": "Bibbiena",
+"nome": "IC \"B.Dovizi\" Bibbiena",
+"provincia": "Arezzo",
+"regione": "Toscana",
+"visto": "2026-12-14"
+},
 "https://icfanellimarini.edu.it/": {
 "codice": "RMIC834003",
 "comune": "Roma",
@@ -2986,7 +2994,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVMM007002",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Convitto Colletta Sec Di I Gr.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-14"
@@ -3157,7 +3165,7 @@
 "nome": "I.C. L. Da Vinci Somma Lombardo",
 "provincia": "Varese",
 "regione": "Lombardia",
-"visto": "2026-12-12"
+"visto": "2026-12-14"
 },
 "https://www.deamicis-manzoni.edu.it/": {
 "codice": "ALIC82700E",
@@ -3165,7 +3173,7 @@
 "nome": "Alessandria De Amicis/Manzoni",
 "provincia": "Alessandria",
 "regione": "Piemonte",
-"visto": "2026-12-13"
+"visto": "2026-12-14"
 },
 "https://www.defranceschipacinotti.edu.it/": {
 "codice": "PTRA010008",
@@ -3229,7 +3237,7 @@
 "nome": "Istituto Tecnico E Liceo - E. Conti",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-13"
+"visto": "2026-12-14"
 },
 "https://www.ettoremajorana.edu.it/": {
 "codice": "BGIS01700A",
@@ -3317,7 +3325,7 @@
 "nome": "Giovanni Falcone",
 "provincia": "Mantova",
 "regione": "Lombardia",
-"visto": "2026-12-13"
+"visto": "2026-12-14"
 },
 "https://www.gmarconi4.edu.it/servizio/albo-online/": {
 "codice": "NAEE332005",
@@ -4509,7 +4517,7 @@
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
-"visto": "2026-12-13"
+"visto": "2026-12-14"
 },
 "https://www.icluiginono.edu.it/": {
 "codice": "VEIC868002",
@@ -5261,7 +5269,7 @@
 "nome": "I.C. Donna Lelia Caetani",
 "provincia": "Latina",
 "regione": "Lazio",
-"visto": "2026-12-13"
+"visto": "2026-12-14"
 },
 "https://www.icserrariccosantolcese.edu.it/": {
 "codice": "GEIC804001",
@@ -5269,7 +5277,7 @@
 "nome": "I.C. Serra Ricco'",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-13"
+"visto": "2026-12-14"
 },
 "https://www.icsestu.edu.it/albo-online": {
 "codice": "CAIC89400B",
@@ -5357,7 +5365,7 @@
 "nome": "I.C. Sigillo",
 "provincia": "Perugia",
 "regione": "Umbria",
-"visto": "2026-12-13"
+"visto": "2026-12-14"
 },
 "https://www.icsinopoliferrini.edu.it/": {
 "codice": "RMIC8EB00L",
