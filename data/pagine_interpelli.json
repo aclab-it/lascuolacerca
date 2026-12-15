@@ -2655,6 +2655,14 @@
 "regione": "Toscana",
 "visto": "2026-12-15"
 },
+"https://www.calabreselevi.edu.it/": {
+"codice": "VRIS016005",
+"comune": "San Pietro In Cariano",
+"nome": "\"L. Calabrese - P. Levi\"",
+"provincia": "Verona",
+"regione": "Veneto",
+"visto": "2026-12-15"
+},
 "https://www.calvipd.edu.it/": {
 "codice": "PDTD01000N",
 "comune": "Padova",
@@ -2994,7 +3002,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVPC040003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Lc Cl.Annesso Conv.Naz.Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-15"
@@ -3082,7 +3090,7 @@
 "https://www.cpiagavardo.edu.it/": {
 "codice": "BSMM205007",
 "comune": "Calcinato",
-"nome": "I.C. Giulio Bevilacqua",
+"nome": "CPIA 2 Brescia",
 "provincia": "Brescia",
 "regione": "Lombardia",
 "visto": "2026-12-15"
@@ -3383,6 +3391,14 @@
 "regione": "Emilia Romagna",
 "visto": "2026-12-15"
 },
+"https://www.ic-divisionejulia.edu.it/": {
+"codice": "TSIC813004",
+"comune": "Trieste",
+"nome": "IST. Compr. Divisione Julia",
+"provincia": "Trieste",
+"regione": "Friuli-Venezia G.",
+"visto": "2026-12-15"
+},
 "https://www.ic-margheritahack.edu.it/albo-online": {
 "codice": "VEIC861007",
 "comune": "Spinea",
@@ -3645,7 +3661,7 @@
 "nome": "Cuneo Borgo San Giuseppe",
 "provincia": "Cuneo",
 "regione": "Piemonte",
-"visto": "2026-11-30"
+"visto": "2026-12-15"
 },
 "https://www.icbormio.edu.it/albo-online": {
 "codice": "SOIC822007",
@@ -6973,7 +6989,7 @@
 "nome": "IS \"Gobetti\"",
 "provincia": "Verbano-Cusio-Ossola",
 "regione": "Piemonte",
-"visto": "2026-12-14"
+"visto": "2026-12-15"
 },
 "https://www.liceoscientificogalilei.edu.it/": {
 "codice": "RMPS130006",
