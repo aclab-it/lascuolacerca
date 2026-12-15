@@ -208,6 +208,33 @@ def _bel_nome(nome):
     return "".join(p.lower() if i and p in PICCOLE else p for i, p in enumerate(parti)).replace("Nell'emilia", "nell'Emilia").replace("Forli'", "Forlì")
 
 
+def _ni(n):
+    return "1 interpello aperto" if n == 1 else f"{n} interpelli aperti"
+
+
+def _top(valori, k=3):
+    conta = defaultdict(int)
+    for v in valori:
+        if v:
+            conta[v] += 1
+    return ", ".join(x for x, _ in sorted(conta.items(), key=lambda x: (-x[1], x[0]))[:k])
+
+
+def _top_classi(lista):
+    return _top([c.upper() for a in lista for c in a.get("classi") or []] or [a.get("ata") for a in lista])
+
+
+def _top_prov(lista):
+    return _top([_bel_nome(a["provincia"]) for a in lista if a.get("provincia")])
+
+
+def _ultimo(lista):
+    # giorno in cui e' stato trovato l'interpello piu' recente (data_atto a volte e' sbagliata):
+    # cambia solo quando cambiano gli interpelli, quindi niente commit inutili
+    d = max((a.get("trovato_il") or "" for a in lista), default="")
+    return f"Ultimo aggiunto il {_data(d)}. " if d else ""
+
+
 def _riga_interpello(a, su):
     cosa = ", ".join(a.get("classi") or []) or (a.get("ata") and "ATA – " + a["ata"]) or "Interpello"
     if a.get("sostegno") and "sostegno" not in cosa.lower():
@@ -267,9 +294,13 @@ def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_n
         cl_qui = sorted({c.upper() for a in lista for c in a.get("classi") or []})
         nuovi[f"interpelli-docenti/{k}/"] = _pagina(
             base, 2,
-            f"Interpelli {n} – supplenze docenti e ATA | {NOME_SITO}",
-            f"Interpelli aperti nelle scuole della provincia di {n} ({r}) per supplenze di docenti e personale ATA. "
-            f"Aggiornati più volte al giorno, gratis e senza registrazione.",
+            (f"Interpelli {n}: {len(lista)} aperti, docenti e ATA | {NOME_SITO}" if lista
+             else f"Interpelli {n} – supplenze docenti e ATA | {NOME_SITO}"),
+            (f"{_ni(len(lista)).capitalize()} nelle scuole della provincia di {n} ({r})"
+             + (f", tra cui {_top_classi(lista)}" if _top_classi(lista) else "")
+             + f". {_ultimo(lista)}Aggiornati più volte al giorno, gratis e senza registrazione." if lista
+             else f"Interpelli aperti nelle scuole della provincia di {n} ({r}) per supplenze di docenti e personale ATA. "
+             f"Aggiornati più volte al giorno, gratis e senza registrazione."),
             f"Interpelli nelle scuole della provincia di {n}",
             f"Gli interpelli per supplenze pubblicati dalle scuole della provincia di {n} e dall'ufficio scolastico: "
             f"posto comune, sostegno, classi di concorso e profili ATA. "
@@ -288,8 +319,12 @@ def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_n
         prov_qui = sorted({(slug(a["provincia"]), a["provincia"]) for a in lista if a.get("provincia")}, key=lambda x: x[1])
         nuovi[f"interpelli-docenti/classe/{c.lower()}/"] = _pagina(
             base, 3,
-            f"Interpelli {nome_cl(c)} – tutta Italia | {NOME_SITO}",
-            f"Interpelli aperti per {nome_cl(c)} nelle scuole italiane. Aggiornati più volte al giorno, gratis e senza registrazione.",
+            (f"Interpelli {nome_cl(c)}: {len(lista)} aperti in Italia | {NOME_SITO}" if lista
+             else f"Interpelli {nome_cl(c)} – tutta Italia | {NOME_SITO}"),
+            (f"{_ni(len(lista)).capitalize()} per {nome_cl(c)} nelle scuole italiane"
+             + (f", anche a {_top_prov(lista)}" if _top_prov(lista) else "")
+             + f". {_ultimo(lista)}Aggiornati più volte al giorno, gratis e senza registrazione." if lista
+             else f"Interpelli aperti per {nome_cl(c)} nelle scuole italiane. Aggiornati più volte al giorno, gratis e senza registrazione."),
             f"Interpelli per {nome_cl(c)}",
             f"Gli interpelli per supplenze su {nome_cl(c)} pubblicati dalle scuole di tutta Italia. "
             + (f"Ora ce ne sono {len(lista)} aperti." if lista else ""),
