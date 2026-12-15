@@ -50,8 +50,8 @@
  {
   "provincia": "Biella",
   "url": "https://www.istruzionepiemonte.it/biella/interpelli-supplenze/",
-  "esito": "indirizzo inesistente o sito spento",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 7
  },
  {
   "provincia": "Bologna",
@@ -116,8 +116,8 @@
  {
   "provincia": "Cuneo",
   "url": "https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/",
-  "esito": "indirizzo inesistente o sito spento",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 8
  },
  {
   "provincia": "Ferrara",
@@ -141,7 +141,7 @@
   "provincia": "Foggia",
   "url": "https://www.ustfoggia.it/",
   "esito": "ok",
-  "interpelli": 164
+  "interpelli": 166
  },
  {
   "provincia": "Frosinone",
@@ -254,8 +254,8 @@
  {
   "provincia": "Novara",
   "url": "https://www.istruzionepiemonte.it/novara/interpelli-supplenze/",
-  "esito": "indirizzo inesistente o sito spento",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 1
  },
  {
   "provincia": "Nuoro",
@@ -405,7 +405,7 @@
   "provincia": "Taranto",
   "url": "https://www.usptaranto.it/",
   "esito": "ok",
-  "interpelli": 6
+  "interpelli": 7
  },
  {
   "provincia": "Teramo",
@@ -416,8 +416,8 @@
  {
   "provincia": "Torino",
   "url": "https://www.istruzionepiemonte.it/torino/interpelli-supplenze/",
-  "esito": "indirizzo inesistente o sito spento",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 6
  },
  {
   "provincia": "Trapani",
@@ -452,7 +452,7 @@
  {
   "provincia": "Vercelli",
   "url": "https://www.istruzionepiemonte.it/vercelli/tag/interpelli-supplenze/",
-  "esito": "indirizzo inesistente o sito spento",
+  "esito": "pagina non leggibile",
   "interpelli": 0
  },
  {
@@ -477,7 +477,7 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 31
+  "interpelli": 35
  },
  {
   "provincia": "Bari",

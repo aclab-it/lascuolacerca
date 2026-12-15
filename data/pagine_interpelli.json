@@ -3082,9 +3082,17 @@
 "https://www.cpiagavardo.edu.it/": {
 "codice": "BSMM205007",
 "comune": "Calcinato",
-"nome": "I.C. Giulio Bevilacqua",
+"nome": "CPIA 2 Brescia",
 "provincia": "Brescia",
 "regione": "Lombardia",
+"visto": "2026-12-15"
+},
+"https://www.cpiaisernia.edu.it/bacheca-sindacale/": {
+"codice": "ISMM11100P",
+"comune": "Isernia",
+"nome": "C.P.I.A.",
+"provincia": "Isernia",
+"regione": "Molise",
 "visto": "2026-12-15"
 },
 "https://www.cpiamantova.edu.it/": {
@@ -3120,6 +3128,14 @@
 "visto": "2026-12-15"
 },
 "https://www.cpiavenezia.edu.it/argomento/albo/": {
+"codice": "VEMM161005",
+"comune": "Dolo",
+"nome": "CPIA Di Venezia",
+"provincia": "Venezia",
+"regione": "Veneto",
+"visto": "2026-12-15"
+},
+"https://www.cpiavenezia.edu.it/argomento/bacheca-sindacale/": {
 "codice": "VEMM161005",
 "comune": "Dolo",
 "nome": "CPIA Di Venezia",
@@ -3253,7 +3269,7 @@
 "nome": "\"Ettore Majorana\"",
 "provincia": "Bergamo",
 "regione": "Lombardia",
-"visto": "2026-12-13"
+"visto": "2026-12-15"
 },
 "https://www.fermimattei.edu.it/": {
 "codice": "ISIS01300L",
@@ -3573,7 +3589,7 @@
 "nome": "I.C. \"Bari Sardo Tertenia\"",
 "provincia": "Ogliastra",
 "regione": "Sardegna",
-"visto": "2026-12-14"
+"visto": "2026-12-15"
 },
 "https://www.icbarisardo.edu.it/albo-online": {
 "codice": "NUIC86200C",
@@ -5021,7 +5037,7 @@
 "nome": "Via R. Fucini 265",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-14"
+"visto": "2026-12-15"
 },
 "https://www.icriccardomassa.edu.it/": {
 "codice": "MIIC8C300P",
@@ -5557,7 +5573,7 @@
 "nome": "I.C. \"Carlo Levi\"",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-12"
+"visto": "2026-12-15"
 },
 "https://www.ictadini.edu.it/": {
 "codice": "NOIC81000E",
@@ -6141,7 +6157,7 @@
 "nome": "I.I.S. Siniscola",
 "provincia": "Nuoro",
 "regione": "Sardegna",
-"visto": "2026-12-13"
+"visto": "2026-12-15"
 },
 "https://www.issfermiempoli.edu.it/": {
 "codice": "FIIS01600E",
@@ -6869,6 +6885,14 @@
 "nome": "I.T.T. \"G. Giorgi\"",
 "provincia": "Brindisi",
 "regione": "Puglia",
+"visto": "2026-12-15"
+},
+"https://www.kennedyovest3.edu.it/": {
+"codice": "BSIC887001",
+"comune": "Brescia",
+"nome": "IC Kennedy Ovest 3 Brescia",
+"provincia": "Brescia",
+"regione": "Lombardia",
 "visto": "2026-12-15"
 },
 "https://www.kennedyovest3.edu.it/albo-online/": {
