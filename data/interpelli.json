@@ -583,206 +583,6 @@
   "scadenza_da": "documento"
  },
  {
-  "id": "f30d75bcf5e3f98a",
-  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4814",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Alessandria De Amicis/Manzoni",
-  "codice": "ALIC82700E",
-  "comune": "Alessandria",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-15",
-  "fonte": "USP",
-  "classi": [
-   "ADAA"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-16",
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 44.909,
-  "lon": 8.6446
- },
- {
-  "id": "2201f8f30f2222ee",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4813",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Alessandria De Amicis/Manzoni",
-  "codice": "ALIC82700E",
-  "comune": "Alessandria",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-15",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-16",
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 44.909,
-  "lon": 8.6446
- },
- {
-  "id": "76fdb9f104a22eb6",
-  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4807",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Alessandria Spinetta M.Go",
-  "codice": "ALIC81700X",
-  "comune": "Alessandria",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-15",
-  "fonte": "USP",
-  "classi": [
-   "ADAA"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-16",
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 44.909,
-  "lon": 8.6446
- },
- {
-  "id": "743115244f122d3e",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4804",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Alessandria Sibilla Aleramo",
-  "codice": "ALIC83900R",
-  "comune": "Alessandria",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-15",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-16",
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 44.909,
-  "lon": 8.6446
- },
- {
-  "id": "8832a0a598f34ee2",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4801",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Viguzzolo - IST. Compr.",
-  "codice": "ALIC81200R",
-  "comune": "Casalnoceto",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-15",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-16",
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 44.9181,
-  "lon": 8.9797
- },
- {
-  "id": "f9c31c0653222e10",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4800",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Novi Ligure 2 - IST. Compr.",
-  "codice": "ALIC83000A",
-  "comune": "Basaluzzo",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-15",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-16",
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 44.7674,
-  "lon": 8.7136
- },
- {
-  "id": "5268e2f6271b26c7",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4796",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Casale M.To 2 - I.C. \"F. Negri\"",
-  "codice": "ALIC824003",
-  "comune": "Casale Monferrato",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-15",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-16",
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 45.1265,
-  "lon": 8.4617
- },
- {
-  "id": "601466fd7567b275",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4786",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Castelnuovo-Bassa Valle Scrivia",
-  "codice": "ALIC81900G",
-  "comune": "Castelnuovo Scrivia",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-15",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-16",
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 44.9756,
-  "lon": 8.8744
- },
- {
   "id": "faafaac82ee5e933",
   "titolo": "Interpello A022 Italiano, storia, geografia, nella scuola secondaria di i grado – Spezzone per numero ore: 5_18 H. SETTIMANALI, supplenza temporanea fino al 10/06/2027",
   "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4792",
@@ -1348,6 +1148,206 @@
   "lon": 9.1649
  },
  {
+  "id": "f30d75bcf5e3f98a",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4814",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Alessandria De Amicis/Manzoni",
+  "codice": "ALIC82700E",
+  "comune": "Alessandria",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-15",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-16",
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 44.909,
+  "lon": 8.6446
+ },
+ {
+  "id": "2201f8f30f2222ee",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4813",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Alessandria De Amicis/Manzoni",
+  "codice": "ALIC82700E",
+  "comune": "Alessandria",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-15",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-16",
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 44.909,
+  "lon": 8.6446
+ },
+ {
+  "id": "76fdb9f104a22eb6",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4807",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Alessandria Spinetta M.Go",
+  "codice": "ALIC81700X",
+  "comune": "Alessandria",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-15",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-16",
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 44.909,
+  "lon": 8.6446
+ },
+ {
+  "id": "743115244f122d3e",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4804",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Alessandria Sibilla Aleramo",
+  "codice": "ALIC83900R",
+  "comune": "Alessandria",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-15",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-16",
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 44.909,
+  "lon": 8.6446
+ },
+ {
+  "id": "8832a0a598f34ee2",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4801",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Viguzzolo - IST. Compr.",
+  "codice": "ALIC81200R",
+  "comune": "Casalnoceto",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-15",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-16",
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 44.9181,
+  "lon": 8.9797
+ },
+ {
+  "id": "f9c31c0653222e10",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4800",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Novi Ligure 2 - IST. Compr.",
+  "codice": "ALIC83000A",
+  "comune": "Basaluzzo",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-15",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-16",
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 44.7674,
+  "lon": 8.7136
+ },
+ {
+  "id": "5268e2f6271b26c7",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4796",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Casale M.To 2 - I.C. \"F. Negri\"",
+  "codice": "ALIC824003",
+  "comune": "Casale Monferrato",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-15",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-16",
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 45.1265,
+  "lon": 8.4617
+ },
+ {
+  "id": "601466fd7567b275",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4786",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Castelnuovo-Bassa Valle Scrivia",
+  "codice": "ALIC81900G",
+  "comune": "Castelnuovo Scrivia",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-15",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-16",
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 44.9756,
+  "lon": 8.8744
+ },
+ {
   "id": "0c887cc1bff50898",
   "titolo": "Interpello Sostegno Infanzia 12.12.2026",
   "link": "https://www.icalessandriaspinetta.edu.it/interpello-sostegno-infanzia-12-12-2026/",
@@ -1441,29 +1441,28 @@
   "trovato_il": "2026-12-16"
  },
  {
-  "id": "52e551c6542b543c",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4822",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Casale M. 3 - IST. Compr",
-  "codice": "ALIC83300T",
-  "comune": "Casale Monferrato",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-16",
+  "id": "2e044c8c76e144a1",
+  "titolo": "Interpello per supplenza su classe di concorso AAAA – Scuola Infanzia posto comune.",
+  "link": "https://www.usptaranto.it/2026/12/16/interpello-per-supplenza-su-classe-di-concorso-aaaa-scuola-infanzia-posto-comune/",
+  "pagina_albo": "https://www.usptaranto.it/",
+  "scuola": "Ufficio scolastico di Taranto",
+  "codice": "",
+  "comune": "",
+  "provincia": "Taranto",
+  "regione": "Puglia",
+  "data_atto": "2026-12-28",
   "fonte": "USP",
   "classi": [
-   "ADEE"
+   "AAAA"
   ],
-  "sostegno": true,
+  "sostegno": false,
   "gradi": [
-   "primaria"
+   "infanzia"
   ],
   "scadenza": "2026-12-16",
   "ata": null,
   "trovato_il": "2026-12-16",
-  "lat": 45.1265,
-  "lon": 8.4617
+  "scadenza_da": "documento"
  },
  {
   "id": "258059c21e55d472",
@@ -1514,6 +1513,31 @@
   "trovato_il": "2026-12-16",
   "lat": 45.0717,
   "lon": 7.6781
+ },
+ {
+  "id": "52e551c6542b543c",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4822",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Casale M. 3 - IST. Compr",
+  "codice": "ALIC83300T",
+  "comune": "Casale Monferrato",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-16",
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 45.1265,
+  "lon": 8.4617
  },
  {
   "id": "86c194c27a2accae",
@@ -2213,156 +2237,6 @@
   "scadenza_da": "documento"
  },
  {
-  "id": "9891bad43d99bc36",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4844",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Alessandria \"G.Galilei\"",
-  "codice": "ALIC82500V",
-  "comune": "Alessandria",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-16",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-17",
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 44.909,
-  "lon": 8.6446
- },
- {
-  "id": "8541fa7d7476784e",
-  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4836",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Novi Ligure 3 - IST. Compr.",
-  "codice": "ALIC831006",
-  "comune": "Novi Ligure",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-16",
-  "fonte": "USP",
-  "classi": [
-   "ADAA"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-17",
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 44.765,
-  "lon": 8.7952
- },
- {
-  "id": "db6ae70f9bd2b905",
-  "titolo": "Interpello Sostegno scuola primaria – Spezzone per numero ore: 12, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4829",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Gavi - C. De Simoni",
-  "codice": "ALIC80600D",
-  "comune": "Capriata D'Orba",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-16",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-17",
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 44.7289,
-  "lon": 8.6944
- },
- {
-  "id": "fce842a25391cc8e",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4821",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Acqui Terme 2 - IST. Compr.",
-  "codice": "ALIC837005",
-  "comune": "Acqui Terme",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-16",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-17",
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 44.6812,
-  "lon": 8.464
- },
- {
-  "id": "dcd9ce2faef0e8af",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4820",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Ovada \"S. Pertini\"",
-  "codice": "ALIC82100G",
-  "comune": "Ovada",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-17",
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 44.6244,
-  "lon": 8.6377
- },
- {
-  "id": "37a022f31ecba477",
-  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4817",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Ovada \"S. Pertini\"",
-  "codice": "ALIC82100G",
-  "comune": "Ovada",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "fonte": "USP",
-  "classi": [
-   "ADAA"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-17",
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 44.6244,
-  "lon": 8.6377
- },
- {
   "id": "c943a4da7ee9f796",
   "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
   "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4832",
@@ -2734,27 +2608,6 @@
   "lon": 7.1956
  },
  {
-  "id": "ef13f486f2231b8c",
-  "titolo": "Interpello EDUCATORE Educatore – cattedra interna, supplenza temporanea fino al 20/12/2026",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4824",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vb.php",
-  "scuola": "IC \"Innocenzo Ix\"",
-  "codice": "VBIC805003",
-  "comune": "Premia",
-  "provincia": "Verbano-Cusio-Ossola",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-16",
-  "fonte": "USP",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": "2026-12-17",
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 46.3063,
-  "lon": 8.3621
- },
- {
   "id": "4c550685f4a66880",
   "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 22/12/2026",
   "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4827",
@@ -2842,6 +2695,177 @@
   "ata": null,
   "trovato_il": "2026-12-16",
   "scadenza_da": "titolo"
+ },
+ {
+  "id": "9891bad43d99bc36",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4844",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Alessandria \"G.Galilei\"",
+  "codice": "ALIC82500V",
+  "comune": "Alessandria",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-17",
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 44.909,
+  "lon": 8.6446
+ },
+ {
+  "id": "8541fa7d7476784e",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4836",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Novi Ligure 3 - IST. Compr.",
+  "codice": "ALIC831006",
+  "comune": "Novi Ligure",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-17",
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 44.765,
+  "lon": 8.7952
+ },
+ {
+  "id": "db6ae70f9bd2b905",
+  "titolo": "Interpello Sostegno scuola primaria – Spezzone per numero ore: 12, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4829",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Gavi - C. De Simoni",
+  "codice": "ALIC80600D",
+  "comune": "Capriata D'Orba",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-17",
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 44.7289,
+  "lon": 8.6944
+ },
+ {
+  "id": "fce842a25391cc8e",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4821",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Acqui Terme 2 - IST. Compr.",
+  "codice": "ALIC837005",
+  "comune": "Acqui Terme",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-17",
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 44.6812,
+  "lon": 8.464
+ },
+ {
+  "id": "dcd9ce2faef0e8af",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4820",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Ovada \"S. Pertini\"",
+  "codice": "ALIC82100G",
+  "comune": "Ovada",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-17",
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 44.6244,
+  "lon": 8.6377
+ },
+ {
+  "id": "37a022f31ecba477",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4817",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Ovada \"S. Pertini\"",
+  "codice": "ALIC82100G",
+  "comune": "Ovada",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-17",
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 44.6244,
+  "lon": 8.6377
+ },
+ {
+  "id": "ef13f486f2231b8c",
+  "titolo": "Interpello EDUCATORE Educatore – cattedra interna, supplenza temporanea fino al 20/12/2026",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4824",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vb.php",
+  "scuola": "IC \"Innocenzo Ix\"",
+  "codice": "VBIC805003",
+  "comune": "Premia",
+  "provincia": "Verbano-Cusio-Ossola",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": "2026-12-17",
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 46.3063,
+  "lon": 8.3621
  },
  {
   "id": "0e5eb26fd87b1015",
@@ -14396,10 +14420,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 17094 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 5179 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 17145 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 5195 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 5179 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 5195 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -17530,7 +17554,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6068 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 162024 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6078 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 162247 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -22005,6 +22029,50 @@
   "lon": 7.6781
  },
  {
+  "id": "8023743891059472",
+  "titolo": "interpello.POSTI DEROGA SOSTEGNO PRIMARIA",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/ARME0033/sf8jnavm25",
+  "pagina_albo": "https://www.ic4novembre.edu.it/albo-online",
+  "scuola": "Iv Novembre",
+  "codice": "ARIC83700G",
+  "comune": "Arezzo",
+  "provincia": "Arezzo",
+  "regione": "Toscana",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 43.445,
+  "lon": 11.9043
+ },
+ {
+  "id": "e294cfc471652ce1",
+  "titolo": "interpello.POSTI DEROGA SOSTEGNO PRIMARIA",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/ARME0033/sf8jnavm25?download=1",
+  "pagina_albo": "https://www.ic4novembre.edu.it/albo-online",
+  "scuola": "Iv Novembre",
+  "codice": "ARIC83700G",
+  "comune": "Arezzo",
+  "provincia": "Arezzo",
+  "regione": "Toscana",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 43.445,
+  "lon": 11.9043
+ },
+ {
   "id": "23f757a068722611",
   "titolo": "Interpello ADEE posto intero e mezzo posto fino al 30/06/2027",
   "link": "https://www.icbeltrami.edu.it/2026/12/16/interpello-adee-posto-intero-e-mezzo-posto-fino-al-30-06-2027/",
@@ -22182,6 +22250,50 @@
   "lon": 10.151
  },
  {
+  "id": "3093a35bf377b18e",
+  "titolo": "annotazione Individua docente scuola Primaria CLAUDIA SORESSI da interpello",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/PCME0003/qdu2mda22d",
+  "pagina_albo": "https://www.iclugagnanovaldarda.edu.it/albo-online",
+  "scuola": "IC Lugagnano",
+  "codice": "PCIC80400A",
+  "comune": "Vernasca",
+  "provincia": "Piacenza",
+  "regione": "Emilia Romagna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 44.7878,
+  "lon": 9.8431
+ },
+ {
+  "id": "a75feadad3a29f4c",
+  "titolo": "annotazione Individua docente scuola Primaria CLAUDIA SORESSI da interpello",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/PCME0003/qdu2mda22d?download=1",
+  "pagina_albo": "https://www.iclugagnanovaldarda.edu.it/albo-online",
+  "scuola": "IC Lugagnano",
+  "codice": "PCIC80400A",
+  "comune": "Vernasca",
+  "provincia": "Piacenza",
+  "regione": "Emilia Romagna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 44.7878,
+  "lon": 9.8431
+ },
+ {
   "id": "4c73846f3b8e5e12",
   "titolo": "interpello nazionale supplenza docente fino al 30/06/27 – classe di concorso A043 SCIENZE E TECNOLOGIE NAUTICHE 12h",
   "link": "https://www.icmadonnadellacamera.edu.it/2026/12/15/interpello-nazionale-supplenza-docente-fino-al-30-06-27-classe-di-concorso-a043-scienze-e-tecnologie-nautiche-12h/",
@@ -22202,6 +22314,72 @@
   "trovato_il": "2026-12-16",
   "lat": 40.4494,
   "lon": 17.4137
+ },
+ {
+  "id": "011565abc451cd35",
+  "titolo": "N.1 SUPPLENZA SOSTEGNO PRIMARIA",
+  "link": "https://www.icmarinadicerveteri.edu.it/wp-content/uploads/2026/12/timbro_INTERPELLO-CASTEL-GIULIANO.pdf",
+  "pagina_albo": "https://www.icmarinadicerveteri.edu.it/",
+  "scuola": "Marina Di Cerveteri",
+  "codice": "RMIC891007",
+  "comune": "Cerveteri",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": "2026-12-28",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 42.0088,
+  "lon": 12.0948
+ },
+ {
+  "id": "9e8c3517e66c2550",
+  "titolo": "N.1 SUPPLENZA SOSTEGNO PRIMARIA",
+  "link": "https://www.icmarinadicerveteri.edu.it/wp-content/uploads/2026/12/timbro_INTERPELLO-SOSTEGNO-PRIMARIA-PLESSO-VAL-VANNETO-CASTEL-GIULIANO.pdf",
+  "pagina_albo": "https://www.icmarinadicerveteri.edu.it/",
+  "scuola": "Marina Di Cerveteri",
+  "codice": "RMIC891007",
+  "comune": "Cerveteri",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": "2026-12-28",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 42.0088,
+  "lon": 12.0948
+ },
+ {
+  "id": "97fbbfcae23b4817",
+  "titolo": "N.1 SUPPLENZA PRIMARIA POSTO COMUNE",
+  "link": "https://www.icmarinadicerveteri.edu.it/wp-content/uploads/2026/12/timbro_INTERPELLO-PRIMARIA-POSTO-COMUNE.pdf",
+  "pagina_albo": "https://www.icmarinadicerveteri.edu.it/",
+  "scuola": "Marina Di Cerveteri",
+  "codice": "RMIC891007",
+  "comune": "Cerveteri",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": "2026-12-28",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 42.0088,
+  "lon": 12.0948
  },
  {
   "id": "4e8a91ab8e756482",
@@ -22698,50 +22876,6 @@
   "trovato_il": "2026-12-16",
   "lat": 44.7674,
   "lon": 8.7136
- },
- {
-  "id": "8023743891059472",
-  "titolo": "interpello.POSTI DEROGA SOSTEGNO PRIMARIA",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/ARME0033/sf8jnavm25",
-  "pagina_albo": "https://www.ic4novembre.edu.it/albo-online",
-  "scuola": "Iv Novembre",
-  "codice": "ARIC83700G",
-  "comune": "Arezzo",
-  "provincia": "Arezzo",
-  "regione": "Toscana",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 43.445,
-  "lon": 11.9043
- },
- {
-  "id": "e294cfc471652ce1",
-  "titolo": "interpello.POSTI DEROGA SOSTEGNO PRIMARIA",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/ARME0033/sf8jnavm25?download=1",
-  "pagina_albo": "https://www.ic4novembre.edu.it/albo-online",
-  "scuola": "Iv Novembre",
-  "codice": "ARIC83700G",
-  "comune": "Arezzo",
-  "provincia": "Arezzo",
-  "regione": "Toscana",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 43.445,
-  "lon": 11.9043
  },
  {
   "id": "2c66169d40c6ad0c",
