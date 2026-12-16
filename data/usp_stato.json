@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 3
+  "interpelli": 4
  },
  {
   "provincia": "Macerata",
@@ -315,7 +315,7 @@
   "provincia": "Pistoia",
   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
   "esito": "ok",
-  "interpelli": 9
+  "interpelli": 10
  },
  {
   "provincia": "Pordenone",
@@ -333,12 +333,12 @@
   "provincia": "Ravenna",
   "url": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
   "esito": "ok",
-  "interpelli": 175
+  "interpelli": 0
  },
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "indirizzo inesistente o sito spento",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -459,7 +459,7 @@
   "provincia": "Vibo Valentia",
   "url": "https://www.istruzione.calabria.it/vibovalentia/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 3
  },
  {
   "provincia": "Vicenza",
