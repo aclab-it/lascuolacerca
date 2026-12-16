@@ -2296,17 +2296,17 @@
 "visto": "2026-12-16"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/1/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-16"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-16"
@@ -2760,9 +2760,9 @@
 "visto": "2026-12-16"
 },
 "https://www.comprensivo2poggibonsi.edu.it/": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-16"
@@ -3018,7 +3018,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-16"
@@ -3026,7 +3026,7 @@
 "https://www.convittocolletta.edu.it/category/avvisi/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-16"
@@ -3373,7 +3373,7 @@
 "nome": "Giovanni Falcone",
 "provincia": "Mantova",
 "regione": "Lombardia",
-"visto": "2026-12-14"
+"visto": "2026-12-16"
 },
 "https://www.gmarconi4.edu.it/servizio/albo-online/": {
 "codice": "NAEE332005",
@@ -3560,6 +3560,14 @@
 "visto": "2026-12-01"
 },
 "https://www.icalvaromegali.edu.it/": {
+"codice": "RCIC841003",
+"comune": "Roghudi",
+"nome": "IC Corrado Alvaro-P. Megali",
+"provincia": "Reggio Calabria",
+"regione": "Calabria",
+"visto": "2026-12-16"
+},
+"https://www.icalvaromegali.edu.it/affidamento-dellincarico-in-qualita-di-esperto-esterno-r-p-d-responsabile-della-protezione-dei-dati-supporto-al-cad-amministrazione-trasparente-accessibilita-triennio/": {
 "codice": "RCIC841003",
 "comune": "Roghudi",
 "nome": "IC Corrado Alvaro-P. Megali",
@@ -3773,6 +3781,14 @@
 "nome": "IC \"Caravaggio\"",
 "provincia": "Roma",
 "regione": "Lazio",
+"visto": "2026-12-16"
+},
+"https://www.iccarduccigramsci.edu.it/": {
+"codice": "PAIC8BA00V",
+"comune": "Bagheria",
+"nome": "Carducci Gramsci",
+"provincia": "Palermo",
+"regione": "Sicilia",
 "visto": "2026-12-16"
 },
 "https://www.iccarminenicosia.edu.it/": {
@@ -4207,6 +4223,14 @@
 "regione": "Liguria",
 "visto": "2026-12-03"
 },
+"https://www.icfonzasoelamon.edu.it/": {
+"codice": "BLIC82000L",
+"comune": "Arsie'",
+"nome": "IC Fonzaso E Lamon",
+"provincia": "Belluno",
+"regione": "Veneto",
+"visto": "2026-12-16"
+},
 "https://www.icfutura.edu.it/": {
 "codice": "MIIC8EL00X",
 "comune": "Garbagnate Milanese",
@@ -4543,6 +4567,14 @@
 "regione": "Friuli-Venezia G.",
 "visto": "2026-12-15"
 },
+"https://www.iclocchiperco.edu.it/amministrazione-trasparente": {
+"codice": "GOIC814004",
+"comune": "Gorizia",
+"nome": "IC Locchi-Perco",
+"provincia": "Gorizia",
+"regione": "Friuli-Venezia G.",
+"visto": "2026-12-16"
+},
 "https://www.iclodiprimo.edu.it/": {
 "codice": "LOIC81100D",
 "comune": "Lodi",
@@ -4741,6 +4773,14 @@
 "nome": "Giuseppe Montezemolo",
 "provincia": "Roma",
 "regione": "Lazio",
+"visto": "2026-12-16"
+},
+"https://www.icmorleo.edu.it/": {
+"codice": "TAIC807007",
+"comune": "Avetrana",
+"nome": "I.C. \"Morleo\"",
+"provincia": "Taranto",
+"regione": "Puglia",
 "visto": "2026-12-16"
 },
 "https://www.icmorra.edu.it/": {
@@ -5397,7 +5437,7 @@
 "nome": "I.C. Serra Ricco'",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-15"
+"visto": "2026-12-16"
 },
 "https://www.icsestu.edu.it/albo-online": {
 "codice": "CAIC89400B",
@@ -6263,6 +6303,14 @@
 "regione": "Lombardia",
 "visto": "2026-12-16"
 },
+"https://www.istcomazzate.edu.it/amministrazione-trasparente/": {
+"codice": "VAIC806008",
+"comune": "Cazzago Brabbia",
+"nome": "I.C. Azzate \"L. Da Vinci\"",
+"provincia": "Varese",
+"regione": "Lombardia",
+"visto": "2026-12-16"
+},
 "https://www.istcomazzate.edu.it/novita/albo-online/": {
 "codice": "VAIC806008",
 "comune": "Cazzago Brabbia",
@@ -6576,7 +6624,7 @@
 "visto": "2026-12-03"
 },
 "https://www.istitutodelasalle.it/": {
-"codice": "BAPS035008",
+"codice": "BATD665005",
 "comune": "Santeramo In Colle",
 "nome": "San Giovanni Battista De La Salle",
 "provincia": "Bari",
@@ -6669,7 +6717,7 @@
 "nome": "IIS U. Masotto",
 "provincia": "Vicenza",
 "regione": "Veneto",
-"visto": "2026-12-15"
+"visto": "2026-12-16"
 },
 "https://www.istitutonarcisi.edu.it/": {
 "codice": "MIIC8CZ00E",

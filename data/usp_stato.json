@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "ok",
+  "esito": "indirizzo inesistente o sito spento",
   "interpelli": 0
  },
  {
@@ -471,13 +471,13 @@
   "provincia": "Viterbo",
   "url": "http://www.provveditoratostudiviterbo.it/DOCENTI/interpelli/INTERPELLIDOC.htm",
   "esito": "ok",
-  "interpelli": 158
+  "interpelli": 159
  },
  {
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 40
+  "interpelli": 41
  },
  {
   "provincia": "Bari",
