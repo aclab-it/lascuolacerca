@@ -663,6 +663,14 @@
 "regione": "Toscana",
 "visto": "2026-12-17"
 },
+"https://icchiuduno.edu.it/": {
+"codice": "BGIC840007",
+"comune": "Bolgare",
+"nome": "Istituto Comprensivo Chiuduno",
+"provincia": "Bergamo",
+"regione": "Lombardia",
+"visto": "2026-12-17"
+},
 "https://iccittadella.edu.it/": {
 "codice": "PDIC896004",
 "comune": "Cittadella",
@@ -758,6 +766,14 @@
 "provincia": "Lucca",
 "regione": "Toscana",
 "visto": "2026-12-01"
+},
+"https://iccortemaggiore.edu.it/": {
+"codice": "PCIC805006",
+"comune": "Villanova Sull'Arda",
+"nome": "IC Cortemaggiore",
+"provincia": "Piacenza",
+"regione": "Emilia Romagna",
+"visto": "2026-12-17"
 },
 "https://iccortona1.edu.it/": {
 "codice": "ARIC842003",
@@ -2159,6 +2175,14 @@
 "regione": "Emilia Romagna",
 "visto": "2026-12-17"
 },
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/MOIC80500Q/3": {
+"codice": "MOIC80500Q",
+"comune": "Novi Di Modena",
+"nome": "I.C. \"Gasparini\" Novi Di Modena",
+"provincia": "Modena",
+"regione": "Emilia Romagna",
+"visto": "2026-12-17"
+},
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MOIC80500Q/3#new_tab": {
 "codice": "MOIC80500Q",
 "comune": "Novi Di Modena",
@@ -3026,7 +3050,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVPC040003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Lc Cl.Annesso Conv.Naz.Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-17"
@@ -6589,7 +6613,7 @@
 "nome": "I.C. Menaggio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "https://www.istitutocomprensivomontale.edu.it/": {
 "codice": "PTIC81700X",
@@ -7446,6 +7470,22 @@
 "provincia": "Ragusa",
 "regione": "Sicilia",
 "visto": "2026-12-05"
+},
+"https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo": {
+"codice": "VRIC837002",
+"comune": "Castelnuovo Del Garda",
+"nome": "IC Castelnuovo Del Garda",
+"provincia": "Verona",
+"regione": "Veneto",
+"visto": "2026-12-17"
+},
+"https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082": {
+"codice": "VRIC837002",
+"comune": "Castelnuovo Del Garda",
+"nome": "IC Castelnuovo Del Garda",
+"provincia": "Verona",
+"regione": "Veneto",
+"visto": "2026-12-17"
 },
 "https://www.scuolagenova.it/": {
 "codice": "GEPMUO500T",
