@@ -3050,7 +3050,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVPC040003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Lc Cl.Annesso Conv.Naz.Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-17"
@@ -3293,7 +3293,7 @@
 "nome": "I.I.S.S. Einaudi-Casaregis-Galilei",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "https://www.emartinet.edu.it/": {
 "codice": "AOIP005000",
@@ -3325,7 +3325,7 @@
 "nome": "\"Ettore Majorana\"",
 "provincia": "Bergamo",
 "regione": "Lombardia",
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "https://www.fermimattei.edu.it/": {
 "codice": "ISIS01300L",
@@ -3446,6 +3446,14 @@
 "provincia": "Trieste",
 "regione": "Friuli-Venezia G.",
 "visto": "2026-12-15"
+},
+"https://www.ic-divisionejulia.edu.it/albo-online": {
+"codice": "TSIC813004",
+"comune": "Trieste",
+"nome": "IST. Compr. Divisione Julia",
+"provincia": "Trieste",
+"regione": "Friuli-Venezia G.",
+"visto": "2026-12-17"
 },
 "https://www.ic-margheritahack.edu.it/albo-online": {
 "codice": "VEIC861007",
@@ -7205,7 +7213,7 @@
 "nome": "A. Manzoni",
 "provincia": "Mantova",
 "regione": "Lombardia",
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "https://www.marconiprato.edu.it/": {
 "codice": "PORI010006",
