@@ -232,7 +232,7 @@
 "visto": "2026-12-17"
 },
 "https://convittonovara.edu.it/": {
-"codice": "NOPS07000Q",
+"codice": "NOMM00800G",
 "comune": "Novara",
 "nome": "\"Carlo Alberto\"",
 "provincia": "Novara",
@@ -1920,9 +1920,9 @@
 "visto": "2026-12-17"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/ARIC818006/1": {
-"codice": "ARIC818006",
+"codice": "ARIS022002",
 "comune": "Foiano Della Chiana",
-"nome": "I. Omnicomprensivo Marcelli",
+"nome": "I.I.S.S. Marcelli Foiano",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-17"
@@ -2488,25 +2488,25 @@
 "visto": "2026-12-17"
 },
 "https://scuolafoiano.edu.it/": {
-"codice": "ARIC818006",
+"codice": "ARIS022002",
 "comune": "Foiano Della Chiana",
-"nome": "I. Omnicomprensivo Marcelli",
+"nome": "I.I.S.S. Marcelli Foiano",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-17"
 },
 "https://scuolafoiano.edu.it/novita/albo-online/": {
-"codice": "ARIC818006",
+"codice": "ARIS022002",
 "comune": "Foiano Della Chiana",
-"nome": "I. Omnicomprensivo Marcelli",
+"nome": "I.I.S.S. Marcelli Foiano",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-17"
 },
 "https://scuolafoiano.edu.it/novita/amministrazione-trasparente-2/": {
-"codice": "ARIC818006",
+"codice": "ARIS022002",
 "comune": "Foiano Della Chiana",
-"nome": "I. Omnicomprensivo Marcelli",
+"nome": "I.I.S.S. Marcelli Foiano",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-17"
@@ -2959,6 +2959,14 @@
 "regione": "Lombardia",
 "visto": "2026-12-17"
 },
+"https://www.comune.ozzano.bo.it/it-it/novita/avvisi": {
+"codice": "BO1A134005",
+"comune": "Ozzano Dell'Emilia",
+"nome": "Gianni Rodari",
+"provincia": "Bologna",
+"regione": "Emilia Romagna",
+"visto": "2026-12-17"
+},
 "https://www.comune.ozzano.bo.it/it-it/novita/avvisi/2026/edilizia-e-lavori-pubblici": {
 "codice": "BO1A134005",
 "comune": "Ozzano Dell'Emilia",
@@ -3016,17 +3024,17 @@
 "visto": "2026-12-01"
 },
 "https://www.convittocolletta.edu.it/": {
-"codice": "AVEE007003",
+"codice": "AVPC040003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Lc Cl.Annesso Conv.Naz.Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-17"
 },
 "https://www.convittocolletta.edu.it/category/avvisi/": {
-"codice": "AVEE007003",
+"codice": "AVPC040003",
 "comune": "Avellino",
-"nome": "Scuola Prim. Annessa Conv. Naz.",
+"nome": "Lc Cl.Annesso Conv.Naz.Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-17"
@@ -3269,7 +3277,7 @@
 "nome": "Istituzione Scolastica Eugenia Martinet",
 "provincia": "Aosta",
 "regione": "Valle d'Aosta",
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "https://www.ettoreconti.edu.it/albo_pretorio.asp": {
 "codice": "MITF290008",
@@ -3701,7 +3709,7 @@
 "nome": "Cuneo Borgo San Giuseppe",
 "provincia": "Cuneo",
 "regione": "Piemonte",
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "https://www.icbormio.edu.it/albo-online": {
 "codice": "SOIC822007",
@@ -4005,7 +4013,7 @@
 "nome": "Chiusa Di Pesio - Peveragno",
 "provincia": "Cuneo",
 "regione": "Piemonte",
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "https://www.iccocchilicciananardi.it/": {
 "codice": "MSIC81000T",
@@ -4045,7 +4053,7 @@
 "nome": "IC Carlo Collodi S. Angelo L.No",
 "provincia": "Lodi",
 "regione": "Lombardia",
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "https://www.iccolozzabonfiglio.edu.it/": {
 "codice": "PAIC85100P",
@@ -5261,7 +5269,7 @@
 "nome": "IC S.Demetrio -Rocca Di Mezzo",
 "provincia": "L'Aquila",
 "regione": "Abruzzo",
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "https://www.icsanfrancescodassisibiella.it/": {
 "codice": "BIIC815007",
@@ -5735,6 +5743,14 @@
 "regione": "Veneto",
 "visto": "2026-12-17"
 },
+"https://www.ictito.it/": {
+"codice": "PZIC86300A",
+"comune": "Tito",
+"nome": "I.C. Tito",
+"provincia": "Potenza",
+"regione": "Basilicata",
+"visto": "2026-12-17"
+},
 "https://www.ictrenzano.edu.it/": {
 "codice": "BSIC860001",
 "comune": "Trenzano",
@@ -5773,6 +5789,14 @@
 "nome": "Istituto Comprensivo \"C. Zonca\"",
 "provincia": "Bergamo",
 "regione": "Lombardia",
+"visto": "2026-12-17"
+},
+"https://www.ictrino.edu.it/": {
+"codice": "VCIC80000E",
+"comune": "Asigliano Vercellese",
+"nome": "I. C. Asigliano - Trino",
+"provincia": "Vercelli",
+"regione": "Piemonte",
 "visto": "2026-12-17"
 },
 "https://www.icungarettilucca.edu.it/": {
@@ -5984,34 +6008,34 @@
 "visto": "2026-12-17"
 },
 "https://www.iisfloriani.edu.it/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-17"
 },
 "https://www.iisfloriani.edu.it/albo-pretorio/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-17"
 },
 "https://www.iisfloriani.edu.it/novita/bacheca-sindacale/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-17"
 },
 "https://www.iisfloriani.edu.it/tipologia-articolo/pon-fse-fesr-pnrr/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-17"
 },
@@ -6269,7 +6293,7 @@
 "nome": "I.I.S. Siniscola",
 "provincia": "Nuoro",
 "regione": "Sardegna",
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "https://www.issfermiempoli.edu.it/": {
 "codice": "FIIS01600E",
@@ -6581,7 +6605,7 @@
 "nome": "Baccio Da Montelupo",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "https://www.istitutocomprensivonovi2.edu.it/albo-online": {
 "codice": "ALIC83000A",
@@ -6589,7 +6613,7 @@
 "nome": "Novi Ligure 2 - IST. Compr.",
 "provincia": "Alessandria",
 "regione": "Piemonte",
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "https://www.istitutocomprensivonovi2.edu.it/amministrazione-trasparente": {
 "codice": "ALIC83000A",
@@ -6597,7 +6621,7 @@
 "nome": "Novi Ligure 2 - IST. Compr.",
 "provincia": "Alessandria",
 "regione": "Piemonte",
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "https://www.istitutocomprensivopetrarca.edu.it/": {
 "codice": "CTIC87500P",
@@ -6640,7 +6664,7 @@
 "visto": "2026-12-03"
 },
 "https://www.istitutodelasalle.it/": {
-"codice": "BATD665005",
+"codice": "BAPS035008",
 "comune": "Santeramo In Colle",
 "nome": "San Giovanni Battista De La Salle",
 "provincia": "Bari",
@@ -6733,7 +6757,7 @@
 "nome": "IIS U. Masotto",
 "provincia": "Vicenza",
 "regione": "Veneto",
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "https://www.istitutonarcisi.edu.it/": {
 "codice": "MIIC8CZ00E",
@@ -7063,6 +7087,14 @@
 "regione": "Sardegna",
 "visto": "2026-12-17"
 },
+"https://www.liceogiuliettamasina.edu.it/": {
+"codice": "RNPM02000N",
+"comune": "Rimini",
+"nome": "Liceo \"Giulietta Masina\"",
+"provincia": "Rimini",
+"regione": "Emilia Romagna",
+"visto": "2026-12-17"
+},
 "https://www.liceomoro.edu.it/": {
 "codice": "REPS03000B",
 "comune": "Reggio Nell'Emilia",
@@ -7077,7 +7109,7 @@
 "nome": "Liceo Artistico E Linguistico Picasso",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "https://www.liceopaleocapa.edu.it/": {
 "codice": "ROPS01000P",
@@ -7120,9 +7152,9 @@
 "visto": "2026-12-15"
 },
 "https://www.luigidellerba.edu.it/": {
-"codice": "BAIS08600Q",
-"comune": "Bari",
-"nome": "I.I.S.S. \"G.Cesare-D. Romanazzi\"",
+"codice": "BAIS07900L",
+"comune": "Castellana Grotte",
+"nome": "I.I.S.S. \"Luigi Dell'Erba\"",
 "provincia": "Bari",
 "regione": "Puglia",
 "visto": "2026-12-17"
@@ -7184,9 +7216,9 @@
 "visto": "2026-12-17"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "NAIC8GT00P",
-"comune": "Napoli",
-"nome": "Na - IC Michelangelo Augusto",
+"codice": "NAIC8GH00T",
+"comune": "Marano Di Napoli",
+"nome": "I.C. S.Rocco - D'Azeglio",
 "provincia": "Napoli",
 "regione": "Campania",
 "visto": "2026-12-17"
@@ -7296,9 +7328,9 @@
 "visto": "2026-12-17"
 },
 "https://www.polocelli.edu.it": {
-"codice": "PSRH02000X",
-"comune": "Pesaro",
-"nome": "IPSSAR \"S.Marta\"",
+"codice": "PSIS00400V",
+"comune": "Piobbico",
+"nome": "Omnicomprensivo Celli-Michelini Tocci",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
 "visto": "2026-12-17"
@@ -7312,9 +7344,9 @@
 "visto": "2026-12-17"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VARFIU5007",
+"codice": "VARH025001",
 "comune": "Saronno",
-"nome": "Istituto Professionale Settore Servizi \"Prealpi\"",
+"nome": "Prealpi",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-17"
@@ -7432,9 +7464,9 @@
 "visto": "2026-12-11"
 },
 "https://www.scuolesantateresa.it/": {
-"codice": "PI1E00300B",
+"codice": "PI1A033009",
 "comune": "Cascina",
-"nome": "Scuola Elementare Santa Teresa",
+"nome": "Scuola Materna Santa Teresa Cif",
 "provincia": "Pisa",
 "regione": "Toscana",
 "visto": "2026-12-17"
