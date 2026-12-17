@@ -165,7 +165,7 @@
   "provincia": "Grosseto",
   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
   "esito": "ok",
-  "interpelli": 8
+  "interpelli": 6
  },
  {
   "provincia": "Imperia",
@@ -303,7 +303,7 @@
   "provincia": "Piacenza",
   "url": "https://pc.istruzioneer.gov.it/interpelli/",
   "esito": "ok",
-  "interpelli": 52
+  "interpelli": 53
  },
  {
   "provincia": "Pisa",
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "ok",
+  "esito": "indirizzo inesistente o sito spento",
   "interpelli": 0
  },
  {
@@ -393,7 +393,7 @@
   "provincia": "Siena",
   "url": "https://www.uspsi.it/?cat=264",
   "esito": "ok",
-  "interpelli": 3
+  "interpelli": 2
  },
  {
   "provincia": "Siracusa",
@@ -417,7 +417,7 @@
   "provincia": "Torino",
   "url": "https://www.istruzionepiemonte.it/torino/interpelli-supplenze/",
   "esito": "ok",
-  "interpelli": 8
+  "interpelli": 7
  },
  {
   "provincia": "Trapani",
@@ -477,7 +477,7 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 41
+  "interpelli": 44
  },
  {
   "provincia": "Bari",
