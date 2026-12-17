@@ -3050,7 +3050,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVPC040003",
 "comune": "Avellino",
-"nome": "Lc Cl.Annesso Conv.Naz.Colletta",
+"nome": "Istituzione Educativa P. COLLETTA",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-17"
@@ -3058,7 +3058,7 @@
 "https://www.convittocolletta.edu.it/category/avvisi/": {
 "codice": "AVPC040003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Lc Cl.Annesso Conv.Naz.Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-17"
@@ -4613,7 +4613,7 @@
 "nome": "IC Locchi-Perco",
 "provincia": "Gorizia",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "https://www.iclocchiperco.edu.it/amministrazione-trasparente": {
 "codice": "GOIC814004",
@@ -5365,7 +5365,7 @@
 "nome": "I.C. Rita Levi Montalcini",
 "provincia": "Venezia",
 "regione": "Veneto",
-"visto": "2026-12-13"
+"visto": "2026-12-17"
 },
 "https://www.icscanzorosciate.edu.it/": {
 "codice": "BGIC86300X",
@@ -5765,6 +5765,14 @@
 "nome": "IC 2 - Tina Merlin",
 "provincia": "Belluno",
 "regione": "Veneto",
+"visto": "2026-12-17"
+},
+"https://www.ictito.edu.it/": {
+"codice": "PZIC86300A",
+"comune": "Tito",
+"nome": "I.C. Tito",
+"provincia": "Potenza",
+"regione": "Basilicata",
 "visto": "2026-12-17"
 },
 "https://www.ictito.it/": {
@@ -7229,7 +7237,7 @@
 "nome": "\"Maurolico\" Messina",
 "provincia": "Messina",
 "regione": "Sicilia",
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "https://www.melzoscuole.edu.it/": {
 "codice": "MIIC8E300X",

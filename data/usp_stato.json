@@ -260,7 +260,7 @@
  {
   "provincia": "Nuoro",
   "url": "https://www.csanuoro.it/wp2019/",
-  "esito": "ok",
+  "esito": "indirizzo inesistente o sito spento",
   "interpelli": 0
  },
  {
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "indirizzo inesistente o sito spento",
+  "esito": "ok",
   "interpelli": 0
  },
  {
