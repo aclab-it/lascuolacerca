@@ -829,6 +829,8 @@ def salva_interpelli(trovati_lista, n_scuole, completo):
     nuovi = [it for id_, it in trovati.items() if id_ not in vecchi]
     for id_, it in vecchi.items():  # scuole non lette in questo giro: li tiene finche' validi
         nome_file = urlparse(it.get("link", "")).path.rsplit("/", 1)[-1]
+        if id_ not in trovati and it.get("pagina_albo") in PIEMONTE_LETTI:
+            continue  # l'USR Piemonte non lo da' piu' come aperto (chiuso o cancellato): il dettaglio sarebbe vuoto
         if id_ not in trovati and ip_mod.classifica(it.get("titolo", ""), it.get("titolo", "") + " " + nome_file):
             trovati[id_] = it
     try:  # scadenza letta dal documento per chi non la ha nel titolo
@@ -1095,6 +1097,8 @@ def leggi_mim_lombardia():
 PIEMONTE_AMBITI = {"al": "Alessandria", "at": "Asti", "bi": "Biella", "cn": "Cuneo", "no": "Novara",
                    "to": "Torino", "vb": "Verbano-Cusio-Ossola", "vc": "Vercelli"}
 PIEMONTE_URL = "https://servizi.istruzionepiemonte.it/interpello{anno}/ric_interpello_ambito_{sigla}.php"
+# elenchi provinciali letti in questo giro: per queste province vale solo cio' che l'USR dice ora "aperto"
+PIEMONTE_LETTI = set()
 CDC_GRADI = {"AAAA": ("infanzia", False), "EEEE": ("primaria", False), "ADAA": ("infanzia", True),
              "ADEE": ("primaria", True), "ADMM": ("secondaria I grado", True), "ADSS": ("secondaria II grado", True)}
 
@@ -1130,6 +1134,7 @@ def leggi_piemonte(istituti_per_codice=None):
         if not soup:
             print(f"  Piemonte {provincia}: elenco non raggiungibile")
             continue
+        PIEMONTE_LETTI.add(url)
         n = 0
         for tr in soup.find_all("tr"):
             celle = tr.find_all("td")
