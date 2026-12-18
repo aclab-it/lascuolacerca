@@ -29,7 +29,7 @@
 "nome": "I.C. Pisacane",
 "provincia": "Latina",
 "regione": "Lazio",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "http://www.vallauri.edu/public/ita/pagina.asp?pagina=AlboPretorio24": {
 "codice": "CNIS01700C",
@@ -152,6 +152,14 @@
 "visto": "2026-12-18"
 },
 "https://comprensivocherasco.edu.it/": {
+"codice": "CNIC825007",
+"comune": "Narzole",
+"nome": "Cherasco \"Sebastiano Taricco\"",
+"provincia": "Cuneo",
+"regione": "Piemonte",
+"visto": "2026-12-18"
+},
+"https://comprensivocherasco.edu.it/novita/albo_online_portal/": {
 "codice": "CNIC825007",
 "comune": "Narzole",
 "nome": "Cherasco \"Sebastiano Taricco\"",
@@ -741,7 +749,7 @@
 "nome": "IST. Comprensivo Como Rebbio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://iccomprensivofucecchio.edu.it/": {
 "codice": "FIIC87700T",
@@ -1751,6 +1759,14 @@
 "regione": "Piemonte",
 "visto": "2026-12-18"
 },
+"https://istitutocomprensivodipray.edu.it/novita/albo_online_portal/": {
+"codice": "BIIC802005",
+"comune": "Crevacuore",
+"nome": "IC Pray",
+"provincia": "Biella",
+"regione": "Piemonte",
+"visto": "2026-12-18"
+},
 "https://istitutocomprensivoprimosora.edu.it/": {
 "codice": "FRIC849002",
 "comune": "Sora",
@@ -1936,9 +1952,9 @@
 "visto": "2026-12-18"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/ARIC818006/1": {
-"codice": "ARIS022002",
+"codice": "ARIC818006",
 "comune": "Foiano Della Chiana",
-"nome": "I.I.S.S. Marcelli Foiano",
+"nome": "I. Omnicomprensivo Marcelli",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-18"
@@ -2320,17 +2336,17 @@
 "visto": "2026-12-18"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/1/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC828001",
-"comune": "Casole D'Elsa",
-"nome": "2 - Arnolfo Di Cambio - Colle V",
+"codice": "SIIC826009",
+"comune": "Poggibonsi",
+"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-18"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC828001",
-"comune": "Casole D'Elsa",
-"nome": "2 - Arnolfo Di Cambio - Colle V",
+"codice": "SIIC826009",
+"comune": "Poggibonsi",
+"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-18"
@@ -2512,25 +2528,25 @@
 "visto": "2026-12-18"
 },
 "https://scuolafoiano.edu.it/": {
-"codice": "ARIS022002",
+"codice": "ARIC818006",
 "comune": "Foiano Della Chiana",
-"nome": "I.I.S.S. Marcelli Foiano",
+"nome": "I. Omnicomprensivo Marcelli",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-18"
 },
 "https://scuolafoiano.edu.it/novita/albo-online/": {
-"codice": "ARIS022002",
+"codice": "ARIC818006",
 "comune": "Foiano Della Chiana",
-"nome": "I.I.S.S. Marcelli Foiano",
+"nome": "I. Omnicomprensivo Marcelli",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-18"
 },
 "https://scuolafoiano.edu.it/novita/amministrazione-trasparente-2/": {
-"codice": "ARIS022002",
+"codice": "ARIC818006",
 "comune": "Foiano Della Chiana",
-"nome": "I.I.S.S. Marcelli Foiano",
+"nome": "I. Omnicomprensivo Marcelli",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-18"
@@ -2784,9 +2800,9 @@
 "visto": "2026-12-18"
 },
 "https://www.comprensivo2poggibonsi.edu.it/": {
-"codice": "SIIC828001",
-"comune": "Casole D'Elsa",
-"nome": "2 - Arnolfo Di Cambio - Colle V",
+"codice": "SIIC826009",
+"comune": "Poggibonsi",
+"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-18"
@@ -3048,17 +3064,17 @@
 "visto": "2026-12-01"
 },
 "https://www.convittocolletta.edu.it/": {
-"codice": "AVPC040003",
+"codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Lc Cl.Annesso Conv.Naz.Colletta",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-18"
 },
 "https://www.convittocolletta.edu.it/category/avvisi/": {
-"codice": "AVPC040003",
+"codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Lc Cl.Annesso Conv.Naz.Colletta",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-18"
@@ -3245,7 +3261,7 @@
 "nome": "I.C. L. Da Vinci Somma Lombardo",
 "provincia": "Varese",
 "regione": "Lombardia",
-"visto": "2026-12-15"
+"visto": "2026-12-18"
 },
 "https://www.deamicis-manzoni.edu.it/": {
 "codice": "ALIC82700E",
@@ -3325,7 +3341,7 @@
 "nome": "\"Ettore Majorana\"",
 "provincia": "Bergamo",
 "regione": "Lombardia",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.fermimattei.edu.it/": {
 "codice": "ISIS01300L",
@@ -3709,7 +3725,7 @@
 "nome": "IC Basiano",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icbattelli.edu.it/servizio/albo-online/": {
 "codice": "RNIC811008",
@@ -4205,7 +4221,7 @@
 "nome": "Istituto Comprensivo Delianuova",
 "provincia": "Reggio Calabria",
 "regione": "Calabria",
-"visto": "2026-12-16"
+"visto": "2026-12-18"
 },
 "https://www.icdelianuova.edu.it/albo-online": {
 "codice": "RCIC817006",
@@ -4621,7 +4637,7 @@
 "nome": "IC Locchi-Perco",
 "provincia": "Gorizia",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.iclocchiperco.edu.it/amministrazione-trasparente": {
 "codice": "GOIC814004",
@@ -4629,7 +4645,7 @@
 "nome": "IC Locchi-Perco",
 "provincia": "Gorizia",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-16"
+"visto": "2026-12-18"
 },
 "https://www.iclodiprimo.edu.it/": {
 "codice": "LOIC81100D",
@@ -4669,7 +4685,7 @@
 "nome": "IC Longare \"Bizio\"",
 "provincia": "Vicenza",
 "regione": "Veneto",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.iclongiano.edu.it/wp/": {
 "codice": "FOIC80700R",
@@ -4693,7 +4709,7 @@
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.iclugagnanovaldarda.edu.it/albo-online": {
 "codice": "PCIC80400A",
@@ -4701,7 +4717,7 @@
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
-"visto": "2026-12-16"
+"visto": "2026-12-18"
 },
 "https://www.icluiginono.edu.it/": {
 "codice": "VEIC868002",
@@ -4733,7 +4749,7 @@
 "nome": "Manzoni",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icmarinadicerveteri.edu.it/": {
 "codice": "RMIC891007",
@@ -5181,7 +5197,7 @@
 "nome": "Reggiolo",
 "provincia": "Reggio Emilia",
 "regione": "Emilia Romagna",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icrenatofucini.edu.it/": {
 "codice": "RMIC821001",
@@ -5301,7 +5317,7 @@
 "nome": "IC S.Demetrio -Rocca Di Mezzo",
 "provincia": "L'Aquila",
 "regione": "Abruzzo",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icsanfrancescodassisibiella.it/": {
 "codice": "BIIC815007",
@@ -5309,7 +5325,7 @@
 "nome": "\"San Francesco D'Assisi\"",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icsanfrancescopetrarca.edu.it/": {
 "codice": "FGIC892007",
@@ -5373,7 +5389,7 @@
 "nome": "I.C. Rita Levi Montalcini",
 "provincia": "Venezia",
 "regione": "Veneto",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icscanzorosciate.edu.it/": {
 "codice": "BGIC86300X",
@@ -5448,25 +5464,25 @@
 "visto": "2026-12-18"
 },
 "https://www.icsenatoremdu.it/": {
-"codice": "SAIC8CA003",
-"comune": "Scafati",
-"nome": "IC \"Senatore Martiri\" Scafati",
+"codice": "SAIC8CE00A",
+"comune": "Salerno",
+"nome": "IC \"Barra - Mari\" Salerno",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-18"
 },
 "https://www.icsenatoremdu.it/albo-sindacale/": {
-"codice": "SAIC8CA003",
-"comune": "Scafati",
-"nome": "IC \"Senatore Martiri\" Scafati",
+"codice": "SAIC8CE00A",
+"comune": "Salerno",
+"nome": "IC \"Barra - Mari\" Salerno",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-18"
 },
 "https://www.icsenatoremdu.it/servizio/la-segreteria-comunica/": {
-"codice": "SAIC8CA003",
-"comune": "Scafati",
-"nome": "IC \"Senatore Martiri\" Scafati",
+"codice": "SAIC8CE00A",
+"comune": "Salerno",
+"nome": "IC \"Barra - Mari\" Salerno",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-18"
@@ -5485,7 +5501,7 @@
 "nome": "I.C. Donna Lelia Caetani",
 "provincia": "Latina",
 "regione": "Lazio",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icserrariccosantolcese.edu.it/": {
 "codice": "GEIC804001",
@@ -5581,7 +5597,7 @@
 "nome": "I.C. Sigillo",
 "provincia": "Perugia",
 "regione": "Umbria",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icsinopoliferrini.edu.it/": {
 "codice": "RMIC8EB00L",
@@ -5853,7 +5869,7 @@
 "nome": "I.C. \"M.Valgimigli\" - Mezzano",
 "provincia": "Ravenna",
 "regione": "Emilia Romagna",
-"visto": "2026-12-15"
+"visto": "2026-12-18"
 },
 "https://www.icvenasca-costigliole.edu.it/albo-online": {
 "codice": "CNIC826003",
@@ -6048,34 +6064,34 @@
 "visto": "2026-12-18"
 },
 "https://www.iisfloriani.edu.it/": {
-"codice": "MBIS024001",
-"comune": "Vimercate",
-"nome": "IIS \"Virgilio Floriani\"",
-"provincia": "Monza E Della Brianza",
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
 "regione": "Lombardia",
 "visto": "2026-12-18"
 },
 "https://www.iisfloriani.edu.it/albo-pretorio/": {
-"codice": "MBIS024001",
-"comune": "Vimercate",
-"nome": "IIS \"Virgilio Floriani\"",
-"provincia": "Monza E Della Brianza",
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
 "regione": "Lombardia",
 "visto": "2026-12-18"
 },
 "https://www.iisfloriani.edu.it/novita/bacheca-sindacale/": {
-"codice": "MBIS024001",
-"comune": "Vimercate",
-"nome": "IIS \"Virgilio Floriani\"",
-"provincia": "Monza E Della Brianza",
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
 "regione": "Lombardia",
 "visto": "2026-12-18"
 },
 "https://www.iisfloriani.edu.it/tipologia-articolo/pon-fse-fesr-pnrr/": {
-"codice": "MBIS024001",
-"comune": "Vimercate",
-"nome": "IIS \"Virgilio Floriani\"",
-"provincia": "Monza E Della Brianza",
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
 "regione": "Lombardia",
 "visto": "2026-12-18"
 },
@@ -6165,7 +6181,7 @@
 "nome": "I.I.S.S. \"Amerigo Vespucci\"",
 "provincia": "Bari",
 "regione": "Puglia",
-"visto": "2026-12-16"
+"visto": "2026-12-18"
 },
 "https://www.iisvittorioveneto.edu.it/": {
 "codice": "TVIS00700P",
@@ -6333,7 +6349,7 @@
 "nome": "I.I.S. Siniscola",
 "provincia": "Nuoro",
 "regione": "Sardegna",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.issfermiempoli.edu.it/": {
 "codice": "FIIS01600E",
@@ -6501,7 +6517,7 @@
 "nome": "IC Borsi",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.istitutocomprensivobosa.edu.it/": {
 "codice": "ORIC82800C",
@@ -6629,7 +6645,7 @@
 "nome": "I.C. Menaggio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.istitutocomprensivomontale.edu.it/": {
 "codice": "PTIC81700X",
@@ -6645,7 +6661,7 @@
 "nome": "Baccio Da Montelupo",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.istitutocomprensivonovi2.edu.it/albo-online": {
 "codice": "ALIC83000A",
@@ -7005,7 +7021,7 @@
 "nome": "Iti Marconi-Padova",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-15"
+"visto": "2026-12-18"
 },
 "https://www.ititortoli.edu.it/albo-online": {
 "codice": "NUIS007004",
@@ -7149,7 +7165,7 @@
 "nome": "Liceo Artistico E Linguistico Picasso",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.liceopaleocapa.edu.it/": {
 "codice": "ROPS01000P",
@@ -7173,7 +7189,7 @@
 "nome": "IS \"Gobetti\"",
 "provincia": "Verbano-Cusio-Ossola",
 "regione": "Piemonte",
-"visto": "2026-12-15"
+"visto": "2026-12-18"
 },
 "https://www.liceoscientificogalilei.edu.it/": {
 "codice": "RMPS130006",
@@ -7189,7 +7205,7 @@
 "nome": "IIS J. Linussio",
 "provincia": "Udine",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.luigidellerba.edu.it/": {
 "codice": "BAIS07900L",
@@ -7256,11 +7272,11 @@
 "visto": "2026-12-18"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "NAIC8GH00T",
-"comune": "Marano Di Napoli",
-"nome": "I.C. S.Rocco - D'Azeglio",
-"provincia": "Napoli",
-"regione": "Campania",
+"codice": "RIPS070005",
+"comune": "Fara In Sabina",
+"nome": "Liceo Classico Scientifico L. Rocci",
+"provincia": "Rieti",
+"regione": "Lazio",
 "visto": "2026-12-18"
 },
 "https://www.modugno.edu.it/": {
@@ -7373,7 +7389,7 @@
 "nome": "Omnicomprensivo Celli-Michelini Tocci",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.polocelli.edu.it/": {
 "codice": "PSRH02000X",
@@ -7384,9 +7400,9 @@
 "visto": "2026-12-18"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VARH025001",
+"codice": "VAPS6M5003",
 "comune": "Saronno",
-"nome": "Prealpi",
+"nome": "Liceo Scientifico Sezione Ad Indrizzo Sportivo \"Prealpi\"",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-18"
