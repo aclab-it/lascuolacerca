@@ -679,6 +679,22 @@
 "regione": "Lombardia",
 "visto": "2026-12-18"
 },
+"https://icchiuduno.edu.it/novita/albo_online_portal/": {
+"codice": "BGIC840007",
+"comune": "Bolgare",
+"nome": "Istituto Comprensivo Chiuduno",
+"provincia": "Bergamo",
+"regione": "Lombardia",
+"visto": "2026-12-18"
+},
+"https://icchiuduno.edu.it/servizio/servizi-mensa-pre-e-post-scuola-bolgare/": {
+"codice": "BGIC840007",
+"comune": "Bolgare",
+"nome": "Istituto Comprensivo Chiuduno",
+"provincia": "Bergamo",
+"regione": "Lombardia",
+"visto": "2026-12-18"
+},
 "https://iccittadella.edu.it/": {
 "codice": "PDIC896004",
 "comune": "Cittadella",
@@ -1079,6 +1095,14 @@
 "regione": "Veneto",
 "visto": "2026-12-09"
 },
+"https://iclucignano.edu.it/": {
+"codice": "ARIC833008",
+"comune": "Marciano Della Chiana",
+"nome": "Lucignano\"Rita Levi-Montalcini\"",
+"provincia": "Arezzo",
+"regione": "Toscana",
+"visto": "2026-12-18"
+},
 "https://icmalalbergo.edu.it/": {
 "codice": "BOIC825003",
 "comune": "Malalbergo",
@@ -1118,6 +1142,14 @@
 "provincia": "Mantova",
 "regione": "Lombardia",
 "visto": "2026-12-03"
+},
+"https://icmasaccio.edu.it/": {
+"codice": "ARIC827001",
+"comune": "San Giovanni Valdarno",
+"nome": "'Masaccio'",
+"provincia": "Arezzo",
+"regione": "Toscana",
+"visto": "2026-12-18"
 },
 "https://icmatteottiaprilia.edu.it/": {
 "codice": "LTIC824009",
@@ -2287,6 +2319,14 @@
 "regione": "Umbria",
 "visto": "2026-12-10"
 },
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/PRIC80600V/1/IN_PUBBLICAZIONE/0/show": {
+"codice": "PRIC80600V",
+"comune": "Montechiarugolo",
+"nome": "I.C. \"Barilli \" Montechiarugolo",
+"provincia": "Parma",
+"regione": "Emilia Romagna",
+"visto": "2026-12-18"
+},
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/PRIC83800A/7/IN_PUBBLICAZIONE/0/show": {
 "codice": "PRIC83800A",
 "comune": "Langhirano",
@@ -3066,7 +3106,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-18"
@@ -3421,7 +3461,7 @@
 "nome": "Giovanni Falcone",
 "provincia": "Mantova",
 "regione": "Lombardia",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.gmarconi4.edu.it/servizio/albo-online/": {
 "codice": "NAEE332005",
@@ -3701,7 +3741,7 @@
 "nome": "I.C. \"Bari Sardo Tertenia\"",
 "provincia": "Ogliastra",
 "regione": "Sardegna",
-"visto": "2026-12-16"
+"visto": "2026-12-18"
 },
 "https://www.icbarisardo.edu.it/albo-online": {
 "codice": "NUIC86200C",
@@ -4839,6 +4879,14 @@
 "regione": "Campania",
 "visto": "2026-12-18"
 },
+"https://www.icmontepasubio.edu.it/albo-online": {
+"codice": "VIIC83600T",
+"comune": "Valli Del Pasubio",
+"nome": "IC \"M. Pasubio\"- Torrebelvicino",
+"provincia": "Vicenza",
+"regione": "Veneto",
+"visto": "2026-12-18"
+},
 "https://www.icmontezemolo.edu.it/": {
 "codice": "RMIC83000Q",
 "comune": "Roma",
@@ -5357,7 +5405,7 @@
 "nome": "I.C. San Giovanni Battista",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-16"
+"visto": "2026-12-18"
 },
 "https://www.icsangiulio.edu.it/": {
 "codice": "NOIC804007",
@@ -5735,6 +5783,14 @@
 "regione": "Lombardia",
 "visto": "2026-12-18"
 },
+"https://www.icsviadavinci.edu.it/": {
+"codice": "MIIC8FK00P",
+"comune": "Cornaredo",
+"nome": "I.C. Via L. Da Vinci",
+"provincia": "Milano",
+"regione": "Lombardia",
+"visto": "2026-12-18"
+},
 "https://www.icsvignate.edu.it/": {
 "codice": "MIIC8BP00X",
 "comune": "Vignate",
@@ -5885,7 +5941,7 @@
 "nome": "Verdi",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icverolengo.edu.it/": {
 "codice": "TOIC85400Q",
@@ -6493,7 +6549,7 @@
 "nome": "IC Biella Iii",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.istitutocomprensivobiellatre.edu.it/albo-online": {
 "codice": "BIIC81300G",
@@ -6813,7 +6869,7 @@
 "nome": "IIS U. Masotto",
 "provincia": "Vicenza",
 "regione": "Veneto",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.istitutonarcisi.edu.it/": {
 "codice": "MIIC8CZ00E",
@@ -6895,6 +6951,14 @@
 "regione": "Toscana",
 "visto": "2026-12-18"
 },
+"https://www.istitutopisacaneponza.edu.it/": {
+"codice": "LTTD11000N",
+"comune": "Ponza",
+"nome": "I.T. C.Sez.Associata I.C. Pisacane Ponza",
+"provincia": "Latina",
+"regione": "Lazio",
+"visto": "2026-12-18"
+},
 "https://www.istitutoravascogenova.it/modulistica-scaricabile.html": {
 "codice": "GE1A022001",
 "comune": "Genova",
@@ -6902,6 +6966,14 @@
 "provincia": "Genova",
 "regione": "Liguria",
 "visto": "2026-11-28"
+},
+"https://www.istitutoriva.edu.it/albo-online": {
+"codice": "BGIS02300N",
+"comune": "Sarnico",
+"nome": "\"Serafino Riva\"",
+"provincia": "Bergamo",
+"regione": "Lombardia",
+"visto": "2026-12-18"
 },
 "https://www.istitutovergamodica.edu.it/": {
 "codice": "RGIS004004",
