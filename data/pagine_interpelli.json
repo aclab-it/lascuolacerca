@@ -479,6 +479,14 @@
 "regione": "Toscana",
 "visto": "2026-12-15"
 },
+"https://icambrogiolorenzetti.edu.it/": {
+"codice": "SIIC80700X",
+"comune": "Chiusdino",
+"nome": "Istituto Comprensivo Lorenzetti",
+"provincia": "Siena",
+"regione": "Toscana",
+"visto": "2026-12-18"
+},
 "https://icaresegelsi.edu.it/": {
 "codice": "MIIC8EC00X",
 "comune": "Arese",
@@ -3106,7 +3114,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-18"
@@ -3357,7 +3365,7 @@
 "nome": "Istituzione Scolastica Eugenia Martinet",
 "provincia": "Aosta",
 "regione": "Valle d'Aosta",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.ettoreconti.edu.it/albo_pretorio.asp": {
 "codice": "MITF290008",
@@ -5133,7 +5141,7 @@
 "nome": "I. C. Pietra Ligure",
 "provincia": "Savona",
 "regione": "Liguria",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icpiolatorre.edu.it/": {
 "codice": "RMIC846009",
@@ -5797,7 +5805,7 @@
 "nome": "I.C. \"Carlo Levi\"",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.ictadini.edu.it/": {
 "codice": "NOIC81000E",
@@ -6493,7 +6501,7 @@
 "nome": "IC Cavaglia'",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.istitutocomprensivo1alghero.edu.it/": {
 "codice": "SSIC84400P",
@@ -6853,7 +6861,7 @@
 "nome": "S.Martino Di Rosignano",
 "provincia": "Alessandria",
 "regione": "Piemonte",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.istitutoleardi.edu.it/category/avvisi/": {
 "codice": "ALVC02000D",
@@ -6861,7 +6869,7 @@
 "nome": "S.Martino Di Rosignano",
 "provincia": "Alessandria",
 "regione": "Piemonte",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.istitutomasotto.edu.it/": {
 "codice": "VIIS00400E",
@@ -7559,6 +7567,14 @@
 "regione": "Sicilia",
 "visto": "2026-12-13"
 },
+"https://www.sanmicheli.edu.it/albo-online": {
+"codice": "VRIS009002",
+"comune": "Verona",
+"nome": "IS M.Sanmicheli",
+"provincia": "Verona",
+"regione": "Veneto",
+"visto": "2026-12-18"
+},
 "https://www.sarrocchi.edu.it/wp/": {
 "codice": "SITF020002",
 "comune": "Siena",
@@ -7621,7 +7637,7 @@
 "nome": "Taglio Di Poariano Pol.Corbola",
 "provincia": "Rovigo",
 "regione": "Veneto",
-"visto": "2026-12-03"
+"visto": "2026-12-18"
 },
 "https://www.secondocircolobisceglie.edu.it/": {
 "codice": "BTEE06900L",
