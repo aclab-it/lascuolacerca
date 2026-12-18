@@ -194,7 +194,7 @@
  {
   "provincia": "Latina",
   "url": "https://lnx.csalatina.it/jclub/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -393,7 +393,7 @@
   "provincia": "Siena",
   "url": "https://www.uspsi.it/?cat=264",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 1
  },
  {
   "provincia": "Siracusa",
@@ -477,7 +477,7 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 45
+  "interpelli": 48
  },
  {
   "provincia": "Bari",
