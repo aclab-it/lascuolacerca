@@ -194,7 +194,7 @@
  {
   "provincia": "Latina",
   "url": "https://lnx.csalatina.it/jclub/",
-  "esito": "pagina non leggibile",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -315,7 +315,7 @@
   "provincia": "Pistoia",
   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
   "esito": "ok",
-  "interpelli": 10
+  "interpelli": 9
  },
  {
   "provincia": "Pordenone",
