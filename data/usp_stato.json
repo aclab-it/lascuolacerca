@@ -110,8 +110,8 @@
  {
   "provincia": "Crotone",
   "url": "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/",
-  "esito": "ok",
-  "interpelli": 8
+  "esito": "indirizzo inesistente o sito spento",
+  "interpelli": 0
  },
  {
   "provincia": "Cuneo",
@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 5
  },
  {
   "provincia": "Macerata",
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "indirizzo inesistente o sito spento",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -380,7 +380,7 @@
  {
   "provincia": "Sassari",
   "url": "http://www.uspss.it/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
