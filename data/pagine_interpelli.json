@@ -2384,17 +2384,17 @@
 "visto": "2026-12-18"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/1/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-18"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-18"
@@ -2848,9 +2848,9 @@
 "visto": "2026-12-18"
 },
 "https://www.comprensivo2poggibonsi.edu.it/": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-18"
@@ -5565,7 +5565,7 @@
 "nome": "I.C. Serra Ricco'",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icsestu.edu.it/albo-online": {
 "codice": "CAIC89400B",
@@ -5725,7 +5725,7 @@
 "nome": "IC Di Mestrino",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icsmorantefilzi.edu.it/amministrazione-trasparente": {
 "codice": "MIIC80900T",
@@ -5917,7 +5917,7 @@
 "nome": "I. C. Asigliano - Trino",
 "provincia": "Vercelli",
 "regione": "Piemonte",
-"visto": "2026-12-17"
+"visto": "2026-12-18"
 },
 "https://www.icungarettilucca.edu.it/": {
 "codice": "LUIC849005",
@@ -6645,7 +6645,7 @@
 "nome": "I.C. Cavaria \"Fermi\"",
 "provincia": "Varese",
 "regione": "Lombardia",
-"visto": "2026-12-16"
+"visto": "2026-12-18"
 },
 "https://www.istitutocomprensivocavour.edu.it/": {
 "codice": "CEIC8AQ008",
@@ -6744,6 +6744,14 @@
 "visto": "2026-12-17"
 },
 "https://www.istitutocomprensivopetrarca.edu.it/": {
+"codice": "CTIC87500P",
+"comune": "Catania",
+"nome": "IC Francesco Petrarca - Catania",
+"provincia": "Catania",
+"regione": "Sicilia",
+"visto": "2026-12-18"
+},
+"https://www.istitutocomprensivopetrarca.edu.it/albo-sindacale/": {
 "codice": "CTIC87500P",
 "comune": "Catania",
 "nome": "IC Francesco Petrarca - Catania",
