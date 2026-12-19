@@ -16,9 +16,9 @@
 <div>
   <p id="msg">Apertura dell'interpello sul sito dell'Ufficio scolastico regionale del Piemonte…</p>
   <!-- il sito dell'USR mostra l'interpello solo dopo il pulsante "Stampa" (modulo POST): lo ripetiamo noi -->
-  <form id="f" method="POST">
+  <form id="f" method="POST" enctype="multipart/form-data">
     <input type="hidden" name="progr" id="progr">
-    <input type="hidden" name="Submit" value="Stampa">
+    <input type="hidden" name="Submit" id="campo-stampa" value="Stampa">
     <button type="submit">Apri l'interpello</button>
   </form>
   <p><a href="interpelli.html">← Torna agli interpelli</a></p>
@@ -30,6 +30,8 @@ if (/^\d{4}$/.test(anno) && /^\d{1,7}$/.test(progr)) {
   const f = document.getElementById("f");
   f.action = `https://servizi.istruzionepiemonte.it/interpello${anno}/statointerpello_ambito.php`;
   document.getElementById("progr").value = progr;
+  // il server legge il numero dal testo del bottone ("Stampa 4028"): con solo "Stampa" restituisce il modello vuoto
+  document.getElementById("campo-stampa").value = "Stampa " + progr;
   f.submit();
 } else {
   document.getElementById("msg").textContent = "Collegamento non valido.";
