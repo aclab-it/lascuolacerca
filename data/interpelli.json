@@ -1461,6 +1461,48 @@
   "lon": 7.9614
  },
  {
+  "id": "6580ccc78233f8de",
+  "titolo": "Interpello 21.12.2026 PRIMARIE SOSTEGNO Prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5NzY4NDgyMiwibmJmIjoxNzk3Njg0ODIyLCJleHAiOjE3OTc2ODY2MjIsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjg4OSJ9fQ.ML_UFGCwjyfLsW1U3kExZHlOfRUI4LBf8q0GTOg6GTY",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": "2026-12-21",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [],
+  "scadenza": "2026-12-21",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "scadenza_da": "documento",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
+  "id": "e3fc122e8f96e811",
+  "titolo": "Interpello 21.12.2026 PRIMARIE SOSTEGNO Prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5NzY4NDgyMywibmJmIjoxNzk3Njg0ODIzLCJleHAiOjE3OTc2ODY2MjMsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjg4OSJ9fQ.7cTXfQ8SyWe3ZPidpKuwGudEi7C3_1E_KGuBGEmLxJQ",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": "2026-12-21",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [],
+  "scadenza": "2026-12-21",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "scadenza_da": "documento",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
   "id": "9671232ba36364fa",
   "titolo": "Interpello 21.12.2026 PRIMARIE SOSTEGNO Prot.",
   "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5NzY3NzU4NSwibmJmIjoxNzk3Njc3NTg1LCJleHAiOjE3OTc2NzkzODUsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjg4OSJ9fQ.t8x7lgaE9S06Qv8Chk_NVZQE00VcgVsGn7ISIqjl0uc",
@@ -3315,6 +3357,27 @@
   "scadenza": "2027-01-21",
   "ata": null,
   "trovato_il": "2026-11-27"
+ },
+ {
+  "id": "bf4e4c3d16b06008",
+  "titolo": "SUPPLENZA BREVE INTERPELLO PER N. 1 POSTO 18 ORE LINGUE E CULTURE STRANIERE 1^ (AM2B) FINO AL 22/01/2027",
+  "link": "https://www.mim.gov.it/web/como/-/interpello-i-c-rovellasca-7",
+  "pagina_albo": "https://www.mim.gov.it/web/como/interpelli-ricerca-supplenti",
+  "scuola": "interpello",
+  "codice": "",
+  "comune": "I.C. Rovellasca",
+  "provincia": "Como",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-19",
+  "fonte": "USP",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": "2027-01-22",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 45.6608,
+  "lon": 9.0554
  },
  {
   "id": "b34afdb01f6c173e",
@@ -6045,6 +6108,31 @@
   "lon": 7.9436
  },
  {
+  "id": "30a7de401da75a51",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4415",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
+  "scuola": "I.C. 2 Asti",
+  "codice": "ATIC817001",
+  "comune": "Asti",
+  "provincia": "Asti",
+  "regione": "Piemonte",
+  "data_atto": "2026-11-23",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-11-24",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 44.9134,
+  "lon": 8.1946
+ },
+ {
   "id": "fa7d3c801ab85d6f",
   "titolo": "Interpello per n. 1 POSTO fino al 30/06/2027 – Posto sostegno presso la scuola primaria",
   "link": "https://iclodidue.edu.it/2026/11/04/interpello-per-n-1-posto-fino-al-30-06-2027-posto-sostegno-presso-la-scuola-primaria/",
@@ -8480,6 +8568,28 @@
   "lon": 7.6781
  },
  {
+  "id": "f7b26d3e7efec815",
+  "titolo": "Servizi Web - Interpello - interpello per supplenza n. 1 posto comune scuola infanzia dal 11-12-2026 al 15-02-2027",
+  "link": "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/",
+  "pagina_albo": "https://www.icbasiano.edu.it/",
+  "scuola": "IC Basiano",
+  "codice": "MIIC8CK007",
+  "comune": "Basiano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": "2027-12-09",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 45.5811,
+  "lon": 9.4636
+ },
+ {
   "id": "6c940185425c1702",
   "titolo": "INTERPELLO SOSTEGNO PRIMARIA IN DEROGA (ADEE) 11H FINO AL 30/06/2027",
   "link": "https://www.icimprunetaprimolevi.edu.it/interpello-sostegno-primaria-in-deroga-adee-11h-fino-al-30-06-2027/",
@@ -8526,28 +8636,6 @@
   "trovato_il": "2026-12-09",
   "lat": 43.6971,
   "lon": 11.2465
- },
- {
-  "id": "f7b26d3e7efec815",
-  "titolo": "Servizi Web - Interpello - interpello per supplenza n. 1 posto comune scuola infanzia dal 11-12-2026 al 15-02-2027",
-  "link": "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/",
-  "pagina_albo": "https://www.icbasiano.edu.it/",
-  "scuola": "IC Basiano",
-  "codice": "MIIC8CK007",
-  "comune": "Basiano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": "2027-12-09",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 45.5811,
-  "lon": 9.4636
  },
  {
   "id": "a8073287d4116cc6",
@@ -10227,7 +10315,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6368 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 166188 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6380 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 166291 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -12101,50 +12189,6 @@
   "lon": 14.951
  },
  {
-  "id": "ed0d65712078eb69",
-  "titolo": "annotazione 21 Interpello primaria 30.06.2027 12h sost",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/CNME0031/dkiu3c0gua",
-  "pagina_albo": "https://www.icchiusapeveragno.edu.it/albo-online",
-  "scuola": "Chiusa Di Pesio - Peveragno",
-  "codice": "CNIC841005",
-  "comune": "Peveragno",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2027-06-30",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 44.311,
-  "lon": 7.6181
- },
- {
-  "id": "00c5c728b7e51895",
-  "titolo": "annotazione 21 Interpello primaria 30.06.2027 12h sost",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/CNME0031/dkiu3c0gua?download=1",
-  "pagina_albo": "https://www.icchiusapeveragno.edu.it/albo-online",
-  "scuola": "Chiusa Di Pesio - Peveragno",
-  "codice": "CNIC841005",
-  "comune": "Peveragno",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2027-06-30",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 44.311,
-  "lon": 7.6181
- },
- {
   "id": "4ba8503556e7a92e",
   "titolo": "AVVISO DI INTERPELLO NAZIONALE – ADEE",
   "link": "https://www.iccroceflumeri.edu.it/avviso-di-interpello-nazionale-adee/",
@@ -12461,6 +12505,50 @@
   "trovato_il": "2026-12-15",
   "lat": 40.9534,
   "lon": 17.1036
+ },
+ {
+  "id": "ed0d65712078eb69",
+  "titolo": "annotazione 21 Interpello primaria 30.06.2027 12h sost",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/CNME0031/dkiu3c0gua",
+  "pagina_albo": "https://www.icchiusapeveragno.edu.it/albo-online",
+  "scuola": "Chiusa Di Pesio - Peveragno",
+  "codice": "CNIC841005",
+  "comune": "Peveragno",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2027-06-30",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 44.311,
+  "lon": 7.6181
+ },
+ {
+  "id": "00c5c728b7e51895",
+  "titolo": "annotazione 21 Interpello primaria 30.06.2027 12h sost",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/CNME0031/dkiu3c0gua?download=1",
+  "pagina_albo": "https://www.icchiusapeveragno.edu.it/albo-online",
+  "scuola": "Chiusa Di Pesio - Peveragno",
+  "codice": "CNIC841005",
+  "comune": "Peveragno",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2027-06-30",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 44.311,
+  "lon": 7.6181
  },
  {
   "id": "4136433c8a533697",
@@ -14591,46 +14679,6 @@
   "lon": 12.0875
  },
  {
-  "id": "b97b12d65670ee87",
-  "titolo": "annotazione Interpello n. 6 Procedura preventiva per l’attivazione del servizio di Istruzione Domiciliare – Classe di concorso AM2B - LINGUE E CULTURE STRANIERE NELL'ISTRUZIONE SEC. DI I GRADO (INGLESE)",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/TOME0013/jtg8atqh65",
-  "pagina_albo": "https://www.icgassino.edu.it/amministrazione-trasparente",
-  "scuola": "I.C. Gassino Torinese",
-  "codice": "TOIC851008",
-  "comune": "Gassino Torinese",
-  "provincia": "Torino",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 45.1176,
-  "lon": 7.8382
- },
- {
-  "id": "06cf7c2e7e4aa5a8",
-  "titolo": "annotazione Interpello n. 6 Procedura preventiva per l’attivazione del servizio di Istruzione Domiciliare – Classe di concorso AM2B - LINGUE E CULTURE STRANIERE NELL'ISTRUZIONE SEC. DI I GRADO (INGLESE)",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/TOME0013/jtg8atqh65?download=1",
-  "pagina_albo": "https://www.icgassino.edu.it/amministrazione-trasparente",
-  "scuola": "I.C. Gassino Torinese",
-  "codice": "TOIC851008",
-  "comune": "Gassino Torinese",
-  "provincia": "Torino",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 45.1176,
-  "lon": 7.8382
- },
- {
   "id": "b9230015714fe5d8",
   "titolo": "Interpello preventivo SOSTEGNO primaria",
   "link": "https://www.icgussago.edu.it/albo-pretorio/interpello-preventivo-sostegno-primaria",
@@ -14673,50 +14721,6 @@
   "trovato_il": "2026-12-16",
   "lat": 45.5905,
   "lon": 10.151
- },
- {
-  "id": "3fa30d4da2d89389",
-  "titolo": "annotazione Interpello Sc. Sec. I Grado Materia Alternativa AM12 3h Fino al 09.06.2027",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/GOME0015/0kltb23440",
-  "pagina_albo": "https://www.iclocchiperco.edu.it/amministrazione-trasparente",
-  "scuola": "IC Locchi-Perco",
-  "codice": "GOIC814004",
-  "comune": "Gorizia",
-  "provincia": "Gorizia",
-  "regione": "Friuli-Venezia G.",
-  "data_atto": null,
-  "classi": [
-   "AM12"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 45.944,
-  "lon": 13.5989
- },
- {
-  "id": "ceb868d824486064",
-  "titolo": "annotazione Interpello Sc. Sec. I Grado Materia Alternativa AM12 3h Fino al 09.06.2027",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/GOME0015/0kltb23440?download=1",
-  "pagina_albo": "https://www.iclocchiperco.edu.it/amministrazione-trasparente",
-  "scuola": "IC Locchi-Perco",
-  "codice": "GOIC814004",
-  "comune": "Gorizia",
-  "provincia": "Gorizia",
-  "regione": "Friuli-Venezia G.",
-  "data_atto": null,
-  "classi": [
-   "AM12"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 45.944,
-  "lon": 13.5989
  },
  {
   "id": "4e8a91ab8e756482",
@@ -14996,6 +15000,90 @@
   "trovato_il": "2026-12-16",
   "lat": 45.3698,
   "lon": 8.647
+ },
+ {
+  "id": "b97b12d65670ee87",
+  "titolo": "annotazione Interpello n. 6 Procedura preventiva per l’attivazione del servizio di Istruzione Domiciliare – Classe di concorso AM2B - LINGUE E CULTURE STRANIERE NELL'ISTRUZIONE SEC. DI I GRADO (INGLESE)",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/TOME0013/jtg8atqh65",
+  "pagina_albo": "https://www.icgassino.edu.it/amministrazione-trasparente",
+  "scuola": "I.C. Gassino Torinese",
+  "codice": "TOIC851008",
+  "comune": "Gassino Torinese",
+  "provincia": "Torino",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 45.1176,
+  "lon": 7.8382
+ },
+ {
+  "id": "06cf7c2e7e4aa5a8",
+  "titolo": "annotazione Interpello n. 6 Procedura preventiva per l’attivazione del servizio di Istruzione Domiciliare – Classe di concorso AM2B - LINGUE E CULTURE STRANIERE NELL'ISTRUZIONE SEC. DI I GRADO (INGLESE)",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/TOME0013/jtg8atqh65?download=1",
+  "pagina_albo": "https://www.icgassino.edu.it/amministrazione-trasparente",
+  "scuola": "I.C. Gassino Torinese",
+  "codice": "TOIC851008",
+  "comune": "Gassino Torinese",
+  "provincia": "Torino",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 45.1176,
+  "lon": 7.8382
+ },
+ {
+  "id": "3fa30d4da2d89389",
+  "titolo": "annotazione Interpello Sc. Sec. I Grado Materia Alternativa AM12 3h Fino al 09.06.2027",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/GOME0015/0kltb23440",
+  "pagina_albo": "https://www.iclocchiperco.edu.it/amministrazione-trasparente",
+  "scuola": "IC Locchi-Perco",
+  "codice": "GOIC814004",
+  "comune": "Gorizia",
+  "provincia": "Gorizia",
+  "regione": "Friuli-Venezia G.",
+  "data_atto": null,
+  "classi": [
+   "AM12"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 45.944,
+  "lon": 13.5989
+ },
+ {
+  "id": "ceb868d824486064",
+  "titolo": "annotazione Interpello Sc. Sec. I Grado Materia Alternativa AM12 3h Fino al 09.06.2027",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/GOME0015/0kltb23440?download=1",
+  "pagina_albo": "https://www.iclocchiperco.edu.it/amministrazione-trasparente",
+  "scuola": "IC Locchi-Perco",
+  "codice": "GOIC814004",
+  "comune": "Gorizia",
+  "provincia": "Gorizia",
+  "regione": "Friuli-Venezia G.",
+  "data_atto": null,
+  "classi": [
+   "AM12"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 45.944,
+  "lon": 13.5989
  },
  {
   "id": "241a6871c0a4f5e7",
@@ -16197,26 +16285,6 @@
   "lon": 9.0882
  },
  {
-  "id": "b6f6da56cb84c59f",
-  "titolo": "Interpello per supplenze NEWS",
-  "link": "https://www.mossotti.it/pagine/interpello-per-supplenze",
-  "pagina_albo": "https://www.mossotti.it/",
-  "scuola": "I.T.E. \"Mossotti\"",
-  "codice": "NOTD09000R",
-  "comune": "Novara",
-  "provincia": "Novara",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-17",
-  "lat": 45.4394,
-  "lon": 8.6154
- },
- {
   "id": "99b69a3acb94c31e",
   "titolo": "2026-12-17 14206/2026 17/12/202621/12/2026 INTERPELLI INTERPELLO per n.3 posti Sostegno Primaria al 30.06.2027 e n.1 spezzone orario Sostegno al 30.06.2027 SI Ufficio Personale OTTOLINI ALICE",
   "link": "javascript:allegati(3781)",
@@ -16237,6 +16305,26 @@
   "trovato_il": "2026-12-17",
   "lat": 45.4442,
   "lon": 10.7403
+ },
+ {
+  "id": "b6f6da56cb84c59f",
+  "titolo": "Interpello per supplenze NEWS",
+  "link": "https://www.mossotti.it/pagine/interpello-per-supplenze",
+  "pagina_albo": "https://www.mossotti.it/",
+  "scuola": "I.T.E. \"Mossotti\"",
+  "codice": "NOTD09000R",
+  "comune": "Novara",
+  "provincia": "Novara",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-17",
+  "lat": 45.4394,
+  "lon": 8.6154
  },
  {
   "id": "c602099bd166d4b2",
@@ -19588,10 +19676,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 17866 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 5474 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 17891 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 5483 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 5474 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 5483 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -21266,6 +21354,50 @@
   "lon": 8.8086
  },
  {
+  "id": "3290554a56ea9f25",
+  "titolo": "annotazione InterpelloPROT.nr.7657 1posto primaria comune+IC MODIGLIANA",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/FOME0007/iddqrvohbb",
+  "pagina_albo": "https://www.icmodigliana.edu.it/albo-online",
+  "scuola": "IC Modigliana - Silvestro Lega",
+  "codice": "FOIC81400X",
+  "comune": "Modigliana",
+  "provincia": "Forli'-Cesena",
+  "regione": "Emilia Romagna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 44.1492,
+  "lon": 11.7978
+ },
+ {
+  "id": "000dcb057b0a690a",
+  "titolo": "annotazione InterpelloPROT.nr.7657 1posto primaria comune+IC MODIGLIANA",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/FOME0007/iddqrvohbb?download=1",
+  "pagina_albo": "https://www.icmodigliana.edu.it/albo-online",
+  "scuola": "IC Modigliana - Silvestro Lega",
+  "codice": "FOIC81400X",
+  "comune": "Modigliana",
+  "provincia": "Forli'-Cesena",
+  "regione": "Emilia Romagna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 44.1492,
+  "lon": 11.7978
+ },
+ {
   "id": "56e199f679428400",
   "titolo": "Interpello nazionale: seconda lingua comunitaria, Francese",
   "link": "https://www.icorosei.edu.it/interpello-nazionale-seconda-lingua-comunitaria/",
@@ -21542,5 +21674,49 @@
   "trovato_il": "2026-12-19",
   "lat": 45.0717,
   "lon": 7.6781
+ },
+ {
+  "id": "ba4f7983692fb467",
+  "titolo": "Interpello – SPEZZONE ORARIO DI 8 ORE SETTIMANALI – CLASSE DI CONCORSO A060 – TECNOLOGIA NELLA SSI",
+  "link": "https://www.mim.gov.it/web/como/-/interpello-ic-malgesini-gravedona-ed-uniti-13",
+  "pagina_albo": "https://www.mim.gov.it/web/como/interpelli-ricerca-supplenti",
+  "scuola": "INTERPELLO",
+  "codice": "",
+  "comune": "Ic Malgesini - Gravedona Ed Uniti",
+  "provincia": "Como",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-19",
+  "fonte": "USP",
+  "classi": [
+   "A060"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-19"
+ },
+ {
+  "id": "28157115f26d9e4b",
+  "titolo": "Interpello – SUPPLENZA TEMPORANEA SCUOLA DELL'INFANZIA POSTO COMUNE",
+  "link": "https://www.mim.gov.it/web/como/-/interpello-ist-comp-don-milani-20",
+  "pagina_albo": "https://www.mim.gov.it/web/como/interpelli-ricerca-supplenti",
+  "scuola": "INTERPELLO",
+  "codice": "",
+  "comune": "Ist. Comp. Don Milani",
+  "provincia": "Como",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-19",
+  "fonte": "USP",
+  "classi": [
+   "AAAA"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-19"
  }
 ]
