@@ -1150,6 +1150,13 @@ def leggi_piemonte(istituti_per_codice=None):
             scadenza = _data_it(scad)
             if scadenza and scadenza < oggi.isoformat():
                 continue
+            # molte scuole lasciano "Aperto" e mettono come scadenza la fine della supplenza (es. 4/6/2027 per un
+            # interpello di settembre): troppo lontana dalla data dell'interpello non e' una scadenza per candidarsi,
+            # quindi vale la regola generale (pochi giorni dalla data dell'interpello)
+            inizio = _data_it(data_ip)
+            if scadenza and inizio and (dt.date.fromisoformat(scadenza) - dt.date.fromisoformat(inizio)).days \
+                    > ip_mod.GIORNI_MAX_SCADENZA:
+                scadenza = None
             prog = tr.find("input", attrs={"name": "progr"})
             sigla_cdc = cdc.split(" - ")[0].strip().upper()
             classi, gradi, sostegno = ([sigla_cdc] if re.fullmatch(r"[A-Z]{4}", sigla_cdc) else []), [], False
