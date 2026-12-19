@@ -1106,16 +1106,6 @@ CDC_GRADI = {"AAAA": ("infanzia", False), "EEEE": ("primaria", False), "ADAA": (
              "ADEE": ("primaria", True), "ADMM": ("secondaria I grado", True), "ADSS": ("secondaria II grado", True)}
 
 
-def _ha_stampa(tr):
-    """True se la riga della tabella USR Piemonte ha il tasto/link 'Stampa' (bottone, input, link o icona)."""
-    for el in tr.find_all(["input", "button", "a", "img"]):
-        testo = " ".join(filter(None, [el.get_text(" ", strip=True), el.get("value"), el.get("title"), el.get("alt"),
-                                       el.get("name"), el.get("onclick"), el.get("href"), el.get("formaction")]))
-        if re.search(r"stamp", testo, re.I):
-            return True
-    return False
-
-
 def _data_it(t):
     m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", t or "")
     if not m:
@@ -1148,15 +1138,11 @@ def leggi_piemonte(istituti_per_codice=None):
             print(f"  Piemonte {provincia}: elenco non raggiungibile")
             continue
         PIEMONTE_LETTI.add(url)
-        n = senza_stampa = 0
-        righe = [tr for tr in soup.find_all("tr") if len(tr.find_all("td")) >= 10]
-        # gli interpelli veri hanno il tasto "Stampa" (il documento compilato); quelli lasciati "Aperto" senza
-        # documento no. Se la tabella non ha nessun tasto Stampa (pagina cambiata), si usa la regola delle date.
-        usa_stampa = any(_ha_stampa(tr) for tr in righe)
-        if not usa_stampa:
-            print(f"  Piemonte {provincia}: nessun tasto Stampa trovato, filtro per date")
-        for tr in righe:
+        n = 0
+        for tr in soup.find_all("tr"):
             celle = tr.find_all("td")
+            if len(celle) < 10:
+                continue
             testi = [re.sub(r"\s+", " ", c.get_text(" ", strip=True)) for c in celle]
             codice, nome, cdc, cattedra, corso, durata, data_ip, _, stato, scad = testi[:10]
             if stato.lower() != "aperto":
@@ -1164,17 +1150,13 @@ def leggi_piemonte(istituti_per_codice=None):
             scadenza = _data_it(scad)
             if scadenza and scadenza < oggi.isoformat():
                 continue
-            if usa_stampa:
-                if not _ha_stampa(tr):
-                    senza_stampa += 1
-                    continue
-            else:
-                # molte scuole mettono come scadenza la fine della supplenza (es. 4/6/2027 per un interpello di
-                # settembre): troppo lontana dalla data dell'interpello non e' una scadenza per candidarsi
-                inizio = _data_it(data_ip)
-                if scadenza and inizio and (dt.date.fromisoformat(scadenza) - dt.date.fromisoformat(inizio)).days \
-                        > ip_mod.GIORNI_MAX_SCADENZA:
-                    scadenza = None
+            # molte scuole lasciano "Aperto" e mettono come scadenza la fine della supplenza (es. 4/6/2027 per un
+            # interpello di settembre): troppo lontana dalla data dell'interpello non e' una scadenza per candidarsi,
+            # quindi vale la regola generale (pochi giorni dalla data dell'interpello)
+            inizio = _data_it(data_ip)
+            if scadenza and inizio and (dt.date.fromisoformat(scadenza) - dt.date.fromisoformat(inizio)).days \
+                    > ip_mod.GIORNI_MAX_SCADENZA:
+                scadenza = None
             prog = tr.find("input", attrs={"name": "progr"})
             sigla_cdc = cdc.split(" - ")[0].strip().upper()
             classi, gradi, sostegno = ([sigla_cdc] if re.fullmatch(r"[A-Z]{4}", sigla_cdc) else []), [], False
@@ -1207,7 +1189,7 @@ def leggi_piemonte(istituti_per_codice=None):
                 "classi": classi, "sostegno": sostegno, "gradi": gradi, "scadenza": scadenza, "ata": None,
             })
             n += 1
-        print(f"  Piemonte {provincia}: {n} interpelli aperti" + (f" ({senza_stampa} 'Aperto' senza Stampa scartati)" if senza_stampa else ""))
+        print(f"  Piemonte {provincia}: {n} interpelli aperti")
     return trovati
 
 
