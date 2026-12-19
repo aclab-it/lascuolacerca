@@ -182,8 +182,8 @@
  {
   "provincia": "L'Aquila",
   "url": "https://lnx.csalaquila.it/wp/category/interpelli/",
-  "esito": "ok",
-  "interpelli": 5
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "La Spezia",
@@ -194,7 +194,7 @@
  {
   "provincia": "Latina",
   "url": "https://lnx.csalatina.it/jclub/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
