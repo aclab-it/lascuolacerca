@@ -179,6 +179,8 @@ def durata_scambiata(it):
     s = it.get("scadenza")
     if not s or it.get("scadenza_da"):
         return False
+    if "istruzionepiemonte.it" in it.get("pagina_albo", ""):
+        return False  # tabella USR Piemonte: la scadenza e' una colonna a parte, ed e' quella vera
     return any(s[5:] == f"{int(mm):02d}-{int(g):02d}" for g, mm in RE_FINE_SUPPLENZA.findall(it.get("titolo", "")))
 
 
