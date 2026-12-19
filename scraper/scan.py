@@ -833,6 +833,9 @@ def salva_interpelli(trovati_lista, n_scuole, completo):
             continue  # l'USR Piemonte non lo da' piu' come aperto (chiuso o cancellato): il dettaglio sarebbe vuoto
         if id_ not in trovati and ip_mod.classifica(it.get("titolo", ""), it.get("titolo", "") + " " + nome_file):
             trovati[id_] = it
+    for it in trovati.values():  # "fino al 30/06" e' la durata della supplenza, non la scadenza
+        if ip_mod.durata_scambiata(it):
+            it["scadenza"] = ip_mod.scadenza(it.get("titolo", ""))
     try:  # scadenza letta dal documento per chi non la ha nel titolo
         import scadenze
         scadenze.completa(list(trovati.values()), SESSION, DATA, oggi)

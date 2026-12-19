@@ -50,10 +50,13 @@ def profilo_ata(testo):
 MESI = {m: i for i, m in enumerate("gen feb mar apr mag giu lug ago set ott nov dic".split(), 1)}
 # "entro il 26/11/2026", "scadenza: 26.11.2026", "entro le ore 12:00 del 26 novembre 2026"
 RE_SCAD = re.compile(
-    r"(?:entro|scadenza|scade|termine|fino al|non oltre)[^0-9]{0,40}?"
+    r"(?:entro|scadenza|scade|termine|non oltre)[^0-9]{0,40}?"
     r"(?:ore\s*\d{1,2}[:.]\d{2}\s*(?:del(?:\s+giorno)?\s*)?)?"
     r"(\d{1,2})\s*(?:[/.-]\s*(\d{1,2})|\s+(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*)"
     r"(?:\s*[/.-]?\s*(20\d\d|\d{2}))?", re.I)
+# "supplenza fino al 30/06/2027", "con termine 31/05": e' la durata del contratto, non la scadenza per candidarsi
+RE_DURATA = re.compile(r"fino al|sino al|al termine delle|termine delle attivit|avente termine|con termine|termine contratt", re.I)
+GIORNI_MAX_SCADENZA = 40  # un interpello si chiude in pochi giorni: una data piu' lontana e' quasi sempre la durata
 
 
 def classi_concorso(testo):
@@ -82,14 +85,17 @@ def grado(testo):
 def scadenza(testo, oggi=None):
     """Data di scadenza (ISO) se indicata nel testo, altrimenti None."""
     oggi = oggi or dt.date.today()
-    for g, m_num, m_txt, a in RE_SCAD.findall(testo or ""):
+    for m in RE_SCAD.finditer(testo or ""):
+        if RE_DURATA.search(m.group(0)):
+            continue
+        g, m_num, m_txt, a = m.groups()
         try:
             mese = int(m_num) if m_num else MESI[m_txt.lower()[:3]]
             anno = int(a) + 2000 if a and len(a) == 2 else int(a) if a else oggi.year
             d = dt.date(anno, mese, int(g))
             if not a and d < oggi - dt.timedelta(days=180):  # "entro il 3/1" detto a dicembre
                 d = dt.date(anno + 1, mese, int(g))
-            if oggi - dt.timedelta(days=400) <= d <= oggi + dt.timedelta(days=120):
+            if oggi - dt.timedelta(days=400) <= d <= oggi + dt.timedelta(days=GIORNI_MAX_SCADENZA):
                 return d.isoformat()
         except (ValueError, KeyError):
             continue
@@ -163,11 +169,26 @@ def classifica(testo, titolo=None):
     }
 
 
+RE_FINE_SUPPLENZA = re.compile(
+    r"(?:fino al|sino al|con termine)\s*(?:il\s*)?(\d{1,2})\s*[/.-]\s*(\d{1,2})(?:\s*[/.-]\s*(?:20\d\d|\d{2}))?", re.I)
+
+
+def durata_scambiata(it):
+    """True se la 'scadenza' salvata e' in realta' la fine della supplenza scritta nel titolo
+    (interpelli salvati prima che 'fino al ...' smettesse di contare come scadenza)."""
+    s = it.get("scadenza")
+    if not s or it.get("scadenza_da"):
+        return False
+    return any(s[5:] == f"{int(mm):02d}-{int(g):02d}" for g, mm in RE_FINE_SUPPLENZA.findall(it.get("titolo", "")))
+
+
 def ancora_valido(it, oggi=None):
     """Un interpello resta in elenco finche' non scade; senza scadenza, per 5 giorni."""
     oggi = (oggi or dt.date.today()).isoformat()
     if it.get("scadenza"):
         return it["scadenza"] >= oggi
-    rif = it.get("data_atto") or it.get("trovato_il") or oggi
+    # data_atto e' la data piu' recente citata nel testo: se e' nel futuro e' la fine della supplenza, non vale
+    atto = it.get("data_atto") or ""
+    rif = (atto if atto and atto <= oggi else None) or it.get("trovato_il") or oggi
     limite = (dt.date.fromisoformat(oggi) - dt.timedelta(days=5)).isoformat()
     return rif >= limite
