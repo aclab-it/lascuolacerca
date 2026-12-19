@@ -1,0 +1,55 @@
+name: Debug Piemonte (temporaneo)
+on:
+  push:
+    branches: [debug-piemonte]
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests beautifulsoup4
+      - shell: python
+        run: |
+          import requests
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin
+          UA = {"User-Agent": "Mozilla/5.0 LaScuolaCerca"}
+          s = requests.Session(); s.headers.update(UA)
+          url = "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php"
+          r = s.get(url, timeout=60); r.encoding = r.apparent_encoding
+          soup = BeautifulSoup(r.text, "html.parser")
+          print("STATUS", r.status_code, "cookies", s.cookies.get_dict())
+          forms = soup.find_all("form"); print("FORMS", len(forms))
+          for f in forms[:3]:
+              print("=== FORM", f.attrs); print(str(f)[:1200])
+          riga = next((tr for tr in soup.find_all("tr") if "4028" in str(tr)), None)
+          print("=== ROW 4028"); print(str(riga)[:3000] if riga else None)
+          f = (riga.find("form") or riga.find_parent("form")) if riga else None
+          print("FORM DELLA RIGA", f.attrs if f else None)
+          def prova(nome, action, data, sess, get=False):
+              h = {"Referer": url}
+              rr = sess.get(action, params=data, timeout=60, headers=h) if get else sess.post(action, data=data, timeout=60, headers=h)
+              rr.encoding = rr.apparent_encoding
+              t = BeautifulSoup(rr.text, "html.parser").get_text(" ", strip=True)
+              print(f"--- {nome}: {rr.status_code} {rr.url} len={len(rr.text)} COMPILATO={'CNIC86100A' in t}")
+              print(t[:300])
+          base = "https://servizi.istruzionepiemonte.it/interpello2026/"
+          nuova = lambda: requests.Session()
+          prova("ponte attuale", base + "statointerpello_ambito.php", {"progr": "4028", "Submit": "Stampa"}, nuova())
+          prova("ponte attuale + referer stessa sessione", base + "statointerpello_ambito.php", {"progr": "4028", "Submit": "Stampa"}, s)
+          if f:
+              action = urljoin(url, f.get("action") or url)
+              campi = {}
+              for i in f.find_all(["input", "button", "select"]):
+                  if i.get("name") and (i.get("type") or "").lower() not in ("submit", "button", "image"):
+                      campi[i["name"]] = i.get("value", "")
+              bottoni = [(i.get("name"), i.get("value")) for i in riga.find_all(["input", "button"]) if (i.get("type") or "submit").lower() in ("submit", "button", "image")]
+              print("ACTION", action, "METHOD", f.get("method"), "CAMPI", campi, "BOTTONI RIGA", bottoni)
+              for nome_b, val_b in bottoni or [(None, None)]:
+                  d = dict(campi)
+                  for i in riga.find_all("input"):
+                      if i.get("name"): d[i["name"]] = i.get("value", "")
+                  if nome_b: d[nome_b] = val_b or ""
+                  prova(f"modulo vero {d}", action, d, nuova(), get=(f.get("method") or "get").lower() == "get")
+                  prova("modulo vero stessa sessione", action, d, s, get=(f.get("method") or "get").lower() == "get")
