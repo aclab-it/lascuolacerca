@@ -3749,7 +3749,7 @@
 "nome": "I.C. \"Bari Sardo Tertenia\"",
 "provincia": "Ogliastra",
 "regione": "Sardegna",
-"visto": "2026-12-18"
+"visto": "2026-12-19"
 },
 "https://www.icbarisardo.edu.it/albo-online": {
 "codice": "NUIC86200C",
@@ -3813,7 +3813,7 @@
 "nome": "I. C. Martino Anzi - Bormio",
 "provincia": "Sondrio",
 "regione": "Lombardia",
-"visto": "2026-12-17"
+"visto": "2026-12-19"
 },
 "https://www.icbosso.edu.it/": {
 "codice": "RMIC8FG00A",
@@ -5141,7 +5141,7 @@
 "nome": "I. C. Pietra Ligure",
 "provincia": "Savona",
 "regione": "Liguria",
-"visto": "2026-12-18"
+"visto": "2026-12-19"
 },
 "https://www.icpiolatorre.edu.it/": {
 "codice": "RMIC846009",
@@ -5725,7 +5725,7 @@
 "nome": "IC Di Mestrino",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-18"
+"visto": "2026-12-19"
 },
 "https://www.icsmorantefilzi.edu.it/amministrazione-trasparente": {
 "codice": "MIIC80900T",
@@ -6237,7 +6237,7 @@
 "nome": "Piero Calamandrei",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-18"
+"visto": "2026-12-19"
 },
 "https://www.iissvespuccimolfetta.edu.it/albo-online": {
 "codice": "BAIS042002",
@@ -6413,7 +6413,7 @@
 "nome": "I.I.S. Siniscola",
 "provincia": "Nuoro",
 "regione": "Sardegna",
-"visto": "2026-12-18"
+"visto": "2026-12-19"
 },
 "https://www.issfermiempoli.edu.it/": {
 "codice": "FIIS01600E",
@@ -6725,7 +6725,7 @@
 "nome": "Baccio Da Montelupo",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-18"
+"visto": "2026-12-19"
 },
 "https://www.istitutocomprensivonovi2.edu.it/albo-online": {
 "codice": "ALIC83000A",
@@ -7168,6 +7168,14 @@
 "visto": "2026-12-13"
 },
 "https://www.ittgiorgi.edu.it/": {
+"codice": "BRTF010004",
+"comune": "Brindisi",
+"nome": "I.T.T. \"G. Giorgi\"",
+"provincia": "Brindisi",
+"regione": "Puglia",
+"visto": "2026-12-19"
+},
+"https://www.ittgiorgi.edu.it/albo-sindacale/": {
 "codice": "BRTF010004",
 "comune": "Brindisi",
 "nome": "I.T.T. \"G. Giorgi\"",
