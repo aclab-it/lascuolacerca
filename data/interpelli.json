@@ -376,6 +376,106 @@
   "scadenza_da": "documento"
  },
  {
+  "id": "33db0c4dfcf89bb9",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, supplenza temporanea fino al 11/06/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4885",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Cerrina - Istit. Compr.",
+  "codice": "ALIC811001",
+  "comune": "Gabiano",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-18",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-19",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 45.1524,
+  "lon": 8.2062
+ },
+ {
+  "id": "5b55cf3d3f7944c1",
+  "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 30/06/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4882",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Cerrina - Istit. Compr.",
+  "codice": "ALIC811001",
+  "comune": "Gabiano",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-18",
+  "fonte": "USP",
+  "classi": [
+   "AAAA"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-19",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 45.1524,
+  "lon": 8.2062
+ },
+ {
+  "id": "5bfd9c128c09544f",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 04/02/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4881",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Cerrina - Istit. Compr.",
+  "codice": "ALIC811001",
+  "comune": "Gabiano",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-18",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-19",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 45.1524,
+  "lon": 8.2062
+ },
+ {
+  "id": "ee98a98afa8938f4",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4877",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Castelnuovo-Bassa Valle Scrivia",
+  "codice": "ALIC81900G",
+  "comune": "Castelnuovo Scrivia",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-18",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2026-12-19",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 44.9756,
+  "lon": 8.8744
+ },
+ {
   "id": "04441433b16c0eb5",
   "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 08/01/2027",
   "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4880",
@@ -739,6 +839,29 @@
   "trovato_il": "2026-12-18",
   "lat": 44.4088,
   "lon": 7.813
+ },
+ {
+  "id": "b926c2f75b80396b",
+  "titolo": "Interpello A050 Scienze naturali, chimiche e biologiche – cattedra interna, supplenza temporanea fino al 05/02/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4856",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Alessandro Volta",
+  "codice": "ALTF01000R",
+  "comune": "Alessandria",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-17",
+  "fonte": "USP",
+  "classi": [
+   "A050"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": "2026-12-20",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 44.909,
+  "lon": 8.6446
  },
  {
   "id": "3dd2cdf14381e6ae",
@@ -1459,6 +1582,48 @@
   "trovato_il": "2026-12-18",
   "lat": 44.7368,
   "lon": 7.9614
+ },
+ {
+  "id": "56e145991c08667f",
+  "titolo": "Interpello 21.12.2026 PRIMARIE SOSTEGNO Prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5NzY4ODM0NCwibmJmIjoxNzk3Njg4MzQ0LCJleHAiOjE3OTc2OTAxNDQsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjg4OSJ9fQ.zWLlG3WZHX58k0HpU9E3qOsHsjACU0VG7xTHL0ldiAw",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": "2026-12-21",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [],
+  "scadenza": "2026-12-21",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "scadenza_da": "documento",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
+  "id": "6f015c6f586df67b",
+  "titolo": "Interpello 21.12.2026 PRIMARIE SOSTEGNO Prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5NzY4ODM0NiwibmJmIjoxNzk3Njg4MzQ2LCJleHAiOjE3OTc2OTAxNDYsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjg4OSJ9fQ.xtkzK0D0We2fPpQ70wAo-6pMDmc0Jcsm4w2Y6qqC23I",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": "2026-12-21",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [],
+  "scadenza": "2026-12-21",
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "scadenza_da": "documento",
+  "lat": 45.4442,
+  "lon": 10.7403
  },
  {
   "id": "6580ccc78233f8de",
@@ -10315,7 +10480,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6380 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 166291 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6385 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 166333 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -12018,26 +12183,6 @@
   "lon": 13.1204
  },
  {
-  "id": "ad637529bb41ccc8",
-  "titolo": "Interpello per supplenze INFO",
-  "link": "https://www.bonfantini.edu.it/pagine/interpello-per-supplenze-3",
-  "pagina_albo": "https://www.bonfantini.edu.it/",
-  "scuola": "G. Bonfantini",
-  "codice": "NOIS00300G",
-  "comune": "Novara",
-  "provincia": "Novara",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 45.4394,
-  "lon": 8.6154
- },
- {
   "id": "db66c889f09d2f00",
   "titolo": "Interpello per la copertura del posto disponibile e non vacante di Funzionario EQ ex DSGA presso I.C. “Giulio Bevilacqua” di Cazzago San Martino",
   "link": "https://www.mim.gov.it/web/brescia/comunicazioni/-/asset_publisher/ecbHBG7zcTwQ/content/interpello-per-la-copertura-del-posto-disponibile-e-non-vacante-di-funzionario-eq-ex-dsga-presso-i-c-giulio-bevilacqua-di-cazzago-san-martino?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ecbHBG7zcTwQ_redirect=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Fbrescia%2Fcomunicazioni%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ecbHBG7zcTwQ%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ecbHBG7zcTwQ_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ecbHBG7zcTwQ_assetEntryId%3D11561611",
@@ -12505,6 +12650,26 @@
   "trovato_il": "2026-12-15",
   "lat": 40.9534,
   "lon": 17.1036
+ },
+ {
+  "id": "ad637529bb41ccc8",
+  "titolo": "Interpello per supplenze INFO",
+  "link": "https://www.bonfantini.edu.it/pagine/interpello-per-supplenze-3",
+  "pagina_albo": "https://www.bonfantini.edu.it/",
+  "scuola": "G. Bonfantini",
+  "codice": "NOIS00300G",
+  "comune": "Novara",
+  "provincia": "Novara",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 45.4394,
+  "lon": 8.6154
  },
  {
   "id": "ed0d65712078eb69",
@@ -19676,10 +19841,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 17891 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 5483 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 17906 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 5488 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 5483 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 5488 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -21354,50 +21519,6 @@
   "lon": 8.8086
  },
  {
-  "id": "3290554a56ea9f25",
-  "titolo": "annotazione InterpelloPROT.nr.7657 1posto primaria comune+IC MODIGLIANA",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/FOME0007/iddqrvohbb",
-  "pagina_albo": "https://www.icmodigliana.edu.it/albo-online",
-  "scuola": "IC Modigliana - Silvestro Lega",
-  "codice": "FOIC81400X",
-  "comune": "Modigliana",
-  "provincia": "Forli'-Cesena",
-  "regione": "Emilia Romagna",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-19",
-  "lat": 44.1492,
-  "lon": 11.7978
- },
- {
-  "id": "000dcb057b0a690a",
-  "titolo": "annotazione InterpelloPROT.nr.7657 1posto primaria comune+IC MODIGLIANA",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/FOME0007/iddqrvohbb?download=1",
-  "pagina_albo": "https://www.icmodigliana.edu.it/albo-online",
-  "scuola": "IC Modigliana - Silvestro Lega",
-  "codice": "FOIC81400X",
-  "comune": "Modigliana",
-  "provincia": "Forli'-Cesena",
-  "regione": "Emilia Romagna",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-19",
-  "lat": 44.1492,
-  "lon": 11.7978
- },
- {
   "id": "56e199f679428400",
   "titolo": "Interpello nazionale: seconda lingua comunitaria, Francese",
   "link": "https://www.icorosei.edu.it/interpello-nazionale-seconda-lingua-comunitaria/",
@@ -21570,6 +21691,50 @@
   "trovato_il": "2026-12-19",
   "lat": 45.4983,
   "lon": 9.3788
+ },
+ {
+  "id": "3290554a56ea9f25",
+  "titolo": "annotazione InterpelloPROT.nr.7657 1posto primaria comune+IC MODIGLIANA",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/FOME0007/iddqrvohbb",
+  "pagina_albo": "https://www.icmodigliana.edu.it/albo-online",
+  "scuola": "IC Modigliana - Silvestro Lega",
+  "codice": "FOIC81400X",
+  "comune": "Modigliana",
+  "provincia": "Forli'-Cesena",
+  "regione": "Emilia Romagna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 44.1492,
+  "lon": 11.7978
+ },
+ {
+  "id": "000dcb057b0a690a",
+  "titolo": "annotazione InterpelloPROT.nr.7657 1posto primaria comune+IC MODIGLIANA",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/FOME0007/iddqrvohbb?download=1",
+  "pagina_albo": "https://www.icmodigliana.edu.it/albo-online",
+  "scuola": "IC Modigliana - Silvestro Lega",
+  "codice": "FOIC81400X",
+  "comune": "Modigliana",
+  "provincia": "Forli'-Cesena",
+  "regione": "Emilia Romagna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 44.1492,
+  "lon": 11.7978
  },
  {
   "id": "4b6bd121a131afb3",
