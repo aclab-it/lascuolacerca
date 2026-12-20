@@ -30,6 +30,11 @@ jobs:
           SITO_URL: https://lascuolacerca.it/
         working-directory: scraper
         run: python comandi.py
+      - name: Conta gli iscritti ai canali (una volta al giorno)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        working-directory: scraper
+        run: python conta_iscritti.py || true
       - name: Salva
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -37,5 +42,5 @@ jobs:
           git config user.name "aggiornamento-automatico"
           git config user.email "actions@users.noreply.github.com"
           git fetch -q origin main && python scraper/unisci_remoto.py
-          git add data/iscrizioni.bin data/telegram_chat.json data/telegram_bot.json
+          git add data/iscrizioni.bin data/telegram_chat.json data/telegram_bot.json data/telegram_iscritti.json
           git diff --cached --quiet || (git commit -m "Bot: iscrizioni" && git pull --rebase --autostash -X theirs origin main && git push)
