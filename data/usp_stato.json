@@ -20,8 +20,8 @@
  {
   "provincia": "Ascoli Piceno/Fermo",
   "url": "https://www.uspascolipiceno.it/wordpress/interpelli/",
-  "esito": "ok",
-  "interpelli": 9
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Avellino",
@@ -98,8 +98,8 @@
  {
   "provincia": "Chieti/Pescara",
   "url": "https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/",
-  "esito": "ok",
-  "interpelli": 6
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Cosenza",
@@ -182,8 +182,8 @@
  {
   "provincia": "L'Aquila",
   "url": "https://lnx.csalaquila.it/wp/category/interpelli/",
-  "esito": "ok",
-  "interpelli": 5
+  "esito": "pagina non leggibile",
+  "interpelli": 0
  },
  {
   "provincia": "La Spezia",
@@ -194,7 +194,7 @@
  {
   "provincia": "Latina",
   "url": "https://lnx.csalatina.it/jclub/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -260,7 +260,7 @@
  {
   "provincia": "Nuoro",
   "url": "https://www.csanuoro.it/wp2019/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -296,8 +296,8 @@
  {
   "provincia": "Pesaro e Urbino",
   "url": "http://www.usppesarourbino.it/category/interpelli/",
-  "esito": "ok",
-  "interpelli": 1
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Piacenza",
@@ -350,7 +350,7 @@
  {
   "provincia": "Rieti",
   "url": "https://www.usp-rieti.it/it/302-docenti/interpelli-supplenze-altre-province.html",
-  "esito": "pagina non leggibile",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -380,7 +380,7 @@
  {
   "provincia": "Sassari",
   "url": "http://www.uspss.it/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -494,8 +494,8 @@
  {
   "provincia": "L'Aquila",
   "url": "https://lnx.csalaquila.it/wp/category/interpelli-nazionali/",
-  "esito": "ok",
-  "interpelli": 10
+  "esito": "pagina non leggibile",
+  "interpelli": 0
  },
  {
   "provincia": "Teramo",
@@ -506,8 +506,8 @@
  {
   "provincia": "Potenza",
   "url": "https://www.istruzionepotenza.it/interpelli-nazionali-docenti/",
-  "esito": "ok",
-  "interpelli": 1
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Vibo Valentia",
@@ -578,14 +578,14 @@
  {
   "provincia": "Frosinone",
   "url": "https://www.uspistruzione.fr.it/wp2/tag/interpello-nazionale",
-  "esito": "ok",
-  "interpelli": 10
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Rieti",
   "url": "https://www.usp-rieti.it/interpelli/",
-  "esito": "ok",
-  "interpelli": 3
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Imperia",
@@ -627,7 +627,7 @@
   "provincia": "Campobasso",
   "url": "https://www.mim.gov.it/web/campobasso/interpelli",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 3
  },
  {
   "provincia": "Barletta-Andria-Trani",
@@ -644,8 +644,8 @@
  {
   "provincia": "Nuoro",
   "url": "https://www.mim.gov.it/web/nuoro/interpelli",
-  "esito": "il sito non risponde (troppo lento)",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 186
  },
  {
   "provincia": "Oristano",
