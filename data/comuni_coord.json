@@ -1637,6 +1637,10 @@
 40.9666,
 14.5259
 ],
+"cimadolmo|treviso": [
+45.7787,
+12.3546
+],
 "cingoli|macerata": [
 43.3832,
 13.2307
@@ -1739,6 +1743,10 @@
 43.3924,
 11.0949
 ],
+"colle umberto|treviso": [
+45.9432,
+12.3486
+],
 "collegno|torino": [
 45.0913,
 7.5903
@@ -1818,6 +1826,10 @@
 "corbetta|milano": [
 45.46,
 8.9298
+],
+"cordignano|treviso": [
+45.9542,
+12.4176
 ],
 "coreglia antelminelli|lucca": [
 44.0689,
@@ -1942,6 +1954,10 @@
 "crevoladossola|verbano-cusio-ossola": [
 46.1652,
 8.2793
+],
+"crocetta del montello|treviso": [
+45.829,
+12.0603
 ],
 "crognaleto|teramo": [
 42.567,
@@ -2444,6 +2460,10 @@
 44.9543,
 10.8315
 ],
+"gorgo al monticano|treviso": [
+45.7836,
+12.5662
+],
 "gorgonzola|milano": [
 45.5294,
 9.4096
@@ -2641,6 +2661,10 @@
 "istituto comprensivo statale “g. puecher”|como": null,
 "istituto comprensivo “don milani” di perticato di mariano comense|como": null,
 "istituto tecnico industriale statale magistri cumacini|como": null,
+"istrana|treviso": [
+45.6805,
+12.0886
+],
 "itri|latina": [
 41.3048,
 13.5278
@@ -3089,6 +3113,14 @@
 37.5873,
 15.04
 ],
+"maserada sul piave|treviso": [
+45.7498,
+12.3357
+],
+"maser|treviso": [
+45.801,
+11.9629
+],
 "massa e cozzile|pistoia": [
 43.907,
 10.7512
@@ -3254,6 +3286,10 @@
 44.1492,
 11.7978
 ],
+"mogliano veneto|treviso": [
+45.5679,
+12.2528
+],
 "moio alcantara|messina": [
 37.9102,
 15.0403
@@ -3389,6 +3425,10 @@
 "monte vidon corrado|fermo": [
 43.1206,
 13.4854
+],
+"montebelluna|treviso": [
+45.7714,
+12.0426
 ],
 "montecarotto|ancona": [
 43.5414,
@@ -3542,6 +3582,10 @@
 42.7421,
 13.888
 ],
+"motta di livenza|treviso": [
+45.7664,
+12.6231
+],
 "motta visconti|milano": [
 45.2841,
 8.9891
@@ -3686,6 +3730,10 @@
 45.5443,
 8.023
 ],
+"oderzo|treviso": [
+45.7719,
+12.4978
+],
 "oggiono|lecco": [
 45.7916,
 9.3449
@@ -3793,6 +3841,10 @@
 "padova|padova": [
 45.4035,
 11.8829
+],
+"paese|treviso": [
+45.6943,
+12.1489
 ],
 "pagani|salerno": [
 40.7526,
@@ -4017,6 +4069,10 @@
 "pieve del cairo|pavia": [
 45.0593,
 8.8086
+],
+"pieve del grappa|treviso": [
+45.8496,
+11.8328
 ],
 "pieve di cadore|belluno": [
 46.4161,
@@ -4290,6 +4346,10 @@
 44.2952,
 8.375
 ],
+"quinto di treviso|treviso": [
+45.6432,
+12.1557
+],
 "quinto vicentino|vicenza": [
 45.5695,
 11.6426
@@ -4370,6 +4430,10 @@
 39.3478,
 16.2107
 ],
+"resana|treviso": [
+45.6354,
+11.968
+],
 "resia|udine": [
 46.3511,
 13.3449
@@ -4397,6 +4461,10 @@
 "riccione|rimini": [
 43.9969,
 12.6462
+],
+"riese pio x|treviso": [
+45.7259,
+11.9131
 ],
 "rieti|rieti": [
 42.4017,
@@ -4662,6 +4730,10 @@
 45.1338,
 9.7146
 ],
+"san fior|treviso": [
+45.9056,
+12.3635
+],
 "san francesco al campo|torino": [
 45.2301,
 7.6668
@@ -4921,6 +4993,10 @@
 "santa giustina|belluno": [
 46.0929,
 12.0325
+],
+"santa lucia di piave|treviso": [
+45.8328,
+12.2904
 ],
 "santa margherita ligure|genova": [
 44.3299,
@@ -5192,6 +5268,10 @@
 43.3337,
 12.7372
 ],
+"silea|treviso": [
+45.6405,
+12.3241
+],
 "sinalunga|siena": [
 43.2253,
 11.7373
@@ -5332,6 +5412,10 @@
 "sulmona|l'aquila": [
 42.0657,
 13.9356
+],
+"susegana|treviso": [
+45.8518,
+12.2292
 ],
 "suzzara|mantova": [
 45.004,
@@ -5730,6 +5814,10 @@
 42.1208,
 14.6946
 ],
+"vazzola|treviso": [
+45.8294,
+12.3833
+],
 "vedano al lambro|monza e della brianza": [
 45.6126,
 9.2697
@@ -5737,6 +5825,10 @@
 "vedano olona|varese": [
 45.773,
 8.8875
+],
+"vedelago|treviso": [
+45.6922,
+12.0222
 ],
 "velletri|roma": [
 41.6628,
@@ -5977,6 +6069,10 @@
 "voghera|pavia": [
 45.0083,
 9.0134
+],
+"vogogna|verbano-cusio-ossola": [
+46.0222,
+8.298
 ],
 "volla|napoli": [
 40.8831,
