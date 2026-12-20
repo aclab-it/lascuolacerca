@@ -182,7 +182,7 @@
  {
   "provincia": "L'Aquila",
   "url": "https://lnx.csalaquila.it/wp/category/interpelli/",
-  "esito": "pagina non leggibile",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -494,7 +494,7 @@
  {
   "provincia": "L'Aquila",
   "url": "https://lnx.csalaquila.it/wp/category/interpelli-nazionali/",
-  "esito": "pagina non leggibile",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -651,7 +651,7 @@
   "provincia": "Oristano",
   "url": "https://www.mim.gov.it/web/oristano/reclutamento",
   "esito": "ok",
-  "interpelli": 43
+  "interpelli": 66
  },
  {
   "provincia": "Caltanissetta/Enna",

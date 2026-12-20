@@ -3146,7 +3146,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-20"
@@ -3349,7 +3349,7 @@
 "nome": "Alessandria De Amicis/Manzoni",
 "provincia": "Alessandria",
 "regione": "Piemonte",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.defranceschipacinotti.edu.it/": {
 "codice": "PTRA010008",
@@ -5229,7 +5229,7 @@
 "nome": "I.C. Quarto",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-16"
+"visto": "2026-12-20"
 },
 "https://www.icquarto.edu.it/albo-online": {
 "codice": "GEIC859005",
@@ -5405,7 +5405,7 @@
 "nome": "IC S.Demetrio -Rocca Di Mezzo",
 "provincia": "L'Aquila",
 "regione": "Abruzzo",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icsanfrancescodassisibiella.it/": {
 "codice": "BIIC815007",
@@ -5413,7 +5413,7 @@
 "nome": "\"San Francesco D'Assisi\"",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icsanfrancescopetrarca.edu.it/": {
 "codice": "FGIC892007",
@@ -5477,7 +5477,7 @@
 "nome": "I.C. Rita Levi Montalcini",
 "provincia": "Venezia",
 "regione": "Veneto",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icscanzorosciate.edu.it/": {
 "codice": "BGIC86300X",
@@ -6271,6 +6271,14 @@
 "regione": "Toscana",
 "visto": "2026-12-20"
 },
+"https://www.iissfanno.edu.it/albo-online": {
+"codice": "TVIS00900A",
+"comune": "Conegliano",
+"nome": "IISS \"Marco Fanno\"",
+"provincia": "Treviso",
+"regione": "Veneto",
+"visto": "2026-12-20"
+},
 "https://www.iissvespuccimolfetta.edu.it/albo-online": {
 "codice": "BAIS042002",
 "comune": "Molfetta",
@@ -6445,7 +6453,7 @@
 "nome": "I.I.S. Siniscola",
 "provincia": "Nuoro",
 "regione": "Sardegna",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.issfermiempoli.edu.it/": {
 "codice": "FIIS01600E",
