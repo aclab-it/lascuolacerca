@@ -423,7 +423,39 @@
 "regione": "Lombardia",
 "visto": "2026-12-20"
 },
+"https://icadua.edu.it/albo-online/": {
+"codice": "MBIC86300B",
+"comune": "Seveso",
+"nome": "IC Via Adua-Seveso",
+"provincia": "Monza E Della Brianza",
+"regione": "Lombardia",
+"visto": "2026-12-20"
+},
+"https://icadua.edu.it/amministrazione-trasparente-2/": {
+"codice": "MBIC86300B",
+"comune": "Seveso",
+"nome": "IC Via Adua-Seveso",
+"provincia": "Monza E Della Brianza",
+"regione": "Lombardia",
+"visto": "2026-12-20"
+},
+"https://icadua.edu.it/argomento/albo-sindacale/": {
+"codice": "MBIC86300B",
+"comune": "Seveso",
+"nome": "IC Via Adua-Seveso",
+"provincia": "Monza E Della Brianza",
+"regione": "Lombardia",
+"visto": "2026-12-20"
+},
 "https://icadua.edu.it/servizio/interpello-supplenze-per-la-s-corrente/": {
+"codice": "MBIC86300B",
+"comune": "Seveso",
+"nome": "IC Via Adua-Seveso",
+"provincia": "Monza E Della Brianza",
+"regione": "Lombardia",
+"visto": "2026-12-20"
+},
+"https://icadua.edu.it/tipologia-articolo/albo-sindacale/": {
 "codice": "MBIC86300B",
 "comune": "Seveso",
 "nome": "IC Via Adua-Seveso",
@@ -3114,7 +3146,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-20"
@@ -5253,7 +5285,7 @@
 "nome": "Reggiolo",
 "provincia": "Reggio Emilia",
 "regione": "Emilia Romagna",
-"visto": "2026-12-18"
+"visto": "2026-12-20"
 },
 "https://www.icrenatofucini.edu.it/": {
 "codice": "RMIC821001",
@@ -5949,7 +5981,7 @@
 "nome": "Verdi",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icverolengo.edu.it/": {
 "codice": "TOIC85400Q",
@@ -6365,7 +6397,7 @@
 "nome": "Citta' Di Luino - Carlo Volonte'",
 "provincia": "Varese",
 "regione": "Lombardia",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.isismajoranafascitelli.edu.it/": {
 "codice": "ISIS01200R",
@@ -6709,7 +6741,7 @@
 "nome": "I.C. Menaggio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.istitutocomprensivomontale.edu.it/": {
 "codice": "PTIC81700X",
@@ -7429,7 +7461,7 @@
 "nome": "I.T.E. \"Mossotti\"",
 "provincia": "Novara",
 "regione": "Piemonte",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.nuovadirezionedidatticavasto.edu.it/": {
 "codice": "CHEE07200Q",
@@ -7485,7 +7517,7 @@
 "nome": "IPSSAR \"S.Marta\"",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.polocelli.edu.it/": {
 "codice": "PSRH02000X",
