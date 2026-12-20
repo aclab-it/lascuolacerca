@@ -549,15 +549,36 @@ PAGINE_LETTE = set()  # pagine albo lette in questo giro: un interpello che non 
 _conosciuti = None
 
 
-def conosciuto(id_):
-    """True se l'interpello era gia' in elenco: resta finche' la scuola lo pubblica, anche se la data e' vecchia."""
+_link_per_pagina = {}
+
+
+def _carica_conosciuti():
     global _conosciuti
     if _conosciuti is None:
         try:
-            _conosciuti = {a["id"] for a in json.loads(INTERPELLI.read_text(encoding="utf-8"))}
-        except (FileNotFoundError, json.JSONDecodeError, KeyError):
-            _conosciuti = set()
+            noti = json.loads(INTERPELLI.read_text(encoding="utf-8"))
+        except (FileNotFoundError, json.JSONDecodeError):
+            noti = []
+        _conosciuti = {a["id"] for a in noti if "id" in a}
+        for a in noti:
+            if a.get("pagina_albo") and a.get("link"):
+                _link_per_pagina.setdefault(a["pagina_albo"], set()).add(a["link"])
+
+
+def conosciuto(id_):
+    """True se l'interpello era gia' in elenco: resta finche' la scuola lo pubblica, anche se la data e' vecchia."""
+    _carica_conosciuti()
     return id_ in _conosciuti
+
+
+def mancano_noti(url, soup):
+    """True se sulla pagina non ci sono piu' tutti gli interpelli che ci avevamo trovato (forse scivolati in pagina 2)."""
+    _carica_conosciuti()
+    noti = _link_per_pagina.get(url)
+    if not noti:
+        return False
+    presenti = {urljoin(url, a["href"]) for a in soup.find_all("a", href=True)}
+    return bool(noti - presenti)
 
 
 def estrai(pagine, ist, solo_interpelli=False):
@@ -624,6 +645,55 @@ def scarica_sottopagina(url):
     return None
 
 
+# pagine successive dell'albo ("2", "»", "Successivi", rel=next): un interpello che scivola in seconda pagina
+# e' ancora pubblicato e non va tolto
+PAGINE_SEGUENTI = 2          # per ogni pagina albo: fino alla pagina 3
+MAX_SEGUENTI_SCUOLA = 6
+RE_SEGUENTE_TXT = re.compile(r"^\s*(?:»|›|>>?|successiv\w*|pagina successiva|avanti|next|seguent\w*)\s*[»›>]?\s*$", re.I)
+RE_PAGINAZIONE = re.compile(r"[?&](?:page|paged|pagina|pag|pg|p|start|offset|limitstart)=\d+|/page/\d+|/pagina/\d+", re.I)
+
+
+def link_seguente(url, soup, numero):
+    """Link alla pagina `numero` (2, 3...) dell'elenco, se c'e'."""
+    host = urlparse(url).netloc
+    candidati = soup.find_all(["a", "link"], href=True, rel=lambda r: r and "next" in r)
+    for a in soup.find_all("a", href=True):
+        testo = a.get_text(" ", strip=True)
+        etichetta = " ".join(filter(None, [a.get("aria-label"), a.get("title")]))
+        if RE_SEGUENTE_TXT.match(testo) or re.search(r"(?i)successiv|next page|pagina seguente", etichetta) \
+                or (testo == str(numero) and RE_PAGINAZIONE.search(a["href"])):
+            candidati.append(a)
+    for a in candidati:
+        href = urljoin(url, a["href"])
+        if href.startswith("http") and urlparse(href).netloc == host and href.split("#")[0] != url.split("#")[0]:
+            return href
+    return None
+
+
+def aggiungi_seguenti(pagine, visti):
+    """Aggiunge a `pagine` le pagine 2 e 3 delle pagine albo gia' lette (non della home), solo se da quella pagina
+    e' sparito qualche interpello che avevamo trovato: cosi' il giro completo non si allunga."""
+    aggiunte = []
+    for url, soup in list(pagine[1:]):
+        if not mancano_noti(url, soup):
+            continue
+        for numero in range(2, PAGINE_SEGUENTI + 2):
+            if len(aggiunte) >= MAX_SEGUENTI_SCUOLA:
+                return aggiunte
+            href = link_seguente(url, soup, numero)
+            if not href or href in visti:
+                break
+            visti.add(href)
+            r = scarica_sottopagina(href)
+            if not r:
+                break
+            pagine.append(r)
+            aggiunte.append(r[0])
+            url, soup = r
+            time.sleep(0.5)
+    return aggiunte
+
+
 def scansiona(ist):
     """Ritorna (avvisi trovati, errore o None, info per il report di copertura)."""
     trovati, errore = [], None
@@ -663,6 +733,7 @@ def scansiona(ist):
                     pagine.append(r)
                     albo_letti += 1
                 time.sleep(0.5)
+        aggiungi_seguenti(pagine, visti)
         trovati, info["interpelli"] = estrai(pagine, ist)
         info["albi"] = [u for u, _ in pagine]
     except requests.RequestException as e:
@@ -841,6 +912,10 @@ def salva_interpelli(trovati_lista, n_scuole, completo):
     trovati = {}
     for it in trovati_lista:
         it["trovato_il"] = vecchi.get(it["id"], {}).get("trovato_il", oggi)
+        prima = vecchi.get(it["id"], {}).get("pagina_albo")
+        if prima and prima != it.get("pagina_albo") and it.get("fonte") != "USP" \
+                and urlparse(prima).netloc == urlparse(it.get("pagina_albo", "")).netloc:
+            it["pagina_albo"] = prima  # ritrovato in pagina 2: resta legato alla pagina dove l'avevamo trovato
         trovati.setdefault(it["id"], it)
     nuovi = [it for id_, it in trovati.items() if id_ not in vecchi]
     for id_, it in vecchi.items():  # scuole non lette in questo giro: li tiene finche' validi
@@ -1336,6 +1411,10 @@ def leggi_albi(voce):
         except (requests.RequestException, BloccatoRobots):
             pass
         time.sleep(0.3)
+    try:
+        aggiungi_seguenti(pagine, {u for u, _ in pagine})
+    except Exception:
+        pass
     try:
         return estrai(pagine, voce, solo_interpelli=True)[1]
     except Exception:
