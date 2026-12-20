@@ -773,7 +773,7 @@
 "nome": "IST. Comprensivo Como Rebbio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://iccomprensivofucecchio.edu.it/": {
 "codice": "FIIC87700T",
@@ -2384,17 +2384,17 @@
 "visto": "2026-12-20"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/1/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC828001",
-"comune": "Casole D'Elsa",
-"nome": "2 - Arnolfo Di Cambio - Colle V",
+"codice": "SIIC826009",
+"comune": "Poggibonsi",
+"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-20"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC828001",
-"comune": "Casole D'Elsa",
-"nome": "2 - Arnolfo Di Cambio - Colle V",
+"codice": "SIIC826009",
+"comune": "Poggibonsi",
+"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-20"
@@ -2848,9 +2848,9 @@
 "visto": "2026-12-20"
 },
 "https://www.comprensivo2poggibonsi.edu.it/": {
-"codice": "SIIC828001",
-"comune": "Casole D'Elsa",
-"nome": "2 - Arnolfo Di Cambio - Colle V",
+"codice": "SIIC826009",
+"comune": "Poggibonsi",
+"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-20"
@@ -3112,17 +3112,17 @@
 "visto": "2026-12-01"
 },
 "https://www.convittocolletta.edu.it/": {
-"codice": "AVPC040003",
+"codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-20"
 },
 "https://www.convittocolletta.edu.it/category/avvisi/": {
-"codice": "AVPC040003",
+"codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-20"
@@ -3389,7 +3389,7 @@
 "nome": "\"Ettore Majorana\"",
 "provincia": "Bergamo",
 "regione": "Lombardia",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.fermimattei.edu.it/": {
 "codice": "ISIS01300L",
@@ -3749,7 +3749,7 @@
 "nome": "I.C. \"Bari Sardo Tertenia\"",
 "provincia": "Ogliastra",
 "regione": "Sardegna",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icbarisardo.edu.it/albo-online": {
 "codice": "NUIC86200C",
@@ -4797,7 +4797,7 @@
 "nome": "Manzoni",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icmarinadicerveteri.edu.it/": {
 "codice": "RMIC891007",
@@ -4877,7 +4877,7 @@
 "nome": "IC Modigliana - Silvestro Lega",
 "provincia": "Forli'-Cesena",
 "regione": "Emilia Romagna",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icmondragone2.edu.it/": {
 "codice": "CEIC8BK00X",
@@ -5141,7 +5141,7 @@
 "nome": "I. C. Pietra Ligure",
 "provincia": "Savona",
 "regione": "Liguria",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icpiolatorre.edu.it/": {
 "codice": "RMIC846009",
@@ -5261,7 +5261,7 @@
 "nome": "Via R. Fucini 265",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icriccardomassa.edu.it/": {
 "codice": "MIIC8C300P",
@@ -5653,7 +5653,7 @@
 "nome": "I.C. Sigillo",
 "provincia": "Perugia",
 "regione": "Umbria",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icsinopoliferrini.edu.it/": {
 "codice": "RMIC8EB00L",
@@ -5725,7 +5725,7 @@
 "nome": "IC Di Mestrino",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.icsmorantefilzi.edu.it/amministrazione-trasparente": {
 "codice": "MIIC80900T",
@@ -5805,7 +5805,7 @@
 "nome": "I.C. \"Carlo Levi\"",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.ictadini.edu.it/": {
 "codice": "NOIC81000E",
@@ -5941,7 +5941,7 @@
 "nome": "Venasca-Costigliole S.",
 "provincia": "Cuneo",
 "regione": "Piemonte",
-"visto": "2026-12-14"
+"visto": "2026-12-20"
 },
 "https://www.icverdifirenze.edu.it/": {
 "codice": "FIIC847002",
@@ -6280,17 +6280,17 @@
 "visto": "2026-12-20"
 },
 "https://www.ioleonardodavinci.it/": {
-"codice": "VTIS01100L",
-"comune": "Acquapendente",
-"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
+"codice": "VTIC818007",
+"comune": "San Lorenzo Nuovo",
+"nome": "I.C. Acquapendente",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-20"
 },
 "https://www.ioleonardodavinci.it/albo-sindacale/": {
-"codice": "VTIS01100L",
-"comune": "Acquapendente",
-"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
+"codice": "VTIC818007",
+"comune": "San Lorenzo Nuovo",
+"nome": "I.C. Acquapendente",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-20"
@@ -6581,7 +6581,7 @@
 "nome": "IC Borsi",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.istitutocomprensivobosa.edu.it/": {
 "codice": "ORIC82800C",
@@ -6725,7 +6725,7 @@
 "nome": "Baccio Da Montelupo",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-19"
+"visto": "2026-12-20"
 },
 "https://www.istitutocomprensivonovi2.edu.it/albo-online": {
 "codice": "ALIC83000A",
@@ -6792,7 +6792,7 @@
 "visto": "2026-12-03"
 },
 "https://www.istitutodelasalle.it/": {
-"codice": "BAPS035008",
+"codice": "BATD665005",
 "comune": "Santeramo In Colle",
 "nome": "San Giovanni Battista De La Salle",
 "provincia": "Bari",
@@ -7304,9 +7304,9 @@
 "visto": "2026-12-19"
 },
 "https://www.luigidellerba.edu.it/": {
-"codice": "BAIS07900L",
-"comune": "Castellana Grotte",
-"nome": "I.I.S.S. \"Luigi Dell'Erba\"",
+"codice": "BAIS08600Q",
+"comune": "Bari",
+"nome": "I.I.S.S. \"G.Cesare-D. Romanazzi\"",
 "provincia": "Bari",
 "regione": "Puglia",
 "visto": "2026-12-20"
@@ -7368,11 +7368,11 @@
 "visto": "2026-12-20"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "VAIC852002",
-"comune": "Origgio",
-"nome": "I.C. Uboldo \" Manzoni\"",
-"provincia": "Varese",
-"regione": "Lombardia",
+"codice": "RCIC812003",
+"comune": "Motta San Giovanni",
+"nome": "Montebello J.- Motta S.G.",
+"provincia": "Reggio Calabria",
+"regione": "Calabria",
 "visto": "2026-12-20"
 },
 "https://www.modugno.edu.it/": {
@@ -7496,9 +7496,9 @@
 "visto": "2026-12-20"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VATN01500A",
+"codice": "VARFIU5007",
 "comune": "Saronno",
-"nome": "Prealpi",
+"nome": "Istituto Professionale Settore Servizi \"Prealpi\"",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-20"
@@ -7557,7 +7557,7 @@
 "nome": "Vendramin Corner",
 "provincia": "Venezia",
 "regione": "Veneto",
-"visto": "2026-12-17"
+"visto": "2026-12-20"
 },
 "https://www.quintoicpadova.edu.it/albo-online": {
 "codice": "PDIC882006",
