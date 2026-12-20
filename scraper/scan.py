@@ -545,11 +545,27 @@ def apri_home(ist):
     return None, min(errori, key=_rango)
 
 
+PAGINE_LETTE = set()  # pagine albo lette in questo giro: un interpello che non c'e' piu' e' stato tolto dalla scuola
+_conosciuti = None
+
+
+def conosciuto(id_):
+    """True se l'interpello era gia' in elenco: resta finche' la scuola lo pubblica, anche se la data e' vecchia."""
+    global _conosciuti
+    if _conosciuti is None:
+        try:
+            _conosciuti = {a["id"] for a in json.loads(INTERPELLI.read_text(encoding="utf-8"))}
+        except (FileNotFoundError, json.JSONDecodeError, KeyError):
+            _conosciuti = set()
+    return id_ in _conosciuti
+
+
 def estrai(pagine, ist, solo_interpelli=False):
     """Dalle pagine lette ricava (avvisi per esperti, interpelli)."""
     import interpelli as ip_mod
     esperti, interp = [], []
     for url_pagina, soup in pagine:
+        PAGINE_LETTE.add(url_pagina)
         for a in soup.find_all("a", href=True):
             if in_menu(a):
                 continue
@@ -573,7 +589,7 @@ def estrai(pagine, ist, solo_interpelli=False):
             nome_file = urlparse(link).path.rsplit("/", 1)[-1]
             ip = ip_mod.classifica(testo, titolo + " " + nome_file)
             if ip:
-                if recente(testo) or ip.get("scadenza"):
+                if recente(testo) or ip.get("scadenza") or conosciuto(base["id"]):
                     interp.append({**base, **ip, "titolo": ip_mod.pulisci(titolo)})
                 continue
             if ip_mod.RE_INTERPELLO.search(titolo):
@@ -830,7 +846,9 @@ def salva_interpelli(trovati_lista, n_scuole, completo):
     for id_, it in vecchi.items():  # scuole non lette in questo giro: li tiene finche' validi
         nome_file = urlparse(it.get("link", "")).path.rsplit("/", 1)[-1]
         if id_ not in trovati and it.get("pagina_albo") in PIEMONTE_LETTI:
-            continue  # l'USR Piemonte non lo da' piu' come aperto (chiuso o cancellato): il dettaglio sarebbe vuoto
+            continue
+        if id_ not in trovati and it.get("pagina_albo") in PAGINE_LETTE:
+            continue  # la pagina della scuola e' stata letta e l'interpello non c'e' piu': tolto dalla scuola  # l'USR Piemonte non lo da' piu' come aperto (chiuso o cancellato): il dettaglio sarebbe vuoto
         if id_ not in trovati and ip_mod.classifica(it.get("titolo", ""), it.get("titolo", "") + " " + nome_file):
             trovati[id_] = it
     try:  # scadenza letta dal documento per chi non la ha nel titolo
@@ -956,6 +974,7 @@ def leggi_usp():
                 esito["esito"] = "pagina non leggibile"
             else:
                 url_pagina, soup = r
+                PAGINE_LETTE.add(url_pagina)
                 da_tabella = leggi_tabella_usp(soup, url_pagina, provincia, regione)
                 trovati += da_tabella
                 esito["interpelli"] += len(da_tabella)
@@ -971,7 +990,8 @@ def leggi_usp():
                     testo = testo_link(a) + " " + link
                     nome_file = urlparse(link).path.rsplit("/", 1)[-1]
                     ip = ip_mod.classifica(testo, titolo + " " + nome_file)
-                    if not ip or not (recente(testo) or ip.get("scadenza")):
+                    if not ip or not (recente(testo) or ip.get("scadenza")
+                                      or conosciuto(hashlib.sha1(link.encode()).hexdigest()[:16])):
                         continue
                     m = RE_SCUOLA_TITOLO.search(titolo)
                     prov_it, reg_it = provincia, regione
@@ -1028,6 +1048,7 @@ def leggi_mim_lombardia():
                 stato.append(esito)
                 continue
             url_pagina, soup = r
+            PAGINE_LETTE.add(url_pagina)
             voci = []
             for a in soup.find_all("a", href=True):
                 link = urljoin(url_pagina, a["href"]).split("?")[0]
@@ -1051,7 +1072,8 @@ def leggi_mim_lombardia():
                     data = dt.date(int(m.group(4)), MESI_IT[m.group(3).lower()], int(m.group(2))).isoformat()
                     visti[link] = {"t": etichetta, "d": m.group(1)[:400], "data": data, "il": oggi.isoformat()}
                 v = visti[link]
-                if v.get("no") or (oggi - dt.date.fromisoformat(v["data"])).days > 15:
+                if v.get("no") or ((oggi - dt.date.fromisoformat(v["data"])).days > 15
+                                   and not conosciuto(hashlib.sha1(link.encode()).hexdigest()[:16])):
                     continue
                 scuola, sep, comune = v["t"].partition(" - ")
                 descr = re.sub(r"^Si pubblica(?:no)?\s+(?:l['’]\s*|la |il |gli |le )?", "", v["d"].strip(" .")).strip()
