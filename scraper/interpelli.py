@@ -164,10 +164,8 @@ def classifica(testo, titolo=None):
 
 
 def ancora_valido(it, oggi=None):
-    """Un interpello resta in elenco finche' non scade; senza scadenza, per 5 giorni."""
+    """Un interpello resta in elenco finche' non scade; senza scadenza indicata, resta."""
     oggi = (oggi or dt.date.today()).isoformat()
     if it.get("scadenza"):
         return it["scadenza"] >= oggi
-    rif = it.get("data_atto") or it.get("trovato_il") or oggi
-    limite = (dt.date.fromisoformat(oggi) - dt.timedelta(days=5)).isoformat()
-    return rif >= limite
+    return True
