@@ -38,4 +38,4 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git fetch -q origin main && python scraper/unisci_remoto.py
           git add data/iscrizioni.bin data/telegram_chat.json data/telegram_bot.json
-          git diff --cached --quiet || (git commit -m "Bot: iscrizioni" && git pull --rebase -X theirs origin main && git push)
+          git diff --cached --quiet || (git commit -m "Bot: iscrizioni" && git pull --rebase --autostash -X theirs origin main && git push)
