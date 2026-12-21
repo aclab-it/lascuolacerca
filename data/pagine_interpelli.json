@@ -15,13 +15,21 @@
 "regione": "Lombardia",
 "visto": "2026-12-10"
 },
+"http://www.icgiuseppegaribaldi.it/amministrazione-digitale/albo-pubblicita-legale/": {
+"codice": "RMIC8AH005",
+"comune": "Guidonia Montecelio",
+"nome": "Giuseppe Garibaldi",
+"provincia": "Roma",
+"regione": "Lazio",
+"visto": "2026-12-21"
+},
 "http://www.iczelobp.edu.it/neo/": {
 "codice": "LOIC805006",
 "comune": "Comazzo",
 "nome": "IC - Zelo Buon Persico",
 "provincia": "Lodi",
 "regione": "Lombardia",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "http://www.istitutopisacaneponza.edu.it/": {
 "codice": "LTIC826001",
@@ -240,7 +248,7 @@
 "visto": "2026-12-21"
 },
 "https://convittonovara.edu.it/": {
-"codice": "NOPS07000Q",
+"codice": "NOMM00800G",
 "comune": "Novara",
 "nome": "\"Carlo Alberto\"",
 "provincia": "Novara",
@@ -461,7 +469,7 @@
 "nome": "IC Via Adua-Seveso",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://icalbavilla.edu.it/": {
 "codice": "COIC816005",
@@ -805,7 +813,7 @@
 "nome": "IST. Comprensivo Como Rebbio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://iccomprensivofucecchio.edu.it/": {
 "codice": "FIIC87700T",
@@ -1768,9 +1776,9 @@
 "visto": "2026-12-21"
 },
 "https://iosvizzini.edu.it/": {
-"codice": "CTIS05600D",
+"codice": "CTIC85900R",
 "comune": "Vizzini",
-"nome": "Istituto Superiore Vizzini",
+"nome": "Istituto Comprensivo G.Verga",
 "provincia": "Catania",
 "regione": "Sicilia",
 "visto": "2026-12-21"
@@ -2211,6 +2219,14 @@
 "codice": "GRIC81800E",
 "comune": "Gavorrano",
 "nome": "IC \"G. Falcone E P. Borsellino\"",
+"provincia": "Grosseto",
+"regione": "Toscana",
+"visto": "2026-12-21"
+},
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/GRIC82100A/1": {
+"codice": "GRIC82100A",
+"comune": "Manciano",
+"nome": "IC \"Pietro Aldi\" Manciano",
 "provincia": "Grosseto",
 "regione": "Toscana",
 "visto": "2026-12-21"
@@ -3501,7 +3517,7 @@
 "nome": "Giovanni Falcone",
 "provincia": "Mantova",
 "regione": "Lombardia",
-"visto": "2026-12-19"
+"visto": "2026-12-21"
 },
 "https://www.gmarconi4.edu.it/servizio/albo-online/": {
 "codice": "NAEE332005",
@@ -3781,7 +3797,7 @@
 "nome": "I.C. \"Bari Sardo Tertenia\"",
 "provincia": "Ogliastra",
 "regione": "Sardegna",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.icbarisardo.edu.it/albo-online": {
 "codice": "NUIC86200C",
@@ -3992,6 +4008,22 @@
 "visto": "2026-11-25"
 },
 "https://www.iccasteldisangro.it/": {
+"codice": "AQIC837001",
+"comune": "Castel Di Sangro",
+"nome": "Alda Merini",
+"provincia": "L'Aquila",
+"regione": "Abruzzo",
+"visto": "2026-12-21"
+},
+"https://www.iccasteldisangro.it/albo-sindacale/": {
+"codice": "AQIC837001",
+"comune": "Castel Di Sangro",
+"nome": "Alda Merini",
+"provincia": "L'Aquila",
+"regione": "Abruzzo",
+"visto": "2026-12-21"
+},
+"https://www.iccasteldisangro.it/argomento/albo-sindacale/": {
 "codice": "AQIC837001",
 "comune": "Castel Di Sangro",
 "nome": "Alda Merini",
@@ -4445,7 +4477,7 @@
 "nome": "I.C. Gassino Torinese",
 "provincia": "Torino",
 "regione": "Piemonte",
-"visto": "2026-12-17"
+"visto": "2026-12-21"
 },
 "https://www.icgassino.edu.it/amministrazione-trasparente": {
 "codice": "TOIC851008",
@@ -4453,7 +4485,7 @@
 "nome": "I.C. Gassino Torinese",
 "provincia": "Torino",
 "regione": "Piemonte",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.icgavirate.edu.it/amministrazione-trasparente": {
 "codice": "VAIC86800G",
@@ -4789,7 +4821,7 @@
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
-"visto": "2026-12-19"
+"visto": "2026-12-21"
 },
 "https://www.iclugagnanovaldarda.edu.it/albo-online": {
 "codice": "PCIC80400A",
@@ -4829,7 +4861,7 @@
 "nome": "Manzoni",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.icmarinadicerveteri.edu.it/": {
 "codice": "RMIC891007",
@@ -5981,7 +6013,7 @@
 "nome": "Verdi",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.icverolengo.edu.it/": {
 "codice": "TOIC85400Q",
@@ -6160,34 +6192,34 @@
 "visto": "2026-12-21"
 },
 "https://www.iisfloriani.edu.it/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-21"
 },
 "https://www.iisfloriani.edu.it/albo-pretorio/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-21"
 },
 "https://www.iisfloriani.edu.it/novita/bacheca-sindacale/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-21"
 },
 "https://www.iisfloriani.edu.it/tipologia-articolo/pon-fse-fesr-pnrr/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-21"
 },
@@ -6269,7 +6301,7 @@
 "nome": "Piero Calamandrei",
 "provincia": "Firenze",
 "regione": "Toscana",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.iissfanno.edu.it/albo-online": {
 "codice": "TVIS00900A",
@@ -6320,17 +6352,17 @@
 "visto": "2026-12-21"
 },
 "https://www.ioleonardodavinci.it/": {
-"codice": "VTIC818007",
-"comune": "San Lorenzo Nuovo",
-"nome": "I.C. Acquapendente",
+"codice": "VTIS01100L",
+"comune": "Acquapendente",
+"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-21"
 },
 "https://www.ioleonardodavinci.it/albo-sindacale/": {
-"codice": "VTIC818007",
-"comune": "San Lorenzo Nuovo",
-"nome": "I.C. Acquapendente",
+"codice": "VTIS01100L",
+"comune": "Acquapendente",
+"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-21"
@@ -6453,7 +6485,7 @@
 "nome": "I.I.S. Siniscola",
 "provincia": "Nuoro",
 "regione": "Sardegna",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.issfermiempoli.edu.it/": {
 "codice": "FIIS01600E",
@@ -6832,7 +6864,7 @@
 "visto": "2026-12-03"
 },
 "https://www.istitutodelasalle.it/": {
-"codice": "BATD665005",
+"codice": "BAPS035008",
 "comune": "Santeramo In Colle",
 "nome": "San Giovanni Battista De La Salle",
 "provincia": "Bari",
@@ -7408,11 +7440,11 @@
 "visto": "2026-12-21"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "RCIC812003",
-"comune": "Motta San Giovanni",
-"nome": "Montebello J.- Motta S.G.",
-"provincia": "Reggio Calabria",
-"regione": "Calabria",
+"codice": "NAIC8GT00P",
+"comune": "Napoli",
+"nome": "Na - IC Michelangelo Augusto",
+"provincia": "Napoli",
+"regione": "Campania",
 "visto": "2026-12-21"
 },
 "https://www.modugno.edu.it/": {
@@ -7525,7 +7557,7 @@
 "nome": "IPSSAR \"S.Marta\"",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.polocelli.edu.it/": {
 "codice": "PSRH02000X",
@@ -7535,10 +7567,18 @@
 "regione": "Marche",
 "visto": "2026-12-21"
 },
+"https://www.polofinalese.edu.it/": {
+"codice": "SVIS00200E",
+"comune": "Finale Ligure",
+"nome": "Nuovo Polo Scolastico Di Finale Ligure",
+"provincia": "Savona",
+"regione": "Liguria",
+"visto": "2026-12-21"
+},
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VARFIU5007",
+"codice": "VATN01500A",
 "comune": "Saronno",
-"nome": "Istituto Professionale Settore Servizi \"Prealpi\"",
+"nome": "Prealpi",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-21"
@@ -7766,5 +7806,13 @@
 "provincia": "Aosta",
 "regione": "Valle d'Aosta",
 "visto": "2026-12-20"
+},
+"https://www.valdignemb.edu.it/amministrazione-trasparente": {
+"codice": "AOIP006000",
+"comune": "Morgex",
+"nome": "Istituzione Scolastica Valdigne Mont-Blanc",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"visto": "2026-12-21"
 }
 }
