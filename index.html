@@ -40,8 +40,6 @@
   .more[hidden]{display:none}
   .more{display:block;margin:10px auto 0;padding:10px 18px;border:1px solid var(--accent);color:var(--accent);background:#fff;border-radius:10px;font-size:.95rem;cursor:pointer}
   .ad{border:1px dashed var(--line);border-radius:14px;padding:14px;text-align:center;color:var(--muted);font-size:.8rem;margin-bottom:10px}
-  .tg{display:none;background:#e8f3fb;border:1px solid #cfe5f5;border-radius:14px;padding:12px 14px;margin:12px 0;font-size:.92rem}
-  .tg a{color:#0b6aa8;font-weight:600}
   footer{max-width:860px;margin:30px auto;padding:0 16px 30px;color:var(--muted);font-size:.8rem}
   @media(max-width:520px){.row{grid-template-columns:1fr}h1{font-size:1.35rem}}
 
@@ -75,9 +73,11 @@
   .riga .rs.oggi{background:#fde8e6;color:#b42318}.riga .rs.dom{background:#fdf0dc;color:#a15c00}
   .riga .fr{flex:none;color:var(--muted);transition:transform .15s}.card.aperta .riga .fr{transform:rotate(90deg)}
 
-  .tgp{display:flex;align-items:center;gap:10px;background:#eaf6f2;border:1px solid #bfe3d7;color:#0f4f43;border-radius:12px;padding:10px 12px;margin-top:10px;font-size:.88rem;line-height:1.35}
-  .tgp[hidden]{display:none}.tgp span{flex:1}
-  .tgp a{flex:none;background:#229ed9;color:#fff;text-decoration:none;font-weight:700;border-radius:9px;padding:8px 12px;font-size:.85rem}
+  .avviso{background:#eaf6f2;border:1px solid #bfe3d7;color:#0f4f43;border-radius:14px;padding:12px 14px;margin:12px 0;font-size:.9rem;line-height:1.4}
+  .avviso[hidden]{display:none}.avviso p{margin:0}.avviso .avv-t{font-weight:700;font-size:.98rem;margin-bottom:3px}
+  .avviso .avv-b{display:inline-block;margin-top:10px;background:#0f5c4d;color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:10px 16px}
+  .avviso .avv-can{margin-top:10px;font-size:.84rem}.avviso .avv-can a{color:#0f5c4d;font-weight:600}
+  @media(max-width:520px){.avviso .avv-b{display:block;text-align:center}}
   .ftesta,.fvai{display:none}
   @media(max-width:520px){
     .filters{position:static}
@@ -117,8 +117,7 @@
     <div class="chips" id="chips"></div>
   </div>
 
-  <div class="tg" id="tg">🔔 Ricevi i nuovi avvisi sul telefono: <a id="tglink" href="#" target="_blank" rel="noopener">unisciti al canale Telegram</a></div>
-  <div class="tgp" id="tgp" hidden></div>
+  <div class="avviso" id="tgp" hidden></div>
 
   <div class="barra"><div class="count" id="count"></div><div class="vista" role="group" aria-label="Vista"><button data-v="estesa">Estesa</button><button data-v="compatta">Compatta</button></div></div>
   <div id="list"></div>
@@ -139,9 +138,9 @@
 
 <script src="vicino.js"></script>
 <script src="filtri.js"></script>
+<script src="avviso.js"></script>
 <script>
 /* ====== CONFIGURAZIONE ====== */
-const TELEGRAM_URL = "";        // es. "https://t.me/avvisiespertiscuola" – lascia vuoto se non hai il canale
 const AD_OGNI = 0;              // es. 8 = uno spazio pubblicitario ogni 8 avvisi (0 = nessuno)
 /* ============================ */
 
@@ -157,7 +156,7 @@ const DEMO = [
   {id:"d3",titolo:"Manifestazione di interesse per esperto madrelingua inglese – certificazioni Cambridge",categoria:"madrelingua",categoria_label:"Esperto madrelingua",link:"#",pagina_albo:"#",scuola:"IIS Esempio",comune:"Napoli",provincia:"Napoli",regione:"Campania",trovato_il:"2026-11-18"}
 ];
 
-let tutti = [], filtrati = [], mostrati = 0, cat = "";
+let tutti = [], filtrati = [], mostrati = 0, cat = "", canaleEsperti = "";
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const oggi = new Date().toISOString().slice(0,10);
@@ -185,12 +184,10 @@ async function carica(){
   const presenti = new Set(tutti.map(a=>a.categoria));
   const chips = [["", "Tutti"], ...Object.entries(CAT).filter(([k])=>presenti.has(k))];
   $("chips").innerHTML = chips.map(([k,l]) => `<button class="chip${k===cat?" on":""}" data-k="${k}">${l}</button>`).join("");
-  if (TELEGRAM_URL) { $("tg").style.display = "block"; $("tglink").href = TELEGRAM_URL; }
   fetch("data/telegram_canali.csv", {cache:"no-store"}).then(r => r.text()).then(x => {
     const riga = x.split(/\r?\n/).map(l => l.split(";")).find(c => c[0] === "esperti" && (c[2] || "").trim());
     if (!riga) return; const c = riga[2].trim();
-    $("tglink").href = /^https?:\/\//.test(c) ? c : "https://t.me/" + c.replace(/^@/, "");
-    $("tg").style.display = "block";
+    canaleEsperti = urlCanale(c); aggiornaPersonale();
   }).catch(() => {});
 
   const p = new URLSearchParams(location.search);
@@ -227,13 +224,14 @@ let BOT = "";
 const slugJs = t => (t || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 fetch("data/telegram_bot.json", {cache: "no-store"}).then(r => r.json()).then(j => { BOT = j.username || ""; aggiornaPersonale(); }).catch(() => {});
 function aggiornaPersonale(){
-  const box = $("tgp"); if (!BOT) { box.hidden = true; return; }
   const r = $("regione").value, p = $("provincia").value;
-  const cosaTxt = cat ? (CAT[cat] || cat) : "tutti gli avvisi per esperti";
-  const luogoTxt = VICINO.pos ? `entro ${VICINO.km} km da ${VICINO.nome}` : p ? "provincia di " + p : r || "tutta Italia";
-  const payload = ("e_" + (luogoVicino() || (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it")) + "_" + (cat || "")).slice(0, 64);
-  box.innerHTML = `<span>🔔 <b>Avvisami in privato su Telegram</b> quando esce qualcosa per: ${esc(cosaTxt)} · ${esc(luogoTxt)}</span><a href="https://t.me/${esc(BOT)}?start=${encodeURIComponent(payload)}" target="_blank" rel="noopener">Attiva</a>`;
-  box.hidden = false;
+  mostraAvvisi(BOT, {
+    cosa: "un avviso", scegli: "la provincia e la figura che ti interessa",
+    voci: cat ? (CAT[cat] || cat) : "",
+    luogo: luogoFrase(r, p), attivo: !!(VICINO.pos || r || p || cat),
+    payload: ("e_" + (luogoVicino() || (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it")) + "_" + (cat || "")).slice(0, 64),
+    canale: canaleEsperti ? {url: canaleEsperti, testo: "Canale Telegram degli esperti, tutta Italia"} : null
+  }, filtrati.length);
 }
 function filtra(){
   const q = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -245,8 +243,7 @@ function filtra(){
   if (r) u.set("regione", r); if (p) u.set("provincia", p); if (cat) u.set("cat", cat); if ($("q").value.trim()) u.set("q", $("q").value.trim());
   if (VICINO.pos) { u.set("vicino", $("vicino").value); u.set("km", VICINO.km); filtrati.sort((x, y) => (distanzaKm(x) ?? 1e9) - (distanzaKm(y) ?? 1e9)); }
   history.replaceState(null, "", u.toString() ? "?"+u : location.pathname);
-  aggiornaPersonale();
-  $("list").innerHTML = ""; mostrati = 0; altri();
+  $("list").innerHTML = ""; mostrati = 0; altri(); aggiornaPersonale();
   $("count").textContent = filtrati.length === 1 ? "1 avviso" : `${filtrati.length} avvisi`;
   aggiornaFiltri();
 }
@@ -268,9 +265,11 @@ function altri(){
     if (AD_OGNI && n % AD_OGNI === 0) html.push(`<div class="ad"><!-- spazio pubblicitario -->Spazio pubblicitario</div>`);
   });
   $("list").insertAdjacentHTML("beforeend", html.join(""));
+  if (!mostrati && filtrati.length > AVVISO_DOPO)   // richiamo dopo i primi annunci
+    $("list").querySelectorAll(".card")[AVVISO_DOPO - 1].insertAdjacentHTML("afterend", '<div class="avviso" hidden></div>');
   mostrati += PAGINA;
   $("more").hidden = mostrati >= filtrati.length;
-  if (!filtrati.length) $("list").innerHTML = `<div class="empty">Nessun avviso con questi filtri.<br>Prova ad allargare la ricerca.</div>`;
+  if (!filtrati.length) $("list").innerHTML = `<div class="empty">Nessun avviso con questi filtri.<br>Prova ad allargare la ricerca.</div><div class="avviso vuoto" hidden></div>`;
 }
 
 let t;
