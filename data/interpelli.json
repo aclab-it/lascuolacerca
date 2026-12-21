@@ -1180,6 +1180,48 @@
   "scadenza_da": "documento"
  },
  {
+  "id": "75def53bc27214d0",
+  "titolo": "Interpello 21.12.2026 PRIMARIE SOSTEGNO Prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5Nzg3MTkzNywibmJmIjoxNzk3ODcxOTM3LCJleHAiOjE3OTc4NzM3MzcsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjg4OSJ9fQ.WTeKaB3J6-boSR8BnIe-CppbB53BX00yqeSWsYPTVuQ",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": "2026-12-21",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [],
+  "scadenza": "2026-12-21",
+  "ata": null,
+  "trovato_il": "2026-12-21",
+  "scadenza_da": "documento",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
+  "id": "8c134468ebe9a72b",
+  "titolo": "Interpello 21.12.2026 PRIMARIE SOSTEGNO Prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5Nzg3MTkzOCwibmJmIjoxNzk3ODcxOTM4LCJleHAiOjE3OTc4NzM3MzgsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjg4OSJ9fQ.AOJFz-GejqYcNU5c3X6CFWfvOGdVhmGKr3T_UdsYJyI",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": "2026-12-21",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [],
+  "scadenza": "2026-12-21",
+  "ata": null,
+  "trovato_il": "2026-12-21",
+  "scadenza_da": "documento",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
   "id": "228497154a79246f",
   "titolo": "Interpello 21.12.2026 PRIMARIE SOSTEGNO Prot.",
   "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5Nzg3MDE3NiwibmJmIjoxNzk3ODcwMTc2LCJleHAiOjE3OTc4NzE5NzYsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjg4OSJ9fQ.ZnCaBpClxgptCw2isbeE7Y-r-m4HG2ZORXcBoLrR-ig",
@@ -1198,7 +1240,8 @@
   "trovato_il": "2026-12-21",
   "scadenza_da": "documento",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-21"
  },
  {
   "id": "3e85a73a97551395",
@@ -1219,7 +1262,8 @@
   "trovato_il": "2026-12-21",
   "scadenza_da": "documento",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-21"
  },
  {
   "id": "e31436f6e3e81171",
@@ -6692,6 +6736,31 @@
   "lon": 7.9436
  },
  {
+  "id": "30a7de401da75a51",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4415",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
+  "scuola": "I.C. 2 Asti",
+  "codice": "ATIC817001",
+  "comune": "Asti",
+  "provincia": "Asti",
+  "regione": "Piemonte",
+  "data_atto": "2026-11-23",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-11-24",
+  "ata": null,
+  "trovato_il": "2026-12-21",
+  "lat": 44.9134,
+  "lon": 8.1946
+ },
+ {
   "id": "fa7d3c801ab85d6f",
   "titolo": "Interpello per n. 1 POSTO fino al 30/06/2027 – Posto sostegno presso la scuola primaria",
   "link": "https://iclodidue.edu.it/2026/11/04/interpello-per-n-1-posto-fino-al-30-06-2027-posto-sostegno-presso-la-scuola-primaria/",
@@ -10931,7 +11000,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6586 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 168471 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6592 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 168513 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -11516,29 +11585,6 @@
   "lon": 9.7719
  },
  {
-  "id": "61128d0d29ddd5f9",
-  "titolo": "Interpello posto comune scuola primaria",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-c-lodi-iii-68",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-14",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-14"
- },
- {
   "id": "0611c46035213746",
   "titolo": "Interpello - n. 1 posto comune nella scuola primaria 24 ore settimanali supplenza breve al 23.05.2027",
   "link": "https://www.mim.gov.it/web/mantova/-/ic-goito-26",
@@ -11962,6 +12008,29 @@
   "trovato_il": "2026-12-14",
   "lat": 45.5968,
   "lon": 9.0802
+ },
+ {
+  "id": "61128d0d29ddd5f9",
+  "titolo": "Interpello posto comune scuola primaria",
+  "link": "https://www.mim.gov.it/web/lodi/-/i-c-lodi-iii-68",
+  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
+  "scuola": "Ufficio scolastico di Lodi",
+  "codice": "",
+  "comune": "",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-14",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-14"
  },
  {
   "id": "b3be27b86bb45f85",
@@ -12905,6 +12974,50 @@
   "lon": 17.1036
  },
  {
+  "id": "d24d84a2e3c89008",
+  "titolo": "annotazione INTERPELLO primaria",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/AOME0004/c7q6nvcp9b",
+  "pagina_albo": "https://www.valdignemb.edu.it/albo-online",
+  "scuola": "Istituzione Scolastica Valdigne Mont-Blanc",
+  "codice": "AOIP006000",
+  "comune": "Morgex",
+  "provincia": "Aosta",
+  "regione": "Valle d'Aosta",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 45.7538,
+  "lon": 7.0193
+ },
+ {
+  "id": "8f2892e645b9be9b",
+  "titolo": "annotazione INTERPELLO primaria",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/AOME0004/c7q6nvcp9b?download=1",
+  "pagina_albo": "https://www.valdignemb.edu.it/albo-online",
+  "scuola": "Istituzione Scolastica Valdigne Mont-Blanc",
+  "codice": "AOIP006000",
+  "comune": "Morgex",
+  "provincia": "Aosta",
+  "regione": "Valle d'Aosta",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 45.7538,
+  "lon": 7.0193
+ },
+ {
   "id": "721bb80229bb8a40",
   "titolo": "AVVISO: pubblicato in amministrazione trasparente interpello per supplenze brevi fino a 10 giorni posto comune e sostegno nella scuola dell’infanzia e primaria",
   "link": "https://comprensivo-csg.edu.it/avviso-pubblicato-in-amministrazione-trasparente-interpello-per-supplenze-brevi-fino-a-10-giorni-posto-comune-e-sostegno-nella-scuola-dellinfanzia-e-primaria/",
@@ -13060,52 +13173,6 @@
   "trovato_il": "2026-12-15",
   "lat": 45.5135,
   "lon": 9.7091
- },
- {
-  "id": "d24d84a2e3c89008",
-  "titolo": "annotazione INTERPELLO primaria",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/AOME0004/c7q6nvcp9b",
-  "pagina_albo": "https://www.valdignemb.edu.it/amministrazione-trasparente",
-  "scuola": "Istituzione Scolastica Valdigne Mont-Blanc",
-  "codice": "AOIP006000",
-  "comune": "Morgex",
-  "provincia": "Aosta",
-  "regione": "Valle d'Aosta",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 45.7538,
-  "lon": 7.0193,
-  "assente_dal": "2026-12-21"
- },
- {
-  "id": "8f2892e645b9be9b",
-  "titolo": "annotazione INTERPELLO primaria",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/AOME0004/c7q6nvcp9b?download=1",
-  "pagina_albo": "https://www.valdignemb.edu.it/amministrazione-trasparente",
-  "scuola": "Istituzione Scolastica Valdigne Mont-Blanc",
-  "codice": "AOIP006000",
-  "comune": "Morgex",
-  "provincia": "Aosta",
-  "regione": "Valle d'Aosta",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 45.7538,
-  "lon": 7.0193,
-  "assente_dal": "2026-12-21"
  },
  {
   "id": "72b4ad3ec744ec2f",
@@ -14006,29 +14073,6 @@
   "lon": 9.9897
  },
  {
-  "id": "3029b7df743a3e21",
-  "titolo": "Interpello educazione motoria scuola primaria",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-c-borghetto-lodigiano-20",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-15",
-  "fonte": "USP",
-  "classi": [
-   "EEEM"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15"
- },
- {
   "id": "f968f942f39e96fb",
   "titolo": "Interpello A028 supplenza breve",
   "link": "https://www.mim.gov.it/web/mantova/-/ic-gonzaga-pegognaga-20",
@@ -14183,6 +14227,29 @@
   "fonte": "USP",
   "classi": [
    "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-15"
+ },
+ {
+  "id": "3029b7df743a3e21",
+  "titolo": "Interpello educazione motoria scuola primaria",
+  "link": "https://www.mim.gov.it/web/lodi/-/i-c-borghetto-lodigiano-20",
+  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
+  "scuola": "Ufficio scolastico di Lodi",
+  "codice": "",
+  "comune": "",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-15",
+  "fonte": "USP",
+  "classi": [
+   "EEEM"
   ],
   "sostegno": false,
   "gradi": [
@@ -17469,50 +17536,6 @@
   "lon": 11.6067
  },
  {
-  "id": "d2ba07c33b202790",
-  "titolo": "annotazione 05-2026-2027 Interpello per selezione personale docente su posto comune scuola primaria",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0012/pvdu23nqde",
-  "pagina_albo": "https://www.icmontepasubio.edu.it/albo-online",
-  "scuola": "IC \"M. Pasubio\"- Torrebelvicino",
-  "codice": "VIIC83600T",
-  "comune": "Valli Del Pasubio",
-  "provincia": "Vicenza",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 45.7512,
-  "lon": 11.2288
- },
- {
-  "id": "c25833b0f69a2355",
-  "titolo": "annotazione 05-2026-2027 Interpello per selezione personale docente su posto comune scuola primaria",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0012/pvdu23nqde?download=1",
-  "pagina_albo": "https://www.icmontepasubio.edu.it/albo-online",
-  "scuola": "IC \"M. Pasubio\"- Torrebelvicino",
-  "codice": "VIIC83600T",
-  "comune": "Valli Del Pasubio",
-  "provincia": "Vicenza",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 45.7512,
-  "lon": 11.2288
- },
- {
   "id": "c0ed43f0369be00a",
   "titolo": "timbro INDIVIDUA Interpello Infanzia Suppl Breve DI CARLO signed",
   "link": "https://www.icperottitoscanini.edu.it/?p=19088",
@@ -18569,6 +18592,52 @@
   "lon": 10.4988
  },
  {
+  "id": "d2ba07c33b202790",
+  "titolo": "annotazione 05-2026-2027 Interpello per selezione personale docente su posto comune scuola primaria",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0012/pvdu23nqde",
+  "pagina_albo": "https://www.icmontepasubio.edu.it/albo-online",
+  "scuola": "IC \"M. Pasubio\"- Torrebelvicino",
+  "codice": "VIIC83600T",
+  "comune": "Valli Del Pasubio",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 45.7512,
+  "lon": 11.2288,
+  "assente_dal": "2026-12-21"
+ },
+ {
+  "id": "c25833b0f69a2355",
+  "titolo": "annotazione 05-2026-2027 Interpello per selezione personale docente su posto comune scuola primaria",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0012/pvdu23nqde?download=1",
+  "pagina_albo": "https://www.icmontepasubio.edu.it/albo-online",
+  "scuola": "IC \"M. Pasubio\"- Torrebelvicino",
+  "codice": "VIIC83600T",
+  "comune": "Valli Del Pasubio",
+  "provincia": "Vicenza",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 45.7512,
+  "lon": 11.2288,
+  "assente_dal": "2026-12-21"
+ },
+ {
   "id": "8f19c306aaef6171",
   "titolo": "E' PRESENTE INTERPELLO n.10 a.s. 2026/27 Dettagli",
   "link": "https://ic1montecchio.edu.it/servizio/interpelli/",
@@ -19148,10 +19217,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 18411 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 5708 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 18421 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 5712 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 5708 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 5712 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -20341,25 +20410,6 @@
   "classi": [
    "A042"
   ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18"
- },
- {
-  "id": "413b26da45c17856",
-  "titolo": "INTERPELLO AS2B",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-i-s-s-angelo-lodigiano-15",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-18",
-  "fonte": "USP",
-  "classi": [],
   "sostegno": false,
   "gradi": [],
   "scadenza": null,
@@ -23522,10 +23572,10 @@
   "link": "https://www.iocmaurodelgiudice.edu.it/interpello-nazionale-per-il-conferimento-di-supplenze-per-linsegnamento-di-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-classe-concorso-a040-a-s/",
   "pagina_albo": "https://www.iocmaurodelgiudice.edu.it/",
   "scuola": "I.Oc. \"M. Del Giudice\"",
-  "codice": "FGIC88600X",
-  "comune": "Rodi Garganico",
-  "provincia": "Foggia",
-  "regione": "Puglia",
+  "codice": "",
+  "comune": "",
+  "provincia": "Messina",
+  "regione": "Sicilia",
   "data_atto": null,
   "classi": [
    "A040"
@@ -23534,9 +23584,7 @@
   "gradi": [],
   "scadenza": null,
   "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 41.9216,
-  "lon": 15.881
+  "trovato_il": "2026-12-20"
  },
  {
   "id": "338217f816a77e9f",
@@ -23544,19 +23592,17 @@
   "link": "https://www.iocmaurodelgiudice.edu.it/author/cinzia/",
   "pagina_albo": "https://www.iocmaurodelgiudice.edu.it/",
   "scuola": "I.Oc. \"M. Del Giudice\"",
-  "codice": "FGIC88600X",
-  "comune": "Rodi Garganico",
-  "provincia": "Foggia",
-  "regione": "Puglia",
+  "codice": "",
+  "comune": "",
+  "provincia": "Messina",
+  "regione": "Sicilia",
   "data_atto": null,
   "classi": [],
   "sostegno": false,
   "gradi": [],
   "scadenza": null,
   "ata": "DSGA",
-  "trovato_il": "2026-12-20",
-  "lat": 41.9216,
-  "lon": 15.881
+  "trovato_il": "2026-12-20"
  },
  {
   "id": "831f55855508c316",
@@ -23564,10 +23610,10 @@
   "link": "https://www.iocmaurodelgiudice.edu.it/interpello-nazionale-per-il-conferimento-di-supplenze-per-linsegnamento-di-scienze-e-tecnologie-nautiche-classe-di-concorso-a043-a-s-2026-27/",
   "pagina_albo": "https://www.iocmaurodelgiudice.edu.it/",
   "scuola": "I.Oc. \"M. Del Giudice\"",
-  "codice": "FGIC88600X",
-  "comune": "Rodi Garganico",
-  "provincia": "Foggia",
-  "regione": "Puglia",
+  "codice": "",
+  "comune": "",
+  "provincia": "Messina",
+  "regione": "Sicilia",
   "data_atto": null,
   "classi": [
    "A043"
@@ -23576,9 +23622,7 @@
   "gradi": [],
   "scadenza": null,
   "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 41.9216,
-  "lon": 15.881
+  "trovato_il": "2026-12-20"
  },
  {
   "id": "4883371814413f8d",
@@ -23713,50 +23757,6 @@
   "trovato_il": "2026-12-20",
   "lat": 43.7065,
   "lon": 10.6865
- },
- {
-  "id": "4731bc9b8108756e",
-  "titolo": "annotazione Avviso interpello Posto Comune Infanzia",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAME0016/iueu47t15l",
-  "pagina_albo": "https://www.istitutocomprensivocavaria.edu.it/amministrazione-trasparente",
-  "scuola": "I.C. Cavaria \"Fermi\"",
-  "codice": "VAIC84100G",
-  "comune": "Jerago Con Orago",
-  "provincia": "Varese",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.7076,
-  "lon": 8.7932
- },
- {
-  "id": "5d30e3f4fbb6f17b",
-  "titolo": "annotazione Avviso interpello Posto Comune Infanzia",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAME0016/iueu47t15l?download=1",
-  "pagina_albo": "https://www.istitutocomprensivocavaria.edu.it/amministrazione-trasparente",
-  "scuola": "I.C. Cavaria \"Fermi\"",
-  "codice": "VAIC84100G",
-  "comune": "Jerago Con Orago",
-  "provincia": "Varese",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.7076,
-  "lon": 8.7932
  },
  {
   "id": "44c401b7c5090b1d",
@@ -23987,6 +23987,52 @@
   "trovato_il": "2026-12-20",
   "lat": 40.9534,
   "lon": 17.1036
+ },
+ {
+  "id": "4731bc9b8108756e",
+  "titolo": "annotazione Avviso interpello Posto Comune Infanzia",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAME0016/iueu47t15l",
+  "pagina_albo": "https://www.istitutocomprensivocavaria.edu.it/amministrazione-trasparente",
+  "scuola": "I.C. Cavaria \"Fermi\"",
+  "codice": "VAIC84100G",
+  "comune": "Jerago Con Orago",
+  "provincia": "Varese",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.7076,
+  "lon": 8.7932,
+  "assente_dal": "2026-12-21"
+ },
+ {
+  "id": "5d30e3f4fbb6f17b",
+  "titolo": "annotazione Avviso interpello Posto Comune Infanzia",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/VAME0016/iueu47t15l?download=1",
+  "pagina_albo": "https://www.istitutocomprensivocavaria.edu.it/amministrazione-trasparente",
+  "scuola": "I.C. Cavaria \"Fermi\"",
+  "codice": "VAIC84100G",
+  "comune": "Jerago Con Orago",
+  "provincia": "Varese",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.7076,
+  "lon": 8.7932,
+  "assente_dal": "2026-12-21"
  },
  {
   "id": "1a1a25950bc2f45b",
@@ -30636,157 +30682,6 @@
   "lon": 9.6828
  },
  {
-  "id": "830561b23957dc97",
-  "titolo": "Interpello personale docente Scuola Primaria",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-c-casalpusterlengo-50",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-10",
-  "fonte": "USP",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "1d5f06044b6754af",
-  "titolo": "INTERPELLO PER N. 1 POSTO INSEGNAMENTO AM12 DISCIPLINE LETTERARIE",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-c-borghetto-lodigiano-19",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-10",
-  "fonte": "USP",
-  "classi": [
-   "AM12"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "005f03c2afb3f2ef",
-  "titolo": "Interpello assistente tecnico panificazione- arte bianca",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-i-s-codogno-19",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-10",
-  "fonte": "USP",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "Assistente tecnico",
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "8acf144eb5f0019c",
-  "titolo": "Interpello – POSTO SOSTEGNO (ADEE)",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-c-zelo-buon-persico-28",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-09",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "29940414778b914e",
-  "titolo": "Interpello – Selezione personale docente Scuola Primaria",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-c-casalpusterlengo-49",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-09",
-  "fonte": "USP",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "47d5c1fcc2a99d88",
-  "titolo": "Interpello – POSTO SOSTEGNO PERSONALE DOCENTE PRIMARIA",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-c-borghetto-lodigiano-18",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-09",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "265f07d1728e0f43",
-  "titolo": "INTERPELLO AM12 LETTERE Scuola Secondaria 1° grado",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-c-mulazzano-13",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-07",
-  "fonte": "USP",
-  "classi": [
-   "AM12"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "secondaria I grado"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
   "id": "ed4a37806bf7eb9b",
   "titolo": "Interpello - 1 posto AM48 - SCIENZE MOTORIE E SPORTIVE nella Scuola Secondaria di I grado",
   "link": "https://www.mim.gov.it/web/mantova/-/ic-mantova-2-37",
@@ -31056,25 +30951,6 @@
   "lon": 9.0773
  },
  {
-  "id": "6dca5b0a12defc4d",
-  "titolo": "Interpello – IIS \"E. VANONI\" - VIMERCATE",
-  "link": "https://www.mim.gov.it/web/monza-brianza/-/interpello-per-supplenza-su-posto-di-sostegno-scuola-sec-di-ii-grado-1",
-  "pagina_albo": "https://www.mim.gov.it/web/monza-brianza/interpelli-ricerca-supplenti",
-  "scuola": "Interpello per supplenza su posto di sostegno",
-  "codice": "",
-  "comune": "Scuola Sec. Di Ii Grado",
-  "provincia": "Monza E Della Brianza",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-11",
-  "fonte": "USP",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
   "id": "15d1a0d092bdab79",
   "titolo": "Interpello – Classe di concorso: B021",
   "link": "https://www.mim.gov.it/web/sondrio/-/iis-alberti-di-bormio",
@@ -31089,6 +30965,176 @@
   "classi": [
    "B021"
   ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "830561b23957dc97",
+  "titolo": "Interpello personale docente Scuola Primaria",
+  "link": "https://www.mim.gov.it/web/lodi/-/i-c-casalpusterlengo-50",
+  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
+  "scuola": "Ufficio scolastico di Lodi",
+  "codice": "",
+  "comune": "",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-10",
+  "fonte": "USP",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "1d5f06044b6754af",
+  "titolo": "INTERPELLO PER N. 1 POSTO INSEGNAMENTO AM12 DISCIPLINE LETTERARIE",
+  "link": "https://www.mim.gov.it/web/lodi/-/i-c-borghetto-lodigiano-19",
+  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
+  "scuola": "Ufficio scolastico di Lodi",
+  "codice": "",
+  "comune": "",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-10",
+  "fonte": "USP",
+  "classi": [
+   "AM12"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "005f03c2afb3f2ef",
+  "titolo": "Interpello assistente tecnico panificazione- arte bianca",
+  "link": "https://www.mim.gov.it/web/lodi/-/i-i-s-codogno-19",
+  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
+  "scuola": "Ufficio scolastico di Lodi",
+  "codice": "",
+  "comune": "",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-10",
+  "fonte": "USP",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "Assistente tecnico",
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "8acf144eb5f0019c",
+  "titolo": "Interpello – POSTO SOSTEGNO (ADEE)",
+  "link": "https://www.mim.gov.it/web/lodi/-/i-c-zelo-buon-persico-28",
+  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
+  "scuola": "Ufficio scolastico di Lodi",
+  "codice": "",
+  "comune": "",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-09",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "29940414778b914e",
+  "titolo": "Interpello – Selezione personale docente Scuola Primaria",
+  "link": "https://www.mim.gov.it/web/lodi/-/i-c-casalpusterlengo-49",
+  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
+  "scuola": "Ufficio scolastico di Lodi",
+  "codice": "",
+  "comune": "",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-09",
+  "fonte": "USP",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "47d5c1fcc2a99d88",
+  "titolo": "Interpello – POSTO SOSTEGNO PERSONALE DOCENTE PRIMARIA",
+  "link": "https://www.mim.gov.it/web/lodi/-/i-c-borghetto-lodigiano-18",
+  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
+  "scuola": "Ufficio scolastico di Lodi",
+  "codice": "",
+  "comune": "",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-09",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "265f07d1728e0f43",
+  "titolo": "INTERPELLO AM12 LETTERE Scuola Secondaria 1° grado",
+  "link": "https://www.mim.gov.it/web/lodi/-/i-c-mulazzano-13",
+  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
+  "scuola": "Ufficio scolastico di Lodi",
+  "codice": "",
+  "comune": "",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-07",
+  "fonte": "USP",
+  "classi": [
+   "AM12"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "secondaria I grado"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "6dca5b0a12defc4d",
+  "titolo": "Interpello – IIS \"E. VANONI\" - VIMERCATE",
+  "link": "https://www.mim.gov.it/web/monza-brianza/-/interpello-per-supplenza-su-posto-di-sostegno-scuola-sec-di-ii-grado-1",
+  "pagina_albo": "https://www.mim.gov.it/web/monza-brianza/interpelli-ricerca-supplenti",
+  "scuola": "Interpello per supplenza su posto di sostegno",
+  "codice": "",
+  "comune": "Scuola Sec. Di Ii Grado",
+  "provincia": "Monza E Della Brianza",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-11",
+  "fonte": "USP",
+  "classi": [],
   "sostegno": false,
   "gradi": [],
   "scadenza": null,
@@ -32107,10 +32153,10 @@
   "link": "https://www.ustfoggia.it/2026/12/21/interpello-nazionale-cl-di-concorso-adee-sostegno-scuola-primaria-n-24-ore/",
   "pagina_albo": "https://www.iocmaurodelgiudice.edu.it/",
   "scuola": "I.Oc. \"M. Del Giudice\"",
-  "codice": "FGIC88600X",
-  "comune": "Rodi Garganico",
-  "provincia": "Foggia",
-  "regione": "Puglia",
+  "codice": "",
+  "comune": "",
+  "provincia": "Messina",
+  "regione": "Sicilia",
   "data_atto": "2026-12-28",
   "classi": [
    "ADEE"
@@ -32121,9 +32167,7 @@
   ],
   "scadenza": null,
   "ata": null,
-  "trovato_il": "2026-12-21",
-  "lat": 41.9216,
-  "lon": 15.881
+  "trovato_il": "2026-12-21"
  },
  {
   "id": "780c9a02bdbadf82",
@@ -32210,6 +32254,46 @@
   "lon": 10.7403
  },
  {
+  "id": "0a1fa321faf318eb",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5Nzg3MTkzNywibmJmIjoxNzk3ODcxOTM3LCJleHAiOjE3OTc4NzM3MzcsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.kCEP3ZWdZT2XxpNcR000oKmleKT7onnWqqx1DotRofQ",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-21",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
+  "id": "55b06b244a9e25b9",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5Nzg3MTkzOCwibmJmIjoxNzk3ODcxOTM4LCJleHAiOjE3OTc4NzM3MzgsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.hdY4rXzAQ8gXjalvKkYEG_q3ilC1gdxaRQZR4GWsN7o",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-21",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
   "id": "1143adde63215b20",
   "titolo": "Chiusura interpello del 21.12.2026 prot.",
   "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5Nzg3MDE3NiwibmJmIjoxNzk3ODcwMTc2LCJleHAiOjE3OTc4NzE5NzYsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.5a5W7hdYJQmt1XMfmC4n5o659JiwL9Wi_jR-EmXZtjA",
@@ -32227,7 +32311,8 @@
   "ata": null,
   "trovato_il": "2026-12-21",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-21"
  },
  {
   "id": "4e75a492d40297b5",
@@ -32247,7 +32332,8 @@
   "ata": null,
   "trovato_il": "2026-12-21",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-21"
  },
  {
   "id": "bd53a5a0f70697c4",
@@ -32269,7 +32355,8 @@
   "ata": null,
   "trovato_il": "2026-12-21",
   "lat": 44.9421,
-  "lon": 12.2563
+  "lon": 12.2563,
+  "assente_dal": "2026-12-21"
  },
  {
   "id": "fe6e8dce25ffbf04",
@@ -32291,7 +32378,8 @@
   "ata": null,
   "trovato_il": "2026-12-21",
   "lat": 44.9421,
-  "lon": 12.2563
+  "lon": 12.2563,
+  "assente_dal": "2026-12-21"
  },
  {
   "id": "519e67a886a56af5",
