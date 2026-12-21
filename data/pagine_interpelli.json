@@ -2231,6 +2231,14 @@
 "regione": "Toscana",
 "visto": "2026-12-21"
 },
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/GRIC82500N/1/IN_PUBBLICAZIONE/0/show": {
+"codice": "GRIC82500N",
+"comune": "Monte Argentario",
+"nome": "I.C. Monte Argentario - Giglio",
+"provincia": "Grosseto",
+"regione": "Toscana",
+"visto": "2026-12-21"
+},
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/GRIC829001/5": {
 "codice": "GRIC829001",
 "comune": "Grosseto",
@@ -2567,6 +2575,14 @@
 "regione": "Marche",
 "visto": "2026-11-24"
 },
+"https://poloagroindustriale.edu.it/": {
+"codice": "PRIS00200Q",
+"comune": "Parma",
+"nome": "I.S.I.S.S. \"Galilei-Bocchialini\"",
+"provincia": "Parma",
+"regione": "Emilia Romagna",
+"visto": "2026-12-21"
+},
 "https://polobonghi.it/": {
 "codice": "PGIS02900P",
 "comune": "Assisi",
@@ -2845,7 +2861,7 @@
 "nome": "Centro Storico",
 "provincia": "Rimini",
 "regione": "Emilia Romagna",
-"visto": "2026-12-18"
+"visto": "2026-12-21"
 },
 "https://www.centrostoricopestalozzi.it/": {
 "codice": "FIIC839003",
@@ -3162,7 +3178,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-21"
@@ -3170,7 +3186,7 @@
 "https://www.convittocolletta.edu.it/category/avvisi/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-21"
@@ -3661,7 +3677,7 @@
 "nome": "Iv Novembre",
 "provincia": "Arezzo",
 "regione": "Toscana",
-"visto": "2026-12-17"
+"visto": "2026-12-21"
 },
 "https://www.ic6modena.edu.it/": {
 "codice": "MOIC84400A",
@@ -5215,6 +5231,14 @@
 "regione": "Lazio",
 "visto": "2026-12-21"
 },
+"https://www.icpiombinodese.edu.it/novita/albo-pretorio": {
+"codice": "PDIC86300R",
+"comune": "Piombino Dese",
+"nome": "IC Di Piombino Dese",
+"provincia": "Padova",
+"regione": "Veneto",
+"visto": "2026-12-21"
+},
 "https://www.icpiossasco1.edu.it/": {
 "codice": "TOIC8AE005",
 "comune": "Piossasco",
@@ -5445,7 +5469,7 @@
 "nome": "\"San Francesco D'Assisi\"",
 "provincia": "Biella",
 "regione": "Piemonte",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.icsanfrancescopetrarca.edu.it/": {
 "codice": "FGIC892007",
@@ -5629,7 +5653,7 @@
 "nome": "I.C. Serra Ricco'",
 "provincia": "Genova",
 "regione": "Liguria",
-"visto": "2026-12-19"
+"visto": "2026-12-21"
 },
 "https://www.icsestu.edu.it/albo-online": {
 "codice": "CAIC89400B",
@@ -5717,7 +5741,7 @@
 "nome": "I.C. Sigillo",
 "provincia": "Perugia",
 "regione": "Umbria",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.icsinopoliferrini.edu.it/": {
 "codice": "RMIC8EB00L",
@@ -5789,7 +5813,7 @@
 "nome": "IC Di Mestrino",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.icsmorantefilzi.edu.it/amministrazione-trasparente": {
 "codice": "MIIC80900T",
@@ -6653,7 +6677,7 @@
 "nome": "IC Borsi",
 "provincia": "Milano",
 "regione": "Lombardia",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.istitutocomprensivobosa.edu.it/": {
 "codice": "ORIC82800C",
@@ -6781,7 +6805,7 @@
 "nome": "I.C. Menaggio",
 "provincia": "Como",
 "regione": "Lombardia",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.istitutocomprensivomontale.edu.it/": {
 "codice": "PTIC81700X",
@@ -7333,7 +7357,7 @@
 "nome": "Liceo Artistico E Linguistico Picasso",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-20"
+"visto": "2026-12-21"
 },
 "https://www.liceopaleocapa.edu.it/": {
 "codice": "ROPS01000P",
