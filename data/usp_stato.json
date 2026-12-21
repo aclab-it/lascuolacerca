@@ -92,7 +92,7 @@
  {
   "provincia": "Catanzaro",
   "url": "https://www.istruzione.calabria.it/catanzaro/category/nca/",
-  "esito": "pagina non leggibile",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -104,14 +104,14 @@
  {
   "provincia": "Cosenza",
   "url": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 6
  },
  {
   "provincia": "Crotone",
   "url": "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 8
  },
  {
   "provincia": "Cuneo",
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -393,7 +393,7 @@
   "provincia": "Siena",
   "url": "https://www.uspsi.it/?cat=264",
   "esito": "ok",
-  "interpelli": 1
+  "interpelli": 2
  },
  {
   "provincia": "Siracusa",
@@ -417,7 +417,7 @@
   "provincia": "Torino",
   "url": "https://www.istruzionepiemonte.it/torino/interpelli-supplenze/",
   "esito": "ok",
-  "interpelli": 7
+  "interpelli": 6
  },
  {
   "provincia": "Trapani",
@@ -458,7 +458,7 @@
  {
   "provincia": "Vibo Valentia",
   "url": "https://www.istruzione.calabria.it/vibovalentia/",
-  "esito": "pagina non leggibile",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -506,14 +506,14 @@
  {
   "provincia": "Potenza",
   "url": "https://www.istruzionepotenza.it/interpelli-nazionali-docenti/",
-  "esito": "ok",
-  "interpelli": 1
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Vibo Valentia",
   "url": "https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-interpelli-3/",
-  "esito": "pagina non leggibile",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 1
  },
  {
   "provincia": "Caserta",
@@ -531,7 +531,7 @@
   "provincia": "Modena",
   "url": "https://mo.istruzioneer.gov.it/category/interpelli-personale-docente-2026-27/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 1
  },
  {
   "provincia": "Parma",
@@ -645,7 +645,7 @@
   "provincia": "Nuoro",
   "url": "https://www.mim.gov.it/web/nuoro/interpelli",
   "esito": "ok",
-  "interpelli": 233
+  "interpelli": 235
  },
  {
   "provincia": "Oristano",
@@ -711,13 +711,13 @@
   "provincia": "Prato",
   "url": "https://www.ufficioscolasticoprovinciale.prato.it/news/",
   "esito": "ok",
-  "interpelli": 17
+  "interpelli": 13
  },
  {
   "provincia": "Siena",
   "url": "https://www.uspsi.it/uspsiena/interpelli-docenti/",
   "esito": "ok",
-  "interpelli": 19
+  "interpelli": 23
  },
  {
   "provincia": "Perugia/Terni",
