@@ -206,8 +206,8 @@
  {
   "provincia": "Livorno",
   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "esito": "ok",
-  "interpelli": 10
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Lucca",
@@ -405,7 +405,7 @@
   "provincia": "Taranto",
   "url": "https://www.usptaranto.it/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 8
  },
  {
   "provincia": "Teramo",
