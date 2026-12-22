@@ -2463,6 +2463,14 @@
 "regione": "Toscana",
 "visto": "2026-12-22"
 },
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/SOIC81200L/1/IN_PUBBLICAZIONE/0/show": {
+"codice": "SOIC81200L",
+"comune": "Traona",
+"nome": "I. C. Di Traona",
+"provincia": "Sondrio",
+"regione": "Lombardia",
+"visto": "2026-12-22"
+},
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SVIC810009/5": {
 "codice": "SVIC810009",
 "comune": "Vado Ligure",
@@ -3186,7 +3194,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-22"
