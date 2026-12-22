@@ -248,9 +248,9 @@
 "visto": "2026-12-21"
 },
 "https://convittonovara.edu.it/": {
-"codice": "NOMM00800G",
+"codice": "NOVC010008",
 "comune": "Novara",
-"nome": "\"Carlo Alberto\"",
+"nome": "C. Alberto",
 "provincia": "Novara",
 "regione": "Piemonte",
 "visto": "2026-12-22"
@@ -877,6 +877,14 @@
 "nome": "Ripatransone Isc",
 "provincia": "Ascoli Piceno",
 "regione": "Marche",
+"visto": "2026-12-22"
+},
+"https://icdonchendi.edu.it/albo-online": {
+"codice": "FEIC803001",
+"comune": "Jolanda Di Savoia",
+"nome": "I.C. \"Don Chendi\" Tresigallo",
+"provincia": "Ferrara",
+"regione": "Emilia Romagna",
 "visto": "2026-12-22"
 },
 "https://icdonmilani-viareggio.edu.it/": {
@@ -2032,9 +2040,9 @@
 "visto": "2026-12-22"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/ARIC818006/1": {
-"codice": "ARIS022002",
+"codice": "ARIC818006",
 "comune": "Foiano Della Chiana",
-"nome": "I.I.S.S. Marcelli Foiano",
+"nome": "I. Omnicomprensivo Marcelli",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-22"
@@ -2440,17 +2448,17 @@
 "visto": "2026-12-22"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/1/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-22"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-22"
@@ -2640,25 +2648,25 @@
 "visto": "2026-12-22"
 },
 "https://scuolafoiano.edu.it/": {
-"codice": "ARIS022002",
+"codice": "ARIC818006",
 "comune": "Foiano Della Chiana",
-"nome": "I.I.S.S. Marcelli Foiano",
+"nome": "I. Omnicomprensivo Marcelli",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-22"
 },
 "https://scuolafoiano.edu.it/novita/albo-online/": {
-"codice": "ARIS022002",
+"codice": "ARIC818006",
 "comune": "Foiano Della Chiana",
-"nome": "I.I.S.S. Marcelli Foiano",
+"nome": "I. Omnicomprensivo Marcelli",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-22"
 },
 "https://scuolafoiano.edu.it/novita/amministrazione-trasparente-2/": {
-"codice": "ARIS022002",
+"codice": "ARIC818006",
 "comune": "Foiano Della Chiana",
-"nome": "I.I.S.S. Marcelli Foiano",
+"nome": "I. Omnicomprensivo Marcelli",
 "provincia": "Arezzo",
 "regione": "Toscana",
 "visto": "2026-12-22"
@@ -2912,9 +2920,9 @@
 "visto": "2026-12-22"
 },
 "https://www.comprensivo2poggibonsi.edu.it/": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-22"
@@ -3176,17 +3184,17 @@
 "visto": "2026-12-01"
 },
 "https://www.convittocolletta.edu.it/": {
-"codice": "AVEE007003",
+"codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-22"
 },
 "https://www.convittocolletta.edu.it/category/avvisi/": {
-"codice": "AVEE007003",
+"codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-22"
@@ -3582,6 +3590,14 @@
 "provincia": "Trieste",
 "regione": "Friuli-Venezia G.",
 "visto": "2026-12-20"
+},
+"https://www.ic-divisionejulia.edu.it/amministrazione-trasparente": {
+"codice": "TSIC813004",
+"comune": "Trieste",
+"nome": "IST. Compr. Divisione Julia",
+"provincia": "Trieste",
+"regione": "Friuli-Venezia G.",
+"visto": "2026-12-22"
 },
 "https://www.ic-margheritahack.edu.it/albo-online": {
 "codice": "VEIC861007",
@@ -6408,11 +6424,11 @@
 "visto": "2026-12-22"
 },
 "https://www.iocmaurodelgiudice.edu.it/": {
-"codice": "",
-"comune": "",
+"codice": "FGIC88600X",
+"comune": "Rodi Garganico",
 "nome": "I.Oc. \"M. Del Giudice\"",
-"provincia": "Messina",
-"regione": "Sicilia",
+"provincia": "Foggia",
+"regione": "Puglia",
 "visto": "2026-12-22"
 },
 "https://www.ioleonardodavinci.it/": {
@@ -7520,11 +7536,11 @@
 "visto": "2026-12-22"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "NAIC8GT00P",
-"comune": "Napoli",
-"nome": "Na - IC Michelangelo Augusto",
-"provincia": "Napoli",
-"regione": "Campania",
+"codice": "FRIS00900Q",
+"comune": "Pontecorvo",
+"nome": "I.I.S. Pontecorvo",
+"provincia": "Frosinone",
+"regione": "Lazio",
 "visto": "2026-12-22"
 },
 "https://www.modugno.edu.it/": {
@@ -7656,9 +7672,9 @@
 "visto": "2026-12-22"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VATN01500A",
+"codice": "VAPS6M5003",
 "comune": "Saronno",
-"nome": "Prealpi",
+"nome": "Liceo Scientifico Sezione Ad Indrizzo Sportivo \"Prealpi\"",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-22"
