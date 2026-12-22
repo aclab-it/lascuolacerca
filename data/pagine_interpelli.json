@@ -1784,9 +1784,9 @@
 "visto": "2026-12-22"
 },
 "https://iosvizzini.edu.it/": {
-"codice": "CTIC85900R",
+"codice": "CTIS05600D",
 "comune": "Vizzini",
-"nome": "Istituto Comprensivo G.Verga",
+"nome": "Istituto Superiore Vizzini",
 "provincia": "Catania",
 "regione": "Sicilia",
 "visto": "2026-12-22"
@@ -3186,7 +3186,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-22"
@@ -5047,6 +5047,14 @@
 "regione": "Basilicata",
 "visto": "2026-12-22"
 },
+"https://www.icmozzecane.edu.it/": {
+"codice": "VRIC895002",
+"comune": "Mozzecane",
+"nome": "IC Mozzecane",
+"provincia": "Verona",
+"regione": "Veneto",
+"visto": "2026-12-22"
+},
 "https://www.icnegliasavarese.edu.it/": {
 "codice": "ENIC82000T",
 "comune": "Enna",
@@ -5446,6 +5454,30 @@
 "provincia": "Ragusa",
 "regione": "Sicilia",
 "visto": "2026-12-01"
+},
+"https://www.icrosminialighieri.edu.it/": {
+"codice": "BTIC8AK00P",
+"comune": "Andria",
+"nome": "Istituto Comprensivo Statale Antonio Rosmini-Dante Alighieri",
+"provincia": "Barletta-Andria-Trani",
+"regione": "Puglia",
+"visto": "2026-12-22"
+},
+"https://www.icrosminialighieri.edu.it/argomento/albo-sindacale/": {
+"codice": "BTIC8AK00P",
+"comune": "Andria",
+"nome": "Istituto Comprensivo Statale Antonio Rosmini-Dante Alighieri",
+"provincia": "Barletta-Andria-Trani",
+"regione": "Puglia",
+"visto": "2026-12-22"
+},
+"https://www.icrosminialighieri.edu.it/argomento/bacheca-sindacale/": {
+"codice": "BTIC8AK00P",
+"comune": "Andria",
+"nome": "Istituto Comprensivo Statale Antonio Rosmini-Dante Alighieri",
+"provincia": "Barletta-Andria-Trani",
+"regione": "Puglia",
+"visto": "2026-12-22"
 },
 "https://www.icrossano2.edu.it/": {
 "codice": "CSIC8AN00X",
@@ -7445,6 +7477,14 @@
 "nome": "IS \"Gobetti\"",
 "provincia": "Verbano-Cusio-Ossola",
 "regione": "Piemonte",
+"visto": "2026-12-22"
+},
+"https://www.liceosantarosavt.edu.it/bandi-avvisi/": {
+"codice": "VTPM010007",
+"comune": "Viterbo",
+"nome": "\"S. Rosa Da Viterbo\"",
+"provincia": "Viterbo",
+"regione": "Lazio",
 "visto": "2026-12-22"
 },
 "https://www.liceoscientificogalilei.edu.it/": {
