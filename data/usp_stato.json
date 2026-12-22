@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 3
  },
  {
   "provincia": "Macerata",
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -693,7 +693,7 @@
   "provincia": "Lucca",
   "url": "https://ustlucca.it/category/interpelli/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 10
  },
  {
   "provincia": "Massa-Carrara",
