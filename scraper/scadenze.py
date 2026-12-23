@@ -58,6 +58,49 @@ def trova_scadenza(testo, rif):
     return None
 
 
+# --- avvisi per esperti: frasi piu' varie e documenti anche molto vecchi rimasti sugli albi
+RE_SCAD_AVVISO = re.compile(
+    r"(?:entro|non oltre|scadenza|scade|scadono|termine)\b[^0-9]{0,70}?"
+    r"(?:(?:ore|h\.?|alle)?\s*\d{1,2}(?:[:.,]\d{2})?\s*(?:del(?:\s+giorno)?|di|,|-)?\s*)?"
+    r"(?:giorno\s+)?(?:(?:luned|marted|mercoled|gioved|venerd|sabato|domenica)\w*\s*,?\s*)?"
+    r"(?<!\d)(\d{1,2})\s*(?:[/.-]\s*(\d{1,2})\s*[/.-]\s*(20\d\d|\d{2})\b|"
+    r"\s*(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)\s+(20\d\d)\b)", re.I)
+RE_DOMANDA = re.compile(r"domand|candidatur|istanz|pervenir|presentazion|inoltrar|inviar|trasmess|offert|adesion|far pervenire", re.I)
+RE_NON_DOMANDA = re.compile(r"conclu|realizzat|termine delle attivit|terminer|rendicont|contratto e termine|nota|decreto|accordo", re.I)
+
+
+def scadenza_avviso(testo, rif):
+    """Data entro cui mandare la domanda. Vale solo se li' vicino si parla di domande o candidature:
+    un avviso cita anche la fine del progetto, i decreti, i pagamenti."""
+    rif = dt.date.fromisoformat(rif)
+    for m in RE_SCAD_AVVISO.finditer(testo or ""):
+        prima, dopo = testo[max(0, m.start() - 180):m.start()], testo[m.end():m.end() + 80]
+        esplicita = re.match(r"(?i)scad", m.group(0))
+        if RE_NON_DOMANDA.search(m.group(0)) or RE_NON_DOMANDA.search(prima[-60:]):
+            continue
+        if not (RE_DOMANDA.search(prima) or RE_DOMANDA.search(m.group(0)) or RE_DOMANDA.search(dopo) or esplicita):
+            continue
+        g, mm, a, mtxt, a2 = m.groups()
+        try:
+            d = (dt.date(int(a) + (2000 if len(a) == 2 else 0), int(mm), int(g)) if mm
+                 else dt.date(int(a2), MESI[mtxt.lower()[:3]], int(g)))
+        except (ValueError, KeyError):
+            continue
+        if dt.date(2010, 1, 1) <= d <= rif + dt.timedelta(days=150):
+            return d.isoformat()
+    return None
+
+
+def documento_vecchio(testo, oggi, altro=""):
+    """True se il documento non cita nessun anno da quello in corso in poi (es. avviso del 2022 rimasto sull'albo)."""
+    d = dt.date.fromisoformat(oggi)
+    corrente = d.year if d.month >= 9 else d.year - 1
+    if re.search(rf"{corrente}|{corrente + 1}|{corrente % 100}\s?[-/_ ]\s?{corrente % 100 + 1}", altro):
+        return False  # titolo, link o data dell'albo dicono che e' di quest'anno
+    anni = [int(x) for x in re.findall(r"(?<!\d)(20[12]\d)(?!\d)", testo or "")]
+    return len(testo or "") >= 800 and len(anni) >= 2 and max(anni) < corrente and not re.search(r"20[23]\d\s?[/-]\s?" + str(corrente + 1)[2:], testo)
+
+
 def _testo_pdf(dati):
     try:
         from pypdf import PdfReader
@@ -102,7 +145,11 @@ def leggi_documento(sessione, url):
         h = a["href"]
         etichetta = (a.get_text(" ") + " " + h).lower()
         if re.search(r"\.pdf\b|download|allegat|/documento/|attachment|getfile", etichetta):
-            links.append((0 if "interpell" in etichetta else 1, urljoin(finale, h)))
+            # prima l'interpello o l'avviso vero e proprio, per ultimi moduli e informative
+            voto = (0 if "interpell" in etichetta else
+                    3 if re.search(r"domanda|istanz|modul|modell|griglia|privacy|informativa|autovalut|curricul", etichetta) else
+                    1 if re.search(r"avviso|bando|selezion", etichetta) else 2)
+            links.append((voto, urljoin(finale, h)))
     for _, link in sorted(links)[:2]:
         try:
             s2, _, t2, d2 = _scarica(sessione, link)
@@ -114,9 +161,11 @@ def leggi_documento(sessione, url):
     return testo
 
 
-def completa(interpelli, sessione, cartella_dati, oggi=None, nome_cache="scadenze_doc.json", massimo=MAX_PER_GIRO):
+def completa(interpelli, sessione, cartella_dati, oggi=None, nome_cache="scadenze_doc.json", massimo=MAX_PER_GIRO, avvisi=False):
     """Aggiunge 'scadenza' (e 'scadenza_da'='documento') dove manca. Ritorna quanti ne ha trovati.
-    Serve sia per gli interpelli sia per gli avvisi esperti (con un file di cache diverso)."""
+    Serve sia per gli interpelli sia per gli avvisi esperti (avvisi=True, con un file di cache diverso:
+    li' segna anche 'vecchio' se il documento e' di anni passati)."""
+    trova = scadenza_avviso if avvisi else trova_scadenza
     oggi = oggi or dt.date.today().isoformat()
     file = cartella_dati / nome_cache
     try:
@@ -128,7 +177,9 @@ def completa(interpelli, sessione, cartella_dati, oggi=None, nome_cache="scadenz
         if it.get("scadenza"):
             continue
         c = cache.get(it["id"])
-        if c is not None:
+        if c is not None and (not avvisi or c.get("v") == 2):
+            if c.get("x"):
+                it["vecchio"] = True
             if c.get("s"):
                 it["scadenza"], it["scadenza_da"] = c["s"], "documento"
             continue
@@ -137,6 +188,8 @@ def completa(interpelli, sessione, cartella_dati, oggi=None, nome_cache="scadenz
         if dal_titolo:
             it["scadenza"], it["scadenza_da"] = dal_titolo, "titolo"
             continue
+        if avvisi and "web.spaggiari.eu/" in (it.get("link") or ""):
+            continue  # ClasseViva rifiuta le letture automatiche dei documenti (403): non si insiste
         if it.get("link"):
             da_fare.append(it)
     # prima i piu' recenti: sono quelli ancora aperti
@@ -146,20 +199,24 @@ def completa(interpelli, sessione, cartella_dati, oggi=None, nome_cache="scadenz
 
     def uno(it):
         if time.time() - inizio > TEMPO_MAX:
-            return it, None, False
+            return it, None, False, False
         try:
             testo = leggi_documento(sessione, it["link"])
         except Exception:
-            return it, None, True
+            return it, None, True, False
         rif = it.get("data_atto") if (it.get("data_atto") or "") <= oggi and it.get("data_atto") else it.get("trovato_il", oggi)
-        return it, trova_scadenza(testo, rif), True
+        s = trova(testo, rif)
+        return it, s, True, avvisi and not s and documento_vecchio(
+            testo, oggi, f"{it.get('titolo')} {it.get('link')} {it.get('data_atto')}")
 
     trovate = 0
     with ThreadPoolExecutor(8) as ex:
-        for it, s, fatto in ex.map(uno, da_fare):
+        for it, s, fatto, vecchio in ex.map(uno, da_fare):
             if not fatto:
                 continue
-            cache[it["id"]] = {"s": s, "il": oggi}
+            cache[it["id"]] = {"s": s, "il": oggi, **({"v": 2} if avvisi else {}), **({"x": 1} if vecchio else {})}
+            if vecchio:
+                it["vecchio"] = True
             if s:
                 it["scadenza"], it["scadenza_da"] = s, "documento"
                 trovate += 1

@@ -783,16 +783,24 @@ def main():
                 and len(it.get("titolo", "").strip()) >= 12
                 and classifica(it.get("titolo", "") + " " + it.get("link", ""))):  # riapplica le regole aggiornate
             trovati[id_] = it
+    try:  # titoli leggibili, via moduli, anni passati e doppioni
+        import pulizia
+        puliti, via = pulizia.pulisci(list(trovati.values()), oggi, classifica)
+        trovati = {a["id"]: a for a in puliti}
+        print(f"Pulizia avvisi: {len(trovati)} tenuti, scartati {dict(via)}")
+    except Exception as e:
+        print(f"  [avvisi] pulizia non riuscita: {type(e).__name__}: {e}")
     try:  # scadenza dal titolo o dal documento; gli avvisi gia' scaduti si tolgono
         import scadenze
         lista = list(trovati.values())
-        scadenze.completa(lista, SESSION, DATA, oggi, nome_cache="scadenze_avvisi.json", massimo=500)
-        scaduti = [k for k, it in trovati.items() if it.get("scadenza") and it["scadenza"] < oggi]
+        scadenze.completa(lista, SESSION, DATA, oggi, nome_cache="scadenze_avvisi.json", massimo=500, avvisi=True)
+        scaduti = [k for k, it in trovati.items() if it.pop("vecchio", False) or (it.get("scadenza") and it["scadenza"] < oggi)]
         for k in scaduti:
             del trovati[k]
         print(f"Avvisi esperti gia' scaduti tolti: {len(scaduti)}")
     except Exception as e:
         print(f"  [avvisi] scadenze non lette: {type(e).__name__}: {e}")
+    nuovi = [it for id_, it in trovati.items() if id_ not in vecchi]  # solo quelli rimasti dopo la pulizia
     tutti = sorted(trovati.values(), key=lambda a: (a["trovato_il"], a["scuola"]), reverse=True)
 
     try:
