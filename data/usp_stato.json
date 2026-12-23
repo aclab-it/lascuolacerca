@@ -92,7 +92,7 @@
  {
   "provincia": "Catanzaro",
   "url": "https://www.istruzione.calabria.it/catanzaro/category/nca/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -393,7 +393,7 @@
   "provincia": "Siena",
   "url": "https://www.uspsi.it/?cat=264",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 1
  },
  {
   "provincia": "Siracusa",
@@ -711,13 +711,13 @@
   "provincia": "Prato",
   "url": "https://www.ufficioscolasticoprovinciale.prato.it/news/",
   "esito": "ok",
-  "interpelli": 13
+  "interpelli": 11
  },
  {
   "provincia": "Siena",
   "url": "https://www.uspsi.it/uspsiena/interpelli-docenti/",
   "esito": "ok",
-  "interpelli": 23
+  "interpelli": 22
  },
  {
   "provincia": "Perugia/Terni",
