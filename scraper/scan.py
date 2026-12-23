@@ -1033,6 +1033,60 @@ MESI_IT = {m: i for i, m in enumerate(("gennaio febbraio marzo aprile maggio giu
                                          "ottobre novembre dicembre").split(), 1)}
 
 
+RE_POSTO_TESTO = re.compile(r"(?i)interpell|supplenz|\bpost[oi]\b|sostegno|classe di concorso|cattedra")
+RE_NOME_SCUOLA = re.compile(r"(?i)^\W*(?:I\.?\s?C\.?|I\.?\s?I\.?\s?S\.?|I\.?\s?S\.?|IPSIA|ITIS|ITAS|C\.?P\.?I\.?A\.?|istituto|liceo|scuola|convitto|omnicomprensivo)[\s\"“«.]")
+
+
+def _posti_da_testo(testo):
+    """'1 posto comune, scuola primaria' -> EEEE; 'sostegno infanzia e primaria' -> ADAA, ADEE."""
+    t = testo.lower()
+    if re.search(r"inglese|motoria|montessori|\bata\b|alternativ", t):
+        return []  # posti particolari: hanno un codice loro, meglio nessuno che uno sbagliato
+    gradi = [g for g, ok in (("infanzia", "infanzia" in t), ("primaria", "primaria" in t),
+                             ("i", re.search(r"(\bi|primo|1°) grado", t)),
+                             ("ii", re.search(r"(\bii|secondo|2°) grado", t))) if ok]
+    out = []
+    if re.search(r"post[oi] comun[ei]|post[oi]\W+(?:di )?(?:infanzia|primaria) comun|tipologia di posto: comune", t):
+        out += [{"infanzia": "AAAA", "primaria": "EEEE"}[g] for g in gradi if g in ("infanzia", "primaria")]
+    if "sostegno" in t:
+        out += [{"infanzia": "ADAA", "primaria": "ADEE", "i": "ADMM", "ii": "ADSS"}[g] for g in gradi]
+    return out
+
+
+def _mim_scuola_e_posto(etichetta, testo, nome_prov):
+    """(scuola, comune, descrizione del posto). Di solito l'etichetta e' la scuola e il testo il posto;
+    Cremona e Monza fanno il contrario, Varese mette tutto nell'etichetta."""
+    etichetta, testo = etichetta.strip(), testo.strip(" .")
+    ufficio = f"Ufficio scolastico di {nome_prov}"
+    m = re.match(r"(?i)interpello\s+[-–]\s+(.+)$", etichetta)
+    if m and RE_NOME_SCUOLA.search(re.sub(r"^[A-Z0-9]{10}\s*[-–]\s*", "", m.group(1)) + " ") and testo:
+        return re.sub(r"^[A-Z0-9]{10}\s*[-–]\s*", "", m.group(1)), "", testo[:1].upper() + testo[1:]  # Como
+    if RE_POSTO_TESTO.search(etichetta) and RE_NOME_SCUOLA.search(testo) and not RE_POSTO_TESTO.search(testo):
+        m = re.search(r"(?i)[\s.\-–]*(scadenza\b.*)$", testo)
+        nome = (testo[:m.start()] if m else testo).strip(" .-")
+        parti = re.split(r"\s+[-–]\s+|\s+di\s+(?=[A-Z])", nome)
+        comune = parti[-1] if len(parti) > 1 else ""
+        return nome, comune, etichetta + (f". {m.group(1)}" if m else "")
+    if not testo:
+        m = RE_CODICE_SCUOLA.search(etichetta)
+        ist = None
+        if m:
+            if not _ist_per_codice:
+                _ist_per_codice.update({i["codice"]: i for i in carica_istituti() if i.get("codice")})
+            ist = _ist_per_codice.get(m.group(0))
+        descr = re.sub(r"^[\s\-–]+", "", etichetta.replace(m.group(0), "", 1)) if m else etichetta
+        return (ist["nome"], ist["comune"], descr) if ist else (ufficio, "", descr)
+    scuola, sep, comune = etichetta.partition(" - ")
+    descr = re.sub(r"^Si pubblica(?:no)?\s+(?:l['’]\s*|la |il |gli |le )?", "", testo).strip()
+    descr = descr[:1].upper() + descr[1:]
+    if not sep and RE_POSTO_TESTO.search(etichetta):  # etichetta generica: scuola e comune dalla descrizione
+        m = re.search(r"\bdell['’]\s*([^,;]{4,80}?)\s*(?:,|;|$)", descr) or RE_SCUOLA_TITOLO.search(descr)
+        scuola = m.group(1).strip(" .") if m else ufficio
+        mc = re.search(r"\b(?:di|a)\s+([A-Z][\w'’]+(?:\s+(?:di|del|sul|al|[A-Z][\w'’]+))*)\s*(?:,|\(|$)", descr)
+        comune = mc.group(1) if mc else ""
+    return scuola, comune, descr
+
+
 def leggi_mim_lombardia():
     """Ogni voce dell'elenco e' una pagina con scuola, posto e date: si legge una volta sola (cache)."""
     import interpelli as ip_mod
@@ -1081,34 +1135,25 @@ def leggi_mim_lombardia():
                 if v.get("no") or ((oggi - dt.date.fromisoformat(v["data"])).days > 15
                                    and not conosciuto(hashlib.sha1(link.encode()).hexdigest()[:16])):
                     continue
-                scuola, sep, comune = v["t"].partition(" - ")
-                descr = re.sub(r"^Si pubblica(?:no)?\s+(?:l['’]\s*|la |il |gli |le )?", "", v["d"].strip(" .")).strip()
-                descr = descr[:1].upper() + descr[1:]
-                if not sep:  # etichetta generica ("Avviso di interpello..."): scuola e comune dalla descrizione
-                    m = re.search(r"\bdell['’]\s*([^,;]{4,80}?)\s*(?:,|;|$)", descr) or RE_SCUOLA_TITOLO.search(descr)
-                    scuola = m.group(1).strip(" .") if m else f"Ufficio scolastico di {nome_prov}"
-                    mc = re.search(r"\b(?:di|a)\s+([A-Z][\w'’]+(?:\s+(?:di|del|sul|al|[A-Z][\w'’]+))*)\s*(?:,|\(|$)", descr)
-                    comune = mc.group(1) if mc else ""
+                tutto = v["t"] + " " + v["d"]
+                if re.search(r"(?i)annullament|annulla\b|revoca", tutto) or not (
+                        RE_POSTO_TESTO.search(tutto) or ip_mod.classi_concorso(tutto)):
+                    continue  # annullamenti, oppure avvisi che non sono interpelli
+                scuola, comune, descr = _mim_scuola_e_posto(v["t"], v["d"], nome_prov)
                 titolo = descr if re.search(r"(?i)interpell", descr) else f"Interpello – {descr}"
                 if titolo.lower().startswith("tabella riassuntiva") and (oggi - dt.date.fromisoformat(v["data"])).days > 4:
                     continue  # riepiloghi giornalieri (Bergamo): bastano gli ultimi
                 ip = ip_mod.classifica(titolo, titolo) or {}
                 cdc = ip.get("classi") or ip_mod.classi_concorso(descr)
-                if not cdc:  # "1 posto comune, scuola primaria" -> EEEE; "posto sostegno, scuola dell'infanzia" -> ADAA
-                    t = descr.lower()
-                    grado = ("infanzia" if "infanzia" in t else "primaria" if "primaria" in t else
-                             "ii" if re.search(r"(ii|secondo) grado", t) else "i" if re.search(r"(\bi|primo) grado", t) else "")
-                    if "sostegno" in t:
-                        cdc = [{"infanzia": "ADAA", "primaria": "ADEE", "i": "ADMM", "ii": "ADSS"}.get(grado)] if grado else []
-                    elif "comune" in t and grado in ("infanzia", "primaria"):
-                        cdc = ["AAAA" if grado == "infanzia" else "EEEE"]
+                cdc = cdc or _posti_da_testo(descr)
+                gradi = ip.get("gradi") or sorted({CDC_GRADI[c][0] for c in cdc if c in CDC_GRADI})
                 trovati.append({
                     "id": hashlib.sha1(link.encode()).hexdigest()[:16],
                     "titolo": titolo[:220], "link": link, "pagina_albo": url_pagina,
                     "scuola": scuola.strip(), "codice": "", "comune": comune.strip().title(),
                     "provincia": provincia, "regione": regione, "data_atto": v["data"], "fonte": "USP",
                     "classi": cdc, "sostegno": ip.get("sostegno", any(c.startswith("AD") for c in cdc)),
-                    "gradi": ip.get("gradi", []), "scadenza": ip.get("scadenza"), "ata": ip.get("ata"),
+                    "gradi": gradi, "scadenza": ip.get("scadenza"), "ata": ip.get("ata"),
                 })
                 esito["interpelli"] += 1
         except requests.RequestException as e:

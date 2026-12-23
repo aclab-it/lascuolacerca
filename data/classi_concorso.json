@@ -102,5 +102,13 @@
  "EEEM": "Primaria – educazione motoria",
  "AAHN": "Infanzia – metodo Montessori",
  "EEHN": "Primaria – metodo Montessori",
- "EEIL": "Primaria – lingua inglese"
+ "EEIL": "Primaria – lingua inglese",
+ "AM2A": "Lingua straniera – francese (I grado)",
+ "AM2B": "Lingua straniera – inglese (I grado)",
+ "AM2C": "Lingua straniera – spagnolo (I grado)",
+ "AM2D": "Lingua straniera – tedesco (I grado)",
+ "AS2A": "Lingua straniera – francese (II grado)",
+ "AS2B": "Lingua straniera – inglese (II grado)",
+ "AS2C": "Lingua straniera – spagnolo (II grado)",
+ "AS2D": "Lingua straniera – tedesco (II grado)"
 }
