@@ -1759,6 +1759,14 @@
 "regione": "Lombardia",
 "visto": "2026-12-23"
 },
+"https://icviavallettafogliano.edu.it/?repeat=w3tc": {
+"codice": "PVIC830001",
+"comune": "Vigevano",
+"nome": "IC Vigevano V.Valletta Fogliano",
+"provincia": "Pavia",
+"regione": "Lombardia",
+"visto": "2026-12-23"
+},
 "https://icvillorbapovegliano.edu.it/": {
 "codice": "TVIC876001",
 "comune": "Povegliano",
@@ -3210,7 +3218,7 @@
 "https://www.convittocolletta.edu.it/category/avvisi/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Scuola Prim. Annessa Conv. Naz.",
+"nome": "Istituzione Educativa P. COLLETTA",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-23"
