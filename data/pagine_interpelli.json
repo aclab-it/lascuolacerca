@@ -3127,6 +3127,14 @@
 "regione": "Lombardia",
 "visto": "2026-12-23"
 },
+"https://www.comune.ozzano.bo.it/it-it/home": {
+"codice": "BO1A134005",
+"comune": "Ozzano Dell'Emilia",
+"nome": "Gianni Rodari",
+"provincia": "Bologna",
+"regione": "Emilia Romagna",
+"visto": "2026-12-23"
+},
 "https://www.comune.ozzano.bo.it/it-it/novita/avvisi": {
 "codice": "BO1A134005",
 "comune": "Ozzano Dell'Emilia",
@@ -3194,7 +3202,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-23"
@@ -4535,6 +4543,14 @@
 "regione": "Toscana",
 "visto": "2026-12-23"
 },
+"https://www.icgardone.edu.it/novita/albo-pretorio": {
+"codice": "BSIC85500D",
+"comune": "Gardone Val Trompia",
+"nome": "Statale Di Gardone V.T.",
+"provincia": "Brescia",
+"regione": "Lombardia",
+"visto": "2026-12-23"
+},
 "https://www.icgaribaldipipitonemarsala.edu.it/": {
 "codice": "TPIC83900G",
 "comune": "Marsala",
@@ -5615,6 +5631,14 @@
 "regione": "Veneto",
 "visto": "2026-12-16"
 },
+"https://www.icsanmichelemondovi.edu.it/albo-online": {
+"codice": "CNIC811009",
+"comune": "San Michele Mondovi'",
+"nome": "San Michele Mondovi'",
+"provincia": "Cuneo",
+"regione": "Piemonte",
+"visto": "2026-12-23"
+},
 "https://www.icsannilo.edu.it/albo-online": {
 "codice": "RMIC8BU00G",
 "comune": "Grottaferrata",
@@ -5964,6 +5988,22 @@
 "comune": "Pregnana Milanese",
 "nome": "IC A. Rizzoli",
 "provincia": "Milano",
+"regione": "Lombardia",
+"visto": "2026-12-23"
+},
+"https://www.icstoppaniseregno.edu.it/albo-online": {
+"codice": "MBIC84600N",
+"comune": "Seregno",
+"nome": "IC Antonio Stoppani/Seregno",
+"provincia": "Monza E Della Brianza",
+"regione": "Lombardia",
+"visto": "2026-12-23"
+},
+"https://www.icstoppaniseregno.edu.it/amministrazione-trasparente": {
+"codice": "MBIC84600N",
+"comune": "Seregno",
+"nome": "IC Antonio Stoppani/Seregno",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-23"
 },
@@ -6373,6 +6413,14 @@
 "nome": "G.Garibaldi",
 "provincia": "Gallura Nord-Est Sardegna",
 "regione": "Sardegna",
+"visto": "2026-12-23"
+},
+"https://www.iisgregoriodacatino.edu.it/": {
+"codice": "RIIS008004",
+"comune": "Poggio Mirteto",
+"nome": "I.I.S. \"Gregorio Da Catino\"",
+"provincia": "Rieti",
+"regione": "Lazio",
 "visto": "2026-12-23"
 },
 "https://www.iisjucci.edu.it/": {
@@ -6984,7 +7032,7 @@
 "visto": "2026-12-03"
 },
 "https://www.istitutodelasalle.it/": {
-"codice": "BATD665005",
+"codice": "BAPS035008",
 "comune": "Santeramo In Colle",
 "nome": "San Giovanni Battista De La Salle",
 "provincia": "Bari",
@@ -7415,6 +7463,14 @@
 "regione": "Campania",
 "visto": "2026-12-22"
 },
+"https://www.liceocuriel.edu.it/": {
+"codice": "PDPS01000T",
+"comune": "Padova",
+"nome": "L.S. Curiel-Padova",
+"provincia": "Padova",
+"regione": "Veneto",
+"visto": "2026-12-23"
+},
 "https://www.liceodettoritempio.edu.it/": {
 "codice": "SSPC04000T",
 "comune": "",
@@ -7704,9 +7760,9 @@
 "visto": "2026-12-23"
 },
 "https://www.polocelli.edu.it/": {
-"codice": "PSRH02000X",
-"comune": "Pesaro",
-"nome": "IPSSAR \"S.Marta\"",
+"codice": "PSIC83500A",
+"comune": "Cagli",
+"nome": "Cagli - F.Michelini Tocci",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
 "visto": "2026-12-23"
