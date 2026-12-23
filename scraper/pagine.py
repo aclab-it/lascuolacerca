@@ -63,17 +63,21 @@ def _data(iso):
         return iso or ""
 
 
+def _riga_avviso(a):
+    return (
+            f'<article class="card"><span class="tag">{_e(a.get("categoria_label"))}</span>'
+            f'<h2><a href="{_e(a["link"])}" rel="nofollow noopener" target="_blank">{_e(a["titolo"])}</a></h2>'
+            f'<div class="meta">🏫 {_e(a["scuola"])} · 📍 {_e(a["comune"])}'
+            f'{" (" + _e(a["provincia"]) + ")" if a.get("provincia") else ""} · trovato il {_data(a.get("trovato_il"))}</div></article>')
+
+
 def _pagina(base, profondita, titolo, descrizione, h1, intro, avvisi, correlati, url_canonico,
             righe=None, cta=("", "🔍 Cerca e filtra tutti gli avvisi"), vuoto=None):
     su = "../" * profondita
     pronte = righe
     righe = list(pronte or [])
     for a in ([] if pronte is not None else avvisi[:200]):
-        righe.append(
-            f'<article class="card"><span class="tag">{_e(a.get("categoria_label"))}</span>'
-            f'<h2><a href="{_e(a["link"])}" rel="nofollow noopener" target="_blank">{_e(a["titolo"])}</a></h2>'
-            f'<div class="meta">🏫 {_e(a["scuola"])} · 📍 {_e(a["comune"])}'
-            f'{" (" + _e(a["provincia"]) + ")" if a.get("provincia") else ""} · trovato il {_data(a.get("trovato_il"))}</div></article>')
+        righe.append(_riga_avviso(a))
     if not righe:
         righe.append(vuoto or ('<p class="vuoto">Al momento non ci sono avvisi aperti in questa sezione. '
                                'La pagina si aggiorna ogni mattina.</p>'))
@@ -111,6 +115,29 @@ def scrivi_sitemap(root: Path, base: str, oggi: str):
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{voci}</urlset>\n', encoding="utf-8")
     (root / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
+
+
+# ---------------------------------------------------------------- blocchi statici in index.html e interpelli.html
+# Le due pagine principali caricano l'elenco con JavaScript: qui si scrivono nel testo gli ultimi annunci e i link
+# a regioni, province e classi, tra <!--NOME--> e <!--/NOME-->. Il JavaScript poi sostituisce l'elenco con quello completo.
+def _blocco(root: Path, file: str, nome: str, contenuto: str):
+    p = root / file
+    s = p.read_text(encoding="utf-8")
+    a, b = f"<!--{nome}-->", f"<!--/{nome}-->"
+    if s.count(a) != 1 or s.count(b) != 1:
+        print(f"  [pagine] {file}: segnaposto {nome} mancante")
+        return
+    nuovo = s[:s.index(a) + len(a)] + contenuto + s[s.index(b):]
+    if nuovo != s:
+        p.write_text(nuovo, encoding="utf-8")
+
+
+def _links(titolo, links):
+    return f"\n<h3>{_e(titolo)}</h3><p>" + "\n".join(f'<a href="{_e(h)}">{_e(t)}</a>' for h, t in links) + "</p>"
+
+
+def _recenti(lista, n=30):
+    return sorted(lista, key=lambda a: (a.get("trovato_il") or "", a.get("id") or ""), reverse=True)[:n]
 
 
 def genera(avvisi, root: Path, base_url: str, oggi: str):
@@ -192,6 +219,10 @@ def genera(avvisi, root: Path, base_url: str, oggi: str):
         "Sfoglia gli avvisi per regione e figura",
         f"{_n(len(avvisi))} raccolti dagli albi online delle scuole italiane.",
         [], [("Per regione", link_regioni), ("Per figura", link_figure)], "avvisi/"))
+
+    aperti = [a for a in avvisi if (a.get("scadenza") or "9999") >= oggi]
+    _blocco(root, "index.html", "ANNUNCI", "\n" + "\n".join(_riga_avviso(a) for a in _recenti(aperti)) + "\n")
+    _blocco(root, "index.html", "LINK", _links("Avvisi per figura", link_figure) + _links("Avvisi per regione", link_regioni) + "\n")
 
     scrivi_sitemap(root, base, oggi)
     return len(pagine)
@@ -346,6 +377,14 @@ def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_n
             + [("Classi di concorso più richieste", link_cl_top)],
         "interpelli-docenti/", righe=[], cta=("interpelli.html", "🔍 Cerca e filtra tutti gli interpelli"),
         vuoto=" ")
+
+    recenti = _recenti([a for a in aperti if a.get("classi") or a.get("ata")])
+    _blocco(root, "interpelli.html", "ANNUNCI", "\n" + "\n".join(_riga_interpello(a, "") for a in recenti) + "\n")
+    _blocco(root, "interpelli.html", "LINK",
+            _links("Interpelli per classe di concorso", sorted(link_cl_top, key=lambda x: x[1]))
+            + "\n<h3>Interpelli per provincia</h3>"
+            + "".join(f"\n<p><b>{_e(r)}</b> " + "\n".join(f'<a href="{_e(h)}">{_e(t)}</a>' for h, t in link_prov_reg(r)) + "</p>"
+                      for r in sorted(per_regione) if r) + "\n")
 
     # scrive solo i file cambiati e toglie quelli spariti
     scritti = 0

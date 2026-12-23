@@ -60,7 +60,7 @@ jobs:
           git config user.name "aggiornamento-automatico"
           git config user.email "actions@users.noreply.github.com"
           git fetch -q origin main && python scraper/unisci_remoto.py
-          git add -A data avvisi interpelli-docenti sitemap.xml robots.txt
+          git add -A index.html interpelli.html data avvisi interpelli-docenti sitemap.xml robots.txt
           git diff --cached --quiet || git commit -m "Aggiornamento avvisi $(date +%F)"
           git pull --rebase -X theirs origin main
           git push
