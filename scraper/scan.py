@@ -409,23 +409,34 @@ PER_SERVER = int(os.environ.get("PER_SERVER", "2") or 2)
 PAUSA_SERVER = float(os.environ.get("PAUSA_SERVER", "0.6") or 0.6)
 _ip_host, _sem_server, _ultimo_server = {}, {}, {}
 _lock_server = threading.Lock()
-# Se un server comincia a rifiutare le visite (403/429) si rallenta; se rifiuta BASTA_RIFIUTI home di fila,
-# senza mai una risposta buona, per questo giro non gli si chiede piu' nessuna home.
-PAUSA_LENTA, BASTA_RIFIUTI = 2.0, 25
-_rifiuti_tot, _rifiuti_fila = {}, {}
+# Se un server rifiuta piu' visite DI FILA (403/429) si rallenta; una risposta buona riporta al passo normale.
+# Dopo BASTA_RIFIUTI rifiuti di fila non gli si chiede piu' niente per RIPROVA_DOPO secondi, poi si fa un tentativo.
+PAUSA_LENTA, BASTA_RIFIUTI, RIPROVA_DOPO = 2.0, 25, 600
+_rifiuti_fila, _chiuso_fino, _volte_chiuso = {}, {}, collections.Counter()
+# Oltre questo tempo le scuole non ancora lette si saltano: meglio salvare un giro incompleto che perderlo tutto
+MINUTI_MAX = float(os.environ.get("MINUTI_MAX", "230") or 230)
+_inizio = time.monotonic()
 
 
-def segna_risposta(url, stato, home=False):
+def tempo_scaduto():
+    return time.monotonic() - _inizio > MINUTI_MAX * 60
+
+
+def segna_risposta(url, stato):
     srv = _server(url)
     with _lock_server:
         if stato in (403, 429):
-            _rifiuti_tot[srv] = _rifiuti_tot.get(srv, 0) + 1
-        elif stato == 200 and home:
+            _rifiuti_fila[srv] = _rifiuti_fila.get(srv, 0) + 1
+            if _rifiuti_fila[srv] >= BASTA_RIFIUTI and _chiuso_fino.get(srv, 0) <= time.monotonic():
+                _chiuso_fino[srv] = time.monotonic() + RIPROVA_DOPO
+                _volte_chiuso[srv] += 1
+        elif stato == 200:
             _rifiuti_fila[srv] = 0
+            _chiuso_fino.pop(srv, None)
 
 
 def server_chiuso(url):
-    return _rifiuti_fila.get(_server(url), 0) >= BASTA_RIFIUTI
+    return _chiuso_fino.get(_server(url), 0) > time.monotonic()
 
 
 def _server(url):
@@ -448,7 +459,7 @@ class _Turno:
     def __enter__(self):
         self.sem.acquire()
         with _lock_server:
-            pausa = PAUSA_LENTA if _rifiuti_tot.get(self.srv, 0) >= 3 else PAUSA_SERVER
+            pausa = PAUSA_LENTA if _rifiuti_fila.get(self.srv, 0) >= 3 else PAUSA_SERVER
             attesa = _ultimo_server.get(self.srv, 0) + pausa - time.monotonic()
             _ultimo_server[self.srv] = max(time.monotonic(), _ultimo_server.get(self.srv, 0) + pausa)
         if attesa > 0:
@@ -569,11 +580,7 @@ def apri_home(ist):
         try:
             res = scarica(url)
             if res is not None:
-                segna_risposta(url, 200, home=True)
                 return res, None
-            if getattr(_ultima_risposta, "stato", None) in ("HTTP 403", "HTTP 429"):
-                with _lock_server:
-                    _rifiuti_fila[_server(url)] = _rifiuti_fila.get(_server(url), 0) + 1
             errori.append(getattr(_ultima_risposta, "stato", None) or "home non raggiungibile")
         except BloccatoRobots:
             return None, "robots"
@@ -652,6 +659,9 @@ ERRORI_SOTTOPAGINE = collections.Counter()
 def scarica_sottopagina(url):
     """Come scarica(), ma con un secondo tentativo: molti siti scolastici sono sugli stessi
     server condivisi e ogni tanto rifiutano una richiesta se ne arrivano tante insieme."""
+    if server_chiuso(url):
+        ERRORI_SOTTOPAGINE["server che rifiuta"] += 1
+        return None
     for tentativo in (1, 2):
         try:
             return scarica(url)
@@ -679,6 +689,8 @@ def scansiona(ist):
     trovati, errore = [], None
     info = {"url": None, "albo": 0, "interpelli": [], "albi": []}
     albo_letti = 0
+    if tempo_scaduto():
+        return trovati, "tempo", info
     try:
         res, err = apri_home(ist)
         if res is None:
@@ -745,6 +757,7 @@ MOTIVI = {
     "ReadTimeout": "il sito non risponde (troppo lento)",
     "TooManyRedirects": "il sito rimanda all'infinito ad altre pagine",
     "home non raggiungibile": "il sito risponde con un errore o blocca le visite automatiche",
+    "tempo": "non ancora letta: il giro e' finito prima",
     "robots": "la scuola ha chiesto di non comparire su questo sito",
     "HTTP 403": "il sito blocca le visite automatiche (errore 403)",
     "HTTP 401": "il sito chiede una password",
@@ -806,6 +819,12 @@ def main():
     except (FileNotFoundError, json.JSONDecodeError, AttributeError):
         pass
 
+    try:
+        prima_copertura = {(c["c"], c["n"]): c for c in
+                           json.loads((DATA / "copertura.json").read_text(encoding="utf-8"))["scuole"]}
+    except (FileNotFoundError, json.JSONDecodeError, KeyError):
+        prima_copertura = {}
+
     trovati, errori = {}, 0
     tipi_errore = collections.Counter()
     with cf.ThreadPoolExecutor(max_workers=THREADS) as ex:
@@ -835,15 +854,20 @@ def main():
             elif info.get("albi"):
                 albi[chiave_albi] = {**ist, "albi": info["albi"]}
             if err:
-                errori += 1
                 tipi_errore[err] += 1
+            if err == "tempo" and (ist["codice"], ist["nome"]) in prima_copertura:
+                voce = prima_copertura[(ist["codice"], ist["nome"])]  # non letta: resta l'esito del giro prima
+                errori += voce["e"] == "err"
+                copertura.append(voce)
+                continue
+            errori += bool(err)
             copertura.append(voce_copertura(ist, err, info, len({x["id"] for x in items})))
             for it in items:
                 trovati.setdefault(it["id"], it)
             if i % 100 == 0:
                 print(f"  {i}/{len(istituti)} – avvisi finora: {len(trovati)}")
-    chiusi = {k: v for k, v in _rifiuti_fila.items() if v >= BASTA_RIFIUTI}
-    print(f"  server che rifiutano le visite (fermati per questo giro): {chiusi}")
+    print(f"  server che rifiutano le visite (quante volte messi in pausa): {dict(_volte_chiuso)}")
+    print(f"  scuole saltate per mancanza di tempo: {tipi_errore.get('tempo', 0)}; durata {(time.monotonic() - _inizio) / 60:.0f} min")
     print(f"  errori sulle pagine interne (dopo il secondo tentativo conta 1 per tentativo): {dict(ERRORI_SOTTOPAGINE)}")
 
     nuovi = []

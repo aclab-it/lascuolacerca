@@ -17,7 +17,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 340
     steps:
       - name: Evita i doppioni (giro programmato di GitHub arrivato in ritardo)
         id: guardia
@@ -48,6 +48,7 @@ jobs:
           REGIONE: ${{ vars.REGIONE || 'TUTTE' }}
           MAX_ISTITUTI: ${{ vars.MAX_ISTITUTI || '0' }}
           THREADS: "12"
+          PYTHONUNBUFFERED: "1"
           SITO_URL: https://lascuolacerca.it/
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python scraper/scan.py
