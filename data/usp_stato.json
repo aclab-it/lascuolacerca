@@ -92,7 +92,7 @@
  {
   "provincia": "Catanzaro",
   "url": "https://www.istruzione.calabria.it/catanzaro/category/nca/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -104,14 +104,14 @@
  {
   "provincia": "Cosenza",
   "url": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
-  "esito": "ok",
-  "interpelli": 6
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Crotone",
   "url": "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/",
-  "esito": "ok",
-  "interpelli": 8
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Cuneo",
@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 0
  },
  {
   "provincia": "Macerata",
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -458,7 +458,7 @@
  {
   "provincia": "Vibo Valentia",
   "url": "https://www.istruzione.calabria.it/vibovalentia/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -477,7 +477,7 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 49
+  "interpelli": 48
  },
  {
   "provincia": "Bari",
@@ -512,8 +512,8 @@
  {
   "provincia": "Vibo Valentia",
   "url": "https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-interpelli-3/",
-  "esito": "ok",
-  "interpelli": 1
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Caserta",
@@ -645,7 +645,7 @@
   "provincia": "Nuoro",
   "url": "https://www.mim.gov.it/web/nuoro/interpelli",
   "esito": "ok",
-  "interpelli": 234
+  "interpelli": 228
  },
  {
   "provincia": "Oristano",
@@ -693,7 +693,7 @@
   "provincia": "Lucca",
   "url": "https://ustlucca.it/category/interpelli/",
   "esito": "ok",
-  "interpelli": 10
+  "interpelli": 0
  },
  {
   "provincia": "Massa-Carrara",
