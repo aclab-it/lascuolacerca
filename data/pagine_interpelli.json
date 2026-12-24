@@ -248,9 +248,9 @@
 "visto": "2026-12-21"
 },
 "https://convittonovara.edu.it/": {
-"codice": "NOPS07000Q",
+"codice": "NOEE00700R",
 "comune": "Novara",
-"nome": "\"Carlo Alberto\"",
+"nome": "\"C.Alberto\"",
 "provincia": "Novara",
 "regione": "Piemonte",
 "visto": "2026-12-24"
@@ -469,7 +469,7 @@
 "nome": "IC Via Adua-Seveso",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-23"
+"visto": "2026-12-24"
 },
 "https://icalbavilla.edu.it/": {
 "codice": "COIC816005",
@@ -2071,6 +2071,14 @@
 "regione": "Lombardia",
 "visto": "2026-12-17"
 },
+"https://nuvola.madisoft.it/bacheca-digitale/bacheca/BGIC84900N/7/IN_PUBBLICAZIONE/0/show": {
+"codice": "BGIC84900N",
+"comune": "Montello",
+"nome": "Gorlago - Aldo Moro",
+"provincia": "Bergamo",
+"regione": "Lombardia",
+"visto": "2026-12-24"
+},
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BGIC85100N/1": {
 "codice": "BGIC85100N",
 "comune": "Valgoglio",
@@ -3200,9 +3208,9 @@
 "visto": "2026-12-24"
 },
 "https://www.convittocanopoleno.edu.it/": {
-"codice": "SSMM05400A",
+"codice": "SSPC010002",
 "comune": "Sassari",
-"nome": "Sassari S.M. Convitto Canopolen",
+"nome": "L.Classico Conv.Nazionale",
 "provincia": "Sassari",
 "regione": "Sardegna",
 "visto": "2026-12-24"
@@ -3210,7 +3218,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVMM007002",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Convitto Colletta Sec Di I Gr.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-24"
@@ -5736,25 +5744,25 @@
 "visto": "2026-12-24"
 },
 "https://www.icsenatoremdu.it/": {
-"codice": "SAIC8CA003",
-"comune": "Scafati",
-"nome": "IC \"Senatore Martiri\" Scafati",
+"codice": "SAIC8CE00A",
+"comune": "Salerno",
+"nome": "IC \"Barra - Mari\" Salerno",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-24"
 },
 "https://www.icsenatoremdu.it/albo-sindacale/": {
-"codice": "SAIC8CA003",
-"comune": "Scafati",
-"nome": "IC \"Senatore Martiri\" Scafati",
+"codice": "SAIC8CE00A",
+"comune": "Salerno",
+"nome": "IC \"Barra - Mari\" Salerno",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-24"
 },
 "https://www.icsenatoremdu.it/servizio/la-segreteria-comunica/": {
-"codice": "SAIC8CA003",
-"comune": "Scafati",
-"nome": "IC \"Senatore Martiri\" Scafati",
+"codice": "SAIC8CE00A",
+"comune": "Salerno",
+"nome": "IC \"Barra - Mari\" Salerno",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-24"
