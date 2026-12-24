@@ -104,8 +104,8 @@
  {
   "provincia": "Cosenza",
   "url": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
-  "esito": "ok",
-  "interpelli": 6
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Crotone",
@@ -644,14 +644,14 @@
  {
   "provincia": "Nuoro",
   "url": "https://www.mim.gov.it/web/nuoro/interpelli",
-  "esito": "ok",
-  "interpelli": 228
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Oristano",
   "url": "https://www.mim.gov.it/web/oristano/reclutamento",
-  "esito": "ok",
-  "interpelli": 67
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Caltanissetta/Enna",
