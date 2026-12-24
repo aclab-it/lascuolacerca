@@ -9,6 +9,7 @@ import datetime as dt
 import html
 import json
 import os
+import time
 from pathlib import Path
 
 import requests
@@ -26,6 +27,19 @@ AIUTO = (
     "classe di concorso e tocca <i>🔔 Attiva</i>. Puoi attivare più avvisi.\n\n"
     "Per smettere: blocca il bot (menu ⋮ → <i>Interrompi bot</i>) e i tuoi dati vengono cancellati.\n"
     f"Privacy: {SITO}privacy.html")
+
+
+def chiama(metodo, **parametri):
+    """Lettura da Telegram: ogni tanto chiude la connessione, quindi si riprova per circa un minuto e mezzo.
+    Se non risponde nemmeno cosi' il giro fallisce (e GitHub avvisa): i messaggi restano in coda da Telegram."""
+    for attesa in (3, 8, 20, 45, None):
+        try:
+            return requests.get(API + metodo, params=parametri, timeout=30).json()
+        except (requests.RequestException, ValueError) as e:
+            if attesa is None:
+                raise SystemExit(f"Telegram non risponde a {metodo}: {type(e).__name__}") from None
+            print(f"  {metodo}: {type(e).__name__}, riprovo tra {attesa} s")
+            time.sleep(attesa)
 
 
 def nomi_luoghi():
@@ -75,13 +89,14 @@ def main():
         chat_noti = json.loads((DATA / "telegram_chat.json").read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
         chat_noti = {}
-    me = requests.get(API + "getMe", timeout=20).json().get("result", {})
-    (DATA / "telegram_bot.json").write_text(json.dumps({"username": me.get("username", "")}), encoding="utf-8")
+    me = chiama("getMe").get("result", {})
+    if me.get("username"):
+        (DATA / "telegram_bot.json").write_text(json.dumps({"username": me.get("username", "")}), encoding="utf-8")
 
     # allowed_updates va sempre indicato: Telegram ricorda l'ultima scelta, e in passato era limitato ai canali
     tipi = json.dumps(["message", "my_chat_member", "channel_post", "edited_channel_post"])
-    r = requests.get(API + "getUpdates", params={"offset": arch.get("offset", 0) + 1 if arch.get("offset") else None,
-                                                  "timeout": 0, "allowed_updates": tipi}, timeout=30).json()
+    r = chiama("getUpdates", offset=arch.get("offset", 0) + 1 if arch.get("offset") else None,
+               timeout=0, allowed_updates=tipi)
     if not r.get("ok"):
         print(f"getUpdates non riuscito: {r.get('description')}")
     aggiornamenti = r.get("result", [])
@@ -153,7 +168,10 @@ def main():
     if aggiornamenti:
         isc.salva(DATA, TOKEN, arch)
         # conferma a Telegram gli aggiornamenti letti
-        requests.get(API + "getUpdates", params={"offset": arch["offset"] + 1, "timeout": 0, "allowed_updates": tipi}, timeout=30)
+        try:
+            requests.get(API + "getUpdates", params={"offset": arch["offset"] + 1, "timeout": 0, "allowed_updates": tipi}, timeout=30)
+        except requests.RequestException as e:  # le iscrizioni sono gia' salvate: al prossimo giro si riparte da "offset"
+            print(f"  conferma non riuscita: {type(e).__name__}")
     elif not (DATA / isc.FILE).exists():
         isc.salva(DATA, TOKEN, arch)
     print(f"Bot @{me.get('username')}: {len(aggiornamenti)} aggiornamenti, {n_cmd} messaggi, "
