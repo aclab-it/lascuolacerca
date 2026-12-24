@@ -21,7 +21,7 @@ RE_SCARTA_LINK = re.compile(r"classroom\.google\.com/share|facebook\.com|twitter
                             r"api\.whatsapp|wa\.me/|t\.me/share|mailto:|/print/|\.(?:png|jpe?g|svg|gif)(?:$|\?)", re.I)
 # moduli e allegati: non sono l'avviso
 RE_MODULO = re.compile(r"^(?:domanda|modulo|modello|istanza|scheda|griglia|informativa|schema (?:di )?domanda|all(?:egat[oi])?[\s.]*"
-                       r"(?:n[\s.]*)?(?:\d+|[a-f])?\b(?!\s*(?:avviso|bando)\b))|\bdomanda di partecipazione\b", re.I)
+                       r"(?:n[\s.]*)?(?:\d+|[a-f])?\b(?!\s*(?:avviso|bando)\b)|allegati\b)|\bdomanda di partecipazione\b", re.I)
 RE_MESE = r"(?!\s*(?:gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic|ore|anni))"
 RE_AS = re.compile(r"(?<![\d/.\-])(20)?(\d\d)\s?[/_\-–]\s?(20)?(\d\d)(?![\d/.\-]\d|\d)" + RE_MESE, re.I)
 RE_DATA = re.compile(r"\b\d{1,2}(?:[/.-]\d{1,2}[/.-]|\s+(?:gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*\s+)(20\d\d)\b", re.I)
@@ -69,6 +69,20 @@ def anno_passato(titolo, oggi):
     return bool(date) and max(date) < corrente
 
 
+# avvisi rivolti agli studenti (apertura dello sportello, incontri, orientamento) o fasi finali di una gara
+RE_STUDENTI = re.compile(r"ascoltami|incontr[oi]\b.*(?:espert|orientament|facolt)|orientamento (?:universitario|in uscita)|"
+                         r"per (?:le|gli) (?:classi|student|alunn|famigli|genitor)|prenotazion|calendario|apertura (?:delle )?buste", re.I)
+RE_CERCA = re.compile(r"selezion|reclutament|bando|conferiment|incaric|reperiment|avviso pubblico|manifestazion|candidatur|"
+                      r"espert|psicolog[oai]\b(?! universit)|procedura|figur[ae]\b", re.I)
+
+
+def per_studenti(a, t):
+    if RE_STUDENTI.search(t) and not re.search(r"selezion|reclutament|conferiment|reperiment|candidatur|bando(?!.*buste)", t, re.I):
+        return True
+    # "Avviso 179 Sportello d'ascolto": e' la circolare agli studenti, non la ricerca di uno psicologo
+    return a.get("categoria") == "psicologo" and not RE_CERCA.search(re.sub(r"ascolto psicologico|supporto psicologico", "", t, flags=re.I))
+
+
 def _link(u):
     u = re.sub(r"^https?://(?:www\.)?", "", (u or "").strip(), flags=re.I)
     u = re.sub(r"#.*$", "", u)
@@ -88,6 +102,8 @@ def pulisci(lista, oggi, classifica=None):
             via["non avvisi"] += 1
         elif RE_MODULO.search(t):
             via["moduli e allegati"] += 1
+        elif per_studenti(a, t) or re.search(r"apertura (?:delle )?buste", t, re.I):
+            via["rivolti agli studenti"] += 1
         elif anno_passato(t, oggi):
             via["anni passati"] += 1
         # coi trattini bassi "selezione_interna" sfuggiva alla regola sugli avvisi solo interni
