@@ -8,7 +8,7 @@ scan.ALBI_NOTI.update({k:v.get('albi',[]) for k,v in albi.items()})
 cop=json.load(open(D/'copertura.json'))['scuole']
 pub=[x for x in cop if x['e'] in('ok','home') and re.match(r'^[A-Z]{2}(IC|IS|PS|PC|TD|TF|EE|MM|RH|RI|TN|PM|TL|SD|SL|VC)\d{5}\w$',x['c']) and x['c'] in albi]
 print('@popolazione',len(pub))
-random.seed(77); camp=random.sample(pub,300)
+random.seed(77); camp=random.sample(pub,300)+[z for z in pub if z['c']=='PVIC835004']
 RAT=re.compile(r'amministrazione[\s_-]*trasparente|trasparenza',re.I)
 RSEZ=re.compile(r'bandi[\s_-]*(di)?[\s_-]*concors|consulen|collaborator|bandi[\s_-]*(di)?[\s_-]*gar|selezion|incarichi|espert|avvisi',re.I)
 NOSEZ=re.compile(r'conferiti|autorizzati|dirigen|politic|cessati|titolari',re.I)
@@ -39,7 +39,15 @@ scan.RE_DATA_ISO=re.compile(r"(?<!\d)(20\d\d)[-_](\d{2})[-_](\d{2})(?!\d)")
 def prova(x):
     ist=albi[x['c']]; LOC.p=[]
     try:
-        b,err,info=scan.scansiona(ist); return ist,err,b,larghi(LOC.p,ist)
+        b,err,info=scan.scansiona(ist); P=LOC.p; k=[]
+        for pu,q in P:
+            for a in q.find_all('a',href=True):
+                t=scan.testo_link(a)+' '+urljoin(pu,a['href'])
+                if not scan.in_menu(a) and scan.RE_SELEZIONE.search(t) and any(rx.search(t) for _,_,rx in scan.CATEGORIE) and not scan.classifica(t):
+                    m=scan.RE_ESCLUDI.search(t); k.append((m.group(0).lower() if m else ('vecchio' if not scan.recente(t) else 'altro'),scan.recente(t),scan.titolo_pulito(a)[:200]))
+        with open('/tmp/k.jsonl','a') as f:
+            for z in dict.fromkeys(k): f.write(json.dumps([ist['codice'],*z],ensure_ascii=False)+'\n')
+        return ist,err,b,larghi(P,ist)
     except Exception as e: return ist,repr(e)[:80],[],[]
 with cf.ThreadPoolExecutor(12) as ex: R=list(ex.map(prova,camp))
 oggi=dt.date.today().isoformat()
@@ -51,3 +59,12 @@ B=[pul(r[2]) for r in R]; L=[pul(r[3]) for r in R]
 print('@oggi',sum(map(len,B)),'in piu',sum(map(len,L)),'scuole',sum(1 for l in L if l))
 for r,l in zip(R,L):
     for z in l: print('@+',z['codice'],z['data_atto'],z['categoria'],'|',z['titolo'][:230],'|',z['link'][:90])
+
+print('@prima della pulizia',sum(len(r[3]) for r in R)); 
+for r in R:
+    for z in r[3]: print('@pre',z['codice'],z['data_atto'],z['titolo'][:160])
+K=[json.loads(x) for x in open('/tmp/k.jsonl')]
+print('@motivi (tutti)',collections.Counter(k[1] for k in K).most_common(25))
+print('@motivi (recenti)',collections.Counter(k[1] for k in K if k[2]).most_common(25))
+for k in K:
+    if k[2] and re.match(r'indiv|affid|contratt|determin|altro|commission|dichiaraz',k[1]): print('@k',k[0],k[1],'|',k[3])
