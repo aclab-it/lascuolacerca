@@ -1,0 +1,13 @@
+name: Prova avvisi
+on: {push: {branches: [prova-avvisi]}}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt || pip install -q requests beautifulsoup4 pypdf cryptography
+      - run: cd scraper && python prova.py
+        env: {SITO_URL: "https://lascuolacerca.it/"}
