@@ -94,6 +94,13 @@ RE_ESCLUDI = re.compile(
     r"proroga|liquidazion|attestazione|dichiarazion[ei]|interpell", re.I)
 RE_INTERNI = re.compile(r"\binterni\b|\binterna\b|\binterno\b|\binterne\b", re.I)
 RE_ESTERNI = re.compile(r"estern", re.I)
+# "Avviso di selezione PER L'INDIVIDUAZIONE / PER L'AFFIDAMENTO di..." e' un avviso aperto, non un esito:
+# queste parole non contano come esito se il titolo comincia come un avviso
+RE_SCOPO = re.compile(r"\b(?:per|finalizzat\w+|volt[oaie])\s+(?:all['’]\s*|alla\s+|al\s+|l['’]\s*|la\s+|il\s+)?(?:eventuale\s+)?"
+                      r"(?:individuazione|affidamento)", re.I)
+RE_INIZIO_AVVISO = re.compile(r"\W*(?:(?:avviso|bando|selezione|procedura|manifestazione|reperimento|reclutamento)\b)", re.I)
+RE_PREFISSO_FILE = re.compile(r"^\W*(?:(?:visualizza|scarica|apri|clicca per vedere il documento|allegato|annotazione|timbro|"
+                              r"firmato|signed|segnatura|prot|n|\d+)\b[\W]*)+", re.I)
 # testo che in realta' e' un menu del sito
 RE_MENU = re.compile(r"amministrazione trasparente|albo on\W?line|registro elettronico|"
                      r"\bptof\b|privacy policy|cookie|area riservata|home\s*page", re.I)
@@ -104,7 +111,7 @@ MESI = {m: i for i, m in enumerate(
 RE_DATA_NUM = re.compile(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](20\d\d)\b")
 RE_DATA_NUVOLA = re.compile(r"\b(20\d\d)\s+(\d{1,2})\s+(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*\b", re.I)
 RE_DATA_TXT = re.compile(r"\b(\d{1,2})\s+(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*\.?\s+(20\d\d)\b", re.I)
-RE_DATA_ISO = re.compile(r"\b(20\d\d)[-_](\d{2})[-_](\d{2})\b")
+RE_DATA_ISO = re.compile(r"(?<!\d)(20\d\d)[-_](\d{2})[-_](\d{2})(?!\d)")   # anche "annotazione_2026_12_21"
 RE_DATA_WP = re.compile(r"/(20\d\d)/(0[1-9]|1[0-2])/")   # es. /wp-content/uploads/2024/09/
 RE_ANNO = re.compile(r"(?<!\d)(20[12]\d)(?!\d)")
 GIORNI_VALIDITA = 75
@@ -152,6 +159,14 @@ def recente(testo):
 def classifica(testo):
     """Ritorna (chiave, etichetta) se il testo e' un avviso per esperti, altrimenti None."""
     t = " ".join(testo.split())
+    # nei nomi di file i trattini bassi attaccano le parole ("interni_esterni", "annotazione_Avviso")
+    nome, http, indirizzo = t.partition(" http")
+    nome = " ".join(nome.replace("_", " ").split())
+    senza = RE_PREFISSO_FILE.sub("", nome)
+    if RE_INIZIO_AVVISO.match(senza):
+        nome = RE_SCOPO.sub("per", senza)
+        indirizzo = re.sub(r"(?i)(per|l|dell|all)[-_+]+(individuazione|affidamento)", r"\1", indirizzo)
+    t = nome + http + indirizzo
     if len(t) < 15 or not RE_SELEZIONE.search(t) or RE_ESCLUDI.search(t):
         return None
     if re.match(r"\s*(domanda|allegat|modell|modulistica|scheda|griglia|informativa|video)", t, re.I):
