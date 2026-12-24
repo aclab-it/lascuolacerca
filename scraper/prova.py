@@ -8,7 +8,7 @@ scan.ALBI_NOTI.update({k:v.get('albi',[]) for k,v in albi.items()})
 cop=json.load(open(D/'copertura.json'))['scuole']
 pub=[x for x in cop if x['e'] in('ok','home') and re.match(r'^[A-Z]{2}(IC|IS|PS|PC|TD|TF|EE|MM|RH|RI|TN|PM|TL|SD|SL|VC)\d{5}\w$',x['c']) and x['c'] in albi]
 print('@popolazione',len(pub))
-random.seed(2412); camp=random.sample(pub,60)
+random.seed(77); camp=random.sample(pub,300)
 RAT=re.compile(r'amministrazione[\s_-]*trasparente|trasparenza',re.I)
 RSEZ=re.compile(r'bandi[\s_-]*(di)?[\s_-]*concors|consulen|collaborator|bandi[\s_-]*(di)?[\s_-]*gar|selezion|incarichi|espert|avvisi',re.I)
 NOSEZ=re.compile(r'conferiti|autorizzati|dirigen|politic|cessati|titolari',re.I)
@@ -35,69 +35,19 @@ def larghi(pagine,ist):
             c=largo(tit,t)
             if c: out[u]={'id':u,'titolo':tit,'link':u,'pagina_albo':pu,'data_atto':scan.data_piu_recente(t)[0],'categoria':c[0],'categoria_label':c[1],'codice':ist['codice'],'scuola':ist['nome']}
     return list(out.values())
+scan.RE_DATA_ISO=re.compile(r"(?<!\d)(20\d\d)[-_](\d{2})[-_](\d{2})(?!\d)")
 def prova(x):
-    ist=albi[x['c']]; t0=time.time(); o={'c':x['c'],'sito':ist['sito'],'piatt':None,'sez':[],'nl':0,'at':[],'base':[],'base_url':set(),'err':None}
+    ist=albi[x['c']]; LOC.p=[]
     try:
-        LOC.p=[]; b,err,info=scan.scansiona(ist); o['lb']=larghi(LOC.p,ist); o['err']=err; o['base']=b; o['base_url']=set(info.get('albi')or[])
-        res,_=scan.apri_home(ist)
-        if not res: o['stato']='home no'; return o
-        hu,home=res; at=None
-        c=[(a.get_text(' ',strip=True)+' '+(a.get('title')or'')+' '+' '.join(i.get('alt')or'' for i in a.find_all('img')),urljoin(hu,a['href'])) for a in home.find_all('a',href=True)]
-        cand=[u for t,u in c if RAT.search(t) and u.startswith('http')] or [u for t,u in c if RAT.search(u) and u.startswith('http')]
-        if not cand: o['stato']='nessun link AT'; return o
-        r=None
-        for u in list(dict.fromkeys(cand))[:2]:
-            o['piatt']=urlparse(u).hostname; r=scan.scarica_sottopagina(u)
-            if r: break
-        if not r: o['stato']='AT illeggibile '+str(getattr(scan._ultima_risposta,'stato',None))+' '+cand[0]; return o
-        o['piatt']=urlparse(r[0]).hostname
-        pag=[r]; visti={r[0],hu}; coda=[r]
-        for liv in(1,2):
-            nuova=[]
-            for pu,s in coda:
-                n=0
-                for a in s.find_all('a',href=True):
-                    t=a.get_text(' ',strip=True); u=urljoin(pu,a['href']).split('#')[0]
-                    if u in visti or not u.startswith('http') or len(t)>90 or not RSEZ.search(t) or NOSEZ.search(t) or re.search(r'\.(pdf|docx?|zip|p7m)$',u,re.I): continue
-                    if n>=7 or len(pag)>=16: break
-                    visti.add(u); n+=1; q=scan.scarica_sottopagina(u); time.sleep(.4)
-                    if q: pag.append(q); nuova.append(q); o['sez'].append((t[:50],q[0],len([1 for z in q[1].find_all('a',href=True) if not scan.in_menu(z)])))
-            coda=nuova
-        o['nl']=sum(z[2] for z in o['sez'])
-        o['at'],_=scan.estrai(pag,ist); o['la']=larghi(pag,ist)
-        # titoli che parlano di selezioni/esperti ma scartati
-        o['scart']=[]
-        for pu,s in pag:
-            for a in s.find_all('a',href=True):
-                if scan.in_menu(a): continue
-                t=scan.testo_link(a)
-                if any(rx.search(t) for _,_,rx in scan.CATEGORIE) and scan.RE_SELEZIONE.search(t) and scan.recente(t+' '+urljoin(pu,a['href'])) and not scan.classifica(t+' '+urljoin(pu,a['href'])): o['scart'].append(t[:130])
-        o['stato']='ok'
-    except Exception as e: o['stato']='errore '+repr(e)[:120]
-    return o
+        b,err,info=scan.scansiona(ist); return ist,err,b,larghi(LOC.p,ist)
+    except Exception as e: return ist,repr(e)[:80],[],[]
 with cf.ThreadPoolExecutor(12) as ex: R=list(ex.map(prova,camp))
-oggi=dt.date.today()
+oggi=dt.date.today().isoformat()
 def pul(l):
-    l=[{**a,'data_atto':a.get('data_atto') or ''} for a in l]
-    l=[{**a,'trovato_il':oggi.isoformat(),'visto_il':oggi.isoformat()} for a in {a['id']:a for a in l}.values()]
-    out=[]
-    for a in l:
-        try: out+=pulizia.pulisci([a],oggi,scan.classifica)[0]
-        except Exception as e: print('  pul',repr(e)[:80]); out.append(a)
-    return out
-print('@stati',collections.Counter(o.get('stato','?').split(' http')[0] for o in R))
-print('@piattaforme AT',collections.Counter(re.sub(r'^www\.','',o['piatt'] or '-') if not (o['piatt']or'').endswith('edu.it') else 'sito scuola' for o in R).most_common(20))
-tot=0;tb=0
-for o in R:
-    b=pul(o['base']); a=pul(o['at']); noti={z['link'].split('?')[0] for z in b}|{z['link'].split('?')[0] for z in av if z['codice']==o['c']}
-    tit={re.sub(r'\W+','',z['titolo'].lower())[:60] for z in b}|{re.sub(r'\W+','',z['titolo'].lower())[:60] for z in av if z['codice']==o['c']}
-    n=[z for z in a if z['link'].split('?')[0] not in noti and re.sub(r'\W+','',z['titolo'].lower())[:60] not in tit]
-    tot+=len(n);tb+=len(b)
-    LB=o.get('lb',[]); urls={z['link'] for z in LB}; LA=[z for z in o.get('la',[]) if z['link'] not in urls]
-    print('@',o['c'],o.get('stato'),'|',o['piatt'],'| sezioni',len(o['sez']),'link',o['nl'],'| oggi',len(b),'AT',len(a),'NUOVI',len(n),'scartati',len(o.get('scart',[])))
-    for z in n: print('    +',z['data_atto'],z['categoria'],z['titolo'][:150],z['link'][:170])
-    for z in LB: print('    LB',z['data_atto'],z['categoria'],z['titolo'][:190])
-    for z in LA: print('    LA',z['data_atto'],z['categoria'],z['titolo'][:190])
-    for s in o['sez'][:16]: print('    s',s[2],s[0],s[1][:120])
-    for s in list(dict.fromkeys(o.get('scart',[])))[:4]: print('    x',s)
-print('@TOT base',tb,'nuovi AT',tot)
+    l=[{**a,'trovato_il':oggi,'visto_il':oggi} for a in {a['id']:a for a in l}.values()]
+    return pulizia.pulisci(l,oggi,None)[0] if l else []
+print('@errori',collections.Counter(str(r[1]) for r in R))
+B=[pul(r[2]) for r in R]; L=[pul(r[3]) for r in R]
+print('@oggi',sum(map(len,B)),'in piu',sum(map(len,L)),'scuole',sum(1 for l in L if l))
+for r,l in zip(R,L):
+    for z in l: print('@+',z['codice'],z['data_atto'],z['categoria'],'|',z['titolo'][:230],'|',z['link'][:90])
