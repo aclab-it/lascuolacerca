@@ -547,6 +547,56 @@
   "lon": 7.0659
  },
  {
+  "id": "f73515554403c66d",
+  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, supplenza temporanea fino al 29/01/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4915",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
+  "scuola": "San Michele Mondovi'",
+  "codice": "CNIC811009",
+  "comune": "San Michele Mondovi'",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-23",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-28",
+  "ata": null,
+  "trovato_il": "2026-12-25",
+  "lat": 44.369,
+  "lon": 7.9212
+ },
+ {
+  "id": "ed3c24052c3ca458",
+  "titolo": "Interpello Primaria – Spezzone per numero ore: 11, supplenza temporanea fino al 10/06/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4898",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
+  "scuola": "Savigliano\"Papa Giovanni Xxiii\"",
+  "codice": "CNIC85200G",
+  "comune": "Savigliano",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-22",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-28",
+  "ata": null,
+  "trovato_il": "2026-12-25",
+  "lat": 44.6215,
+  "lon": 7.6369
+ },
+ {
   "id": "91da943ade74c534",
   "titolo": "Interpello per supplenza su posto di sostegno/12h - scuola primaria. Scadenza: 29/12/2026",
   "link": "https://www.mim.gov.it/web/monza-brianza/-/interpello-per-supplenza-su-posto-di-sostegno-12h-scuola-primaria-38",
@@ -570,6 +620,29 @@
   "trovato_il": "2026-12-23",
   "lat": 45.6175,
   "lon": 9.2038
+ },
+ {
+  "id": "044e99eb06f1b15d",
+  "titolo": "Interpello A022 Italiano, storia, geografia, nella scuola secondaria di i grado – cattedra interna, supplenza temporanea fino al 22/12/2026",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4555",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vc.php",
+  "scuola": "I. C. Livorno - Tronzano",
+  "codice": "VCIC80500N",
+  "comune": "Tronzano Vercellese",
+  "provincia": "Vercelli",
+  "regione": "Piemonte",
+  "data_atto": "2026-11-27",
+  "fonte": "USP",
+  "classi": [
+   "A022"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": "2026-12-29",
+  "ata": null,
+  "trovato_il": "2026-12-25",
+  "lat": 45.3205,
+  "lon": 8.186
  },
  {
   "id": "c2ef7438990e1aef",
@@ -1020,6 +1093,81 @@
   "trovato_il": "2026-12-24",
   "lat": 45.0672,
   "lon": 7.5236
+ },
+ {
+  "id": "e4f7e8cbb504c56a",
+  "titolo": "Interpello Infanzia – Spezzone per numero ore: 15, supplenza temporanea fino al 30/06/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4903",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
+  "scuola": "Sommariva Del Bosco",
+  "codice": "CNIC817008",
+  "comune": "Sommariva Del Bosco",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-22",
+  "fonte": "USP",
+  "classi": [
+   "AAAA"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-01-04",
+  "ata": null,
+  "trovato_il": "2026-12-25",
+  "lat": 44.7735,
+  "lon": 7.781
+ },
+ {
+  "id": "c4d6ecdf10e1d18a",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4899",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
+  "scuola": "Cuneo Corso Soleri",
+  "codice": "CNIC85700P",
+  "comune": "Cuneo",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-22",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-01-04",
+  "ata": null,
+  "trovato_il": "2026-12-25",
+  "lat": 44.4163,
+  "lon": 7.5529
+ },
+ {
+  "id": "3534a597b6eb68c4",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 10/06/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4896",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
+  "scuola": "Alba Quartiere Piave S.Cassiano",
+  "codice": "CNIC854007",
+  "comune": "Alba",
+  "provincia": "Cuneo",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-21",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2027-01-04",
+  "ata": null,
+  "trovato_il": "2026-12-25",
+  "lat": 44.6878,
+  "lon": 8.0304
  },
  {
   "id": "94d1f9a2a2012429",
@@ -3939,6 +4087,31 @@
   "lon": 7.9436
  },
  {
+  "id": "30a7de401da75a51",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4415",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
+  "scuola": "I.C. 2 Asti",
+  "codice": "ATIC817001",
+  "comune": "Asti",
+  "provincia": "Asti",
+  "regione": "Piemonte",
+  "data_atto": "2026-11-23",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-11-24",
+  "ata": null,
+  "trovato_il": "2026-12-25",
+  "lat": 44.9134,
+  "lon": 8.1946
+ },
+ {
   "id": "fa7d3c801ab85d6f",
   "titolo": "Interpello per n. 1 POSTO fino al 30/06/2027 – Posto sostegno presso la scuola primaria",
   "link": "https://iclodidue.edu.it/2026/11/04/interpello-per-n-1-posto-fino-al-30-06-2027-posto-sostegno-presso-la-scuola-primaria/",
@@ -4931,28 +5104,6 @@
   "lon": 7.6781
  },
  {
-  "id": "f7b26d3e7efec815",
-  "titolo": "Servizi Web - Interpello - interpello per supplenza n. 1 posto comune scuola infanzia dal 11-12-2026 al 15-02-2027",
-  "link": "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/",
-  "pagina_albo": "https://www.icbasiano.edu.it/",
-  "scuola": "IC Basiano",
-  "codice": "MIIC8CK007",
-  "comune": "Basiano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": "2027-12-09",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 45.5811,
-  "lon": 9.4636
- },
- {
   "id": "6c940185425c1702",
   "titolo": "INTERPELLO SOSTEGNO PRIMARIA IN DEROGA (ADEE) 11H FINO AL 30/06/2027",
   "link": "https://www.icimprunetaprimolevi.edu.it/interpello-sostegno-primaria-in-deroga-adee-11h-fino-al-30-06-2027/",
@@ -4999,6 +5150,28 @@
   "trovato_il": "2026-12-09",
   "lat": 43.6971,
   "lon": 11.2465
+ },
+ {
+  "id": "f7b26d3e7efec815",
+  "titolo": "Servizi Web - Interpello - interpello per supplenza n. 1 posto comune scuola infanzia dal 11-12-2026 al 15-02-2027",
+  "link": "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/",
+  "pagina_albo": "https://www.icbasiano.edu.it/",
+  "scuola": "IC Basiano",
+  "codice": "MIIC8CK007",
+  "comune": "Basiano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": "2027-12-09",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 45.5811,
+  "lon": 9.4636
  },
  {
   "id": "b6a2cc856ddeb5ec",
@@ -5802,7 +5975,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6954 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 172036 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6966 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 172114 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -11989,10 +12162,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 19239 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6079 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 19269 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6099 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 6079 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 6099 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -13455,26 +13628,6 @@
   "lon": 16.6497
  },
  {
-  "id": "dbbd5f44e8b99c0e",
-  "titolo": "Interpello per supplenze personale Docente",
-  "link": "https://www.icdarfo2.edu.it/servizio/mad-messa-a-disposizione/",
-  "pagina_albo": "https://www.icdarfo2.edu.it/",
-  "scuola": "Istituto Comprensivo Darfo 2",
-  "codice": "BSIC864008",
-  "comune": "Darfo Boario Terme",
-  "provincia": "Brescia",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-19",
-  "lat": 45.8872,
-  "lon": 10.1976
- },
- {
   "id": "3fac63ebc460d058",
   "titolo": "Pubblicazione interpello n. 2 posti ADEE fino al 30/06/2027",
   "link": "https://www.iclodiprimo.edu.it/pubblicazione-interpello-n-2-posti-adee-fino-al-30-06-2027/",
@@ -14024,6 +14177,26 @@
   "trovato_il": "2026-12-19",
   "lat": 45.3698,
   "lon": 8.647
+ },
+ {
+  "id": "dbbd5f44e8b99c0e",
+  "titolo": "Interpello per supplenze personale Docente",
+  "link": "https://www.icdarfo2.edu.it/servizio/mad-messa-a-disposizione/",
+  "pagina_albo": "https://www.icdarfo2.edu.it/",
+  "scuola": "Istituto Comprensivo Darfo 2",
+  "codice": "BSIC864008",
+  "comune": "Darfo Boario Terme",
+  "provincia": "Brescia",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 45.8872,
+  "lon": 10.1976
  },
  {
   "id": "49a5a1e5022a8d5a",
@@ -15161,28 +15334,6 @@
   "lon": 15.9174
  },
  {
-  "id": "f50216955c5e7be9",
-  "titolo": "Interpello per supplenza n. 1 ore 8 di insegnamento posto comune e 24 ore sostegno primaria",
-  "link": "https://www.icbasiano.edu.it/notizia/interpello-per-supplenza-n-1-ore-8-di-insegnamento-posto-comune-e-24-ore-sostegno-primaria-227/",
-  "pagina_albo": "https://www.icbasiano.edu.it/",
-  "scuola": "IC Basiano",
-  "codice": "MIIC8CK007",
-  "comune": "Basiano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": "2026-10-23",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.5811,
-  "lon": 9.4636
- },
- {
   "id": "8a2ed52414ba2f11",
   "titolo": "REGOLAMENTO PER INTERPELLO AI FINI DEL CONFERIMENTO DI SUPPLENZE BREVI E TEMPORANEE AI SENSI DELL’O.M. 27/2026 Approvato con delibera n. 16 del Consiglio di Istituto del 15-12-2026",
   "link": "https://www.iccarduccigramsci.edu.it/la-scuola/regolamenti-di-istituto/907-regolamento-per-interpello-ai-fini-del-conferimento-di-supplenze-brevi-e-temporanee-ai-sensi-dell-o-m-27-2026-approvato-con-delibera-n-16-del-consiglio-di-istituto-del-15-12-2026",
@@ -16318,6 +16469,28 @@
   "trovato_il": "2026-12-20",
   "lat": 40.9534,
   "lon": 17.1036
+ },
+ {
+  "id": "f50216955c5e7be9",
+  "titolo": "Interpello per supplenza n. 1 ore 8 di insegnamento posto comune e 24 ore sostegno primaria",
+  "link": "https://www.icbasiano.edu.it/notizia/interpello-per-supplenza-n-1-ore-8-di-insegnamento-posto-comune-e-24-ore-sostegno-primaria-227/",
+  "pagina_albo": "https://www.icbasiano.edu.it/",
+  "scuola": "IC Basiano",
+  "codice": "MIIC8CK007",
+  "comune": "Basiano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": "2026-10-23",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.5811,
+  "lon": 9.4636
  },
  {
   "id": "3290554a56ea9f25",
@@ -19877,7 +20050,7 @@
  },
  {
   "id": "f825d9d66a477cf3",
-  "titolo": "Docenti , In primo piano , Interpelli 30/11/2026 Immissioni in ruolo personale docente da GM a.s. 2026/2027 – ASSEGNAZIONE PROVINCIA AK56 Si pubblica il D.D.G. n. 970/2026. m pi.AOODRTO.Registro regionale dei decreti direttoriali(R).0000970.29-11-2026 AK56 Dimensione file: 244.55 KB Risultati: 189 D",
+  "titolo": "Docenti , In primo piano , Interpelli 30/11/2026 Immissioni in ruolo personale docente da GM a.s. 2026/2027 – ASSEGNAZIONE PROVINCIA AK56 Si pubblica il D.D.G. n. 970/2026. m pi.AOODRTO.Registro regionale dei decreti direttoriali(R).0000970.29-11-2026 AK56 Dimensione file: 244.55 KB Risultati: 190 D",
   "link": "https://www.ustms.it/immissioni-in-ruolo-personale-docente-da-gm-a-s-2026-2027-assegnazione-provincia-ak56/",
   "pagina_albo": "https://www.ustms.it/category/docenti/interpelli/",
   "scuola": "Ufficio scolastico di Massa-Carrara",
@@ -19898,7 +20071,7 @@
  },
  {
   "id": "de736cb7e343f4dc",
-  "titolo": "Docenti , In primo piano , Interpelli 12/11/2026 IC MORATTI BONOMI: Interpello c.d.c. EEEE – sede Monzone timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2452 Download Anteprima timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2452 Downl",
+  "titolo": "Docenti , In primo piano , Interpelli 12/11/2026 IC MORATTI BONOMI: Interpello c.d.c. EEEE – sede Monzone timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2455 Download Anteprima timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2455 Downl",
   "link": "https://www.ustms.it/ic-moratti-bonomi-interpello-c-d-c-eeee-sede-monzone/",
   "pagina_albo": "https://www.ustms.it/category/docenti/interpelli/",
   "scuola": "Ufficio scolastico di Massa-Carrara",
@@ -28353,6 +28526,46 @@
   "lon": 12.0875
  },
  {
+  "id": "7160fef7f4c5b6fc",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODIwNjczNSwibmJmIjoxNzk4MjA2NzM1LCJleHAiOjE3OTgyMDg1MzUsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.9jbTwdPV7InRP7CKtiwyHHbpivm-303jtICvJiLFloA",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-25",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
+  "id": "e414f2c13baa1138",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODIwNjczNiwibmJmIjoxNzk4MjA2NzM2LCJleHAiOjE3OTgyMDg1MzYsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.nImKr6sx2X9CpxQat3cPl9WTITgVPhuuZ-uONKtkeDo",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-25",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
   "id": "3c30b4a579459b03",
   "titolo": "Chiusura interpello del 21.12.2026 prot.",
   "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODE5NTk0OSwibmJmIjoxNzk4MTk1OTQ5LCJleHAiOjE3OTgxOTc3NDksImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.K0x7SihatOU4pYFp0VitRdnIy48fjmM0I4_9uUfPTBc",
@@ -28370,7 +28583,8 @@
   "ata": null,
   "trovato_il": "2026-12-25",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-25"
  },
  {
   "id": "527831901aed6c16",
@@ -28390,7 +28604,8 @@
   "ata": null,
   "trovato_il": "2026-12-25",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-25"
  },
  {
   "id": "93acc8ca67f005ff",
@@ -28433,5 +28648,30 @@
   "lat": 45.4442,
   "lon": 10.7403,
   "assente_dal": "2026-12-25"
+ },
+ {
+  "id": "a36fab83e4aa49c8",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 10/06/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=3829",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vb.php",
+  "scuola": "IC \"Valtoce\"",
+  "codice": "VBIC80600V",
+  "comune": "Vogogna",
+  "provincia": "Verbano-Cusio-Ossola",
+  "regione": "Piemonte",
+  "data_atto": "2026-10-29",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-25",
+  "lat": 46.0222,
+  "lon": 8.298
  }
 ]
