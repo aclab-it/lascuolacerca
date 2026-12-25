@@ -644,14 +644,14 @@
  {
   "provincia": "Nuoro",
   "url": "https://www.mim.gov.it/web/nuoro/interpelli",
-  "esito": "il sito non risponde (troppo lento)",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 228
  },
  {
   "provincia": "Oristano",
   "url": "https://www.mim.gov.it/web/oristano/reclutamento",
-  "esito": "il sito non risponde (troppo lento)",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 67
  },
  {
   "provincia": "Caltanissetta/Enna",
