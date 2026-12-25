@@ -1,5 +1,41 @@
 [
  {
+  "id": "cb77746dab98b6bf",
+  "titolo": "Avviso pubblico di selezione per l’attribuzione di incarichi di Esperto e Tutor Progetto: “AGORDO PLUS” – Piano “Agenda Nord”",
+  "link": "https://www.icagordo.edu.it/documento/avviso-pubblico-di-selezione-per-lattribuzione-di-incarichi-di-esperto-e-tutor-progetto-agordo-plus-piano-agenda-nord/",
+  "pagina_albo": "https://www.icagordo.edu.it/",
+  "scuola": "IC Agordo \"A. Pertile\"",
+  "codice": "BLIC828007",
+  "comune": "Agordo",
+  "provincia": "Belluno",
+  "regione": "Veneto",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-12-25",
+  "visto_il": "2026-12-25",
+  "lat": 46.3027,
+  "lon": 12.0475
+ },
+ {
+  "id": "e05ce86b3572e0ac",
+  "titolo": "Avviso Tutor Mediatori",
+  "link": "https://www.cpiafermo.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODE1MzIwMCwibmJmIjoxNzk4MTUzMjAwLCJleHAiOjE3OTgzMjYwMDAsImRhdGEiOnsicGVyY29yc28iOiJmaWxlL0lDQU0gMjAyMy9BdnZpc28gcHViYmxpY28gVFVUT1IgTUVESUFUT1JJIElDQU0gMjAyM19wcm90b2NvbC5wZGYifX0.sG9tubyXGngFo_7ROWGSgUcW69B-JewVCqkV7F6ca_o",
+  "pagina_albo": "https://www.cpiafermo.edu.it/index.php?idpag=1854",
+  "scuola": "CPIA Fermo",
+  "codice": "APMM06900V",
+  "comune": "Fermo",
+  "provincia": "Fermo",
+  "regione": "Marche",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-12-25",
+  "visto_il": "2026-12-25",
+  "lat": 43.1608,
+  "lon": 13.7248
+ },
+ {
   "id": "13f6ec1e4983666a",
   "titolo": "Avviso di selezione per Avviso pubblico per l'affidamento dell'incarico di esperto di lingua russa 26-27",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/TRII0009/j3rc80qa19",
@@ -13,7 +49,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.5797,
   "lon": 12.6603
  },
@@ -31,11 +67,29 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-27",
   "scadenza_da": "documento",
   "lat": 43.6817,
   "lon": 13.201
+ },
+ {
+  "id": "e703dc1a94eb85d8",
+  "titolo": "Avviso per l’individuazione di un tutor: vedi",
+  "link": "https://drive.google.com/file/d/191pGzT8t5kBx7iVOVG56CKbkEEp-WVh2/view?usp=drive_link",
+  "pagina_albo": "https://istitutomariausiliatrice.it/blog/bandi-progetti-pnrr-avvisi-pubblici/",
+  "scuola": "M.Ausiliatrice",
+  "codice": "TOPM035001",
+  "comune": "Torino",
+  "provincia": "Torino",
+  "regione": "Piemonte",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-12-24",
+  "visto_il": "2026-12-25",
+  "lat": 45.0717,
+  "lon": 7.6781
  },
  {
   "id": "72d9bfe702b1e8af",
@@ -51,7 +105,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-16",
   "scadenza_da": "documento",
   "lat": 43.3149,
@@ -71,7 +125,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-29",
   "scadenza_da": "titolo",
   "lat": 42.6585,
@@ -91,7 +145,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.498,
   "lon": 11.3332
  },
@@ -109,7 +163,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-06",
   "scadenza_da": "documento",
   "lat": 45.6637,
@@ -129,7 +183,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.8528,
   "lon": 12.7944
  },
@@ -138,20 +192,20 @@
   "titolo": "3.BANDO MUSICA PIANO ESTATE ESPERTO E TUTOR (Piano scuola Estate III) VII.6 - Obiettivi, incarichi, valutazione e disciplina 0015991 22-12-2026 22-12-2026 18-09-2027",
   "link": "https://nuvola.madisoft.it/bacheca-digitale/4566/documento/PGIC87200R",
   "pagina_albo": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/PGIC83500T/17/IN_PUBBLICAZIONE/0/show",
-  "scuola": "Istituto Comprensivo Citta Di Castello 1",
-  "codice": "PGIC876004",
-  "comune": "Citta' Di Castello",
+  "scuola": "Istituto Comprensivo Gubbio 2",
+  "codice": "PGIC87400C",
+  "comune": "Gubbio",
   "provincia": "Perugia",
   "regione": "Umbria",
   "data_atto": "2027-09-18",
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-03",
   "scadenza_da": "documento",
-  "lat": 43.4435,
-  "lon": 12.2473
+  "lat": 43.3312,
+  "lon": 12.5466
  },
  {
   "id": "634353d025102807",
@@ -167,7 +221,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.1836,
   "lon": 10.4497
  },
@@ -185,7 +239,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.8782,
   "lon": 11.0851
  },
@@ -203,7 +257,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6075,
   "lon": 12.1416
  },
@@ -221,7 +275,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-31",
   "scadenza_da": "documento",
   "lat": 45.6075,
@@ -241,7 +295,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-04",
   "scadenza_da": "documento",
   "lat": 41.8835,
@@ -261,7 +315,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.1664,
   "lon": 16.2486
  },
@@ -279,7 +333,7 @@
   "categoria": "asacom",
   "categoria_label": "Assistente comunicazione / educatore",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.9378,
   "lon": 16.2776
  },
@@ -297,7 +351,7 @@
   "categoria": "asacom",
   "categoria_label": "Assistente comunicazione / educatore",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.9378,
   "lon": 16.2776
  },
@@ -315,7 +369,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.204,
   "lon": 8.9326
  },
@@ -333,7 +387,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.9343,
   "lon": 9.9104
  },
@@ -351,7 +405,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3898,
   "lon": 12.0105
  },
@@ -369,7 +423,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6285,
   "lon": 12.268
  },
@@ -387,7 +441,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.663,
   "lon": 8.793
  },
@@ -405,7 +459,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.6543,
   "lon": 12.8167
  },
@@ -423,7 +477,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.0178,
   "lon": 13.4383
  },
@@ -441,7 +495,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.8746,
   "lon": 15.3773
  },
@@ -459,7 +513,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6724,
   "lon": 10.3542
  },
@@ -477,7 +531,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6724,
   "lon": 10.3542
  },
@@ -495,7 +549,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.9129,
   "lon": 8.7074
  },
@@ -513,7 +567,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.5675,
   "lon": 12.7984
  },
@@ -531,7 +585,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.018,
   "lon": 13.5687
  },
@@ -549,7 +603,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-07",
   "scadenza_da": "documento",
   "lat": 42.6901,
@@ -589,7 +643,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-07",
   "scadenza_da": "documento",
   "lat": 44.6605,
@@ -609,7 +663,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-27",
   "scadenza_da": "documento",
   "lat": 45.893,
@@ -629,7 +683,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.893,
   "lon": 13.2496
  },
@@ -647,7 +701,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.2219,
   "lon": 16.066
  },
@@ -665,7 +719,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.0257,
   "lon": 13.1718
  },
@@ -683,7 +737,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.8545,
   "lon": 10.2673
  },
@@ -701,7 +755,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.0696,
   "lon": 11.795
  },
@@ -719,7 +773,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.4163,
   "lon": 7.5529
  },
@@ -737,7 +791,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6486,
   "lon": 13.0443
  },
@@ -755,7 +809,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.0825,
   "lon": 13.4441
  },
@@ -773,7 +827,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.0825,
   "lon": 13.4441
  },
@@ -791,7 +845,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.9752,
   "lon": 10.6038
  },
@@ -809,7 +863,7 @@
   "categoria": "asacom",
   "categoria_label": "Assistente comunicazione / educatore",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.1936,
   "lon": 14.3508
  },
@@ -827,27 +881,27 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6863,
   "lon": 13.1072
  },
  {
-  "id": "e703dc1a94eb85d8",
-  "titolo": "Avviso per l’individuazione di un tutor: vedi",
-  "link": "https://drive.google.com/file/d/191pGzT8t5kBx7iVOVG56CKbkEEp-WVh2/view?usp=drive_link",
-  "pagina_albo": "https://istitutomariausiliatrice.it/blog/bandi-progetti-pnrr-avvisi-pubblici/",
-  "scuola": "\"Maria Ausiliatrice\"",
-  "codice": "TO1E02700Q",
-  "comune": "Torino",
-  "provincia": "Torino",
-  "regione": "Piemonte",
+  "id": "1dde0b9f7146dbe3",
+  "titolo": "Avviso selezione formatori, tutor e figure aggiuntive – IC Broccostella",
+  "link": "https://www.omnicomprensivoalvito.it/circolare/avviso-selezione-formatori-tutor-e-figure-aggiuntive-ic-broccostella/",
+  "pagina_albo": "https://www.omnicomprensivoalvito.it/",
+  "scuola": "Via S. Nicola",
+  "codice": "FRTA03000X",
+  "comune": "Alvito",
+  "provincia": "Frosinone",
+  "regione": "Lazio",
   "data_atto": null,
   "categoria": "tutor",
   "categoria_label": "Tutor",
-  "trovato_il": "2026-12-24",
-  "visto_il": "2026-12-24",
-  "lat": 45.0717,
-  "lon": 7.6781
+  "trovato_il": "2026-12-23",
+  "visto_il": "2026-12-25",
+  "lat": 41.7095,
+  "lon": 13.7503
  },
  {
   "id": "bcf7fba072548e00",
@@ -863,7 +917,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.7735,
   "lon": 7.781
  },
@@ -881,7 +935,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.4088,
   "lon": 7.813
  },
@@ -899,7 +953,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.4088,
   "lon": 7.813
  },
@@ -917,7 +971,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.4088,
   "lon": 7.813
  },
@@ -935,7 +989,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.4088,
   "lon": 7.813
  },
@@ -953,7 +1007,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.4088,
   "lon": 7.813
  },
@@ -971,7 +1025,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9629,
   "lon": 14.1849
  },
@@ -989,7 +1043,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.0645,
   "lon": 13.2456
  },
@@ -1007,27 +1061,9 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.7895,
   "lon": 12.8639
- },
- {
-  "id": "1dde0b9f7146dbe3",
-  "titolo": "Avviso selezione formatori, tutor e figure aggiuntive – IC Broccostella",
-  "link": "https://www.omnicomprensivoalvito.it/circolare/avviso-selezione-formatori-tutor-e-figure-aggiuntive-ic-broccostella/",
-  "pagina_albo": "https://www.omnicomprensivoalvito.it/",
-  "scuola": "Istituto Omnicomprensivo Alvito",
-  "codice": "FRIC82000A",
-  "comune": "Casalvieri",
-  "provincia": "Frosinone",
-  "regione": "Lazio",
-  "data_atto": null,
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
-  "lat": 41.6451,
-  "lon": 13.7154
  },
  {
   "id": "47bef83d437baf75",
@@ -1043,7 +1079,7 @@
   "categoria": "dpo",
   "categoria_label": "DPO / privacy",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-09",
   "scadenza_da": "documento",
   "lat": 38.954,
@@ -1063,7 +1099,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.954,
   "lon": 8.8589
  },
@@ -1081,7 +1117,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.6238,
   "lon": 15.1179
  },
@@ -1099,7 +1135,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.0822,
   "lon": 10.0937
  },
@@ -1117,7 +1153,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.0822,
   "lon": 10.0937
  },
@@ -1135,7 +1171,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.873,
   "lon": 12.8557
  },
@@ -1153,7 +1189,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.1966,
   "lon": 13.5089
  },
@@ -1171,7 +1207,7 @@
   "categoria": "mediatore",
   "categoria_label": "Mediatore linguistico / culturale",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.9471,
   "lon": 12.6071
  },
@@ -1189,7 +1225,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3842,
   "lon": 9.1595
  },
@@ -1207,7 +1243,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5905,
   "lon": 10.151
  },
@@ -1225,7 +1261,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4026,
   "lon": 8.11
  },
@@ -1243,7 +1279,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6496,
   "lon": 9.2042
  },
@@ -1261,7 +1297,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4669,
   "lon": 12.346
  },
@@ -1279,7 +1315,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.9067,
   "lon": 8.6615
  },
@@ -1297,7 +1333,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6724,
   "lon": 10.3542
  },
@@ -1315,7 +1351,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.7978,
   "lon": 7.6472
  },
@@ -1333,7 +1369,7 @@
   "categoria": "dpo",
   "categoria_label": "DPO / privacy",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.0649,
   "lon": 15.6469
  },
@@ -1351,7 +1387,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8686,
   "lon": 17.1857
  },
@@ -1369,7 +1405,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.0822,
   "lon": 10.0937
  },
@@ -1387,7 +1423,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.0822,
   "lon": 10.0937
  },
@@ -1405,7 +1441,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.5096,
   "lon": 13.4395
  },
@@ -1423,27 +1459,9 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.5441,
   "lon": 7.6926
- },
- {
-  "id": "01f6cc8098cc0962",
-  "titolo": "USR Emilia-Romagna Programmazione dell’offerta scolastica a.s. 2027/2028 – DDG 1473 del 23/12/2026 23 Dic 26 “Dodicimila voci sullo 0-6” – Pubblicazione INDIRE 23 Dic 26 Progetto Sport a Scuola 6-11 anni 2026/27: elenchi provvisori aspiranti tutor 23 Dic 26 II edizione Concorso nazionale per la Gior",
-  "link": "https://www.istruzioneer.gov.it/",
-  "pagina_albo": "https://www.centrostorico.edu.it/wordpress2/",
-  "scuola": "Centro Storico",
-  "codice": "RNIC817007",
-  "comune": "Rimini",
-  "provincia": "Rimini",
-  "regione": "Emilia Romagna",
-  "data_atto": "2026-12-23",
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
-  "lat": 44.0388,
-  "lon": 12.5308
  },
  {
   "id": "60520049165e9964",
@@ -1459,7 +1477,7 @@
   "categoria": "asacom",
   "categoria_label": "Assistente comunicazione / educatore",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.7933,
   "lon": 12.6145
  },
@@ -1513,7 +1531,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8566,
   "lon": 14.2399
  },
@@ -1531,7 +1549,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7285,
   "lon": 9.6106
  },
@@ -1549,7 +1567,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3979,
   "lon": 9.9363
  },
@@ -1567,7 +1585,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4485,
   "lon": 11.0019
  },
@@ -1585,7 +1603,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9093,
   "lon": 14.1312
  },
@@ -1603,7 +1621,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.7672,
   "lon": 11.0902
  },
@@ -1621,7 +1639,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-04",
   "scadenza_da": "documento",
   "lat": 45.702,
@@ -1641,7 +1659,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-04",
   "scadenza_da": "documento",
   "lat": 45.702,
@@ -1661,7 +1679,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.2865,
   "lon": 16.2761
  },
@@ -1679,7 +1697,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.7384,
   "lon": 12.6212
  },
@@ -1697,7 +1715,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4534,
   "lon": 8.8624
  },
@@ -1733,7 +1751,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-06",
   "scadenza_da": "documento",
   "lat": 40.4928,
@@ -1773,7 +1791,7 @@
   "categoria": "asacom",
   "categoria_label": "Assistente comunicazione / educatore",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4713,
   "lon": 11.6067
  },
@@ -1809,7 +1827,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.9538,
   "lon": 12.6572
  },
@@ -1827,7 +1845,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.7469,
   "lon": 11.769
  },
@@ -1845,7 +1863,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.3038,
   "lon": 16.5751
  },
@@ -1863,7 +1881,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.8123,
   "lon": 12.9945
  },
@@ -1881,7 +1899,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6449,
   "lon": 8.7569
  },
@@ -1899,7 +1917,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6449,
   "lon": 8.7569
  },
@@ -1917,7 +1935,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-28",
   "scadenza_da": "documento",
   "lat": 42.7342,
@@ -1937,7 +1955,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4857,
   "lon": 12.0875
  },
@@ -1955,7 +1973,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6724,
   "lon": 10.3542
  },
@@ -1973,7 +1991,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6231,
   "lon": 8.1719
  },
@@ -1991,7 +2009,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6231,
   "lon": 8.1719
  },
@@ -2009,7 +2027,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.9535,
   "lon": 11.9978
  },
@@ -2027,7 +2045,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.2196,
   "lon": 7.5917
  },
@@ -2081,7 +2099,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3979,
   "lon": 9.9363
  },
@@ -2099,7 +2117,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.3134,
   "lon": 13.6851
  },
@@ -2117,7 +2135,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4035,
   "lon": 11.8829
  },
@@ -2135,7 +2153,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.366,
   "lon": 9.6828
  },
@@ -2171,7 +2189,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.5541,
   "lon": 15.0812
  },
@@ -2189,7 +2207,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7742,
   "lon": 11.7071
  },
@@ -2225,7 +2243,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.8016,
   "lon": 10.8924
  },
@@ -2261,7 +2279,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-06",
   "scadenza_da": "documento",
   "lat": 45.6637,
@@ -2281,7 +2299,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-05",
   "scadenza_da": "documento",
   "lat": 45.6637,
@@ -2355,7 +2373,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3686,
   "lon": 10.5564
  },
@@ -2373,7 +2391,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.8647,
   "lon": 10.4734
  },
@@ -2391,7 +2409,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.3821,
   "lon": 9.5874
  },
@@ -2409,7 +2427,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4126,
   "lon": 9.2584
  },
@@ -2427,7 +2445,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.7672,
   "lon": 11.0902
  },
@@ -2445,7 +2463,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.955,
   "lon": 16.7866
  },
@@ -2463,7 +2481,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.955,
   "lon": 16.7866
  },
@@ -2481,7 +2499,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-30",
   "scadenza_da": "documento",
   "lat": 45.6163,
@@ -2519,7 +2537,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4442,
   "lon": 10.7403
  },
@@ -2537,7 +2555,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.926,
   "lon": 11.5093
  },
@@ -2555,7 +2573,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.9291,
   "lon": 11.5071
  },
@@ -2573,7 +2591,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5476,
   "lon": 11.2768
  },
@@ -2591,7 +2609,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.1493,
   "lon": 10.8071
  },
@@ -2609,7 +2627,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.1493,
   "lon": 10.8071
  },
@@ -2627,7 +2645,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.4837,
   "lon": 13.1754
  },
@@ -2645,7 +2663,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.3076,
   "lon": 9.168
  },
@@ -2663,7 +2681,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-07",
   "scadenza_da": "documento",
   "lat": 43.1367,
@@ -2683,7 +2701,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.0663,
   "lon": 16.6135
  },
@@ -2701,7 +2719,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.2963,
   "lon": 10.2147
  },
@@ -2719,7 +2737,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9708,
   "lon": 14.207
  },
@@ -2791,7 +2809,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.208,
   "lon": 13.3123
  },
@@ -2809,7 +2827,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.105,
   "lon": 12.0171
  },
@@ -2827,7 +2845,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-21",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.2872,
   "lon": 12.2179
  },
@@ -2845,7 +2863,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-20",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-07",
   "scadenza_da": "documento",
   "lat": 45.6637,
@@ -2921,7 +2939,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-20",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6701,
   "lon": 9.7638
  },
@@ -2939,7 +2957,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-20",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5513,
   "lon": 12.3267
  },
@@ -2993,7 +3011,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-19",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7205,
   "lon": 12.8325
  },
@@ -3011,7 +3029,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-19",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.4928,
   "lon": 15.0967
  },
@@ -3029,7 +3047,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-19",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5507,
   "lon": 9.3901
  },
@@ -3047,7 +3065,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-19",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-07",
   "scadenza_da": "documento",
   "lat": 45.8997,
@@ -3067,7 +3085,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-19",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-04",
   "scadenza_da": "documento",
   "lat": 46.4979,
@@ -3105,7 +3123,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-19",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-07",
   "scadenza_da": "documento",
   "lat": 41.3622,
@@ -3134,18 +3152,18 @@
   "titolo": "SAFI buone pratiche ministero dell'istruzione Il Ministero dell'Istruzione e del Merito, in collaborazione con la Scuola di Alta Formazione dell'Istruzione (SAFI), ha avviato iniziative per promuovere le buone pratiche nel campo della formazione del personale scolastico. Infatti , è stato aperto un",
   "link": "https://www.istomnicomprensivoformicola.edu.it/slideshow",
   "pagina_albo": "https://www.istomnicomprensivoformicola.edu.it/",
-  "scuola": "Formicola-Liberi-Pontelatone",
-  "codice": "CEIC8A8008",
-  "comune": "Pontelatone",
+  "scuola": "Formicola",
+  "codice": "CETA04000C",
+  "comune": "Formicola",
   "provincia": "Caserta",
   "regione": "Campania",
   "data_atto": null,
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-19",
-  "visto_il": "2026-12-24",
-  "lat": 41.1877,
-  "lon": 14.2565
+  "visto_il": "2026-12-25",
+  "lat": 41.2213,
+  "lon": 14.2204
  },
  {
   "id": "ebcea5302a06545e",
@@ -3161,7 +3179,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-19",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1303,
   "lon": 13.331
  },
@@ -3179,7 +3197,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-19",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.3033,
   "lon": 13.4518
  },
@@ -3215,7 +3233,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.0463,
   "lon": 13.3865
  },
@@ -3233,7 +3251,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.0463,
   "lon": 13.3865
  },
@@ -3251,7 +3269,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.0388,
   "lon": 14.9622
  },
@@ -3305,7 +3323,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7903,
   "lon": 9.8824
  },
@@ -3323,31 +3341,11 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-05",
   "scadenza_da": "documento",
   "lat": 37.4424,
   "lon": 15.0359
- },
- {
-  "id": "8eda5ba290d1a4e4",
-  "titolo": "Avviso di selezione esperti e tutor interni esterni per moduli di italiano e matematica prima di Paderno- Agenda Nord 2 ALTRE AMMINISTRAZIONI 0000570 18-12-2026 18-12-2026 02-01-2027",
-  "link": "https://nuvola.madisoft.it/bacheca-digitale/21624/documento/TVTD09000L",
-  "pagina_albo": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/TVTD09000L/1",
-  "scuola": "Istituto Riccati-Luzzatti",
-  "codice": "TVTD09000L",
-  "comune": "Treviso",
-  "provincia": "Treviso",
-  "regione": "Veneto",
-  "data_atto": "2027-01-02",
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
-  "scadenza": "2026-12-24",
-  "scadenza_da": "documento",
-  "lat": 45.6637,
-  "lon": 12.2277
  },
  {
   "id": "3f688f62c9a4fbfe",
@@ -3363,7 +3361,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.378,
   "lon": 15.8728
  },
@@ -3381,7 +3379,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.378,
   "lon": 15.8728
  },
@@ -3453,7 +3451,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5387,
   "lon": 10.953
  },
@@ -3471,7 +3469,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3807,
   "lon": 11.6503
  },
@@ -3489,7 +3487,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3807,
   "lon": 11.6503
  },
@@ -3507,7 +3505,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3807,
   "lon": 11.6503
  },
@@ -3525,7 +3523,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3807,
   "lon": 11.6503
  },
@@ -3543,7 +3541,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3807,
   "lon": 11.6503
  },
@@ -3561,7 +3559,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3807,
   "lon": 11.6503
  },
@@ -3579,7 +3577,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3807,
   "lon": 11.6503
  },
@@ -3597,7 +3595,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3807,
   "lon": 11.6503
  },
@@ -3615,7 +3613,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3807,
   "lon": 11.6503
  },
@@ -3633,7 +3631,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3807,
   "lon": 11.6503
  },
@@ -3651,7 +3649,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-15",
   "scadenza_da": "documento",
   "lat": 46.3272,
@@ -3671,7 +3669,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-15",
   "scadenza_da": "documento",
   "lat": 46.3272,
@@ -3691,7 +3689,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.9459,
   "lon": 12.5044
  },
@@ -3709,7 +3707,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-30",
   "scadenza_da": "documento",
   "lat": 37.928,
@@ -3729,7 +3727,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.928,
   "lon": 13.1781
  },
@@ -3747,7 +3745,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.3434,
   "lon": 13.0304
  },
@@ -3765,7 +3763,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4916,
   "lon": 9.0236
  },
@@ -3801,7 +3799,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6235,
   "lon": 8.7824
  },
@@ -3819,7 +3817,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.7938,
   "lon": 10.3276
  },
@@ -3855,7 +3853,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.8194,
   "lon": 9.3155
  },
@@ -3873,7 +3871,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.8194,
   "lon": 9.3155
  },
@@ -3891,7 +3889,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7076,
   "lon": 8.7932
  },
@@ -3909,7 +3907,7 @@
   "categoria": "asacom",
   "categoria_label": "Assistente comunicazione / educatore",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.0929,
   "lon": 17.088
  },
@@ -3927,7 +3925,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9708,
   "lon": 14.207
  },
@@ -3963,7 +3961,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-18",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-28",
   "scadenza_da": "documento",
   "lat": 45.4539,
@@ -4001,7 +3999,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.1328,
   "lon": 12.9529
  },
@@ -4019,7 +4017,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.1328,
   "lon": 12.9529
  },
@@ -4127,7 +4125,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6637,
   "lon": 12.2277
  },
@@ -4163,7 +4161,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.9893,
   "lon": 13.3498
  },
@@ -4181,7 +4179,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-10",
   "scadenza_da": "documento",
   "lat": 45.5353,
@@ -4201,7 +4199,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6394,
   "lon": 8.3274
  },
@@ -4219,7 +4217,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-15",
   "scadenza_da": "documento",
   "lat": 46.3272,
@@ -4239,7 +4237,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.2638,
   "lon": 11.1171
  },
@@ -4257,7 +4255,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4802,
   "lon": 9.4736
  },
@@ -4275,7 +4273,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.7409,
   "lon": 13.9091
  },
@@ -4311,7 +4309,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-17",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-07",
   "scadenza_da": "documento",
   "lat": 46.0257,
@@ -4387,7 +4385,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6817,
   "lon": 13.201
  },
@@ -4405,7 +4403,7 @@
   "categoria": "asacom",
   "categoria_label": "Assistente comunicazione / educatore",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-05",
   "scadenza_da": "documento",
   "lat": 38.8898,
@@ -4425,7 +4423,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.1149,
   "lon": 13.603
  },
@@ -4461,7 +4459,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-30",
   "scadenza_da": "documento",
   "lat": 41.6571,
@@ -4481,9 +4479,27 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.0873,
   "lon": 14.3578
+ },
+ {
+  "id": "b0befef5838d7127",
+  "titolo": "PN 21-27 – Avviso TUTOR – Progetto CRESCERE INSIEME – cod. ESO4.6.A4.A-FSEPNCA-2026-1970",
+  "link": "https://www.itimedi.edu.it/pn-21-27-avviso-tutor-progetto-crescere-insieme-cod-eso4-6-a4-a-fsepnca-2026-1970/",
+  "pagina_albo": "https://www.itimedi.edu.it/",
+  "scuola": "Ist.Sup. F. De Gennaro",
+  "codice": "NAIS12200V",
+  "comune": "Vico Equense",
+  "provincia": "Napoli",
+  "regione": "Campania",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-12-16",
+  "visto_il": "2026-12-25",
+  "lat": 40.6518,
+  "lon": 14.4534
  },
  {
   "id": "9d160e5edb7fee70",
@@ -4499,27 +4515,9 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.13,
   "lon": 12.3641
- },
- {
-  "id": "b0befef5838d7127",
-  "titolo": "PN 21-27 – Avviso TUTOR – Progetto CRESCERE INSIEME – cod. ESO4.6.A4.A-FSEPNCA-2026-1970",
-  "link": "https://www.itimedi.edu.it/pn-21-27-avviso-tutor-progetto-crescere-insieme-cod-eso4-6-a4-a-fsepnca-2026-1970/",
-  "pagina_albo": "https://www.itimedi.edu.it/",
-  "scuola": "I.S. Polo Delle Arti Caselli Palizzi",
-  "codice": "NAIS147007",
-  "comune": "Napoli",
-  "provincia": "Napoli",
-  "regione": "Campania",
-  "data_atto": null,
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
-  "lat": 40.8566,
-  "lon": 14.2399
  },
  {
   "id": "52c4639d9f61c546",
@@ -4535,7 +4533,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.7409,
   "lon": 13.9091
  },
@@ -4553,7 +4551,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.3457,
   "lon": 10.7179
  },
@@ -4571,7 +4569,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-03",
   "scadenza_da": "documento",
   "lat": 45.6235,
@@ -4591,7 +4589,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6605,
   "lon": 11.2035
  },
@@ -4627,7 +4625,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -4645,7 +4643,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -4663,7 +4661,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -4681,7 +4679,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -4691,7 +4689,7 @@
   "link": "https://www.scuolasanvincenzo.edu.it/blog/2026/12/16/avviso-pubblico-selezione-di-psicologi-e-pedagogisti-progetto-scuola-in-ascolto-2026-2029/",
   "pagina_albo": "https://www.scuolasanvincenzo.edu.it/",
   "scuola": "Coop. Sociale Istituto San Vincenzo",
-  "codice": "CO1M001001",
+  "codice": "CO1E005003",
   "comune": "Erba",
   "provincia": "Como",
   "regione": "Lombardia",
@@ -4699,7 +4697,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-31",
   "scadenza_da": "documento",
   "lat": 45.8118,
@@ -4737,7 +4735,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2027-01-06",
   "scadenza_da": "documento",
   "lat": 46.1406,
@@ -4775,7 +4773,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-16",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6927,
   "lon": 9.5692
  },
@@ -4793,7 +4791,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-15",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.366,
   "lon": 9.6828
  },
@@ -4811,7 +4809,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-15",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.366,
   "lon": 9.6828
  },
@@ -4865,7 +4863,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-15",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-29",
   "scadenza_da": "documento",
   "lat": 45.702,
@@ -4921,7 +4919,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-15",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.1909,
   "lon": 14.5122
  },
@@ -4939,7 +4937,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-15",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5327,
   "lon": 10.2255
  },
@@ -4957,7 +4955,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-15",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5905,
   "lon": 10.151
  },
@@ -5013,7 +5011,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-15",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.281,
   "lon": 9.5925
  },
@@ -5067,7 +5065,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-15",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6486,
   "lon": 13.0443
  },
@@ -5085,7 +5083,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-15",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4669,
   "lon": 12.346
  },
@@ -5121,7 +5119,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-14",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4669,
   "lon": 12.346
  },
@@ -5139,7 +5137,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-14",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7264,
   "lon": 11.3489
  },
@@ -5157,7 +5155,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-14",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.9327,
   "lon": 14.9
  },
@@ -5231,7 +5229,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-14",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.3359,
   "lon": 13.4096
  },
@@ -5357,7 +5355,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-14",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6863,
   "lon": 13.1072
  },
@@ -5393,7 +5391,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-13",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9079,
   "lon": 17.0108
  },
@@ -5452,24 +5450,6 @@
   "lon": 9.2256
  },
  {
-  "id": "01b2ed0430cc8348",
-  "titolo": "Decr aff inc Esperti Tutor avviso prot. 23144 27112026",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/BOLS0006/lh561d2af6",
-  "pagina_albo": "https://www.imolalicei.edu.it/albo-online",
-  "scuola": "Ipsas Aldrovandi - Rubbiani",
-  "codice": "BOIS03100E",
-  "comune": "Bologna",
-  "provincia": "Bologna",
-  "regione": "Emilia Romagna",
-  "data_atto": null,
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-12-12",
-  "visto_il": "2026-12-24",
-  "lat": 44.498,
-  "lon": 11.3332
- },
- {
   "id": "9fd4fa84ecaf3153",
   "titolo": "Avviso esperto per corsi Calcio femminile + Allegato 1",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/ROME0016/7932uh1v2i",
@@ -5524,6 +5504,24 @@
   "lon": 14.2399
  },
  {
+  "id": "01b2ed0430cc8348",
+  "titolo": "Decr aff inc Esperti Tutor avviso prot. 23144 27112026",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/BOLS0006/lh561d2af6",
+  "pagina_albo": "https://www.imolalicei.edu.it/albo-online",
+  "scuola": "I.I.S. Agr. E Chim G.Scarabelli-L.Ghini",
+  "codice": "BOIS02900E",
+  "comune": "Imola",
+  "provincia": "Bologna",
+  "regione": "Emilia Romagna",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-12-12",
+  "visto_il": "2026-12-25",
+  "lat": 44.3877,
+  "lon": 11.716
+ },
+ {
   "id": "e728fdc475da0db7",
   "titolo": "Avviso di selezione psicologico infanzie-primarie",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/MNME0031/kojbre3r5v",
@@ -5555,7 +5553,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-12",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.7649,
   "lon": 17.1005
  },
@@ -5573,7 +5571,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-12",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.7649,
   "lon": 17.1005
  },
@@ -5627,7 +5625,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.7672,
   "lon": 11.0902
  },
@@ -5753,7 +5751,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.78,
   "lon": 11.245
  },
@@ -5791,7 +5789,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.9378,
   "lon": 16.2776
  },
@@ -5845,7 +5843,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5089,
   "lon": 9.9824
  },
@@ -5863,7 +5861,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5089,
   "lon": 9.9824
  },
@@ -5881,7 +5879,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5507,
   "lon": 9.3901
  },
@@ -5917,7 +5915,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.0551,
   "lon": 10.1613
  },
@@ -5989,7 +5987,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-11",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.0257,
   "lon": 13.1718
  },
@@ -6173,7 +6171,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.3312,
   "lon": 12.5466
  },
@@ -6211,7 +6209,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.3821,
   "lon": 9.5874
  },
@@ -6301,7 +6299,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5925,
   "lon": 8.02
  },
@@ -6397,7 +6395,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-25",
   "scadenza_da": "documento",
   "lat": 45.906,
@@ -6417,7 +6415,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-25",
   "scadenza_da": "documento",
   "lat": 45.906,
@@ -6497,29 +6495,9 @@
   "categoria": "mediatore",
   "categoria_label": "Mediatore linguistico / culturale",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.3318,
   "lon": 14.917
- },
- {
-  "id": "6a3eb287b84ac195",
-  "titolo": "AVVISO SELEZIONE MEDIATORI LINGUISTICO-CULTURALI Lingua araba e bengalese",
-  "link": "https://www.iclavello.edu.it/avviso-selezione-mediatori-linguistico-culturali-lingua-araba-e-bengalese-2/",
-  "pagina_albo": "https://www.iclavello.edu.it/",
-  "scuola": "I.C. Lavello",
-  "codice": "PZIC89200A",
-  "comune": "Lavello",
-  "provincia": "Potenza",
-  "regione": "Basilicata",
-  "data_atto": null,
-  "categoria": "mediatore",
-  "categoria_label": "Mediatore linguistico / culturale",
-  "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-14",
-  "lat": 41.0752,
-  "lon": 15.8393,
-  "scadenza": "2026-12-24",
-  "scadenza_da": "documento"
  },
  {
   "id": "b0090f7204c55736",
@@ -6553,7 +6531,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.1305,
   "lon": 12.235
  },
@@ -6589,7 +6567,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-28",
   "scadenza_da": "documento",
   "lat": 37.4424,
@@ -6609,7 +6587,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-10",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.2794,
   "lon": 14.951
  },
@@ -6717,7 +6695,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.3359,
   "lon": 13.4096
  },
@@ -6753,7 +6731,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.0929,
   "lon": 17.088
  },
@@ -6825,7 +6803,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2246,
   "lon": 9.0882
  },
@@ -6879,7 +6857,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.1699,
   "lon": 11.1285
  },
@@ -6897,7 +6875,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5448,
   "lon": 11.5541
  },
@@ -6969,7 +6947,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.4017,
   "lon": 12.8558
  },
@@ -6987,7 +6965,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.4017,
   "lon": 12.8558
  },
@@ -7023,7 +7001,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.6063,
   "lon": 16.5565
  },
@@ -7077,7 +7055,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7309,
   "lon": 9.3655
  },
@@ -7113,7 +7091,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7309,
   "lon": 9.3655
  },
@@ -7131,7 +7109,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7309,
   "lon": 9.3655
  },
@@ -7149,7 +7127,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7309,
   "lon": 9.3655
  },
@@ -7203,7 +7181,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1303,
   "lon": 13.331
  },
@@ -7221,7 +7199,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1303,
   "lon": 13.331
  },
@@ -7239,7 +7217,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.8746,
   "lon": 15.3773
  },
@@ -7257,7 +7235,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.723,
   "lon": 10.7688
  },
@@ -7316,26 +7294,6 @@
   "lon": 13.888
  },
  {
-  "id": "d27a3aac202e7107",
-  "titolo": "Avviso pubblico RSPP 2027 personale interno-esterno Avviso pubblico RSPP 2027 personale interno-esterno di TEIC82900E-psc Leggi di più",
-  "link": "https://www.icmontoriocrognaleto.it/avviso-pubblico-rspp-2027-personale-interno-esterno/",
-  "pagina_albo": "https://www.icmontoriocrognaleto.it/",
-  "scuola": "I.C. Montorio-Crognaleto",
-  "codice": "TEIC82900E",
-  "comune": "Crognaleto",
-  "provincia": "Teramo",
-  "regione": "Abruzzo",
-  "data_atto": "2026-12-09",
-  "categoria": "rspp",
-  "categoria_label": "RSPP / sicurezza",
-  "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
-  "scadenza": "2026-12-24",
-  "scadenza_da": "documento",
-  "lat": 42.567,
-  "lon": 13.4724
- },
- {
   "id": "309a89b51fccaa2b",
   "titolo": "AVVISO DI SELEZIONE RIVOLTO AL PERSONALE ESTERNO per il reclutamento della figura professionale di COLLAUDATORE FESR RETI CABLATE E WIRELESS",
   "link": "https://www.comprensivoleopardiparinirovigliano.edu.it/bandi/avviso-di-selezione-rivolto-al-personale-esterno-per-il-reclutamento-della-figura-professionale-di-collaudatore-fesr-reti-cablate-e-wireless/",
@@ -7349,7 +7307,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.7509,
   "lon": 14.458
  },
@@ -7385,7 +7343,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.0717,
   "lon": 7.6781
  },
@@ -7421,7 +7379,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6064,
   "lon": 8.8417
  },
@@ -7457,7 +7415,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8252,
   "lon": 17.405
  },
@@ -7493,7 +7451,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.6543,
   "lon": 12.8167
  },
@@ -7529,7 +7487,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.6061,
   "lon": 17.899
  },
@@ -7565,7 +7523,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.1392,
   "lon": 10.2203
  },
@@ -7583,7 +7541,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.5797,
   "lon": 12.6603
  },
@@ -7601,7 +7559,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.5797,
   "lon": 12.6603
  },
@@ -7619,7 +7577,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-09",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.5797,
   "lon": 12.6603
  },
@@ -7853,7 +7811,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-08",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.5797,
   "lon": 12.6603
  },
@@ -7943,7 +7901,7 @@
   "categoria": "dpo",
   "categoria_label": "DPO / privacy",
   "trovato_il": "2026-12-08",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.4002,
   "lon": 8.3122
  },
@@ -7961,7 +7919,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-08",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.5873,
   "lon": 15.04
  },
@@ -8033,7 +7991,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-07",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6724,
   "lon": 10.3542
  },
@@ -8051,7 +8009,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-07",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.0663,
   "lon": 16.6135
  },
@@ -8069,7 +8027,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-07",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.498,
   "lon": 11.3332
  },
@@ -8213,7 +8171,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-06",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.1099,
   "lon": 13.9148
  },
@@ -8249,7 +8207,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-06",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.1652,
   "lon": 8.2793
  },
@@ -8519,7 +8477,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-05",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6496,
   "lon": 9.2042
  },
@@ -8537,7 +8495,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-05",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5259,
   "lon": 9.3326
  },
@@ -8555,7 +8513,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-05",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.664,
   "lon": 10.4988
  },
@@ -8681,7 +8639,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -8699,7 +8657,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -8717,7 +8675,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.6779,
   "lon": 14.8102
  },
@@ -8735,7 +8693,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8566,
   "lon": 14.2399
  },
@@ -8753,7 +8711,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.1328,
   "lon": 12.9529
  },
@@ -8807,7 +8765,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.1544,
   "lon": 13.9189
  },
@@ -8897,7 +8855,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.1836,
   "lon": 10.4497
  },
@@ -8915,7 +8873,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.1836,
   "lon": 10.4497
  },
@@ -8951,7 +8909,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.5042,
   "lon": 11.2361
  },
@@ -8969,7 +8927,7 @@
   "categoria": "orientatore",
   "categoria_label": "Orientatore / coach",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.5042,
   "lon": 11.2361
  },
@@ -9005,7 +8963,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.1978,
   "lon": 9.1652
  },
@@ -9149,7 +9107,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4788,
   "lon": 8.9559
  },
@@ -9167,7 +9125,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.9537,
   "lon": 12.0981
  },
@@ -9367,7 +9325,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1724,
   "lon": 15.8161
  },
@@ -9385,7 +9343,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.149,
   "lon": 14.7828
  },
@@ -9511,7 +9469,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5327,
   "lon": 10.2255
  },
@@ -9529,7 +9487,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-04",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5327,
   "lon": 10.2255
  },
@@ -9547,7 +9505,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.1328,
   "lon": 12.9529
  },
@@ -9727,7 +9685,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6907,
   "lon": 11.4843
  },
@@ -9835,7 +9793,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.5679,
   "lon": 16.9688
  },
@@ -9853,7 +9811,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.281,
   "lon": 9.5925
  },
@@ -9871,7 +9829,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.281,
   "lon": 9.5925
  },
@@ -9961,7 +9919,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.5373,
   "lon": 11.0002
  },
@@ -9979,7 +9937,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.5373,
   "lon": 11.0002
  },
@@ -10033,7 +9991,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -10051,7 +10009,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.4728,
   "lon": 8.4719
  },
@@ -10069,7 +10027,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-03",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.4728,
   "lon": 8.4719
  },
@@ -10105,7 +10063,7 @@
   "categoria": "mediatore",
   "categoria_label": "Mediatore linguistico / culturale",
   "trovato_il": "2026-12-02",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.9421,
   "lon": 12.2563
  },
@@ -10123,7 +10081,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-12-02",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1196,
   "lon": 14.9378
  },
@@ -10159,7 +10117,7 @@
   "categoria": "orientatore",
   "categoria_label": "Orientatore / coach",
   "trovato_il": "2026-12-02",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.6619,
   "lon": 12.5051
  },
@@ -10321,7 +10279,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-02",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.9706,
   "lon": 9.7023
  },
@@ -10393,7 +10351,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-02",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4035,
   "lon": 11.8829
  },
@@ -10429,7 +10387,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-02",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4035,
   "lon": 11.8829
  },
@@ -10465,7 +10423,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-02",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9113,
   "lon": 15.9523
  },
@@ -10735,7 +10693,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-01",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6605,
   "lon": 11.2035
  },
@@ -10753,7 +10711,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-12-01",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.0822,
   "lon": 10.0937
  },
@@ -10807,7 +10765,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-01",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -10825,7 +10783,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-01",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -10897,7 +10855,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-12-01",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.8353,
   "lon": 10.5773
  },
@@ -10915,7 +10873,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-12-01",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.3075,
   "lon": 7.5596
  },
@@ -10987,7 +10945,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-30",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.8835,
   "lon": 12.4619
  },
@@ -11077,7 +11035,7 @@
   "categoria": "mediatore",
   "categoria_label": "Mediatore linguistico / culturale",
   "trovato_il": "2026-11-30",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1303,
   "lon": 13.331
  },
@@ -11095,7 +11053,7 @@
   "categoria": "mediatore",
   "categoria_label": "Mediatore linguistico / culturale",
   "trovato_il": "2026-11-30",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1303,
   "lon": 13.331
  },
@@ -11599,7 +11557,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-29",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9708,
   "lon": 14.207
  },
@@ -11743,7 +11701,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-28",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.4936,
   "lon": 14.142
  },
@@ -11797,7 +11755,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-28",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.6662,
   "lon": 13.8367
  },
@@ -11887,7 +11845,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5853,
   "lon": 9.2759
  },
@@ -11995,7 +11953,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.3962,
   "lon": 13.4253
  },
@@ -12031,7 +11989,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.7672,
   "lon": 11.0902
  },
@@ -12049,7 +12007,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.7672,
   "lon": 11.0902
  },
@@ -12067,7 +12025,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.873,
   "lon": 12.8557
  },
@@ -12139,7 +12097,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.873,
   "lon": 12.8557
  },
@@ -12157,7 +12115,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8566,
   "lon": 14.2399
  },
@@ -12211,7 +12169,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.9254,
   "lon": 12.5505
  },
@@ -12229,7 +12187,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.9254,
   "lon": 12.5505
  },
@@ -12247,7 +12205,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.9254,
   "lon": 12.5505
  },
@@ -12265,7 +12223,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.9254,
   "lon": 12.5505
  },
@@ -12283,7 +12241,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.9254,
   "lon": 12.5505
  },
@@ -12337,7 +12295,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.1247,
   "lon": 12.2044
  },
@@ -12429,7 +12387,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.1544,
   "lon": 13.9189
  },
@@ -12447,7 +12405,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.403,
   "lon": 18.1743
  },
@@ -12537,7 +12495,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.2505,
   "lon": 10.6608
  },
@@ -12663,7 +12621,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.7134,
   "lon": 13.3432
  },
@@ -12681,7 +12639,7 @@
   "categoria": "orientatore",
   "categoria_label": "Orientatore / coach",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.7134,
   "lon": 13.3432
  },
@@ -12699,7 +12657,7 @@
   "categoria": "orientatore",
   "categoria_label": "Orientatore / coach",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.7134,
   "lon": 13.3432
  },
@@ -12717,7 +12675,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.7134,
   "lon": 13.3432
  },
@@ -12735,7 +12693,7 @@
   "categoria": "orientatore",
   "categoria_label": "Orientatore / coach",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.7134,
   "lon": 13.3432
  },
@@ -12753,7 +12711,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.7134,
   "lon": 13.3432
  },
@@ -12807,7 +12765,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.0645,
   "lon": 13.2456
  },
@@ -12951,7 +12909,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.9378,
   "lon": 16.2776
  },
@@ -12987,7 +12945,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.1123,
   "lon": 9.3706
  },
@@ -13005,7 +12963,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.1123,
   "lon": 9.3706
  },
@@ -13041,7 +12999,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.0568,
   "lon": 12.0453
  },
@@ -13059,7 +13017,7 @@
   "categoria": "mediatore",
   "categoria_label": "Mediatore linguistico / culturale",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.2366,
   "lon": 13.9192
  },
@@ -13113,7 +13071,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.7308,
   "lon": 11.8487
  },
@@ -13185,7 +13143,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8983,
   "lon": 17.2781
  },
@@ -13275,7 +13233,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.1409,
   "lon": 7.6193
  },
@@ -13293,7 +13251,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.4415,
   "lon": 8.8927
  },
@@ -13311,7 +13269,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.9591,
   "lon": 13.7429
  },
@@ -13329,7 +13287,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.9739,
   "lon": 14.4916
  },
@@ -13383,7 +13341,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.5489,
   "lon": 13.6362
  },
@@ -13473,7 +13431,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.5675,
   "lon": 12.7984
  },
@@ -13491,7 +13449,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.4695,
   "lon": 14.0073
  },
@@ -13509,7 +13467,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.4695,
   "lon": 14.0073
  },
@@ -13518,18 +13476,18 @@
   "titolo": "AVVISO per la riapertura dei termini – selezione Esperti PN 21-27",
   "link": "https://www.sgboscodizonno.it/avviso-per-la-riapertura-dei-termini-selezione-esperti-pn-21-27/",
   "pagina_albo": "https://www.sgboscodizonno.it/",
-  "scuola": "I.C. \"S. Giovanni Bosco-Di Zonn",
-  "codice": "BAIC8A1006",
-  "comune": "Triggiano",
+  "scuola": "I.C. \"S.F. D'Assisi-E. Pacelli\"",
+  "codice": "BAIC8A300T",
+  "comune": "Altamura",
   "provincia": "Bari",
   "regione": "Puglia",
   "data_atto": null,
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
-  "lat": 41.0713,
-  "lon": 16.9468
+  "visto_il": "2026-12-25",
+  "lat": 40.8597,
+  "lon": 16.5504
  },
  {
   "id": "7bace976bb36e4a3",
@@ -13545,7 +13503,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.0929,
   "lon": 17.088
  },
@@ -13797,7 +13755,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8566,
   "lon": 14.2399
  },
@@ -13815,7 +13773,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8566,
   "lon": 14.2399
  },
@@ -13833,7 +13791,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.9404,
   "lon": 13.1819
  },
@@ -13887,7 +13845,7 @@
   "categoria": "mediatore",
   "categoria_label": "Mediatore linguistico / culturale",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.8545,
   "lon": 10.2673
  },
@@ -13923,7 +13881,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9564,
   "lon": 14.1528
  },
@@ -13941,7 +13899,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9564,
   "lon": 14.1528
  },
@@ -13959,7 +13917,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5054,
   "lon": 9.7883
  },
@@ -13977,7 +13935,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5054,
   "lon": 9.7883
  },
@@ -13995,7 +13953,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5054,
   "lon": 9.7883
  },
@@ -14013,7 +13971,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5054,
   "lon": 9.7883
  },
@@ -14031,7 +13989,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5054,
   "lon": 9.7883
  },
@@ -14049,7 +14007,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5054,
   "lon": 9.7883
  },
@@ -14067,7 +14025,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5054,
   "lon": 9.7883
  },
@@ -14103,7 +14061,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.1504,
   "lon": 11.1833
  },
@@ -14121,7 +14079,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5513,
   "lon": 10.0753
  },
@@ -14139,7 +14097,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5513,
   "lon": 10.0753
  },
@@ -14175,7 +14133,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8176,
   "lon": 14.0641
  },
@@ -14193,7 +14151,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.8835,
   "lon": 12.4619
  },
@@ -14229,7 +14187,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6878,
   "lon": 8.0304
  },
@@ -14247,7 +14205,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.6407,
   "lon": 14.5437
  },
@@ -14265,7 +14223,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6439,
   "lon": 10.9156
  },
@@ -14283,7 +14241,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-27",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.5608,
   "lon": 11.8299
  },
@@ -14302,42 +14260,6 @@
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-27",
   "visto_il": "2026-11-27",
-  "lat": 41.8835,
-  "lon": 12.4619
- },
- {
-  "id": "4ac5bc3f2cc38b29",
-  "titolo": "46 AVVISO DI SELEZIONE ESPERTO PROGETTISTA LABS PROTOCOLLATO",
-  "link": "https://cspace.spaggiari.eu/pub/RMII0020/ARCHIVIO AO/AO/46-AVVISO DI SELEZIONE ESPERTO PROGETTISTA LABS-PROTOCOLLATO.pdf",
-  "pagina_albo": "https://www.domizialucilla.edu.it/pagine/albo-online-archivio-storico",
-  "scuola": "Via Domizia Lucilla",
-  "codice": "RMIS06100G",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": null,
-  "categoria": "collaudo",
-  "categoria_label": "Progettista / collaudatore",
-  "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-24",
-  "lat": 41.8835,
-  "lon": 12.4619
- },
- {
-  "id": "deea975ce752cded",
-  "titolo": "52 AVVISO DI SELEZIONE ESPERTO PROGETTISTA CLASSROOM PROTOCOLLATO",
-  "link": "https://cspace.spaggiari.eu/pub/RMII0020/ARCHIVIO AO/AO/52-AVVISO DI SELEZIONE ESPERTO PROGETTISTA CLASSROOM-PROTOCOLLATO.pdf",
-  "pagina_albo": "https://www.domizialucilla.edu.it/pagine/albo-online-archivio-storico",
-  "scuola": "Via Domizia Lucilla",
-  "codice": "RMIS06100G",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": null,
-  "categoria": "collaudo",
-  "categoria_label": "Progettista / collaudatore",
-  "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-24",
   "lat": 41.8835,
   "lon": 12.4619
  },
@@ -14373,7 +14295,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5887,
   "lon": 9.1966
  },
@@ -14391,7 +14313,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5887,
   "lon": 9.1966
  },
@@ -14409,7 +14331,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5887,
   "lon": 9.1966
  },
@@ -14463,7 +14385,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.0506,
   "lon": 14.9882
  },
@@ -14540,6 +14462,42 @@
   "lon": 12.2526
  },
  {
+  "id": "4ac5bc3f2cc38b29",
+  "titolo": "46 AVVISO DI SELEZIONE ESPERTO PROGETTISTA LABS PROTOCOLLATO",
+  "link": "https://cspace.spaggiari.eu/pub/RMII0020/ARCHIVIO AO/AO/46-AVVISO DI SELEZIONE ESPERTO PROGETTISTA LABS-PROTOCOLLATO.pdf",
+  "pagina_albo": "https://www.domizialucilla.edu.it/pagine/albo-online-archivio-storico",
+  "scuola": "I.P.S.A.R. - Ipsseoa Via A. De Gasperi",
+  "codice": "RMRH080004",
+  "comune": "Palombara Sabina",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": null,
+  "categoria": "collaudo",
+  "categoria_label": "Progettista / collaudatore",
+  "trovato_il": "2026-11-26",
+  "visto_il": "2026-12-25",
+  "lat": 42.0807,
+  "lon": 12.7461
+ },
+ {
+  "id": "deea975ce752cded",
+  "titolo": "52 AVVISO DI SELEZIONE ESPERTO PROGETTISTA CLASSROOM PROTOCOLLATO",
+  "link": "https://cspace.spaggiari.eu/pub/RMII0020/ARCHIVIO AO/AO/52-AVVISO DI SELEZIONE ESPERTO PROGETTISTA CLASSROOM-PROTOCOLLATO.pdf",
+  "pagina_albo": "https://www.domizialucilla.edu.it/pagine/albo-online-archivio-storico",
+  "scuola": "I.P.S.A.R. - Ipsseoa Via A. De Gasperi",
+  "codice": "RMRH080004",
+  "comune": "Palombara Sabina",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": null,
+  "categoria": "collaudo",
+  "categoria_label": "Progettista / collaudatore",
+  "trovato_il": "2026-11-26",
+  "visto_il": "2026-12-25",
+  "lat": 42.0807,
+  "lon": 12.7461
+ },
+ {
   "id": "02eae40a919a55e9",
   "titolo": "Scuola statale di Praga cerca un docente per la scuola primaria di madrelingua italiana by FLC CGIL - Federazione Lavoratori della Conoscenza on Novembre 26, 2026 Disponibile sul nostro sito il bando per la selezione e il reclutamento con i requisiti richiesti e le modalità per la presentazione dell",
   "link": "https://www.flcgil.it/scuola/docenti/scuola-statale-praga-cerca-docente-scuola-primaria-madrelingua-italiana.flc",
@@ -14607,7 +14565,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.4415,
   "lon": 8.8927
  },
@@ -14625,7 +14583,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.498,
   "lon": 11.3332
  },
@@ -14697,7 +14655,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2016,
   "lon": 8.5238
  },
@@ -14769,7 +14727,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-26",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.3148,
   "lon": 9.5038
  },
@@ -14967,7 +14925,7 @@
   "categoria": "asacom",
   "categoria_label": "Assistente comunicazione / educatore",
   "trovato_il": "2026-11-25",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.1662,
   "lon": 16.1555
  },
@@ -15116,6 +15074,24 @@
   "lon": 14.305
  },
  {
+  "id": "3d2ccfa6ac1009fc",
+  "titolo": "Avviso PNRR “Riduzione dei divari negli apprendimenti e contrasto alla dispersione scolastica”",
+  "link": "https://www.calasanzioempoli.com/avviso-pnrr-riduzione-dei-divari-negli-apprendimenti-e-contrasto-alla-dispersione-scolastica/",
+  "pagina_albo": "https://www.calasanzioempoli.com/",
+  "scuola": "Calasanzio",
+  "codice": "FIPS15500B",
+  "comune": "Empoli",
+  "provincia": "Firenze",
+  "regione": "Toscana",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-11-25",
+  "visto_il": "2026-12-25",
+  "lat": 43.6985,
+  "lon": 10.9449
+ },
+ {
   "id": "260de5bb774d7c9e",
   "titolo": "BANDO DI SELEZIONE ESPERTO E TUTOR PN2127 FORMAZIONE ATA AVVISO 95498 2026 Clicca qui per consultare e candidarti al bando per la selezione di esperti formatori e tutor d’aula per il progetto Leggi tutto",
   "link": "https://www.iisumbertoprimo.it/bando-di-selezione-esperto-e-tutor-pn2127-formazione-ata-avviso-95498_2026/",
@@ -15129,27 +15105,9 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-25",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6878,
   "lon": 8.0304
- },
- {
-  "id": "3d2ccfa6ac1009fc",
-  "titolo": "Avviso PNRR “Riduzione dei divari negli apprendimenti e contrasto alla dispersione scolastica”",
-  "link": "https://www.calasanzioempoli.com/avviso-pnrr-riduzione-dei-divari-negli-apprendimenti-e-contrasto-alla-dispersione-scolastica/",
-  "pagina_albo": "https://www.calasanzioempoli.com/",
-  "scuola": "\"Istituto Calasanzio\"",
-  "codice": "FI1E02500D",
-  "comune": "Empoli",
-  "provincia": "Firenze",
-  "regione": "Toscana",
-  "data_atto": null,
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-11-25",
-  "visto_il": "2026-12-24",
-  "lat": 43.6985,
-  "lon": 10.9449
  },
  {
   "id": "2cad55c307259227",
@@ -15219,7 +15177,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.7509,
   "lon": 14.458
  },
@@ -15237,7 +15195,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.4354,
   "lon": 8.8962
  },
@@ -15327,7 +15285,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.3478,
   "lon": 16.2107
  },
@@ -15345,7 +15303,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9432,
   "lon": 14.233
  },
@@ -15363,7 +15321,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.5541,
   "lon": 15.0812
  },
@@ -15381,7 +15339,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.5541,
   "lon": 15.0812
  },
@@ -15399,7 +15357,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7903,
   "lon": 9.8824
  },
@@ -15453,7 +15411,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.6396,
   "lon": 15.8726
  },
@@ -15507,7 +15465,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.8835,
   "lon": 12.4619
  },
@@ -15543,7 +15501,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4121,
   "lon": 11.9624
  },
@@ -15561,7 +15519,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4121,
   "lon": 11.9624
  },
@@ -15579,7 +15537,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.7368,
   "lon": 16.5074
  },
@@ -15597,7 +15555,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.7368,
   "lon": 16.5074
  },
@@ -15633,7 +15591,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8182,
   "lon": 14.6231
  },
@@ -15723,7 +15681,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "scadenza": "2026-12-31",
   "scadenza_da": "documento",
   "lat": 38.5362,
@@ -15761,7 +15719,7 @@
   "categoria": "asacom",
   "categoria_label": "Assistente comunicazione / educatore",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.1662,
   "lon": 16.1555
  },
@@ -15779,7 +15737,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.2646,
   "lon": 15.7259
  },
@@ -15797,7 +15755,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.2961,
   "lon": 9.5566
  },
@@ -15815,7 +15773,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.5432,
   "lon": 16.3189
  },
@@ -15833,7 +15791,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.5432,
   "lon": 16.3189
  },
@@ -15887,7 +15845,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.1887,
   "lon": 10.7825
  },
@@ -15905,7 +15863,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.1367,
   "lon": 12.3954
  },
@@ -15923,7 +15881,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.1367,
   "lon": 12.3954
  },
@@ -15941,7 +15899,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2268,
   "lon": 9.2925
  },
@@ -15959,7 +15917,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2268,
   "lon": 9.2925
  },
@@ -15977,7 +15935,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2268,
   "lon": 9.2925
  },
@@ -15995,7 +15953,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2268,
   "lon": 9.2925
  },
@@ -16013,7 +15971,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2268,
   "lon": 9.2925
  },
@@ -16031,7 +15989,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2268,
   "lon": 9.2925
  },
@@ -16049,7 +16007,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2268,
   "lon": 9.2925
  },
@@ -16067,7 +16025,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2268,
   "lon": 9.2925
  },
@@ -16085,27 +16043,9 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2268,
   "lon": 9.2925
- },
- {
-  "id": "b41f1f0dcaa8e136",
-  "titolo": "AVVISO INTEGRATO TUTOR AGENDA NORD 2 10-10-2026 REGISTRO PROTOCOLLO",
-  "link": "https://nuvola.madisoft.it/bacheca-digitale/15188/documento/BOIC84200R/1",
-  "pagina_albo": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BOIC84200R/3/IN_PUBBLICAZIONE/0/show",
-  "scuola": "I.C. N.5 Via Pirandello - Imola",
-  "codice": "BOIC84200R",
-  "comune": "Imola",
-  "provincia": "Bologna",
-  "regione": "Emilia Romagna",
-  "data_atto": "2026-10-10",
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
-  "lat": 44.3877,
-  "lon": 11.716
  },
  {
   "id": "b9ba7e3675f800db",
@@ -16211,7 +16151,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5748,
   "lon": 9.0773
  },
@@ -16229,7 +16169,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.0731,
   "lon": 10.351
  },
@@ -16247,7 +16187,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.5635,
   "lon": 10.5013
  },
@@ -16265,7 +16205,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.6069,
   "lon": 8.6086
  },
@@ -16319,7 +16259,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6835,
   "lon": 12.1621
  },
@@ -16337,7 +16277,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6835,
   "lon": 12.1621
  },
@@ -16355,7 +16295,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6835,
   "lon": 12.1621
  },
@@ -16409,7 +16349,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.7876,
   "lon": 13.8349
  },
@@ -16463,7 +16403,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.3768,
   "lon": 16.1256
  },
@@ -16481,7 +16421,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.8225,
   "lon": 12.7664
  },
@@ -16519,7 +16459,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.9057,
   "lon": 12.6924
  },
@@ -16555,7 +16495,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.2952,
   "lon": 8.375
  },
@@ -16573,7 +16513,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.5954,
   "lon": 15.1078
  },
@@ -16591,7 +16531,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.5954,
   "lon": 15.1078
  },
@@ -16627,7 +16567,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.5954,
   "lon": 15.1078
  },
@@ -16735,7 +16675,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-24",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.7333,
   "lon": 11.3405
  },
@@ -16771,7 +16711,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8566,
   "lon": 14.2399
  },
@@ -16897,7 +16837,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-23",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.7273,
   "lon": 9.079
  },
@@ -17005,7 +16945,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.7384,
   "lon": 12.6212
  },
@@ -17023,7 +16963,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.7384,
   "lon": 12.6212
  },
@@ -17112,7 +17052,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1303,
   "lon": 13.331
  },
@@ -17273,7 +17213,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9092,
   "lon": 14.1772
  },
@@ -17300,8 +17240,8 @@
   "titolo": "AVVISO PUBBLICO - PROCEDURA DI SELEZIONE PER IL RECLUTAMENTO DI NR. 2 ESPERTI ESTERNI / NR. 1 TUTOR ESTERNO (scarica i documenti)",
   "link": "https://www.istitutoneveroma.it/avviso-pubblico-procedura-di-selezione-il-reclutamento-di-nr-2-esperti-esterni-nr-1-tutor-esterno",
   "pagina_albo": "https://www.istitutoneveroma.it/",
-  "scuola": "Scuola Materna Nostra Signora Della Neve",
-  "codice": "RM1A304008",
+  "scuola": "Scuola Elem.Parif.Nostra Signora Della Neve",
+  "codice": "RM1E10700X",
   "comune": "Roma",
   "provincia": "Roma",
   "regione": "Lazio",
@@ -17309,7 +17249,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.8835,
   "lon": 12.4619
  },
@@ -17344,7 +17284,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.6779,
   "lon": 14.8102
  },
@@ -17353,8 +17293,8 @@
   "titolo": "Avviso di selezione esperto e tutor modulo Story Lab 607.11 KB 1 download 20 Ottobre 2026",
   "link": "https://www.giovannipaoloprimo.it/bandi/",
   "pagina_albo": "https://www.giovannipaoloprimo.it/bandi/",
-  "scuola": "San Pio X",
-  "codice": "VE1A12900P",
+  "scuola": "San Domenico Savio",
+  "codice": "VE1M01200G",
   "comune": "Mira",
   "provincia": "Venezia",
   "regione": "Veneto",
@@ -17362,7 +17302,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.413,
   "lon": 12.1852
  },
@@ -17380,7 +17320,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6439,
   "lon": 10.9156
  },
@@ -17486,7 +17426,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9266,
   "lon": 14.3269
  },
@@ -17504,7 +17444,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9266,
   "lon": 14.3269
  },
@@ -17522,7 +17462,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.1099,
   "lon": 9.8212
  },
@@ -17540,7 +17480,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6419,
   "lon": 13.306
  },
@@ -17675,8 +17615,8 @@
   "titolo": "PROCEDURA DI SELEZIONE PER IL RECLUTAMENTO - N. 1 ESPERTO - CORPI IN MOVIMENTO",
   "link": "https://www.istitutoparitariomarianna.com/post/procedura-di-selezione-per-il-reclutamento-n-1-esperto-corpi-in-movimento",
   "pagina_albo": "https://www.istitutoparitariomarianna.com/",
-  "scuola": "Marianna Coop.S.R.L.",
-  "codice": "NA1A08200X",
+  "scuola": "Marianna Coop. A R.L.",
+  "codice": "NA1E09000R",
   "comune": "Giugliano In Campania",
   "provincia": "Napoli",
   "regione": "Campania",
@@ -17684,7 +17624,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9292,
   "lon": 14.102
  },
@@ -17693,8 +17633,8 @@
   "titolo": "PROCEDURA DI SELEZIONE PER IL RECLUTAMENTO - N. 1 TUTOR - CITTADINI DEL DOMANI",
   "link": "https://www.istitutoparitariomarianna.com/post/procedura-di-selezione-per-il-reclutamento-n-1-tutor-cittadini-del-domani",
   "pagina_albo": "https://www.istitutoparitariomarianna.com/",
-  "scuola": "Marianna Coop.S.R.L.",
-  "codice": "NA1A08200X",
+  "scuola": "Marianna Coop. A R.L.",
+  "codice": "NA1E09000R",
   "comune": "Giugliano In Campania",
   "provincia": "Napoli",
   "regione": "Campania",
@@ -17702,7 +17642,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9292,
   "lon": 14.102
  },
@@ -17711,8 +17651,8 @@
   "titolo": "PROCEDURA DI SELEZIONE PER IL RECLUTAMENTO - N. 1 TUTOR - CORPI IN MOVIMENTO",
   "link": "https://www.istitutoparitariomarianna.com/post/copia-di-procedura-di-selezione-per-il-reclutamento-n-1-tutor-corpi-in-movimento",
   "pagina_albo": "https://www.istitutoparitariomarianna.com/",
-  "scuola": "Marianna Coop.S.R.L.",
-  "codice": "NA1A08200X",
+  "scuola": "Marianna Coop. A R.L.",
+  "codice": "NA1E09000R",
   "comune": "Giugliano In Campania",
   "provincia": "Napoli",
   "regione": "Campania",
@@ -17720,7 +17660,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9292,
   "lon": 14.102
  },
@@ -17729,8 +17669,8 @@
   "titolo": "PROCEDURA DI SELEZIONE PER IL RECLUTAMENTO - N. 1 ESPERTO - L'OFFICINA DELLE PAROLE",
   "link": "https://www.istitutoparitariomarianna.com/post/procedura-di-selezione-per-il-reclutamento-n-1-esperto-l-officina-delle-parole",
   "pagina_albo": "https://www.istitutoparitariomarianna.com/",
-  "scuola": "Marianna Coop.S.R.L.",
-  "codice": "NA1A08200X",
+  "scuola": "Marianna Coop. A R.L.",
+  "codice": "NA1E09000R",
   "comune": "Giugliano In Campania",
   "provincia": "Napoli",
   "regione": "Campania",
@@ -17738,7 +17678,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9292,
   "lon": 14.102
  },
@@ -17747,8 +17687,8 @@
   "titolo": "PROCEDURA DI SELEZIONE PER IL RECLUTAMENTO - N. 1 ESPERTO - CITTADINI DEL DOMANI",
   "link": "https://www.istitutoparitariomarianna.com/post/procedura-di-selezione-per-il-reclutamento-n-1-esperto-cittadini-del-domani",
   "pagina_albo": "https://www.istitutoparitariomarianna.com/",
-  "scuola": "Marianna Coop.S.R.L.",
-  "codice": "NA1A08200X",
+  "scuola": "Marianna Coop. A R.L.",
+  "codice": "NA1E09000R",
   "comune": "Giugliano In Campania",
   "provincia": "Napoli",
   "regione": "Campania",
@@ -17756,7 +17696,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9292,
   "lon": 14.102
  },
@@ -17765,8 +17705,8 @@
   "titolo": "PROCEDURA DI SELEZIONE PER IL RECLUTAMENTO - N. 1 TUTOR - L'OFFICINA DELLE PAROLE",
   "link": "https://www.istitutoparitariomarianna.com/post/procedura-di-selezione-per-il-reclutamento-n-1-tutor-l-officina-delle-parole",
   "pagina_albo": "https://www.istitutoparitariomarianna.com/",
-  "scuola": "Marianna Coop.S.R.L.",
-  "codice": "NA1A08200X",
+  "scuola": "Marianna Coop. A R.L.",
+  "codice": "NA1E09000R",
   "comune": "Giugliano In Campania",
   "provincia": "Napoli",
   "regione": "Campania",
@@ -17774,7 +17714,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9292,
   "lon": 14.102
  },
@@ -17784,7 +17724,7 @@
   "link": "https://mariausiliatricebibbiano.it/wp-content/uploads/2026/11/3_Avviso-selezione-esperti-tutor-PE26-27.pdf",
   "pagina_albo": "https://mariausiliatricebibbiano.it/pubblicazioni-bandi/",
   "scuola": "Maria Ausiliatrice",
-  "codice": "RE1E008001",
+  "codice": "RE1M00400V",
   "comune": "Bibbiano",
   "provincia": "Reggio Emilia",
   "regione": "Emilia Romagna",
@@ -17792,7 +17732,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6731,
   "lon": 10.479
  },
@@ -17810,7 +17750,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.8835,
   "lon": 12.4619
  },
@@ -17883,7 +17823,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.0929,
   "lon": 17.088
  },
@@ -17906,22 +17846,58 @@
   "lon": 16.1341
  },
  {
-  "id": "e43295122dd68176",
-  "titolo": "Avviso di selezione n.1 esperto esterno modulo ``Tra palco e realtà``",
-  "link": "https://latracciabg.it/wp-content/uploads/2026/10/SEGNATURA_1792480534_Avviso_pubblico_esperto_Tra_palco_e_realt.pdf",
-  "pagina_albo": "https://latracciabg.it/albo-istituto/",
-  "scuola": "Liceo Scientifico \"La Traccia\"",
-  "codice": "BGPS00500D",
-  "comune": "Calcinate",
-  "provincia": "Bergamo",
-  "regione": "Lombardia",
-  "data_atto": "2026-10-28",
+  "id": "56eba92fb13021fd",
+  "titolo": "Avviso selezione docenti.esperti competenze base- TEATRO DM 176",
+  "link": "https://pertinimagliano.edu.it/avviso-selezione-docenti-esperti-competenze-base-teatro-dm-176/",
+  "pagina_albo": "https://pertinimagliano.edu.it/bandi-e-avvisi/",
+  "scuola": "Liceo Scientifico Mario Tagliacozzo",
+  "codice": "RIPS08000Q",
+  "comune": "Magliano Sabina",
+  "provincia": "Rieti",
+  "regione": "Lazio",
+  "data_atto": null,
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 45.6207,
-  "lon": 9.7909
+  "visto_il": "2026-12-25",
+  "lat": 42.3596,
+  "lon": 12.4876
+ },
+ {
+  "id": "b06c52fdac377e98",
+  "titolo": "Avviso selezione docente esperto gruppo tutoraggio DM 176 supporto documentale",
+  "link": "https://pertinimagliano.edu.it/avviso-selezione-docente-esperto-gruppo-tutoraggio-dm-176-supporto-documentale/",
+  "pagina_albo": "https://pertinimagliano.edu.it/bandi-e-avvisi/",
+  "scuola": "Liceo Scientifico Mario Tagliacozzo",
+  "codice": "RIPS08000Q",
+  "comune": "Magliano Sabina",
+  "provincia": "Rieti",
+  "regione": "Lazio",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-11-22",
+  "visto_il": "2026-12-25",
+  "lat": 42.3596,
+  "lon": 12.4876
+ },
+ {
+  "id": "db6d9f65916d71d6",
+  "titolo": "Avvio selezione docenti esperti competenze base- DM 176",
+  "link": "https://pertinimagliano.edu.it/avvio-selezione-docenti-esperti-competenze-base-dm-176/",
+  "pagina_albo": "https://pertinimagliano.edu.it/bandi-e-avvisi/",
+  "scuola": "Liceo Scientifico Mario Tagliacozzo",
+  "codice": "RIPS08000Q",
+  "comune": "Magliano Sabina",
+  "provincia": "Rieti",
+  "regione": "Lazio",
+  "data_atto": null,
+  "categoria": "formatore",
+  "categoria_label": "Formatore / esperto",
+  "trovato_il": "2026-11-22",
+  "visto_il": "2026-12-25",
+  "lat": 42.3596,
+  "lon": 12.4876
  },
  {
   "id": "3362b8d50b39e762",
@@ -17937,7 +17913,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.6962,
   "lon": 14.4814
  },
@@ -17955,7 +17931,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.6962,
   "lon": 14.4814
  },
@@ -18030,22 +18006,40 @@
   "lon": 15.5831
  },
  {
+  "id": "e43295122dd68176",
+  "titolo": "Avviso di selezione n.1 esperto esterno modulo ``Tra palco e realtà``",
+  "link": "https://latracciabg.it/wp-content/uploads/2026/10/SEGNATURA_1792480534_Avviso_pubblico_esperto_Tra_palco_e_realt.pdf",
+  "pagina_albo": "https://latracciabg.it/albo-istituto/",
+  "scuola": "Liceo Linguistico Quadriennale \"La Traccia\"",
+  "codice": "BGPL16500Q",
+  "comune": "Calcinate",
+  "provincia": "Bergamo",
+  "regione": "Lombardia",
+  "data_atto": "2026-10-28",
+  "categoria": "formatore",
+  "categoria_label": "Formatore / esperto",
+  "trovato_il": "2026-11-22",
+  "visto_il": "2026-12-25",
+  "lat": 45.6207,
+  "lon": 9.7909
+ },
+ {
   "id": "dea6ff27febebc63",
   "titolo": "AVVISO DI SELEZIONE TUTOR E DOCENTI ESPERTI",
   "link": "https://www.trasparenzascuole.it/Public/view_doc.aspx?p=OGQ0NmJkZDktZmI0Mi00YzM4LWI2YmQtYmZlMGMxY2MxZGVlfEFQRHwwYzEyMDk0MS01YzE3LTQyZDYtOTNiOS0zNmQ5N2FjY2UwMDV8dGltYnJhdG9fZmlybWF0b19iYW5kb19UVVRPUl9ET0NFTlRJLnBkZi5wYWRlcy5wZGZ8MGMxMjA5NDEtNWMxNy00MmQ2LTkzYjktMzZkOTdhY2NlMDA1",
   "pagina_albo": "https://www.liceoartisticoenna.edu.it/",
-  "scuola": "Liceo Artistico Regionale",
-  "codice": "CLSD00500B",
-  "comune": "Caltanissetta",
-  "provincia": "Caltanissetta",
+  "scuola": "Liceo Artistico Regionale \"Luigi E Mariano Cascio\"",
+  "codice": "ENSD01500A",
+  "comune": "Enna",
+  "provincia": "Enna",
   "regione": "Sicilia",
   "data_atto": null,
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 37.4695,
-  "lon": 14.0073
+  "visto_il": "2026-12-25",
+  "lat": 37.5153,
+  "lon": 14.2926
  },
  {
   "id": "213b924319fbaf1d",
@@ -18115,7 +18109,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.6946,
   "lon": 14.8573
  },
@@ -18133,7 +18127,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.6946,
   "lon": 14.8573
  },
@@ -18151,7 +18145,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.9349,
   "lon": 14.5597
  },
@@ -18186,7 +18180,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.2253,
   "lon": 11.7373
  },
@@ -18207,23 +18201,6 @@
   "visto_il": "2026-11-25",
   "lat": 38.0001,
   "lon": 14.0243
- },
- {
-  "id": "ac4889d8daddf646",
-  "titolo": "2026 10 Ott Avviso pubblico per la selezione di esperti, tutor e figure di supporto – POC (Linea B) Progetto “Educare alla scelta per il futuro” - Programma Operativo Complementare (POC) “Per la Scuola” 2014-2020",
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "link": "https://www.itiferraris.edu.it/avviso-pubblico-per-la-selezione-di-esperti-tutor-e-figure-di-supporto-poc-linea-b/",
-  "pagina_albo": "https://www.itiferraris.edu.it/tipologia-articolo/avvisi/",
-  "scuola": "Iti G.Ferraris-Napoli-",
-  "codice": "NATF17000Q",
-  "comune": "Napoli",
-  "provincia": "Napoli",
-  "regione": "Campania",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-11-22",
-  "lat": 40.8566,
-  "lon": 14.2399
  },
  {
   "id": "c1e6987c8f52522d",
@@ -18256,7 +18233,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8737,
   "lon": 14.4442
  },
@@ -18274,9 +18251,45 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.8501,
   "lon": 14.1023
+ },
+ {
+  "id": "58c9650383e6cc40",
+  "titolo": "AVVISO DI SELEZIONE ESPERTI POTENZIAMENTO E MENTORING SUPP PSICOLOGICO DM 175 AGENDA SUD",
+  "link": "https://www.itcgtfermi.edu.it/avviso-di-selezione-esperti-potenziamento-e-mentoring-supp-psicologico-dm-175-agenda-sud/",
+  "pagina_albo": "https://www.itcgtfermi.edu.it/servizio/albo-pretorio/",
+  "scuola": "Istituto Tecnico Tecnologico E.Majorana",
+  "codice": "METF020001",
+  "comune": "Milazzo",
+  "provincia": "Messina",
+  "regione": "Sicilia",
+  "data_atto": null,
+  "categoria": "psicologo",
+  "categoria_label": "Psicologo / sportello d'ascolto",
+  "trovato_il": "2026-11-22",
+  "visto_il": "2026-12-25",
+  "lat": 38.2038,
+  "lon": 15.2431
+ },
+ {
+  "id": "f3b13fea4a00e42f",
+  "titolo": "AVVISO DI SELEZIONE GRUPPO DI TUTORAGGIO E ACCOMPAGNAMENTO PERSONALIZZATO DM 175 AGENDA SUD",
+  "link": "https://www.itcgtfermi.edu.it/avviso-di-selezione-gruppo-di-tutoraggio-e-accompagnamento-personalizzato-dm-175-agenda-sud/",
+  "pagina_albo": "https://www.itcgtfermi.edu.it/servizio/albo-pretorio/",
+  "scuola": "Istituto Tecnico Tecnologico E.Majorana",
+  "codice": "METF020001",
+  "comune": "Milazzo",
+  "provincia": "Messina",
+  "regione": "Sicilia",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-11-22",
+  "visto_il": "2026-12-25",
+  "lat": 38.2038,
+  "lon": 15.2431
  },
  {
   "id": "d643628ad2cb2b9e",
@@ -18310,7 +18323,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.1635,
   "lon": 14.5811
  },
@@ -18328,7 +18341,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.1635,
   "lon": 14.5811
  },
@@ -18346,7 +18359,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.1635,
   "lon": 14.5811
  },
@@ -18364,27 +18377,9 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.1635,
   "lon": 14.5811
- },
- {
-  "id": "77777b96c2c9539f",
-  "titolo": "Selezione Operatori e esperti del settore del cinema e degli audiovisi",
-  "link": "https://istitutominutoli.it/selezione-operatori-e-esperti-del-settore-del-cinema-e-degli-audiovisi/",
-  "pagina_albo": "https://istitutominutoli.it/bacheca/",
-  "scuola": "Istituto Minutoli",
-  "codice": "PA1A21700B",
-  "comune": "Palermo",
-  "provincia": "Palermo",
-  "regione": "Sicilia",
-  "data_atto": null,
-  "categoria": "formatore",
-  "categoria_label": "Formatore / esperto",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 38.1303,
-  "lon": 13.331
  },
  {
   "id": "87d245a14d10507c",
@@ -18400,7 +18395,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.8835,
   "lon": 12.4619
  },
@@ -18562,9 +18557,27 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.6658,
   "lon": 11.1273
+ },
+ {
+  "id": "77777b96c2c9539f",
+  "titolo": "Selezione Operatori e esperti del settore del cinema e degli audiovisi",
+  "link": "https://istitutominutoli.it/selezione-operatori-e-esperti-del-settore-del-cinema-e-degli-audiovisi/",
+  "pagina_albo": "https://istitutominutoli.it/bacheca/",
+  "scuola": "Ist.Minutoli",
+  "codice": "PA1E01000R",
+  "comune": "Palermo",
+  "provincia": "Palermo",
+  "regione": "Sicilia",
+  "data_atto": null,
+  "categoria": "formatore",
+  "categoria_label": "Formatore / esperto",
+  "trovato_il": "2026-11-22",
+  "visto_il": "2026-12-25",
+  "lat": 38.1303,
+  "lon": 13.331
  },
  {
   "id": "9b1e30f8614e6a0b",
@@ -18653,42 +18666,6 @@
   "visto_il": "2026-12-22",
   "lat": 42.9616,
   "lon": 10.7636
- },
- {
-  "id": "58c9650383e6cc40",
-  "titolo": "AVVISO DI SELEZIONE ESPERTI POTENZIAMENTO E MENTORING SUPP PSICOLOGICO DM 175 AGENDA SUD",
-  "link": "https://www.itcgtfermi.edu.it/avviso-di-selezione-esperti-potenziamento-e-mentoring-supp-psicologico-dm-175-agenda-sud/",
-  "pagina_albo": "https://www.itcgtfermi.edu.it/servizio/albo-pretorio/",
-  "scuola": "ITET \"E. Fermi\" Economico E Tecnologico",
-  "codice": "METD08000A",
-  "comune": "Barcellona Pozzo Di Gotto",
-  "provincia": "Messina",
-  "regione": "Sicilia",
-  "data_atto": null,
-  "categoria": "psicologo",
-  "categoria_label": "Psicologo / sportello d'ascolto",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 38.1328,
-  "lon": 15.2274
- },
- {
-  "id": "f3b13fea4a00e42f",
-  "titolo": "AVVISO DI SELEZIONE GRUPPO DI TUTORAGGIO E ACCOMPAGNAMENTO PERSONALIZZATO DM 175 AGENDA SUD",
-  "link": "https://www.itcgtfermi.edu.it/avviso-di-selezione-gruppo-di-tutoraggio-e-accompagnamento-personalizzato-dm-175-agenda-sud/",
-  "pagina_albo": "https://www.itcgtfermi.edu.it/servizio/albo-pretorio/",
-  "scuola": "ITET \"E. Fermi\" Economico E Tecnologico",
-  "codice": "METD08000A",
-  "comune": "Barcellona Pozzo Di Gotto",
-  "provincia": "Messina",
-  "regione": "Sicilia",
-  "data_atto": null,
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 38.1328,
-  "lon": 15.2274
  },
  {
   "id": "b466ebb9657cf4a4",
@@ -18917,7 +18894,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6907,
   "lon": 11.4843
  },
@@ -18935,7 +18912,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 42.8778,
   "lon": 13.7768
  },
@@ -19079,7 +19056,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -19097,7 +19074,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -19115,7 +19092,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -19133,7 +19110,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -19151,7 +19128,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -19187,7 +19164,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4685,
   "lon": 9.1734
  },
@@ -19223,7 +19200,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.4956,
   "lon": 16.0647
  },
@@ -19293,7 +19270,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.9773,
   "lon": 11.7436
  },
@@ -19437,7 +19414,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5664,
   "lon": 11.3484
  },
@@ -19481,7 +19458,7 @@
   "id": "80d9ff8324eb238b",
   "titolo": "Avviso Pubblico – PROGRESSI LINEA AIUTIAMOCI TERZA ANNUALITA’ – SELEZIONE DELLE FIGURE PROFESSIONALI DI UNO PSICOLOGO E UN EDUCATORE ESPERTO IN ARTE TERAPIA",
   "link": "https://istitutopertini.edu.it/avviso-pubblico-progressi-linea-aiutiamoci-terza-annualita-selezione-delle-figure-professionali-di-uno-psicologo-e-un-educatore-esperto-in-arte-terapia/",
-  "pagina_albo": "https://istitutopertini.edu.it/?repeat=w3tc",
+  "pagina_albo": "https://istitutopertini.edu.it/",
   "scuola": "I.P.S.S. \"Pertini\" Cagliari",
   "codice": "CARF010003",
   "comune": "Cagliari",
@@ -19491,7 +19468,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.2246,
   "lon": 9.0882
  },
@@ -19509,7 +19486,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.403,
   "lon": 18.1743
  },
@@ -19580,7 +19557,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.6543,
   "lon": 12.8167
  },
@@ -19598,7 +19575,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.6543,
   "lon": 12.8167
  },
@@ -19616,7 +19593,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.0047,
   "lon": 11.3249
  },
@@ -19634,7 +19611,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.0047,
   "lon": 11.3249
  },
@@ -19652,7 +19629,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.0178,
   "lon": 13.4383
  },
@@ -19670,7 +19647,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.0178,
   "lon": 13.4383
  },
@@ -19920,7 +19897,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.4424,
   "lon": 15.0359
  },
@@ -19938,7 +19915,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.5331,
   "lon": 10.7782
  },
@@ -20098,7 +20075,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.0268,
   "lon": 11.1153
  },
@@ -20188,7 +20165,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.0268,
   "lon": 11.1153
  },
@@ -20206,7 +20183,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.0268,
   "lon": 11.1153
  },
@@ -20242,7 +20219,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6724,
   "lon": 10.3542
  },
@@ -20260,7 +20237,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 43.6724,
   "lon": 10.3542
  },
@@ -20346,7 +20323,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4669,
   "lon": 12.346
  },
@@ -20364,7 +20341,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.3822,
   "lon": 11.6375
  },
@@ -20577,7 +20554,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.898,
   "lon": 14.2763
  },
@@ -20631,7 +20608,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.1578,
   "lon": 15.196
  },
@@ -20649,7 +20626,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.1578,
   "lon": 15.196
  },
@@ -20667,7 +20644,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.1578,
   "lon": 15.196
  },
@@ -20685,7 +20662,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.1578,
   "lon": 15.196
  },
@@ -20703,7 +20680,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.1578,
   "lon": 15.196
  },
@@ -20721,7 +20698,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.1578,
   "lon": 15.196
  },
@@ -20793,7 +20770,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.012,
   "lon": 12.6145
  },
@@ -20885,60 +20862,6 @@
   "visto_il": "2026-12-04",
   "lat": 41.4262,
   "lon": 14.2021
- },
- {
-  "id": "56eba92fb13021fd",
-  "titolo": "Avviso selezione docenti.esperti competenze base- TEATRO DM 176",
-  "link": "https://pertinimagliano.edu.it/avviso-selezione-docenti-esperti-competenze-base-teatro-dm-176/",
-  "pagina_albo": "https://pertinimagliano.edu.it/bandi-e-avvisi/",
-  "scuola": "I. Omnicomprensivo S. Pertini",
-  "codice": "RIIC82400T",
-  "comune": "Collevecchio",
-  "provincia": "Rieti",
-  "regione": "Lazio",
-  "data_atto": null,
-  "categoria": "formatore",
-  "categoria_label": "Formatore / esperto",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 42.3245,
-  "lon": 12.5314
- },
- {
-  "id": "b06c52fdac377e98",
-  "titolo": "Avviso selezione docente esperto gruppo tutoraggio DM 176 supporto documentale",
-  "link": "https://pertinimagliano.edu.it/avviso-selezione-docente-esperto-gruppo-tutoraggio-dm-176-supporto-documentale/",
-  "pagina_albo": "https://pertinimagliano.edu.it/bandi-e-avvisi/",
-  "scuola": "I. Omnicomprensivo S. Pertini",
-  "codice": "RIIC82400T",
-  "comune": "Collevecchio",
-  "provincia": "Rieti",
-  "regione": "Lazio",
-  "data_atto": null,
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 42.3245,
-  "lon": 12.5314
- },
- {
-  "id": "db6d9f65916d71d6",
-  "titolo": "Avvio selezione docenti esperti competenze base- DM 176",
-  "link": "https://pertinimagliano.edu.it/avvio-selezione-docenti-esperti-competenze-base-dm-176/",
-  "pagina_albo": "https://pertinimagliano.edu.it/bandi-e-avvisi/",
-  "scuola": "I. Omnicomprensivo S. Pertini",
-  "codice": "RIIC82400T",
-  "comune": "Collevecchio",
-  "provincia": "Rieti",
-  "regione": "Lazio",
-  "data_atto": null,
-  "categoria": "formatore",
-  "categoria_label": "Formatore / esperto",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 42.3245,
-  "lon": 12.5314
  },
  {
   "id": "d20880275d930139",
@@ -21047,78 +20970,6 @@
   "lon": 12.9066
  },
  {
-  "id": "5a2ee15163d8e00e",
-  "titolo": "Avviso selezione Tutor multiling. Media",
-  "link": "https://www.icreginacoeli.it/files/AVVISO-ESPERTO-MULTI-MEDIA.pdf",
-  "pagina_albo": "https://www.icreginacoeli.it/amministrazione-trasparente.html",
-  "scuola": "Fondazione Opera Pia Casa Regina Coeli",
-  "codice": "NA1M040001",
-  "comune": "Napoli",
-  "provincia": "Napoli",
-  "regione": "Campania",
-  "data_atto": null,
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 40.8566,
-  "lon": 14.2399
- },
- {
-  "id": "5e3235f44540f930",
-  "titolo": "Avviso selezione Tutor Primaria",
-  "link": "https://www.icreginacoeli.it/files/AVVISO-SELEZIONE-TUTOR-PRIMARIA.pdf",
-  "pagina_albo": "https://www.icreginacoeli.it/amministrazione-trasparente.html",
-  "scuola": "Fondazione Opera Pia Casa Regina Coeli",
-  "codice": "NA1M040001",
-  "comune": "Napoli",
-  "provincia": "Napoli",
-  "regione": "Campania",
-  "data_atto": null,
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 40.8566,
-  "lon": 14.2399
- },
- {
-  "id": "a745364c9c49b823",
-  "titolo": "Avviso selezione Tutor STEAM Primaria",
-  "link": "https://www.icreginacoeli.it/files/AVVISO-SELEZIONE-STEM-TUTOR-PRIMARI.pdf",
-  "pagina_albo": "https://www.icreginacoeli.it/amministrazione-trasparente.html",
-  "scuola": "Fondazione Opera Pia Casa Regina Coeli",
-  "codice": "NA1M040001",
-  "comune": "Napoli",
-  "provincia": "Napoli",
-  "regione": "Campania",
-  "data_atto": null,
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 40.8566,
-  "lon": 14.2399
- },
- {
-  "id": "fcaa197b5b7c1eb0",
-  "titolo": "Avviso selezione Tutor STEAM Media",
-  "link": "https://www.icreginacoeli.it/files/AVVISO-SELZIONE-TUTOR-STEM-MEDIA.pdf",
-  "pagina_albo": "https://www.icreginacoeli.it/amministrazione-trasparente.html",
-  "scuola": "Fondazione Opera Pia Casa Regina Coeli",
-  "codice": "NA1M040001",
-  "comune": "Napoli",
-  "provincia": "Napoli",
-  "regione": "Campania",
-  "data_atto": null,
-  "categoria": "tutor",
-  "categoria_label": "Tutor",
-  "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
-  "lat": 40.8566,
-  "lon": 14.2399
- },
- {
   "id": "057d0c5d54ba024d",
   "titolo": "Bando Reperimento di esperti Inclusione",
   "categoria": "formatore",
@@ -21149,7 +21000,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.4442,
   "lon": 15.0272
  },
@@ -21185,7 +21036,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5749,
   "lon": 9.3589
  },
@@ -21203,7 +21054,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.5749,
   "lon": 9.3589
  },
@@ -21406,6 +21257,78 @@
   "lon": 9.3589
  },
  {
+  "id": "5a2ee15163d8e00e",
+  "titolo": "Avviso selezione Tutor multiling. Media",
+  "link": "https://www.icreginacoeli.it/files/AVVISO-ESPERTO-MULTI-MEDIA.pdf",
+  "pagina_albo": "https://www.icreginacoeli.it/amministrazione-trasparente.html",
+  "scuola": "Ente Religioso Opera Pia Casa Regina Coeli",
+  "codice": "NA1E073003",
+  "comune": "Napoli",
+  "provincia": "Napoli",
+  "regione": "Campania",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-11-22",
+  "visto_il": "2026-12-25",
+  "lat": 40.8566,
+  "lon": 14.2399
+ },
+ {
+  "id": "5e3235f44540f930",
+  "titolo": "Avviso selezione Tutor Primaria",
+  "link": "https://www.icreginacoeli.it/files/AVVISO-SELEZIONE-TUTOR-PRIMARIA.pdf",
+  "pagina_albo": "https://www.icreginacoeli.it/amministrazione-trasparente.html",
+  "scuola": "Ente Religioso Opera Pia Casa Regina Coeli",
+  "codice": "NA1E073003",
+  "comune": "Napoli",
+  "provincia": "Napoli",
+  "regione": "Campania",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-11-22",
+  "visto_il": "2026-12-25",
+  "lat": 40.8566,
+  "lon": 14.2399
+ },
+ {
+  "id": "a745364c9c49b823",
+  "titolo": "Avviso selezione Tutor STEAM Primaria",
+  "link": "https://www.icreginacoeli.it/files/AVVISO-SELEZIONE-STEM-TUTOR-PRIMARI.pdf",
+  "pagina_albo": "https://www.icreginacoeli.it/amministrazione-trasparente.html",
+  "scuola": "Ente Religioso Opera Pia Casa Regina Coeli",
+  "codice": "NA1E073003",
+  "comune": "Napoli",
+  "provincia": "Napoli",
+  "regione": "Campania",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-11-22",
+  "visto_il": "2026-12-25",
+  "lat": 40.8566,
+  "lon": 14.2399
+ },
+ {
+  "id": "fcaa197b5b7c1eb0",
+  "titolo": "Avviso selezione Tutor STEAM Media",
+  "link": "https://www.icreginacoeli.it/files/AVVISO-SELZIONE-TUTOR-STEM-MEDIA.pdf",
+  "pagina_albo": "https://www.icreginacoeli.it/amministrazione-trasparente.html",
+  "scuola": "Ente Religioso Opera Pia Casa Regina Coeli",
+  "codice": "NA1E073003",
+  "comune": "Napoli",
+  "provincia": "Napoli",
+  "regione": "Campania",
+  "data_atto": null,
+  "categoria": "tutor",
+  "categoria_label": "Tutor",
+  "trovato_il": "2026-11-22",
+  "visto_il": "2026-12-25",
+  "lat": 40.8566,
+  "lon": 14.2399
+ },
+ {
   "id": "1c826badfad60b94",
   "titolo": "Avviso per il reclutamento di esperti interni esterni da impiegare nella realizzazione delle progettualità del diritto 2026/27",
   "categoria": "formatore",
@@ -21437,7 +21360,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.0696,
   "lon": 11.795
  },
@@ -21491,7 +21414,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.5914,
   "lon": 9.1221
  },
@@ -21561,7 +21484,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 46.0825,
   "lon": 13.4441
  },
@@ -21597,7 +21520,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.608,
   "lon": 10.541
  },
@@ -21650,7 +21573,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.0045,
   "lon": 14.2282
  },
@@ -21686,7 +21609,7 @@
   "categoria": "rspp",
   "categoria_label": "RSPP / sicurezza",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.6868,
   "lon": 9.4778
  },
@@ -21704,7 +21627,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 37.6946,
   "lon": 14.8573
  },
@@ -21722,7 +21645,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.1457,
   "lon": 7.7731
  },
@@ -21740,7 +21663,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.0037,
   "lon": 7.828
  },
@@ -21758,7 +21681,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.2495,
   "lon": 16.3107
  },
@@ -21776,7 +21699,7 @@
   "categoria": "psicologo",
   "categoria_label": "Psicologo / sportello d'ascolto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4669,
   "lon": 12.346
  },
@@ -21794,7 +21717,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4539,
   "lon": 10.5642
  },
@@ -21832,7 +21755,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 44.708,
   "lon": 10.4597
  },
@@ -21902,7 +21825,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1911,
   "lon": 15.5104
  },
@@ -21920,7 +21843,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1911,
   "lon": 15.5104
  },
@@ -21938,7 +21861,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1911,
   "lon": 15.5104
  },
@@ -21956,7 +21879,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1911,
   "lon": 15.5104
  },
@@ -21974,7 +21897,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1911,
   "lon": 15.5104
  },
@@ -21992,7 +21915,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1911,
   "lon": 15.5104
  },
@@ -22010,7 +21933,7 @@
   "categoria": "madrelingua",
   "categoria_label": "Esperto madrelingua",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 38.1911,
   "lon": 15.5104
  },
@@ -22097,7 +22020,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 41.9806,
   "lon": 12.7029
  },
@@ -22115,7 +22038,7 @@
   "categoria": "formatore",
   "categoria_label": "Formatore / esperto",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 39.3181,
   "lon": 8.5199
  },
@@ -22221,7 +22144,7 @@
   "categoria": "tutor",
   "categoria_label": "Tutor",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 45.4394,
   "lon": 8.6154
  },
@@ -22239,7 +22162,7 @@
   "categoria": "collaudo",
   "categoria_label": "Progettista / collaudatore",
   "trovato_il": "2026-11-22",
-  "visto_il": "2026-12-24",
+  "visto_il": "2026-12-25",
   "lat": 40.0649,
   "lon": 15.6469
  },

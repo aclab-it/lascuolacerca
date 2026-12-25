@@ -469,7 +469,7 @@
 "nome": "IC Via Adua-Seveso",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-24"
+"visto": "2026-12-25"
 },
 "https://icalbavilla.edu.it/": {
 "codice": "COIC816005",
@@ -2525,7 +2525,7 @@
 "nome": "Francesco Petrarca",
 "provincia": "Trieste",
 "regione": "Friuli-Venezia G.",
-"visto": "2026-12-25"
+"visto": "2026-12-24"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/UDIC85400C/23": {
 "codice": "UDIC85400C",
@@ -3176,9 +3176,9 @@
 "visto": "2026-12-25"
 },
 "https://www.convittocanopoleno.edu.it/": {
-"codice": "SSPC010002",
+"codice": "SSVC010009",
 "comune": "Sassari",
-"nome": "L.Classico Conv.Nazionale",
+"nome": "Canopoleno",
 "provincia": "Sassari",
 "regione": "Sardegna",
 "visto": "2026-12-25"
@@ -3186,7 +3186,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVMM007002",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Convitto Colletta Sec Di I Gr.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-25"
@@ -4479,6 +4479,22 @@
 "regione": "Lombardia",
 "visto": "2026-12-25"
 },
+"https://www.icgabrielimirano.edu.it/albo-sindacale/": {
+"codice": "VEIC85600Q",
+"comune": "Mirano",
+"nome": "I.C. \"Giovanni Gabrieli\"",
+"provincia": "Venezia",
+"regione": "Veneto",
+"visto": "2026-12-25"
+},
+"https://www.icgabrielimirano.edu.it/novita/albo-online/": {
+"codice": "VEIC85600Q",
+"comune": "Mirano",
+"nome": "I.C. \"Giovanni Gabrieli\"",
+"provincia": "Venezia",
+"regione": "Veneto",
+"visto": "2026-12-25"
+},
 "https://www.icgabrielimirano.edu.it/servizio/albo-online/": {
 "codice": "VEIC85600Q",
 "comune": "Mirano",
@@ -5712,25 +5728,25 @@
 "visto": "2026-12-25"
 },
 "https://www.icsenatoremdu.it/": {
-"codice": "SAIC8CE00A",
-"comune": "Salerno",
-"nome": "IC \"Barra - Mari\" Salerno",
+"codice": "SAIC8CA003",
+"comune": "Scafati",
+"nome": "IC \"Senatore Martiri\" Scafati",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-25"
 },
 "https://www.icsenatoremdu.it/albo-sindacale/": {
-"codice": "SAIC8CE00A",
-"comune": "Salerno",
-"nome": "IC \"Barra - Mari\" Salerno",
+"codice": "SAIC8CA003",
+"comune": "Scafati",
+"nome": "IC \"Senatore Martiri\" Scafati",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-25"
 },
 "https://www.icsenatoremdu.it/servizio/la-segreteria-comunica/": {
-"codice": "SAIC8CE00A",
-"comune": "Salerno",
-"nome": "IC \"Barra - Mari\" Salerno",
+"codice": "SAIC8CA003",
+"comune": "Scafati",
+"nome": "IC \"Senatore Martiri\" Scafati",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-25"
@@ -7544,9 +7560,9 @@
 "visto": "2026-12-25"
 },
 "https://www.luigidellerba.edu.it/": {
-"codice": "BAIS08600Q",
-"comune": "Bari",
-"nome": "I.I.S.S. \"G.Cesare-D. Romanazzi\"",
+"codice": "BAIS07900L",
+"comune": "Castellana Grotte",
+"nome": "I.I.S.S. \"Luigi Dell'Erba\"",
 "provincia": "Bari",
 "regione": "Puglia",
 "visto": "2026-12-25"
@@ -7616,10 +7632,10 @@
 "visto": "2026-12-22"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "NAMM0CQ00C",
-"comune": "Napoli",
-"nome": "CPIA Napoli Citta' 2",
-"provincia": "Napoli",
+"codice": "SAIS059003",
+"comune": "Eboli",
+"nome": "\"Perito - Levi\" - Eboli",
+"provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-25"
 },
@@ -7733,7 +7749,7 @@
 "nome": "Omnicomprensivo Celli-Michelini Tocci",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
-"visto": "2026-12-24"
+"visto": "2026-12-25"
 },
 "https://www.polocelli.edu.it/": {
 "codice": "PSIC83500A",
@@ -7752,9 +7768,9 @@
 "visto": "2026-12-25"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VAPS6M5003",
+"codice": "VARFIU5007",
 "comune": "Saronno",
-"nome": "Liceo Scientifico Sezione Ad Indrizzo Sportivo \"Prealpi\"",
+"nome": "Istituto Professionale Settore Servizi \"Prealpi\"",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-25"
@@ -7896,9 +7912,9 @@
 "visto": "2026-12-11"
 },
 "https://www.scuolesantateresa.it/": {
-"codice": "PI1A033009",
+"codice": "PI1E00300B",
 "comune": "Cascina",
-"nome": "Scuola Materna Santa Teresa Cif",
+"nome": "Scuola Elementare Santa Teresa",
 "provincia": "Pisa",
 "regione": "Toscana",
 "visto": "2026-12-25"
