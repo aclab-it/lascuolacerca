@@ -3186,7 +3186,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVMM007002",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Convitto Colletta Sec Di I Gr.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-25"
@@ -4477,6 +4477,14 @@
 "nome": "IC Futura",
 "provincia": "Milano",
 "regione": "Lombardia",
+"visto": "2026-12-25"
+},
+"https://www.icgabrielimirano.edu.it/": {
+"codice": "VEIC85600Q",
+"comune": "Mirano",
+"nome": "I.C. \"Giovanni Gabrieli\"",
+"provincia": "Venezia",
+"regione": "Veneto",
 "visto": "2026-12-25"
 },
 "https://www.icgabrielimirano.edu.it/albo-sindacale/": {
