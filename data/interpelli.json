@@ -3864,6 +3864,31 @@
   "lon": 7.9436
  },
  {
+  "id": "30a7de401da75a51",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4415",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
+  "scuola": "I.C. 2 Asti",
+  "codice": "ATIC817001",
+  "comune": "Asti",
+  "provincia": "Asti",
+  "regione": "Piemonte",
+  "data_atto": "2026-11-23",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-11-24",
+  "ata": null,
+  "trovato_il": "2026-12-26",
+  "lat": 44.9134,
+  "lon": 8.1946
+ },
+ {
   "id": "fa7d3c801ab85d6f",
   "titolo": "Interpello per n. 1 POSTO fino al 30/06/2027 – Posto sostegno presso la scuola primaria",
   "link": "https://iclodidue.edu.it/2026/11/04/interpello-per-n-1-posto-fino-al-30-06-2027-posto-sostegno-presso-la-scuola-primaria/",
@@ -5607,7 +5632,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 6999 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 172521 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 7010 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 172605 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -5719,48 +5744,6 @@
   "provincia": "Padova",
   "regione": "Veneto",
   "data_atto": "2026-12-28",
-  "fonte": "USP",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-14"
- },
- {
-  "id": "08e3687932570d5c",
-  "titolo": "Interpello Posto Comune Primaria – IC Badia Polesine – Trecenta",
-  "link": "https://rovigo.istruzioneveneto.gov.it/2026/12/14/interpello-posto-comune-primaria-ic-badia-polesine-trecenta/",
-  "pagina_albo": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-  "scuola": "IC Badia Polesine",
-  "codice": "",
-  "comune": "",
-  "provincia": "Rovigo",
-  "regione": "Veneto",
-  "data_atto": "2026-12-28",
-  "fonte": "USP",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-14"
- },
- {
-  "id": "696282d8c400a0ae",
-  "titolo": "Interpello Sostegno Scuola Infanzia fino al 30/06/2027- IC Villadose",
-  "link": "https://rovigo.istruzioneveneto.gov.it/2026/12/14/interpello-sostegno-scuola-infanzia-fino-al-30-06-2027-ic-villadose/",
-  "pagina_albo": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-  "scuola": "IC Villadose",
-  "codice": "",
-  "comune": "",
-  "provincia": "Rovigo",
-  "regione": "Veneto",
-  "data_atto": "2027-06-30",
   "fonte": "USP",
   "classi": [],
   "sostegno": true,
@@ -6521,6 +6504,48 @@
   "trovato_il": "2026-12-14",
   "lat": 45.5353,
   "lon": 9.2425
+ },
+ {
+  "id": "08e3687932570d5c",
+  "titolo": "Interpello Posto Comune Primaria – IC Badia Polesine – Trecenta",
+  "link": "https://rovigo.istruzioneveneto.gov.it/2026/12/14/interpello-posto-comune-primaria-ic-badia-polesine-trecenta/",
+  "pagina_albo": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+  "scuola": "IC Badia Polesine",
+  "codice": "",
+  "comune": "",
+  "provincia": "Rovigo",
+  "regione": "Veneto",
+  "data_atto": "2026-12-28",
+  "fonte": "USP",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-14"
+ },
+ {
+  "id": "696282d8c400a0ae",
+  "titolo": "Interpello Sostegno Scuola Infanzia fino al 30/06/2027- IC Villadose",
+  "link": "https://rovigo.istruzioneveneto.gov.it/2026/12/14/interpello-sostegno-scuola-infanzia-fino-al-30-06-2027-ic-villadose/",
+  "pagina_albo": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+  "scuola": "IC Villadose",
+  "codice": "",
+  "comune": "",
+  "provincia": "Rovigo",
+  "regione": "Veneto",
+  "data_atto": "2027-06-30",
+  "fonte": "USP",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-14"
  },
  {
   "id": "a71e316ba029936a",
@@ -8776,27 +8801,6 @@
   "trovato_il": "2026-12-16"
  },
  {
-  "id": "aac00233c799826e",
-  "titolo": "Interpello AS12 – I.I.S. “E. DE AMICIS” ROVIGO",
-  "link": "https://rovigo.istruzioneveneto.gov.it/2026/12/16/interpello-as12-i-i-s-e-de-amicis-rovigo/",
-  "pagina_albo": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-  "scuola": "Ufficio scolastico di Rovigo",
-  "codice": "",
-  "comune": "",
-  "provincia": "Rovigo",
-  "regione": "Veneto",
-  "data_atto": "2026-12-28",
-  "fonte": "USP",
-  "classi": [
-   "AS12"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16"
- },
- {
   "id": "2d1a6a113203eabb",
   "titolo": "Interpello ADAA, ADEE – I.C. Giovanni Xxiii",
   "link": "https://nuvola.madisoft.it/interpelli/ARIC818006/docenti",
@@ -9049,6 +9053,27 @@
   "trovato_il": "2026-12-16",
   "lat": 45.5126,
   "lon": 9.4604
+ },
+ {
+  "id": "aac00233c799826e",
+  "titolo": "Interpello AS12 – I.I.S. “E. DE AMICIS” ROVIGO",
+  "link": "https://rovigo.istruzioneveneto.gov.it/2026/12/16/interpello-as12-i-i-s-e-de-amicis-rovigo/",
+  "pagina_albo": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+  "scuola": "Ufficio scolastico di Rovigo",
+  "codice": "",
+  "comune": "",
+  "provincia": "Rovigo",
+  "regione": "Veneto",
+  "data_atto": "2026-12-28",
+  "fonte": "USP",
+  "classi": [
+   "AS12"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16"
  },
  {
   "id": "20c3d3f5139b0064",
@@ -11643,10 +11668,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 19406 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6171 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 19436 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6190 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 6171 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 6190 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -19513,7 +19538,7 @@
  },
  {
   "id": "de736cb7e343f4dc",
-  "titolo": "Docenti , In primo piano , Interpelli 12/11/2026 IC MORATTI BONOMI: Interpello c.d.c. EEEE – sede Monzone timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2460 Download Anteprima timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2460 Downl",
+  "titolo": "Docenti , In primo piano , Interpelli 12/11/2026 IC MORATTI BONOMI: Interpello c.d.c. EEEE – sede Monzone timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2462 Download Anteprima timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2462 Downl",
   "link": "https://www.ustms.it/ic-moratti-bonomi-interpello-c-d-c-eeee-sede-monzone/",
   "pagina_albo": "https://www.ustms.it/category/docenti/interpelli/",
   "scuola": "Ufficio scolastico di Massa-Carrara",
@@ -25487,27 +25512,6 @@
   "trovato_il": "2026-12-23"
  },
  {
-  "id": "1378af49ffe6eda3",
-  "titolo": "Interpello A040 Scienze e tecnologie elettriche ed elettroniche – I.I.S. “Bruno Munari”",
-  "link": "https://rovigo.istruzioneveneto.gov.it/2026/12/23/interpello-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-i-i-s-bruno-munari-2/",
-  "pagina_albo": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-  "scuola": "Ufficio scolastico di Rovigo",
-  "codice": "",
-  "comune": "",
-  "provincia": "Rovigo",
-  "regione": "Veneto",
-  "data_atto": "2026-12-28",
-  "fonte": "USP",
-  "classi": [
-   "A040"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-23"
- },
- {
   "id": "f92688ec402f1064",
   "titolo": "Interpello Nazionale – I.C. “Don Milani Leopardi” di Potenza – insegnamento Scuola Primaria – Sostegno ADEE: supplenza per n.24 ore dal 07/01/2027 sino al 20/01/2027.",
   "link": "https://www.istruzionepiemonte.it/torino/2026/12/23/interpello-nazionale-i-c-don-milani-leopardi-di-potenza-insegnamento-scuola-primaria-sostegno-adee-supplenza-per-n-24-ore-dal-07-01-2027-sino-al-20-01-2027/",
@@ -25836,6 +25840,27 @@
   "trovato_il": "2026-12-23",
   "lat": 45.5353,
   "lon": 9.2425
+ },
+ {
+  "id": "1378af49ffe6eda3",
+  "titolo": "Interpello A040 Scienze e tecnologie elettriche ed elettroniche – I.I.S. “Bruno Munari”",
+  "link": "https://rovigo.istruzioneveneto.gov.it/2026/12/23/interpello-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-i-i-s-bruno-munari-2/",
+  "pagina_albo": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+  "scuola": "Ufficio scolastico di Rovigo",
+  "codice": "",
+  "comune": "",
+  "provincia": "Rovigo",
+  "regione": "Veneto",
+  "data_atto": "2026-12-28",
+  "fonte": "USP",
+  "classi": [
+   "A040"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-23"
  },
  {
   "id": "858c11f6e4bbffb5",
@@ -27494,6 +27519,46 @@
   "lon": 9.9897
  },
  {
+  "id": "f2e47386103d0ad4",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODI5MzEzMCwibmJmIjoxNzk4MjkzMTMwLCJleHAiOjE3OTgyOTQ5MzAsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.RTiIP-IoFAzrYHQFyAE5zG79exkOLi7XhkcEwMmCQdE",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-26",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
+  "id": "d117e9bd7f8893ed",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODI5MzEzMSwibmJmIjoxNzk4MjkzMTMxLCJleHAiOjE3OTgyOTQ5MzEsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.Nd6jgurp8FG9-RfeiV8FU2XLQKRRKiiFrcDz7Qfdg3I",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-26",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
   "id": "7af5429a54950429",
   "titolo": "Chiusura interpello del 21.12.2026 prot.",
   "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODI4MjM0NiwibmJmIjoxNzk4MjgyMzQ2LCJleHAiOjE3OTgyODQxNDYsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.YJCfo-dJ9MnwxnCedoIe6HTJUo1P-LVfr5tBTVBlT-A",
@@ -27511,7 +27576,8 @@
   "ata": null,
   "trovato_il": "2026-12-26",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-26"
  },
  {
   "id": "480ec0108ffd2847",
@@ -27531,7 +27597,8 @@
   "ata": null,
   "trovato_il": "2026-12-26",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-26"
  },
  {
   "id": "38bbc49689468721",

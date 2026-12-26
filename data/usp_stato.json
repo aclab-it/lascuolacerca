@@ -368,8 +368,8 @@
  {
   "provincia": "Rovigo",
   "url": "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-  "esito": "ok",
-  "interpelli": 10
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Salerno",
@@ -428,7 +428,7 @@
  {
   "provincia": "Treviso",
   "url": "https://treviso.istruzioneveneto.gov.it/tag/interpelli-istituti-scolastici/",
-  "esito": "indirizzo inesistente o sito spento",
+  "esito": "ok",
   "interpelli": 0
  },
  {
