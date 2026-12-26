@@ -351,8 +351,17 @@ def carica_istituti():
         nomi_prov = {}
         for i in istituti.values():
             nomi_prov.setdefault(i["provincia"].lower(), (i["provincia"], i["regione"]))
-        nuove = ipa.istituti(SESSION, set(istituti), {dom(i["sito"]) for i in istituti.values()},
-                             normalizza_url, titolo, esistenti=set(senza_sito))
+        copia = DATA / "scuole_ipa.json"  # ultima lettura riuscita: serve quando ISTAT o Indice PA non rispondono
+        try:
+            nuove = ipa.istituti(SESSION, set(istituti), {dom(i["sito"]) for i in istituti.values()},
+                                 normalizza_url, titolo, esistenti=set(senza_sito))
+            if len(nuove) >= 100 and REGIONE == "TUTTE":
+                copia.write_text(json.dumps(sorted(nuove, key=lambda n: n["codice"]), ensure_ascii=False, indent=0),
+                                 encoding="utf-8")
+        except Exception as e:
+            print(f"  [ipa] non letto ({type(e).__name__}): uso l'ultima copia salvata")
+            nuove = json.loads(copia.read_text(encoding="utf-8"))
+            ipa._cache["lista"] = [dict(x) for x in nuove]  # non si riprova piu' in questa esecuzione
         for n in nuove:  # stessi nomi di provincia e regione dell'anagrafe, quando ci sono
             n["provincia"], n["regione"] = nomi_prov.get(n["provincia"].lower(), (n["provincia"], n["regione"]))
             if REGIONE == "TUTTE" or n["regione"].upper() in REGIONE.split(","):
@@ -412,7 +421,10 @@ _lock_server = threading.Lock()
 # Se un server rifiuta piu' visite DI FILA (403/429) si rallenta; una risposta buona riporta al passo normale.
 # Dopo BASTA_RIFIUTI rifiuti di fila non gli si chiede piu' niente per RIPROVA_DOPO secondi, poi si fa un tentativo.
 PAUSA_LENTA, BASTA_RIFIUTI, RIPROVA_DOPO = 2.0, 25, 600
+# Lo stesso se non risponde proprio (BASTA_SILENZI connessioni a vuoto di fila): ogni attesa costa fino a 12 secondi.
+BASTA_SILENZI = 10
 _rifiuti_fila, _chiuso_fino, _volte_chiuso = {}, {}, collections.Counter()
+_silenzi_fila, _motivo_chiuso = {}, {}
 # Oltre questo tempo le scuole non ancora lette si saltano: meglio salvare un giro incompleto che perderlo tutto
 MINUTI_MAX = float(os.environ.get("MINUTI_MAX", "230") or 230)
 _inizio = time.monotonic()
@@ -423,16 +435,24 @@ def tempo_scaduto():
 
 
 def segna_risposta(url, stato):
+    """stato: codice HTTP, oppure "ConnectTimeout" se il server non ha risposto."""
     srv = _server(url)
     with _lock_server:
-        if stato in (403, 429):
-            _rifiuti_fila[srv] = _rifiuti_fila.get(srv, 0) + 1
-            if _rifiuti_fila[srv] >= BASTA_RIFIUTI and _chiuso_fino.get(srv, 0) <= time.monotonic():
-                _chiuso_fino[srv] = time.monotonic() + RIPROVA_DOPO
-                _volte_chiuso[srv] += 1
-        elif stato == 200:
-            _rifiuti_fila[srv] = 0
-            _chiuso_fino.pop(srv, None)
+        if stato == "ConnectTimeout":
+            fila, basta, motivo = _silenzi_fila, BASTA_SILENZI, "ConnectTimeout"
+        else:
+            _silenzi_fila[srv] = 0  # ha risposto, anche se con un errore
+            if stato == 200:
+                _rifiuti_fila[srv] = 0
+                _chiuso_fino.pop(srv, None)
+            if stato not in (403, 429):
+                return
+            fila, basta, motivo = _rifiuti_fila, BASTA_RIFIUTI, "HTTP 403"
+        fila[srv] = fila.get(srv, 0) + 1
+        if fila[srv] >= basta and _chiuso_fino.get(srv, 0) <= time.monotonic():
+            _chiuso_fino[srv] = time.monotonic() + RIPROVA_DOPO
+            _motivo_chiuso[srv] = motivo
+            _volte_chiuso[f"{srv} {motivo}"] += 1
 
 
 def server_chiuso(url):
@@ -487,6 +507,9 @@ def scarica(url):
             # quindi riproviamo senza verifica invece di perderle
             r = SESSION.get(url, timeout=TIMEOUT, allow_redirects=True, verify=False)
             SSL_NON_VERIFICATI.add(urlparse(url).hostname)
+        except requests.exceptions.ConnectTimeout:
+            segna_risposta(url, "ConnectTimeout")
+            raise
     segna_risposta(url, r.status_code)
     if r.status_code != 200 or "html" not in r.headers.get("Content-Type", "html"):
         _ultima_risposta.stato = f"HTTP {r.status_code}" if r.status_code != 200 else "non html"
@@ -575,7 +598,7 @@ def apri_home(ist):
     errori = []
     for url in alternative(ist):
         if server_chiuso(url):
-            errori.append("HTTP 403")
+            errori.append(_motivo_chiuso.get(_server(url), "HTTP 403"))
             continue
         try:
             res = scarica(url)
@@ -803,8 +826,8 @@ def main():
         print("Nessun istituto: carica data/scuole.csv (vedi README).")
         sys.exit(0)
     print(f"Istituti da scansionare: {len(istituti)} (regione: {REGIONE})")
-    # ordine mescolato: le scuole dello stesso hosting (spesso vicine nell'elenco) non arrivano tutte insieme
-    __import__("random").Random(oggi).shuffle(istituti)
+    # ordine diverso a ogni giro (se manca il tempo non restano fuori sempre le stesse): le scuole dello stesso hosting (spesso vicine nell'elenco) non arrivano tutte insieme
+    __import__("random").Random(dt.datetime.now().isoformat()).shuffle(istituti)
 
     vecchi = {}
     if OUT.exists():

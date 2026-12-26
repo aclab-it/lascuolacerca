@@ -1,0 +1,1738 @@
+[
+{
+"codice": "AOIP001000",
+"nome": "Istituzione Scolastica San Francesco",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.sfrancesco.scuole.vda.it/"
+},
+{
+"codice": "AOIP002000",
+"nome": "Istituzione Scolastica Saint Roch",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.sroch.edu.it/"
+},
+{
+"codice": "AOIP003000",
+"nome": "Istituzione Scolastica Luigi Einaudi",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.leinaudi.edu.it/"
+},
+{
+"codice": "AOIP004000",
+"nome": "Emile Lexert",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.elexert.scuole.vda.it/"
+},
+{
+"codice": "AOIP005000",
+"nome": "Istituzione Scolastica Eugenia Martinet",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.emartinet.edu.it/"
+},
+{
+"codice": "AOIP006000",
+"nome": "Istituzione Scolastica Valdigne Mont-Blanc",
+"comune": "Morgex",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.valdignemb.edu.it/"
+},
+{
+"codice": "AOIP007000",
+"nome": "Istituzione Scolastica Maria Ida Viglino",
+"comune": "Villeneuve",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.miviglino.edu.it/"
+},
+{
+"codice": "AOIP008000",
+"nome": "Istituzione Scolastica Jean-Baptiste Cerlogne",
+"comune": "Saint-Pierre",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.jbcerlogne.edu.it/"
+},
+{
+"codice": "AOIP009000",
+"nome": "Istituzione Scolastica Comunita' Montana Grand Combin",
+"comune": "Gignod",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.iscombin.scuole.vda.it/"
+},
+{
+"codice": "AOIP010000",
+"nome": "Istituzione Scolastica Unite Des Communes Valdotaines Mont Emilius 1",
+"comune": "Nus",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.memilius1.edu.it/"
+},
+{
+"codice": "AOIP011000",
+"nome": "Istituzione Scolastica Mont Emilius 2",
+"comune": "Quart",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.memilius2.edu.it/"
+},
+{
+"codice": "AOIP012000",
+"nome": "Istituzione Scolastica Mont Emilius 3",
+"comune": "Charvensod",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.montemilius3.it/"
+},
+{
+"codice": "AOIP013000",
+"nome": "Istituzione Scolastica Abbé Prosper Duc",
+"comune": "Châtillon",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.apduc.edu.it/"
+},
+{
+"codice": "AOIP014000",
+"nome": "Istituzione Scolastica Abbe J.M. Treves",
+"comune": "Saint-Vincent",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.ajmtreves.edu.it/"
+},
+{
+"codice": "AOIP015000",
+"nome": "Istituzione Scolastica Luigi Barone",
+"comune": "Verrès",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.lbarone.edu.it/"
+},
+{
+"codice": "AOIP016000",
+"nome": "Istituzione Scolastica Ottavio Jacquemet",
+"comune": "Verrès",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.ojacquemet.edu.it/"
+},
+{
+"codice": "AOIP017000",
+"nome": "Istituzione Scolastica Unite Des Communes Valdotaines Mont Rose A.",
+"comune": "Pont-Saint-Martin",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.mrosea.edu.it/"
+},
+{
+"codice": "AOIP018000",
+"nome": "Istituzione Scolastica Elio Reinotti",
+"comune": "Pont-Saint-Martin",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.ereinotti.edu.it/"
+},
+{
+"codice": "AOIP019000",
+"nome": "Liceo Classico, Artistico E Musicale",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.classicoartisticomusicale.scuole.vda.it/"
+},
+{
+"codice": "AOPM010003",
+"nome": "Istituzione Scolastica R.M.Adelaide",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.rmadelaide.edu.it/"
+},
+{
+"codice": "AOPS010002",
+"nome": "Liceo Scientifico Edouard Berard",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.lberard.edu.it/"
+},
+{
+"codice": "AOPS02000L",
+"nome": "Istituzione Scolastica Di Istruzione Liceale Tecnica E Professionale",
+"comune": "Verrès",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.ltp.edu.it/"
+},
+{
+"codice": "AORR01000A",
+"nome": "Istituto Tecnico-Professionale Regionale",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.cgex.edu.it/"
+},
+{
+"codice": "AOTD010005",
+"nome": "Isit Innocent Manzetti",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.imanzetti.edu.it/"
+},
+{
+"codice": "BTIC8AF002",
+"nome": "IC Don Milani Garibaldi Leone",
+"comune": "Trinitapoli",
+"provincia": "Barletta-Andria-Trani",
+"regione": "Puglia",
+"sito": "https://www.icdonmilanigaribaldileone.edu.it/"
+},
+{
+"codice": "BTIC8AK00P",
+"nome": "Istituto Comprensivo Statale Antonio Rosmini-Dante Alighieri",
+"comune": "Andria",
+"provincia": "Barletta-Andria-Trani",
+"regione": "Puglia",
+"sito": "https://www.icrosminialighieri.edu.it/"
+},
+{
+"codice": "BTIC8AN006",
+"nome": "IC Riccardo Cotugno",
+"comune": "Andria",
+"provincia": "Barletta-Andria-Trani",
+"regione": "Puglia",
+"sito": "https://www.cotugnoandria.edu.it/"
+},
+{
+"codice": "FGVC01000C",
+"nome": "Convitto Nazionale Statale",
+"comune": "Lucera",
+"provincia": "Foggia",
+"regione": "Puglia",
+"sito": "https://convittobonghi.edu.it/"
+},
+{
+"codice": "FIVE010004",
+"nome": "Educandato SS. Annunziata",
+"comune": "Firenze",
+"provincia": "Firenze",
+"regione": "Toscana",
+"sito": "https://poggio-imperiale.ssannunziatascuole.edu.it/"
+},
+{
+"codice": "IBIC80300V",
+"nome": "Istituto Comprensivo Bolzano 4 - Oltrisarco",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icbz4.edu.it/"
+},
+{
+"codice": "IBIC80400P",
+"nome": "Istituto Comprensivo Bolzano Europa 1",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.spc-bz-europa1.it/"
+},
+{
+"codice": "IBIC80900T",
+"nome": "Istituto Comprensivo Bolzano Ii Don Bosco",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icbolzano2.it/website/"
+},
+{
+"codice": "IBIC810002",
+"nome": "Istituto Comprensivo Bolzano Iii - Viale Trieste",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://icbz3.edu.it/"
+},
+{
+"codice": "IBIC81100T",
+"nome": "Istituto Comprensivo Bolzano Vi",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icbz6.it/"
+},
+{
+"codice": "IBIC81200N",
+"nome": "Istituto Comprensivo Bolzano Europa 2",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ic-bz-europa2.it/"
+},
+{
+"codice": "IBIC81300D",
+"nome": "Istituto Comprensivo Merano Due",
+"comune": "Merano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://icmerano2.edu.it/"
+},
+{
+"codice": "IBIC814009",
+"nome": "Istituto Pluricomprensivo Bressanone",
+"comune": "Bressanone",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ipcbressanone.edu.it/"
+},
+{
+"codice": "IBIC815005",
+"nome": "Istituto Comprensivo Merano 1",
+"comune": "Merano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icmerano1.edu.it/"
+},
+{
+"codice": "IBIC816001",
+"nome": "Istituto Comprensivo Bassa Atesina Di Egna",
+"comune": "Egna",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ic-bassa-atesina.it/"
+},
+{
+"codice": "IBIC81700R",
+"nome": "Istituto Comprensivo Bolzano 1 Centro Storico",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://icbz1.edu.it/"
+},
+{
+"codice": "IBIC81800L",
+"nome": "Istituto Comprensivo Bolzano V - Gries 1",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icbz5.it/"
+},
+{
+"codice": "IBIC81900C",
+"nome": "Istituto Comprensivo Laives",
+"comune": "Laives",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.iclaives.edu.it/"
+},
+{
+"codice": "IBPC03000N",
+"nome": "Istituto Pluricomprensivo Brunico-Val Pusteria",
+"comune": "Brunico",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ipcbrunico.it/"
+},
+{
+"codice": "IBPC040008",
+"nome": "Liceo Giosue' Carducci",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.liceocarducci-bz.edu.it/"
+},
+{
+"codice": "IBPC070004",
+"nome": "Istituto Pluricomprensivo Vipiteno Alta Val D'Isarco",
+"comune": "Vipiteno",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ipc-vipiteno.edu.it/"
+},
+{
+"codice": "IBPC090009",
+"nome": "Ipsct E Liceo Di Bressanone",
+"comune": "Bressanone",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://iis-bressanone.edu.it/"
+},
+{
+"codice": "IBPM020007",
+"nome": "Liceo Delle Scienze Umane E Artistico",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.liceopascolibz.it/"
+},
+{
+"codice": "IBPS01000G",
+"nome": "Liceo Scientifico Torricelli",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.torricelli.edu.it/"
+},
+{
+"codice": "IBPS09000C",
+"nome": "Istituto Di Istruzione Secondaria Di Ii Grado",
+"comune": "Merano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.iiss-gandhi-merano.it/"
+},
+{
+"codice": "IBRC090001",
+"nome": "Istituto Di Istruzione Secondaria Di Secondo Grado Per Le Scienze Umane I Servizi E Il Turismo In Lingua Italiana Claudia De' Medici - Bolzano",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://iiss-demedici.bz.it/"
+},
+{
+"codice": "IBTD040007",
+"nome": "Istituto Di Istruzione Secondaria Di Ii Grado Cesare Battisti",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.iisscesarebattisti.edu.it/"
+},
+{
+"codice": "IBTF020008",
+"nome": "Istituto Istruzione Secondaria Superiore Per Le Scienze Le Tecnologie E I Servizi G. Galilei",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.iisgalilei.eu/"
+},
+{
+"codice": "IBTL01000T",
+"nome": "Istituto Tecnico Per Le Costruzioni, L'Ambiente Ed Il Territorio A. E P. Delai",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.itcatdelai.it/"
+},
+{
+"codice": "IPA-EEYO9QFD",
+"nome": "Centro Regionale Istruzione Adulti",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.cria.edu.it/"
+},
+{
+"codice": "IPA-crfc",
+"nome": "Convitto Regionale F. Chabod",
+"comune": "Aosta",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"sito": "https://www.convittochabod.it/"
+},
+{
+"codice": "IPA-icb_022",
+"nome": "Istituto Comprensivo Di Brentonico",
+"comune": "Brentonico",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icbrentonico.it/"
+},
+{
+"codice": "IPA-sppla",
+"nome": "Scuola Professionale Provinciale Per L'Artigianato E L'Industria - Bolzano",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.bozen.berufsschule.it/de"
+},
+{
+"codice": "LBIC80000P",
+"nome": "Istituto Comprensivo Delle Localita Ladine",
+"comune": "Ortisei",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.scolesurtijei.it/it/"
+},
+{
+"codice": "LBIC80100E",
+"nome": "Istituto Comprensivo Delle Localita Ladine - Selva/Gardena",
+"comune": "Selva di Val Gardena",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.scoles-selva.it/"
+},
+{
+"codice": "LBIC80200A",
+"nome": "Istituto Comprensivo Delle Loc. Ladine Badia",
+"comune": "Badia",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sspabtei.it/"
+},
+{
+"codice": "LBIC803006",
+"nome": "Istituto Comprensivo San Vigilio Di Marebbe",
+"comune": "Marebbe",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.direziunalplan.it/"
+},
+{
+"codice": "LBIS00100P",
+"nome": "Istituti D'Istruzione Secondaria Di Secondo Grado Delle Localita' Ladine La Villa In Badia",
+"comune": "Badia",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.scoresaltes.it/la/"
+},
+{
+"codice": "LBSD010009",
+"nome": "Liceo Artistico Cademia Di Ortisei",
+"comune": "Ortisei",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.cademia.it/"
+},
+{
+"codice": "LBTD04000E",
+"nome": "Istituto Tecnico Economico Raetia",
+"comune": "Ortisei",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.iteraetia.it/"
+},
+{
+"codice": "LTPC080004",
+"nome": "Liceo Classico Dante Alighieri",
+"comune": "Latina",
+"provincia": "Latina",
+"regione": "Lazio",
+"sito": "https://www.liceoalighieri.edu.it/"
+},
+{
+"codice": "MIVC01000Q",
+"nome": "Convitto Nazionale - L. Longone",
+"comune": "Milano",
+"provincia": "Milano",
+"regione": "Lombardia",
+"sito": "https://www.convittolongone.it/"
+},
+{
+"codice": "PAIC892001",
+"nome": "Istituto Comprensivo 'Mattarella - Bonagia'",
+"comune": "Palermo",
+"provincia": "Palermo",
+"regione": "Sicilia",
+"sito": "https://www.icmattarellabonagia.edu.it/"
+},
+{
+"codice": "PDVC030007",
+"nome": "Convitto Nazionale - Per Sordomuti 'Magarotto'",
+"comune": "Padova",
+"provincia": "Padova",
+"regione": "Veneto",
+"sito": "https://www.convittomagarottopd.edu.it/"
+},
+{
+"codice": "TBEE001001",
+"nome": "Grundschulsprengel Eppan",
+"comune": "Appiano sulla strada del vino",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.gspeppan.it/"
+},
+{
+"codice": "TBEE00200R",
+"nome": "Grundschulsprengel Bozen",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.gspbozen.it/"
+},
+{
+"codice": "TBEE00800Q",
+"nome": "Circolo Di Scuola Elementare In Lingua Tedesca Brunico",
+"comune": "Brunico",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.grundschulsprengelbruneck.it/"
+},
+{
+"codice": "TBEE014003",
+"nome": "Circolo Di Scuola Elementare In Lingua Tedesca Chiusa 1",
+"comune": "Chiusa",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.klausen1.it/"
+},
+{
+"codice": "TBEE01500V",
+"nome": "Grundschulsprengel Klausen Ii Circolo Di Scuola Elementare Chiusa Ii",
+"comune": "Chiusa",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.gsd.klausen2.it/"
+},
+{
+"codice": "TBEE01700E",
+"nome": "Grundschulsprengel Neumarkt",
+"comune": "Egna",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.grundschulsprengelneumarkt.it/"
+},
+{
+"codice": "TBEE030001",
+"nome": "Grundschulsprengel Auer",
+"comune": "Ora",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.gsp-auer.it/"
+},
+{
+"codice": "TBEE042007",
+"nome": "Circolo Di Scuola Elementare In Lingua Tedesca Varna",
+"comune": "Varna",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.gsp-vahrn.it/de/gsp-vahrn/"
+},
+{
+"codice": "TBEE100002",
+"nome": "Grundschulsprengel Lana",
+"comune": "Lana",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.gs-lana.eu/"
+},
+{
+"codice": "TBEE10100T",
+"nome": "Grundschulsprengel Brixen",
+"comune": "Bressanone",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.schule-brixen.it/"
+},
+{
+"codice": "TBIC800003",
+"nome": "Schulsprengel St. Martin In Passeier",
+"comune": "San Martino in Passiria",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-stmartin.it/"
+},
+{
+"codice": "TBIC80100V",
+"nome": "Deutschsprachiger Schulsprengel Nonsberg - Istituto Comprensivo In Lingua Tedesca Val Di Non",
+"comune": "Senale-San Felice",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sspnonsberg.it/"
+},
+{
+"codice": "TBIC80200P",
+"nome": "Schulsprengel Algund",
+"comune": "Lagundo",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-algund.it/"
+},
+{
+"codice": "TBIC80400A",
+"nome": "Istituto Comprensivo In Lingua Tedesca Valle Aurina",
+"comune": "Valle Aurina",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-ahrntal.it/"
+},
+{
+"codice": "TBIC805006",
+"nome": "Istituto Comprensivo Bolzano/Centro",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sspbozenstadtzentrum.it/"
+},
+{
+"codice": "TBIC806002",
+"nome": "Istituto Comprensivo In Lingua Tedesca Nova Ponente - Deutschsprachiger Schulsprengel Deutschnofen",
+"comune": "Nova Ponente",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sspdeutschnofen.it/"
+},
+{
+"codice": "TBIC80700T",
+"nome": "Istituto Comprensivo Di Appiano",
+"comune": "Appiano sulla strada del vino",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://snets.it/"
+},
+{
+"codice": "TBIC80800N",
+"nome": "Istituto Comprensivo In Lingua Tedesca Curon",
+"comune": "Curon Venosta",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-graun.it/"
+},
+{
+"codice": "TBIC80900D",
+"nome": "Istituto Comprensivo In Lingua Tedesca San Candido",
+"comune": "San Candido",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-innichen.it/"
+},
+{
+"codice": "TBIC81000N",
+"nome": "Istituto Comprensivo Bressanone/Millan",
+"comune": "Bressanone",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sspbrixenmilland.it/"
+},
+{
+"codice": "TBIC81100D",
+"nome": "Istituto Comprensivo In Lingua Tedesca Di Caldaro",
+"comune": "Caldaro sulla strada del vino",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-kaltern.it/"
+},
+{
+"codice": "TBIC812009",
+"nome": "Istituto Compensivo Di Cornedo",
+"comune": "Cornedo all'Isarco",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-karneid.it/"
+},
+{
+"codice": "TBIC813005",
+"nome": "Istituto Comprensivo Lasa",
+"comune": "Lasa",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-laas.com/"
+},
+{
+"codice": "TBIC814001",
+"nome": "Deutschsprachiger Schulsprengel Naturns",
+"comune": "Naturno",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-naturns.eu/"
+},
+{
+"codice": "TBIC81500R",
+"nome": "Istituto Comprensivo Valdaora",
+"comune": "Valdaora",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-olang.it/transparente-verwaltung/"
+},
+{
+"codice": "TBIC81600L",
+"nome": "Istituto Comprensivo Renon",
+"comune": "Renon",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-ritten.it/"
+},
+{
+"codice": "TBIC81700C",
+"nome": "Schulsprengel Prad Am Stilfserjoch",
+"comune": "Prato allo Stelvio",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.schule.suedtirol.it/ssp-prad/"
+},
+{
+"codice": "TBIC818008",
+"nome": "Deutschsprachiger Schulsprengel Sarntal - Istituto Comprensivo Val Sarentino",
+"comune": "Sarentino",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.schule-sarntal.com/"
+},
+{
+"codice": "TBIC819004",
+"nome": "Istituto Comprensivo Sluderno",
+"comune": "Sluderno",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-schluderns.it/"
+},
+{
+"codice": "TBIC821004",
+"nome": "Deutschsprachiger Schulsprengel Tramin",
+"comune": "Termeno sulla strada del vino",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.tramin.schule/"
+},
+{
+"codice": "TBIC82200X",
+"nome": "Istituto Comprensivo Ultimo",
+"comune": "Ultimo",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-ulten.it/"
+},
+{
+"codice": "TBIC82300Q",
+"nome": "Deutschsprachiger Schulsprengel Schlanders",
+"comune": "Silandro",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-schlanders.it/"
+},
+{
+"codice": "TBIC82400G",
+"nome": "Ssp St.Leonhard",
+"comune": "San Leonardo in Passiria",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://schulestleonhard.it/"
+},
+{
+"codice": "TBIC82500B",
+"nome": "Istituto Comprensivo In Lingua Tedesca Dobbiaco",
+"comune": "Dobbiaco",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-toblach.info/"
+},
+{
+"codice": "TBIC826007",
+"nome": "Istituto Comprensivo In Lingua Tedesca Vandoies",
+"comune": "Vandoies",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-vintl.it/"
+},
+{
+"codice": "TBIC827003",
+"nome": "Istituto Comprensivo In Lingua Tedesca Di Monguelfo",
+"comune": "Monguelfo-Tesido",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-welsberg.it/"
+},
+{
+"codice": "TBIC82800V",
+"nome": "Istituto Comprensivo In Lingua Tedesca Brunico I",
+"comune": "Brunico",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sspbruneck1.it/"
+},
+{
+"codice": "TBIC82900P",
+"nome": "Istituto Comprensivo In Lingua Tedesca Brunico Ii",
+"comune": "Brunico",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-bruneck2.it/"
+},
+{
+"codice": "TBIC83000V",
+"nome": "Istituto Comprensivo Malles",
+"comune": "Malles Venosta",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-mals.it/"
+},
+{
+"codice": "TBIC83100P",
+"nome": "Centro Scolastico Campo Tures - Schulzentrum Sand In Taufers",
+"comune": "Campo Tures",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sz-sandintaufers.it/"
+},
+{
+"codice": "TBIC83200E",
+"nome": "Istituto Comprensivo Vipiteno I",
+"comune": "Vipiteno",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sterzing1.it/"
+},
+{
+"codice": "TBIC83300A",
+"nome": "Schulsprengel Muehlbach - Istituto Comprensivo Rio Di Pusteria",
+"comune": "Rio di Pusteria",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.muehlbach.schule/"
+},
+{
+"codice": "TBIC834006",
+"nome": "Schulsprengel Tschoegglberg",
+"comune": "San Genesio Atesino",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://ssp-tschoegglberg.it/"
+},
+{
+"codice": "TBIC835002",
+"nome": "Istituto Comprensivo In Lingua Tedesca Bolzano/Gries",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sspgries.it/"
+},
+{
+"codice": "TBIC83600T",
+"nome": "Istituto Comprensivo In Lingua Tedesca Bolzano/Europa",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://ssp-bozeneuropa.com/"
+},
+{
+"codice": "TBIC83700N",
+"nome": "Schulsprengel Leifers",
+"comune": "Laives",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sspleifers.it/"
+},
+{
+"codice": "TBIC83800D",
+"nome": "Istituto Comprensivo Vipiteno Ii",
+"comune": "Vipiteno",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-sterzing2.it/"
+},
+{
+"codice": "TBIC839009",
+"nome": "Schulsprengel Lana",
+"comune": "Lana",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssplana.it/"
+},
+{
+"codice": "TBIC84000D",
+"nome": "Schulsprengel Latsch",
+"comune": "Laces",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-latsch.it/"
+},
+{
+"codice": "TBIC841009",
+"nome": "Schulsprengel Meran/Untermais",
+"comune": "Merano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-meranuntermais.it/"
+},
+{
+"codice": "TBIC842005",
+"nome": "Istituto Comprensivo In Lingua Tedesca Merano - Maia Alta",
+"comune": "Merano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ssp-meranobermais.it/"
+},
+{
+"codice": "TBIC843001",
+"nome": "Schulsprengel Schlern",
+"comune": "Castelrotto",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.schule-schlern.it/"
+},
+{
+"codice": "TBIC84500L",
+"nome": "Schulsprengel Meran/Stadt",
+"comune": "Merano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://ssp-meranstadt.it/"
+},
+{
+"codice": "TBIS01200D",
+"nome": "Liceo Scientifico Ed Istituto Tecnico Per Le Costruzioni",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.rg-fob.it/"
+},
+{
+"codice": "TBIS014005",
+"nome": "Liceo Delle Scienze Umane, Liceo Classico, Linguistico Ed Artistico",
+"comune": "Merano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.gymme.it/"
+},
+{
+"codice": "TBIS01600R",
+"nome": "Liceo Scientifico",
+"comune": "Merano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.rgtfo-me.it/"
+},
+{
+"codice": "TBIS01700L",
+"nome": "Istituto Tecnico Economico Franz Kafka Merano",
+"comune": "Merano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.wfokafka.it/it/scuola/"
+},
+{
+"codice": "TBIS01800C",
+"nome": "Istituto Tecnico Agrario Ed Economico Di Ora",
+"comune": "Ora",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://ofl-auer.it"
+},
+{
+"codice": "TBIS019008",
+"nome": "Oberschulzentrum Schlanders - Istituto D'Istruzione Secondaria Di Secondo Grado Di Silandro",
+"comune": "Silandro",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.osz-schlanders.it/"
+},
+{
+"codice": "TBIS021008",
+"nome": "Istituto D'Istruzione Secondaria Di Secondo Grado In Lingua Tedesca Vipiteno",
+"comune": "Vipiteno",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.oberschulzentrum-sterzing.eu/"
+},
+{
+"codice": "TBIS022004",
+"nome": "Istituto D'Istruzione Secondaria Di Secondo Grado Di Malles \"Claudia Von Medici\"",
+"comune": "Malles Venosta",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.oberschulzentrum-mals.it/it/"
+},
+{
+"codice": "TBIS02300X",
+"nome": "Istituto Tecnico Commerciale Di Brunico",
+"comune": "Brunico",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.wfo-bruneck.info/"
+},
+{
+"codice": "TBIS02400Q",
+"nome": "Istituto Tecnico Per Economia, Grafica E Comunicazione Julius Und Gilbert Durst",
+"comune": "Bressanone",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://fo-brixen.it/"
+},
+{
+"codice": "TBMM00700V",
+"nome": "Scuola Media Oswald Von Wolkenstein Di Bressanone",
+"comune": "Bressanone",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.mittelschule-brixen.it/"
+},
+{
+"codice": "TBMM013006",
+"nome": "Scuola Media In Lingua Tedesca Di Chiusa",
+"comune": "Chiusa",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.mittelschule-klausen.it/"
+},
+{
+"codice": "TBMM01500T",
+"nome": "Scuola Media Egna / Mittelschule Neumarkt",
+"comune": "Egna",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ms-neumarkt.it/"
+},
+{
+"codice": "TBPC08000A",
+"nome": "Liceo Classico Linguistico Ed Artistico In Lingua Tedesca Walther Von Der Vogelweide",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.gymnasium.bz.it/"
+},
+{
+"codice": "TBPM040004",
+"nome": "Liceo Delle Scienze Umane Bressanone / Sozialwissenschaftliches Gymnasium Brixen",
+"comune": "Bressanone",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.gymnasiumbrixen.it/"
+},
+{
+"codice": "TBPM05000P",
+"nome": "Sozialwissenschaftliches Gymnasium Und Kunstgymnasium Bruneck",
+"comune": "Brunico",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.sowikunstgymbruneck.it/"
+},
+{
+"codice": "TBPS02000T",
+"nome": "Liceo Scientifico In Lingua Tedesca Di Bressanone Brixen",
+"comune": "Bressanone",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.fallmerayer.it/"
+},
+{
+"codice": "TBPS110004",
+"nome": "Liceo Linguistico E Scientifico Brunico Nikolaus Cusanus",
+"comune": "Brunico",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.cusanus-gymnasium.it/"
+},
+{
+"codice": "TBRC16000N",
+"nome": "Sozialwissenschaftliches Gymnasium Und Fachoberschule Fuer Tourismus",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.soz-gym.bz.it/"
+},
+{
+"codice": "TBTD030008",
+"nome": "Istituto Tecnico Economico Bolzano In Lingua Tedesca",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://wfo.bz.it/"
+},
+{
+"codice": "TBTE01000E",
+"nome": "Istituto Tecnico Per Il Turismo E Le Biotecnologie",
+"comune": "Merano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://fos-meran.it/"
+},
+{
+"codice": "TBTF03000E",
+"nome": "Istituto Tecnologico Brunico",
+"comune": "Brunico",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.tfo-bruneck.it/"
+},
+{
+"codice": "TBTF05000Q",
+"nome": "Istituto Tecnologico In Lingua Tedesca Max Valier",
+"comune": "Bolzano",
+"provincia": "Bolzano",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.tfobz.it/de/"
+},
+{
+"codice": "TNIC80100E",
+"nome": "Istituto Comprensivo Di Strigno E Tesino",
+"comune": "Castel Ivano",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icstrignoetesino.it/"
+},
+{
+"codice": "TNIC803006",
+"nome": "Istituto Comprensivo Di Vigolo Vattaro",
+"comune": "Altopiano della Vigolana",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icvigolovattaro.it/"
+},
+{
+"codice": "TNIC804002",
+"nome": "Istituto Comprensivo Folgaria Lavarone Luserna",
+"comune": "Folgaria",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://icfolgarialavaroneluserna.it/"
+},
+{
+"codice": "TNIC80600N",
+"nome": "Istituto Comprensivo Valle Di Ledro",
+"comune": "Ledro",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icvallediledro.it/"
+},
+{
+"codice": "TNIC808009",
+"nome": "Istituto Comprensivo Predazzo-Tesero-Panchia'-Ziano",
+"comune": "Predazzo",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ic-predazzotesero.it/"
+},
+{
+"codice": "TNIC809005",
+"nome": "Istituto Comprensivo Di Cavalese",
+"comune": "Cavalese",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.iccavalese.it/"
+},
+{
+"codice": "TNIC810009",
+"nome": "Istituto Comprensivo Di Primiero",
+"comune": "Primiero San Martino di Castrozza",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.scuoleprimiero.it/"
+},
+{
+"codice": "TNIC812001",
+"nome": "Istituto Comprensivo Borgo Valsugana",
+"comune": "Borgo Valsugana",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icborgo.edu.it/"
+},
+{
+"codice": "TNIC81300R",
+"nome": "Istituto Comprensivo Centro Valsugana",
+"comune": "Roncegno Terme",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://iccentrovalsugana.it/"
+},
+{
+"codice": "TNIC81400L",
+"nome": "Istituto Comprensivo Di Scuola Elementare E Media Pergine 1",
+"comune": "Pergine Valsugana",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icpergine1.it/"
+},
+{
+"codice": "TNIC81500C",
+"nome": "Istituto Comprensivo Pergine 2 Di Pergine Valsugana",
+"comune": "Pergine Valsugana",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icpergine2.it/"
+},
+{
+"codice": "TNIC816008",
+"nome": "Istituto Comprensivo Altopiano Di Pine' Di Baselga Di Pine'",
+"comune": "Baselga di Pinè",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icpine.eu/"
+},
+{
+"codice": "TNIC817004",
+"nome": "Istituto Comprensivo Civezzano",
+"comune": "Civezzano",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.iccivezzano.eu/"
+},
+{
+"codice": "TNIC81800X",
+"nome": "Istituto Comprensivo - 'Levico Terme'",
+"comune": "Levico Terme",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.iclevico.eu/"
+},
+{
+"codice": "TNIC81900Q",
+"nome": "Istituto Comprensivo Di Scuola Primaria E Secondaria Di Primo Grado Trento 1 Margherita Hack",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ictrento1.it/"
+},
+{
+"codice": "TNIC82000X",
+"nome": "Istituto Comprensivo Di Scuola Primaria E Secondaria Di I Grado Johannes Amos Comenius Di Trento",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icomenius.it/"
+},
+{
+"codice": "TNIC82100Q",
+"nome": "Istituto Comprensivo Aldeno Mattarello",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icaldenomattarello.edu.it/"
+},
+{
+"codice": "TNIC82200G",
+"nome": "Istituto Comprensivo Di Cembra",
+"comune": "Cembra Lisignago",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.iccembra.it/"
+},
+{
+"codice": "TNIC82300B",
+"nome": "Istituto Comprensivo Mezzocorona",
+"comune": "Mezzocorona",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icmezzocorona.it/"
+},
+{
+"codice": "TNIC824007",
+"nome": "Istituto Comprensivo Mezzolombardo-Paganella",
+"comune": "Mezzolombardo",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://icmezzolombardopaganella.edu.it/"
+},
+{
+"codice": "TNIC825003",
+"nome": "Istituto Comprensivo-Lavis",
+"comune": "Lavis",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.iclavis.it/"
+},
+{
+"codice": "TNIC82600V",
+"nome": "Istituto Comprensivo Scuola Elementare Media Di Taio",
+"comune": "Predaia",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://ictaio.it/"
+},
+{
+"codice": "TNIC82800E",
+"nome": "Istituto Comprensivo Fondo-Revo",
+"comune": "Borgo d'Anaunia",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icfondo.it/"
+},
+{
+"codice": "TNIC82900A",
+"nome": "Istituto Comprensivo Di Scuola Primaria E Sspg Bassa Anaunia-Tuenno",
+"comune": "Denno",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://icbassaanauniatuenno.it/"
+},
+{
+"codice": "TNIC83100A",
+"nome": "Istituto Comprensivo Bernardo Clesio",
+"comune": "Cles",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://iccles.it/"
+},
+{
+"codice": "TNIC832006",
+"nome": "Istituto Comprensivo Di Scuola Elementare E Media Alta Val Di Sole",
+"comune": "Ossana",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://icaltavaldisole.it/"
+},
+{
+"codice": "TNIC833002",
+"nome": "Istituto Comprensivo Bassa Val Di Sole - Male'",
+"comune": "Malé",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://icbassavaldisole.it/"
+},
+{
+"codice": "TNIC83400T",
+"nome": "Istituto Comprensivo Val Rendena",
+"comune": "Pinzolo",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icvalrendena.edu.it/"
+},
+{
+"codice": "TNIC83600D",
+"nome": "Istituto Comprensivo Tione",
+"comune": "Tione di Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ictione.tn.it/"
+},
+{
+"codice": "TNIC837009",
+"nome": "Istituto Comprensivo Giudicarie Esteriori",
+"comune": "Comano Terme",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.giudicariescuola.it/"
+},
+{
+"codice": "TNIC838005",
+"nome": "Istituto Comprensivo Del Chiese",
+"comune": "Storo",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.istitutodelchiese.it/"
+},
+{
+"codice": "TNIC840005",
+"nome": "Istituto Comprensivo Arco Localita' Prabi",
+"comune": "Arco",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icarco.edu.it/"
+},
+{
+"codice": "TNIC841001",
+"nome": "Istituto Comprensivo Riva 1 Di Riva Del Garda",
+"comune": "Riva del Garda",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.riva1.it/"
+},
+{
+"codice": "TNIC84200R",
+"nome": "Istituto Comprensivo Riva 2 'L.Pizzini' Di Riva Del Garda",
+"comune": "Riva del Garda",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.riva2.it/"
+},
+{
+"codice": "TNIC84400C",
+"nome": "Istituto Comprensivo Valle Dei Laghi -Dro",
+"comune": "Vallelaghi",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icvalledeilaghidro.it/"
+},
+{
+"codice": "TNIC845008",
+"nome": "Istituto Comprensivo Isera - Rovereto",
+"comune": "Rovereto",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.isera-rovereto.it/"
+},
+{
+"codice": "TNIC846004",
+"nome": "Istituto Comprensivo Di Villa Lagarina",
+"comune": "Villa Lagarina",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.icvillalagarina.it/"
+},
+{
+"codice": "TNIC84700X",
+"nome": "Istituto Comprensivo Avio",
+"comune": "Avio",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.istitutoavio.it/"
+},
+{
+"codice": "TNIC84800Q",
+"nome": "Istituto Comprensivo - 'Ala'",
+"comune": "Ala",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.istitutocomprensivoala.it/"
+},
+{
+"codice": "TNIC84900G",
+"nome": "Istituto Comprensivo Mori",
+"comune": "Mori",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://icmori.it/"
+},
+{
+"codice": "TNIC85000Q",
+"nome": "Scuola Ladina Di Fassa",
+"comune": "San Giovanni di Fassa",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.scuolaladina.com/"
+},
+{
+"codice": "TNIC85100G",
+"nome": "Istituto Comprensivo Trento 7",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.trento7.it/"
+},
+{
+"codice": "TNIC85200B",
+"nome": "Istituto Comprensivo Trento 5",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.istitutotrento5.it/"
+},
+{
+"codice": "TNIC853007",
+"nome": "Istituto Comprensivo Rovereto Est Di Rovereto",
+"comune": "Rovereto",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.roveretoest.it/"
+},
+{
+"codice": "TNIC85500V",
+"nome": "Istituto Comprensivo Di Scuola Primaria E Secondaria Di Primo Grado Rovereto - Sud Via Benacense, 32",
+"comune": "Rovereto",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.istituti.vivoscuola.it/ic-rovereto-sud/"
+},
+{
+"codice": "TNIC85600P",
+"nome": "Istituto Comprensivo Di Scuola Primaria E Secondaria Di Primo Grado Trento 3",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://ictrento3.it/"
+},
+{
+"codice": "TNIC85700E",
+"nome": "Istituto Comprensivo Trento 4",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ictrento4.it/"
+},
+{
+"codice": "TNIC85800A",
+"nome": "Istituto Comprensivo Trento 6",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ictrento6.it/"
+},
+{
+"codice": "TNIC859006",
+"nome": "Istituto Comprensivo Rovereto Nord",
+"comune": "Rovereto",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://icroveretonord.it/"
+},
+{
+"codice": "TNIC86000A",
+"nome": "Istituto Comprensivo Alta Vallagarina Di Volano",
+"comune": "Volano",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.ic-altavallagarina.it/"
+},
+{
+"codice": "TNIS00100P",
+"nome": "Istituto Di Istruzione La Rosa Bianca Weisse Rose Di Cavalese",
+"comune": "Cavalese",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.rosabianca.tn.it/"
+},
+{
+"codice": "TNIS00200E",
+"nome": "Istituto Di Istruzione Alcide Degasperi",
+"comune": "Borgo Valsugana",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://istalcidedegasperi.edu.it/"
+},
+{
+"codice": "TNIS00300A",
+"nome": "Istituto D'Istruzione 'Martino Martini' Di Mezzolombardo",
+"comune": "Mezzolombardo",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.martinomartini.eu/"
+},
+{
+"codice": "TNIS004006",
+"nome": "Istituto Di Istruzione Marie Curie - Pergine Valsugana Tn",
+"comune": "Pergine Valsugana",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.curiepergine.it/"
+},
+{
+"codice": "TNIS00600T",
+"nome": "Liceo Bertrand Russell Di Cles",
+"comune": "Cles",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://liceorussell.eu/"
+},
+{
+"codice": "TNIS00700N",
+"nome": "Istituto Di Istruzione Lorenzo Guetti",
+"comune": "Tione di Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.guetti.tn.it/"
+},
+{
+"codice": "TNIS00800D",
+"nome": "Istituto Tecnico Economico E Tecnologico \"Giacomo Floriani\"",
+"comune": "Riva del Garda",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.g-floriani.it/"
+},
+{
+"codice": "TNIS009009",
+"nome": "Istituto Istruzione Superiore Don Milani Trento",
+"comune": "Rovereto",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.domir.it/"
+},
+{
+"codice": "TNIS013001",
+"nome": "ITT M. Buonarroti",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.buonarroti.tn.it/"
+},
+{
+"codice": "TNPC01000Q",
+"nome": "Liceo Andrea Maffei",
+"comune": "Riva del Garda",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.liceomaffei.it/"
+},
+{
+"codice": "TNPC02000A",
+"nome": "Liceo Ginnasio Antonio Rosmini Di Rovereto",
+"comune": "Rovereto",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.liceorosmini.eu/"
+},
+{
+"codice": "TNPC04000G",
+"nome": "Liceo Classico G.Prati",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.liceoprati.it/"
+},
+{
+"codice": "TNPM01000X",
+"nome": "Liceo Antonio Rosmini Trento",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://liceorosmini.edu.it/"
+},
+{
+"codice": "TNPM02000E",
+"nome": "Liceo Fabio Filzi Di Rovereto",
+"comune": "Rovereto",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.liceofilzi.it/"
+},
+{
+"codice": "TNPS01000V",
+"nome": "Liceo Scientifico Galileo Galilei Di Trento Viale Bolognini, 88",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.lsgalilei.org/"
+},
+{
+"codice": "TNPS02000D",
+"nome": "Liceo Scientifico L. Da Vinci - Trento",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.liceodavincitn.it/"
+},
+{
+"codice": "TNPS11000Q",
+"nome": "Liceo Linguistico Di Trento",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.linguisticotrento.it/"
+},
+{
+"codice": "TNSD02000X",
+"nome": "Liceo Delle Arti Di Trento E Rovereto Vittoria Bonporti Depero",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "http://www.istitutodellearti.tn.it/"
+},
+{
+"codice": "TNTD020009",
+"nome": "Istituto Tecnico Economico E Tecnologico Felice E Gregorio Fontana",
+"comune": "Rovereto",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.fgfontana.eu/"
+},
+{
+"codice": "TNTD100001",
+"nome": "Istituto Tecnico Economico E Tecnologico C.A.Pilati Di Cles",
+"comune": "Cles",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://istitutopilati.it/"
+},
+{
+"codice": "TNTD18000T",
+"nome": "Istituto Tecnico Economico A. Tambosi",
+"comune": "Trento",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://tambosi.tn.it/"
+},
+{
+"codice": "TNTF02000G",
+"nome": "Istituto Tecnico Tecnologico G. Marconi Di Rovereto - Tn",
+"comune": "Rovereto",
+"provincia": "Trento",
+"regione": "Trentino-Alto Adige",
+"sito": "https://www.marconirovereto.it/"
+},
+{
+"codice": "TOMM33200E",
+"nome": "CPIA 5 Torino",
+"comune": "Rivoli",
+"provincia": "Torino",
+"regione": "Piemonte",
+"sito": "https://www.cpia5torino.it/"
+}
+]
