@@ -62,8 +62,16 @@ BA1A03100T;https://pinocchio.pro06.it/;ricerca
 BA1A17800X;https://ilmondodippcorato.pro06.it/;ricerca
 BA1A18100Q;https://apemaya.pro06.it/;ricerca
 BA1A218005;https://babystar.pro06.it/;ricerca
+BA1A22400C;;ricerca-no
+BA1A23700E;;ricerca-no
+BA1A24500D;https://bimbolandia.pro06.it/;ricerca
+BA1A25800G;;ricerca-no
+BA1A26600E;https://fatazucchina.pro06.it/;ricerca
+BA1A5I500V;;ricerca-no
+BA1AI45000;;ricerca-no
+BA1E00200Q;https://istitutodemattias.it/;ricerca
 BAIC809006;https://www.icmodugnorutiglianorogadeo.edu.it/;IPA
-BAIC816009;;IPA-no
+BAIC816009;https://www.scuoladusebari.edu.it/;ricerca
 BAIC817005;https://www.iclaterzabari.edu.it/;IPA
 BAIC81900R;https://www.comprensivoperonelevi.edu.it/;IPA
 BAIC83600E;https://www.istitutocomprensivobitritto.it/;IPA
@@ -81,9 +89,11 @@ BAIC89800T;https://www.icdegasperipende.edu.it/;IPA
 BAIC8A000A;https://icgiovannixxiiiedmondodeamicis.edu.it/;IPA
 BAIS039006;https://www.liceoartistico-corato.edu.it/;IPA
 BAIS071002;https://www.pertinianellipinto.edu.it/;IPA
+BAIS084004;https://www.iissmonsabello.edu.it/;ricerca
 BAMM29700R;https://www.cpia1barileogrande.edu.it/;IPA
 BARI130007;https://www.ipsantarelladelilla.edu.it/;IPA
 BATD09000L;https://www.itet-tannoia.edu.it/;IPA
+BATE02000T;https://www.disavoiacaracciolo.edu.it/;ricerca
 BG1A027007;https://www.infanzialujo.it/;ricerca
 BG1A07600C;;ricerca-no
 BG1A113006;https://www.parrocchiagorlago.it/scuola-infanzia/;ricerca
@@ -121,6 +131,10 @@ BO1ADI500D;https://gessercoop.it/;ricerca
 BO1EL9500N;https://amicidimariele.it/;ricerca
 BOIC882007;https://ic2sanlazzaro.edu.it/;IPA
 BOSL02000A;https://www.liceoarcangeli.edu.it/;IPA
+BR1A01300A;;ricerca-no
+BR1A03800P;;ricerca-no
+BR1E001002;https://comprensivoantonianebrindisi.edu.it/;ricerca
+BR1E00200T;;ricerca-no
 BRIC80600R;https://www.comprensivogalilei.edu.it/;IPA
 BRIC811008;https://www.istitutocomprensivosanteliacommenda.edu.it/;IPA
 BRIC82300E;https://www.icdesimone.edu.it/;IPA
@@ -129,7 +143,9 @@ BRIC832009;https://www.secondocomprensivo.edu.it/;IPA
 BRIC83500R;https://www.iccentrobrindisituturano.edu.it/;IPA
 BRIC838008;https://www.icmazzinipascoli.edu.it/;IPA
 BRIC839004;https://www.iccollodibianco.edu.it/;IPA
+BRIC84300Q;https://www.icpessinavitalebarnaba.edu.it/;ricerca
 BRIC846007;https://www.icgiovannixxiii-bosco.edu.it/;IPA
+BRIC84900P;https://www.icoria.edu.it/;ricerca
 BRPM010003;https://www.liceopalumbo.edu.it/;IPA
 BRTH020006;https://www.itncarnarobrindisi.edu.it/;IPA
 BS1A009006;https://www.scuolasantostefano.it/;ricerca
@@ -149,6 +165,9 @@ BSIC886005;https://www.icovest2brescia.edu.it/;IPA
 BSIC89500X;https://www.icpontevico.edu.it/;IPA
 BSIS001009;http://www.iistassara.edu.it/;IPA
 BSPS6Z5004;https://scuolerogazionistidesenzano.it/;ricerca
+BT1A10800N;;ricerca-no
+BT1A213002;https://alberoazzurroandria.pro06.it/;ricerca
+BT1ALT500N;https://progetto06.pro06.it/;ricerca
 CAEE033002;https://www.primocircolosgboscosestu.edu.it/;IPA
 CAIC80700B;https://icmaracalagonis.edu.it/;IPA
 CAIC84800N;https://icvillamar.edu.it/;IPA
@@ -322,6 +341,10 @@ FE1E00100N;https://smilinginternationalschool.eu/;ricerca
 FE1ME9500R;https://smilinginternationalschool.eu/;ricerca
 FEIS01400G;https://www.ipsia100.it/;IPA
 FETD9H500S;https://smilinginternationalschool.eu/;ricerca
+FG1A016004;;ricerca-no
+FG1A12700B;;ricerca-no
+FG1A15000C;;ricerca-no
+FG1A16800N;;ricerca-no
 FGIC819005;http://www.icmlkaccadia.edu.it/;IPA
 FGIC822001;https://www.iccarapelle.edu.it/;IPA
 FGIC83000X;https://www.ictancrediamicarelli.edu.it/;IPA
@@ -333,6 +356,7 @@ FGIC85800Q;https://www.virgiliotroia.edu.it/;IPA
 FGIC87000A;https://icalighierifg.edu.it/;IPA
 FGIC87300T;https://www.iccarduccipaolillo.edu.it/;IPA
 FGIC877005;https://www.icsantachiarapascolialtamura.edu.it/;IPA
+FGPM110006;https://www.icdapolito.edu.it/;ricerca
 FGTD060005;https://www.itetlucera.edu.it/;IPA
 FIIC840007;https://www.icpierodellafrancesca.edu.it/;IPA
 FIIC84200V;https://www.icghibertifirenze.edu.it/;IPA
@@ -414,6 +438,12 @@ LCIC81900A;https://icolginate.edu.it/;IPA
 LCIC827009;https://www.iclecco1.edu.it/;IPA
 LCIC829001;https://iclevimontalcini-lc.edu.it/;IPA
 LCIS002005;https://www.istitutobachelet.edu.it/;IPA
+LE1A00200L;https://www.ihoxfordlecce.it/;ricerca
+LE1A018006;;ricerca-no
+LE1A03200C;https://www.cooperativahorizon.it/muro-leccese/;ricerca
+LE1A04400P;https://www.cooperativahorizon.it/ruffano-2/;ricerca
+LE1E00800D;https://www.ihoxfordlecce.it/;ricerca
+LE1MO05005;https://www.ihoxfordlecce.it/;ricerca
 LEIC803002;https://www.comprensivosalvemorcianopatu.edu.it/;IPA
 LEIC823007;;IPA-no
 LEIC824003;https://www.icgaglianodelcapo.edu.it/;IPA
@@ -462,6 +492,7 @@ LUIS023005;https://www.piaggia.edu.it/;IPA
 MB1A301005;;ricerca-no
 MB1A407001;https://www.scuolainfanziacim.com/;ricerca
 MB1A41000R;;ricerca-no
+MB1A443004;;ricerca-no
 MB1A492009;;ricerca-no
 MB1A50800N;http://www.scuolamaterna-ronzonisilva.it/;ricerca
 MB1A52200X;;ricerca-no
@@ -1182,6 +1213,7 @@ VA1A07300D;;ricerca-no
 VA1A07700R;https://www.maternagemonio.it/;ricerca
 VA1A10000L;https://www.scuolainfanziavoldomino.it/;ricerca
 VA1A102008;https://www.scuolamaternamalgesso.it/;ricerca
+VA1A12000T;https://www.asiloschianno.it/;ricerca
 VA1A18500L;https://www.asilovergiate.it/;ricerca
 VAIC872007;https://www.icvarese3.edu.it/;IPA
 VAIC873003;https://www.varese2pellico.edu.it/;IPA
@@ -1217,6 +1249,8 @@ VRRH02000X;https://www.berti.edu.it/;IPA
 VT1A00300X;;ricerca-no
 VT1A00900V;;ricerca-no
 VT1AF05004;;ricerca-no
+VT1E00500D;https://www.istitutomerlini.it/;ricerca
+VT1M00400V;https://www.istitutomerlini.it/;ricerca
 VTIC82200V;;ricerca-no
 VTIC83100N;https://www.icegidi.edu.it/;IPA
 VTIS00800R;https://www.iissorioli.edu.it/;IPA
