@@ -351,79 +351,6 @@
   "scadenza_da": "documento"
  },
  {
-  "id": "304cc048d6e4fc89",
-  "titolo": "Interpello Sostegno scuola primaria – Spezzone per numero ore: 18, supplenza temporanea fino al 25/01/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4920",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_bi.php",
-  "scuola": "IC Biella Iii",
-  "codice": "BIIC81300G",
-  "comune": "Biella",
-  "provincia": "Biella",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-23",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-28",
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "lat": 45.5925,
-  "lon": 8.02
- },
- {
-  "id": "29dfc8d477bc2f25",
-  "titolo": "Interpello A028 Matematica e scienze – Spezzone per numero ore: 8, supplenza temporanea fino al 08/06/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4916",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_bi.php",
-  "scuola": "IC Biella Iii",
-  "codice": "BIIC81300G",
-  "comune": "Biella",
-  "provincia": "Biella",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-23",
-  "fonte": "USP",
-  "classi": [
-   "A028"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": "2026-12-28",
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "lat": 45.5925,
-  "lon": 8.02
- },
- {
-  "id": "e6127fc613947741",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4900",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_bi.php",
-  "scuola": "IC Biella Iii",
-  "codice": "BIIC81300G",
-  "comune": "Biella",
-  "provincia": "Biella",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-22",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-28",
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "lat": 45.5925,
-  "lon": 8.02
- },
- {
   "id": "6d922be30aed9cf2",
   "titolo": "Interpello per supplenze su posto di sostegno - scuola primaria. Scadenza: 28/12/2026",
   "link": "https://www.mim.gov.it/web/monza-brianza/-/interpello-per-supplenze-su-posto-di-sostegno-scuola-primaria-91",
@@ -520,56 +447,6 @@
   "trovato_il": "2026-12-26",
   "lat": 44.6215,
   "lon": 7.6369
- },
- {
-  "id": "1bbf047caf2635b4",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4911",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
-  "scuola": "I.C. Chivasso/Dasso",
-  "codice": "TOIC8BQ007",
-  "comune": "Chivasso",
-  "provincia": "Torino",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-23",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-28",
-  "ata": null,
-  "trovato_il": "2026-12-26",
-  "lat": 45.206,
-  "lon": 7.8958
- },
- {
-  "id": "daef4ada5d219cb0",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 10/06/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4904",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
-  "scuola": "I.C. Susa",
-  "codice": "TOIC880008",
-  "comune": "Meana Di Susa",
-  "provincia": "Torino",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-22",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-28",
-  "ata": null,
-  "trovato_il": "2026-12-26",
-  "lat": 45.1001,
-  "lon": 7.0659
  },
  {
   "id": "91da943ade74c534",
@@ -727,56 +604,6 @@
   "scadenza": "2026-12-31",
   "ata": null,
   "trovato_il": "2026-12-20"
- },
- {
-  "id": "76da6c7d617d8ace",
-  "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=165",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_bi.php",
-  "scuola": "IC Biella Iii",
-  "codice": "BIIC81300G",
-  "comune": "Biella",
-  "provincia": "Biella",
-  "regione": "Piemonte",
-  "data_atto": "2026-09-09",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-31",
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "lat": 45.5925,
-  "lon": 8.02
- },
- {
-  "id": "0d38c8aee86f7fe2",
-  "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=160",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_bi.php",
-  "scuola": "IC Biella Iii",
-  "codice": "BIIC81300G",
-  "comune": "Biella",
-  "provincia": "Biella",
-  "regione": "Piemonte",
-  "data_atto": "2026-09-09",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-31",
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "lat": 45.5925,
-  "lon": 8.02
  },
  {
   "id": "748553e0f91a65d1",
@@ -1098,81 +925,6 @@
   "lon": 8.0304
  },
  {
-  "id": "6dcc25a36faaf9bf",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, supplenza temporanea fino al 10/06/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4913",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
-  "scuola": "I.C. Rivoli/Levi",
-  "codice": "TOIC872009",
-  "comune": "Rivoli",
-  "provincia": "Torino",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-23",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2027-01-04",
-  "ata": null,
-  "trovato_il": "2026-12-26",
-  "lat": 45.0672,
-  "lon": 7.5236
- },
- {
-  "id": "94d1f9a2a2012429",
-  "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4918",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
-  "scuola": "I.C. Rivoli/Levi",
-  "codice": "TOIC872009",
-  "comune": "Rivoli",
-  "provincia": "Torino",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-23",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2027-01-07",
-  "ata": null,
-  "trovato_il": "2026-12-26",
-  "lat": 45.0672,
-  "lon": 7.5236
- },
- {
-  "id": "1d61e3a2920a466e",
-  "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4917",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
-  "scuola": "I.C. Rivoli/Levi",
-  "codice": "TOIC872009",
-  "comune": "Rivoli",
-  "provincia": "Torino",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-23",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2027-01-07",
-  "ata": null,
-  "trovato_il": "2026-12-26",
-  "lat": 45.0672,
-  "lon": 7.5236
- },
- {
   "id": "d4ebdefd31613ec2",
   "titolo": "INTERPELLO SCUOLA DELL’INFANZIA POSTO SOSTEGNO 25H FINO AL 08/01/2027",
   "link": "https://www.ictinamerlin.edu.it/comunicazioni/interpello-scuola-dellinfanzia-posto-sostegno-25h-fino-al-08-01-2027/",
@@ -1285,56 +1037,6 @@
   "scadenza": "2027-01-22",
   "ata": null,
   "trovato_il": "2026-12-19"
- },
- {
-  "id": "b34afdb01f6c173e",
-  "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=3746",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
-  "scuola": "I.C. Azeglio",
-  "codice": "TOIC894006",
-  "comune": "Caravino",
-  "provincia": "Torino",
-  "regione": "Piemonte",
-  "data_atto": "2026-10-27",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2027-01-27",
-  "ata": null,
-  "trovato_il": "2026-12-26",
-  "lat": 45.3996,
-  "lon": 7.9605
- },
- {
-  "id": "18af254f6cec3263",
-  "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=3738",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
-  "scuola": "I.C. Azeglio",
-  "codice": "TOIC894006",
-  "comune": "Caravino",
-  "provincia": "Torino",
-  "regione": "Piemonte",
-  "data_atto": "2026-10-27",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2027-01-27",
-  "ata": null,
-  "trovato_il": "2026-12-26",
-  "lat": 45.3996,
-  "lon": 7.9605
  },
  {
   "id": "e40424fd4dcc5463",
@@ -5812,7 +5514,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 7019 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 172768 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 7024 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 172962 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -6806,6 +6508,26 @@
   "assente_dal": "2026-12-25"
  },
  {
+  "id": "51c4967aeb43f792",
+  "titolo": "INTERPELLO DOCENTI E ATA",
+  "link": "https://icalbavilla.edu.it/servizio/interpello/",
+  "pagina_albo": "https://icalbavilla.edu.it/",
+  "scuola": "I.C. Albavilla",
+  "codice": "COIC816005",
+  "comune": "Albavilla",
+  "provincia": "Como",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "ATA",
+  "trovato_il": "2026-12-15",
+  "lat": 45.8091,
+  "lon": 9.1856
+ },
+ {
   "id": "bb28d32f347b8014",
   "titolo": "INTERPELLO a norma dell’art. 14, c. 22, O.M. 27/2026 - anno scolastico 2026/2027 – c.d.c A042 Scienze e tecnologie meccaniche NEWS",
   "link": "https://itstkennedy.edu.it/pagine/interpello-a-norma-dellart-14-c-22-om-272026---anno-scolastico-20262027--cdc-a042-scienze-e-tecnologie-meccaniche",
@@ -6868,6 +6590,26 @@
   "trovato_il": "2026-12-15",
   "lat": 45.4394,
   "lon": 8.6154
+ },
+ {
+  "id": "03cbcf8c397357d4",
+  "titolo": "Supplenze Interpello",
+  "link": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCssOrw4DFkxHDkQHCpAVV",
+  "pagina_albo": "https://www.icaspri.edu.it/",
+  "scuola": "Sottotenente Alfredo Aspri",
+  "codice": "LTIC85700L",
+  "comune": "Fondi",
+  "provincia": "Latina",
+  "regione": "Lazio",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 41.3359,
+  "lon": 13.4096
  },
  {
   "id": "f1fcd8bddd5dbaa6",
@@ -6935,6 +6677,28 @@
   "trovato_il": "2026-12-15",
   "lat": 41.0761,
   "lon": 15.1484
+ },
+ {
+  "id": "0e7ea3208f1b5bc1",
+  "titolo": "interpello supplenze infanzia",
+  "link": "https://www.icgiovannipaoloii.edu.it/argomento/interpello-supplenze-infanzia/",
+  "pagina_albo": "https://www.icgiovannipaoloii.edu.it/",
+  "scuola": "I.C.Giovanni Paolo Ii",
+  "codice": "RMIC841006",
+  "comune": "Roma",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 41.8835,
+  "lon": 12.4619
  },
  {
   "id": "341221786d105b77",
@@ -7221,68 +6985,6 @@
   "trovato_il": "2026-12-15",
   "lat": 45.7538,
   "lon": 7.0193
- },
- {
-  "id": "0e7ea3208f1b5bc1",
-  "titolo": "interpello supplenze infanzia",
-  "link": "https://www.icgiovannipaoloii.edu.it/argomento/interpello-supplenze-infanzia/",
-  "pagina_albo": "https://www.icgiovannipaoloii.edu.it/",
-  "scuola": "I.C.Giovanni Paolo Ii",
-  "codice": "RMIC841006",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 41.8835,
-  "lon": 12.4619
- },
- {
-  "id": "03cbcf8c397357d4",
-  "titolo": "Supplenze Interpello",
-  "link": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCssOrw4DFkxHDkQHCpAVV",
-  "pagina_albo": "https://www.icaspri.edu.it/",
-  "scuola": "Sottotenente Alfredo Aspri",
-  "codice": "LTIC85700L",
-  "comune": "Fondi",
-  "provincia": "Latina",
-  "regione": "Lazio",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 41.3359,
-  "lon": 13.4096
- },
- {
-  "id": "51c4967aeb43f792",
-  "titolo": "INTERPELLO DOCENTI E ATA",
-  "link": "https://icalbavilla.edu.it/servizio/interpello/",
-  "pagina_albo": "https://icalbavilla.edu.it/",
-  "scuola": "I.C. Albavilla",
-  "codice": "COIC816005",
-  "comune": "Albavilla",
-  "provincia": "Como",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "ATA",
-  "trovato_il": "2026-12-15",
-  "lat": 45.8091,
-  "lon": 9.1856
  },
  {
   "id": "4c0365c132292df7",
@@ -8327,28 +8029,6 @@
   "assente_dal": "2026-12-26"
  },
  {
-  "id": "319663007f514e15",
-  "titolo": "Interpello nazionale supplenza docente fino al 30/06/27 – classe di concorso A043 SCIENZE E TECNOLOGIE NAUTICHE 12h",
-  "link": "https://www.usptaranto.it/2026/12/15/interpello-nazionale-supplenza-docente-fino-al-300627-classe-di-concorso-a043-scienze-e-tecnologie-nautiche-12h/",
-  "pagina_albo": "https://www.usptaranto.it/",
-  "scuola": "Ufficio scolastico di Taranto",
-  "codice": "",
-  "comune": "",
-  "provincia": "Taranto",
-  "regione": "Puglia",
-  "data_atto": "2026-12-28",
-  "fonte": "USP",
-  "classi": [
-   "A043"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "assente_dal": "2026-12-24"
- },
- {
   "id": "05e22ce9e96e9077",
   "titolo": "interpello per n.1 docente di italiano scuola secondaria di primo grado",
   "link": "https://iclf.edu.it/notizie/305-interpello-per-n1-docente-di-italiano-scuola-secondaria-di-primo-grado",
@@ -8982,133 +8662,6 @@
   "trovato_il": "2026-12-16"
  },
  {
-  "id": "2d1a6a113203eabb",
-  "titolo": "Interpello ADAA, ADEE – I.C. Giovanni Xxiii",
-  "link": "https://nuvola.madisoft.it/interpelli/ARIC818006/docenti",
-  "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
-  "scuola": "I.C. Giovanni Xxiii",
-  "codice": "ARIC81600E",
-  "comune": "Terranuova Bracciolini",
-  "provincia": "Arezzo",
-  "regione": "Toscana",
-  "data_atto": "2026-12-16",
-  "fonte": "USP",
-  "classi": [
-   "ADAA",
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia",
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 43.5552,
-  "lon": 11.6147
- },
- {
-  "id": "1c0e379d44ad29d5",
-  "titolo": "Interpello ADEE – I.C. Giovanni Xxiii",
-  "link": "https://web.spaggiari.eu/sdg2/Interpelli/ARME0005",
-  "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
-  "scuola": "I.C. Giovanni Xxiii",
-  "codice": "ARIC81600E",
-  "comune": "Terranuova Bracciolini",
-  "provincia": "Arezzo",
-  "regione": "Toscana",
-  "data_atto": "2026-12-16",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 43.5552,
-  "lon": 11.6147
- },
- {
-  "id": "ce621e6a4c841600",
-  "titolo": "Interpello ADAA – IST. Comprensivo Sansepolcro",
-  "link": "https://web.spaggiari.eu/sdg2/Interpelli/ARME0036/887aa738-6143-46e2-80e0-667d4dac3292",
-  "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
-  "scuola": "IST. Comprensivo Sansepolcro",
-  "codice": "ARIC84000B",
-  "comune": "Sansepolcro",
-  "provincia": "Arezzo",
-  "regione": "Toscana",
-  "data_atto": "2026-12-16",
-  "fonte": "USP",
-  "classi": [
-   "ADAA"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 43.5897,
-  "lon": 12.1371
- },
- {
-  "id": "12d08dafa6f25fd7",
-  "titolo": "Interpello ADEE – I.C. Vasari",
-  "link": "https://web.spaggiari.eu/sdg2/Interpelli/ARME0018/f82c1573-4c2e-4616-8abf-c3e7605e1671",
-  "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
-  "scuola": "I.C. Vasari",
-  "codice": "ARIC813003",
-  "comune": "Arezzo",
-  "provincia": "Arezzo",
-  "regione": "Toscana",
-  "data_atto": "2026-12-16",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 43.445,
-  "lon": 11.9043
- },
- {
-  "id": "70b4c480c92c613e",
-  "titolo": "Interpello EEEE – G. Monaco",
-  "link": "https://icscastelfocognano.edu.it/",
-  "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
-  "scuola": "G. Monaco",
-  "codice": "ARIC82900L",
-  "comune": "Castel Focognano",
-  "provincia": "Arezzo",
-  "regione": "Toscana",
-  "data_atto": "2026-12-16",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 43.6416,
-  "lon": 11.7827
- },
- {
   "id": "feb2b269c654ef97",
   "titolo": "Interpello dell’IC di Villa Carcina, 1 posto comune, scuola dell'infanzia, 25 h",
   "link": "https://www.mim.gov.it/web/brescia/-/avviso-di-interpello-per-conferimento-di-una-supplenza-fuori-graduatoria-2582",
@@ -9234,6 +8787,138 @@
   "trovato_il": "2026-12-16",
   "lat": 45.5126,
   "lon": 9.4604
+ },
+ {
+  "id": "2d1a6a113203eabb",
+  "titolo": "Interpello ADAA, ADEE – I.C. Giovanni Xxiii",
+  "link": "https://nuvola.madisoft.it/interpelli/ARIC818006/docenti",
+  "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
+  "scuola": "I.C. Giovanni Xxiii",
+  "codice": "ARIC81600E",
+  "comune": "Terranuova Bracciolini",
+  "provincia": "Arezzo",
+  "regione": "Toscana",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [
+   "ADAA",
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia",
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 43.5552,
+  "lon": 11.6147,
+  "assente_dal": "2026-12-27"
+ },
+ {
+  "id": "1c0e379d44ad29d5",
+  "titolo": "Interpello ADEE – I.C. Giovanni Xxiii",
+  "link": "https://web.spaggiari.eu/sdg2/Interpelli/ARME0005",
+  "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
+  "scuola": "I.C. Giovanni Xxiii",
+  "codice": "ARIC81600E",
+  "comune": "Terranuova Bracciolini",
+  "provincia": "Arezzo",
+  "regione": "Toscana",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 43.5552,
+  "lon": 11.6147,
+  "assente_dal": "2026-12-27"
+ },
+ {
+  "id": "ce621e6a4c841600",
+  "titolo": "Interpello ADAA – IST. Comprensivo Sansepolcro",
+  "link": "https://web.spaggiari.eu/sdg2/Interpelli/ARME0036/887aa738-6143-46e2-80e0-667d4dac3292",
+  "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
+  "scuola": "IST. Comprensivo Sansepolcro",
+  "codice": "ARIC84000B",
+  "comune": "Sansepolcro",
+  "provincia": "Arezzo",
+  "regione": "Toscana",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 43.5897,
+  "lon": 12.1371,
+  "assente_dal": "2026-12-27"
+ },
+ {
+  "id": "12d08dafa6f25fd7",
+  "titolo": "Interpello ADEE – I.C. Vasari",
+  "link": "https://web.spaggiari.eu/sdg2/Interpelli/ARME0018/f82c1573-4c2e-4616-8abf-c3e7605e1671",
+  "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
+  "scuola": "I.C. Vasari",
+  "codice": "ARIC813003",
+  "comune": "Arezzo",
+  "provincia": "Arezzo",
+  "regione": "Toscana",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 43.445,
+  "lon": 11.9043,
+  "assente_dal": "2026-12-27"
+ },
+ {
+  "id": "70b4c480c92c613e",
+  "titolo": "Interpello EEEE – G. Monaco",
+  "link": "https://icscastelfocognano.edu.it/",
+  "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
+  "scuola": "G. Monaco",
+  "codice": "ARIC82900L",
+  "comune": "Castel Focognano",
+  "provincia": "Arezzo",
+  "regione": "Toscana",
+  "data_atto": "2026-12-16",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 43.6416,
+  "lon": 11.7827,
+  "assente_dal": "2026-12-27"
  },
  {
   "id": "20c3d3f5139b0064",
@@ -9969,6 +9654,28 @@
   "trovato_il": "2026-12-18",
   "lat": 43.7308,
   "lon": 11.8487
+ },
+ {
+  "id": "8cce3deca1116cf4",
+  "titolo": "Interpello Domande di Interpello per supplenze",
+  "link": "https://liceoporta.edu.it/servizio/interpello/",
+  "pagina_albo": "https://liceoporta.edu.it/",
+  "scuola": "Liceo Statale \" Carlo Porta \" Erba",
+  "codice": "COPM030002",
+  "comune": "Erba",
+  "provincia": "Como",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "secondaria II grado"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 45.8118,
+  "lon": 9.2183
  },
  {
   "id": "3275c962e210e794",
@@ -11033,6 +10740,49 @@
   "lon": 9.1734
  },
  {
+  "id": "747056f54e465686",
+  "titolo": "Interpello n 2 supplenza scienze tecnologiche ed informatiche",
+  "link": "https://www.itealberti.edu.it/interpello-n-2-supplenza-scienze-tecnologiche-ed-informatiche/",
+  "pagina_albo": "https://www.itealberti.edu.it/",
+  "scuola": "Leon Battista Alberti",
+  "codice": "VETD030001",
+  "comune": "San Dona' Di Piave",
+  "provincia": "Venezia",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 45.6273,
+  "lon": 12.5971
+ },
+ {
+  "id": "c2014701967fa089",
+  "titolo": "Interpello n 1 Supplenza classe di concorso Ao41",
+  "link": "https://www.itealberti.edu.it/interpello-n-1-supplenza-classe-di-concorso-ao41/",
+  "pagina_albo": "https://www.itealberti.edu.it/",
+  "scuola": "Leon Battista Alberti",
+  "codice": "VETD030001",
+  "comune": "San Dona' Di Piave",
+  "provincia": "Venezia",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [
+   "A041",
+   "AO41"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 45.6273,
+  "lon": 12.5971
+ },
+ {
   "id": "3cb02f77dd143e14",
   "titolo": "Interpelli per reperimento Docenti e Ata NEWS",
   "link": "https://www.itismarconipadova.edu.it/pagine/interpello-per-reperimento-docenti---supplenze-a-s-202425",
@@ -11162,49 +10912,6 @@
   "lat": 42.1208,
   "lon": 14.6946,
   "assente_dal": "2026-12-26"
- },
- {
-  "id": "747056f54e465686",
-  "titolo": "Interpello n 2 supplenza scienze tecnologiche ed informatiche",
-  "link": "https://www.itealberti.edu.it/interpello-n-2-supplenza-scienze-tecnologiche-ed-informatiche/",
-  "pagina_albo": "https://www.itealberti.edu.it/",
-  "scuola": "Leon Battista Alberti",
-  "codice": "VETD030001",
-  "comune": "San Dona' Di Piave",
-  "provincia": "Venezia",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 45.6273,
-  "lon": 12.5971
- },
- {
-  "id": "c2014701967fa089",
-  "titolo": "Interpello n 1 Supplenza classe di concorso Ao41",
-  "link": "https://www.itealberti.edu.it/interpello-n-1-supplenza-classe-di-concorso-ao41/",
-  "pagina_albo": "https://www.itealberti.edu.it/",
-  "scuola": "Leon Battista Alberti",
-  "codice": "VETD030001",
-  "comune": "San Dona' Di Piave",
-  "provincia": "Venezia",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [
-   "A041",
-   "AO41"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 45.6273,
-  "lon": 12.5971
  },
  {
   "id": "66d1a04533d07fd9",
@@ -11345,28 +11052,6 @@
   "assente_dal": "2026-12-26"
  },
  {
-  "id": "8cce3deca1116cf4",
-  "titolo": "Interpello Domande di Interpello per supplenze",
-  "link": "https://liceoporta.edu.it/servizio/interpello/",
-  "pagina_albo": "https://liceoporta.edu.it/",
-  "scuola": "Liceo Statale \" Carlo Porta \" Erba",
-  "codice": "COPM030002",
-  "comune": "Erba",
-  "provincia": "Como",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "secondaria II grado"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 45.8118,
-  "lon": 9.2183
- },
- {
   "id": "3a50ad73ab295cdd",
   "titolo": "INTERPELLO Comunicazione delle disponibilità di incarichi di supplenza nell'Istituto Comprensivo Raffaello",
   "link": "https://www.icraffaello.edu.it/servizio/interpello/",
@@ -11407,52 +11092,6 @@
   "lat": 45.8046,
   "lon": 9.0806,
   "assente_dal": "2026-12-26"
- },
- {
-  "id": "d2ba07c33b202790",
-  "titolo": "annotazione 05-2026-2027 Interpello per selezione personale docente su posto comune scuola primaria",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0012/pvdu23nqde",
-  "pagina_albo": "https://www.icmontepasubio.edu.it/albo-online",
-  "scuola": "IC \"M. Pasubio\"- Torrebelvicino",
-  "codice": "VIIC83600T",
-  "comune": "Valli Del Pasubio",
-  "provincia": "Vicenza",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 45.7512,
-  "lon": 11.2288,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "c25833b0f69a2355",
-  "titolo": "annotazione 05-2026-2027 Interpello per selezione personale docente su posto comune scuola primaria",
-  "link": "https://web.spaggiari.eu/sdg2/Documenti/VIME0012/pvdu23nqde?download=1",
-  "pagina_albo": "https://www.icmontepasubio.edu.it/albo-online",
-  "scuola": "IC \"M. Pasubio\"- Torrebelvicino",
-  "codice": "VIIC83600T",
-  "comune": "Valli Del Pasubio",
-  "provincia": "Vicenza",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 45.7512,
-  "lon": 11.2288,
-  "assente_dal": "2026-12-24"
  },
  {
   "id": "58f865f142f20b61",
@@ -11838,10 +11477,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 19492 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6217 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 19543 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6247 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 6217 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 6247 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -13282,26 +12921,6 @@
   "lon": 16.6497
  },
  {
-  "id": "dbbd5f44e8b99c0e",
-  "titolo": "Interpello per supplenze personale Docente",
-  "link": "https://www.icdarfo2.edu.it/servizio/mad-messa-a-disposizione/",
-  "pagina_albo": "https://www.icdarfo2.edu.it/",
-  "scuola": "Istituto Comprensivo Darfo 2",
-  "codice": "BSIC864008",
-  "comune": "Darfo Boario Terme",
-  "provincia": "Brescia",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-19",
-  "lat": 45.8872,
-  "lon": 10.1976
- },
- {
   "id": "3fac63ebc460d058",
   "titolo": "Pubblicazione interpello n. 2 posti ADEE fino al 30/06/2027",
   "link": "https://www.iclodiprimo.edu.it/pubblicazione-interpello-n-2-posti-adee-fino-al-30-06-2027/",
@@ -13855,6 +13474,26 @@
   "lon": 10.2255
  },
  {
+  "id": "dbbd5f44e8b99c0e",
+  "titolo": "Interpello per supplenze personale Docente",
+  "link": "https://www.icdarfo2.edu.it/servizio/mad-messa-a-disposizione/",
+  "pagina_albo": "https://www.icdarfo2.edu.it/",
+  "scuola": "Istituto Comprensivo Darfo 2",
+  "codice": "BSIC864008",
+  "comune": "Darfo Boario Terme",
+  "provincia": "Brescia",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-19",
+  "lat": 45.8872,
+  "lon": 10.1976
+ },
+ {
   "id": "ac95cc1a59621666",
   "titolo": "Interpello L'Interpello serve a dare la propria disponibilità a svolgere ruoli di supplenza, sia come insegnante che che come ATA.",
   "link": "https://www.ramati.edu.it/servizio/interpello/",
@@ -14302,6 +13941,54 @@
   "trovato_il": "2026-12-20",
   "lat": 44.7441,
   "lon": 11.0928
+ },
+ {
+  "id": "e424321c4a5ab292",
+  "titolo": "INTERPELLO EEEE Conferimento di una supplenza per la classe di concorso \"Insegnante posto comune scuola Primaria\" Cosimo Iacoviello Docente 0",
+  "link": "https://istitutogriselli.edu.it/interpello-eeee-2/",
+  "pagina_albo": "https://istitutogriselli.edu.it/",
+  "scuola": "I.C. Griselli Montescudaio",
+  "codice": "PIIC823008",
+  "comune": "Montescudaio",
+  "provincia": "Pisa",
+  "regione": "Toscana",
+  "data_atto": null,
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 43.3303,
+  "lon": 10.5921
+ },
+ {
+  "id": "151cc3274a9676b8",
+  "titolo": "INTERPELLO EEEE Conferimento di una supplenza per la classe di concorso \"Insegnante posto comune scuola Primaria\" Cosimo Iacoviello Docente 0",
+  "link": "https://istitutogriselli.edu.it/author/cosimo-iacoviello/",
+  "pagina_albo": "https://istitutogriselli.edu.it/",
+  "scuola": "I.C. Griselli Montescudaio",
+  "codice": "PIIC823008",
+  "comune": "Montescudaio",
+  "provincia": "Pisa",
+  "regione": "Toscana",
+  "data_atto": null,
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 43.3303,
+  "lon": 10.5921
  },
  {
   "id": "a204150750dd4d1b",
@@ -14804,6 +14491,28 @@
   "lon": 12.6788
  },
  {
+  "id": "650d6e1d793ebade",
+  "titolo": "Decreto incarico interpello scuola primaria",
+  "link": "https://www.icscastelvolturnocentro.edu.it/categoria/le-circolari/3838/decreto-incarico-interpello-scuola-primaria/",
+  "pagina_albo": "https://www.icscastelvolturnocentro.edu.it/",
+  "scuola": "Castel Volturno Centro",
+  "codice": "CEIC88000X",
+  "comune": "Castel Volturno",
+  "provincia": "Caserta",
+  "regione": "Campania",
+  "data_atto": "2026-11-17",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 41.0254,
+  "lon": 13.9718
+ },
+ {
   "id": "c4e95cfab0a5dd11",
   "titolo": "0000023/2026 INTERPELLO PROVINCIALE - AVVISO FINALIZZATO AL RECLUTAMENTO DI N. 1 DOCENTE ADEE (POSTO SOSTEGNO PRIMARIA) E DI N. 1 DOCENTE EEEE (POSTO COMUNE PRIMARIA). 26/10/2026 09/11/2026 Interpelli",
   "link": "https://www.icscastenedolo.edu.it/novita/albo-online/albo-storico/?action=visatto&id=100",
@@ -14989,6 +14698,54 @@
   "trovato_il": "2026-12-20",
   "lat": 44.5821,
   "lon": 7.3278
+ },
+ {
+  "id": "272bec3ea36284b4",
+  "titolo": "Interpello Classe di Concorso ADEE",
+  "link": "https://www.icviafabiola.edu.it/categoria/news/3940/interpello-classe-di-concorso-adee/",
+  "pagina_albo": "https://www.icviafabiola.edu.it/",
+  "scuola": "I.C. Via Fabiola",
+  "codice": "RMIC8FV00P",
+  "comune": "Roma",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": "2026-11-13",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 41.8835,
+  "lon": 12.4619
+ },
+ {
+  "id": "48c41a422542915c",
+  "titolo": "Interpello Classe di Concorso ADEE",
+  "link": "https://www.icviafabiola.edu.it/categoria/le-circolari/3940/interpello-classe-di-concorso-adee/",
+  "pagina_albo": "https://www.icviafabiola.edu.it/",
+  "scuola": "I.C. Via Fabiola",
+  "codice": "RMIC8FV00P",
+  "comune": "Roma",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": "2026-11-13",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 41.8835,
+  "lon": 12.4619
  },
  {
   "id": "8801da8a9b2de207",
@@ -15507,6 +15264,30 @@
   "lon": 10.2255
  },
  {
+  "id": "fcf12ab479d1acb5",
+  "titolo": "Interpello ATA - Assistente Tecnico AR16",
+  "link": "https://www.liceoscientificogalilei.edu.it/categoria/le-notizie/2602/interpello-ata-assistente-tecnico-ar16/",
+  "pagina_albo": "https://www.liceoscientificogalilei.edu.it/",
+  "scuola": "Galilei - Civitavecchia",
+  "codice": "RMPS130006",
+  "comune": "Civitavecchia",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": "2026-10-29",
+  "classi": [
+   "AR16",
+   "AR16",
+   "AR16"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "Assistente tecnico",
+  "trovato_il": "2026-12-20",
+  "lat": 42.1163,
+  "lon": 11.8107
+ },
+ {
   "id": "10b6c0355af2b927",
   "titolo": "Interpello nazionale per supplenza temporanea Cdc A044",
   "link": "https://www.modugno.edu.it/2026/11/13/interpello-nazionale-per-supplenza-temporanea-cdc-a044/",
@@ -15755,54 +15536,6 @@
   "assente_dal": "2026-12-26"
  },
  {
-  "id": "272bec3ea36284b4",
-  "titolo": "Interpello Classe di Concorso ADEE",
-  "link": "https://www.icviafabiola.edu.it/categoria/news/3940/interpello-classe-di-concorso-adee/",
-  "pagina_albo": "https://www.icviafabiola.edu.it/",
-  "scuola": "I.C. Via Fabiola",
-  "codice": "RMIC8FV00P",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": "2026-11-13",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 41.8835,
-  "lon": 12.4619
- },
- {
-  "id": "48c41a422542915c",
-  "titolo": "Interpello Classe di Concorso ADEE",
-  "link": "https://www.icviafabiola.edu.it/categoria/le-circolari/3940/interpello-classe-di-concorso-adee/",
-  "pagina_albo": "https://www.icviafabiola.edu.it/",
-  "scuola": "I.C. Via Fabiola",
-  "codice": "RMIC8FV00P",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": "2026-11-13",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 41.8835,
-  "lon": 12.4619
- },
- {
   "id": "37fe4ba33e79c7c2",
   "titolo": "Interpello supplenza breve scuola primaria posto comune",
   "link": "https://iclodidue.edu.it/2026/11/09/interpello-supplenza-breve-scuola-primaria-posto-comune/",
@@ -15987,52 +15720,6 @@
   "assente_dal": "2026-12-26"
  },
  {
-  "id": "fcf12ab479d1acb5",
-  "titolo": "Interpello ATA - Assistente Tecnico AR16",
-  "link": "https://www.liceoscientificogalilei.edu.it/categoria/le-notizie/2602/interpello-ata-assistente-tecnico-ar16/",
-  "pagina_albo": "https://www.liceoscientificogalilei.edu.it/",
-  "scuola": "Galilei - Civitavecchia",
-  "codice": "RMPS130006",
-  "comune": "Civitavecchia",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": "2026-10-29",
-  "classi": [
-   "AR16",
-   "AR16",
-   "AR16"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "Assistente tecnico",
-  "trovato_il": "2026-12-20",
-  "lat": 42.1163,
-  "lon": 11.8107
- },
- {
-  "id": "650d6e1d793ebade",
-  "titolo": "Decreto incarico interpello scuola primaria",
-  "link": "https://www.icscastelvolturnocentro.edu.it/categoria/le-circolari/3838/decreto-incarico-interpello-scuola-primaria/",
-  "pagina_albo": "https://www.icscastelvolturnocentro.edu.it/",
-  "scuola": "Castel Volturno Centro",
-  "codice": "CEIC88000X",
-  "comune": "Castel Volturno",
-  "provincia": "Caserta",
-  "regione": "Campania",
-  "data_atto": "2026-11-17",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 41.0254,
-  "lon": 13.9718
- },
- {
   "id": "8a2ed52414ba2f11",
   "titolo": "REGOLAMENTO PER INTERPELLO AI FINI DEL CONFERIMENTO DI SUPPLENZE BREVI E TEMPORANEE AI SENSI DELL’O.M. 27/2026 Approvato con delibera n. 16 del Consiglio di Istituto del 15-12-2026",
   "link": "https://www.iccarduccigramsci.edu.it/la-scuola/regolamenti-di-istituto/907-regolamento-per-interpello-ai-fini-del-conferimento-di-supplenze-brevi-e-temporanee-ai-sensi-dell-o-m-27-2026-approvato-con-delibera-n-16-del-consiglio-di-istituto-del-15-12-2026",
@@ -16051,56 +15738,6 @@
   "trovato_il": "2026-12-20",
   "lat": 38.0764,
   "lon": 13.4973,
-  "assente_dal": "2026-12-26"
- },
- {
-  "id": "e424321c4a5ab292",
-  "titolo": "INTERPELLO EEEE Conferimento di una supplenza per la classe di concorso \"Insegnante posto comune scuola Primaria\" Cosimo Iacoviello Docente 0",
-  "link": "https://istitutogriselli.edu.it/interpello-eeee-2/",
-  "pagina_albo": "https://istitutogriselli.edu.it/",
-  "scuola": "I.C. Griselli Montescudaio",
-  "codice": "PIIC823008",
-  "comune": "Montescudaio",
-  "provincia": "Pisa",
-  "regione": "Toscana",
-  "data_atto": null,
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 43.3303,
-  "lon": 10.5921,
-  "assente_dal": "2026-12-26"
- },
- {
-  "id": "151cc3274a9676b8",
-  "titolo": "INTERPELLO EEEE Conferimento di una supplenza per la classe di concorso \"Insegnante posto comune scuola Primaria\" Cosimo Iacoviello Docente 0",
-  "link": "https://istitutogriselli.edu.it/author/cosimo-iacoviello/",
-  "pagina_albo": "https://istitutogriselli.edu.it/",
-  "scuola": "I.C. Griselli Montescudaio",
-  "codice": "PIIC823008",
-  "comune": "Montescudaio",
-  "provincia": "Pisa",
-  "regione": "Toscana",
-  "data_atto": null,
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 43.3303,
-  "lon": 10.5921,
   "assente_dal": "2026-12-26"
  },
  {
@@ -19730,7 +19367,7 @@
  },
  {
   "id": "de736cb7e343f4dc",
-  "titolo": "Docenti , In primo piano , Interpelli 12/11/2026 IC MORATTI BONOMI: Interpello c.d.c. EEEE – sede Monzone timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2464 Download Anteprima timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2464 Downl",
+  "titolo": "Docenti , In primo piano , Interpelli 12/11/2026 IC MORATTI BONOMI: Interpello c.d.c. EEEE – sede Monzone timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2465 Download Anteprima timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2465 Downl",
   "link": "https://www.ustms.it/ic-moratti-bonomi-interpello-c-d-c-eeee-sede-monzone/",
   "pagina_albo": "https://www.ustms.it/category/docenti/interpelli/",
   "scuola": "Ufficio scolastico di Massa-Carrara",
@@ -22704,48 +22341,6 @@
   "trovato_il": "2026-12-20"
  },
  {
-  "id": "479bab54557b79d6",
-  "titolo": "INTERPELLO Lingua Inglese",
-  "link": "https://www.ustlecce.it/index.php/interpelli/file/3934-interpello-per-supplenza-per-l-insegnamento-della-lingua-inglese-nella-scuola-primaria",
-  "pagina_albo": "https://www.ustlecce.it/index.php/interpelli",
-  "scuola": "Ufficio scolastico di Lecce",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lecce",
-  "regione": "Puglia",
-  "data_atto": null,
-  "fonte": "USP",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "29940414778b914e",
-  "titolo": "Interpello – Selezione personale docente Scuola Primaria",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-c-casalpusterlengo-49",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-09",
-  "fonte": "USP",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "assente_dal": "2026-12-24"
- },
- {
   "id": "d18080498c9f2900",
   "titolo": "Docenti: interpello classe di concorso A027 Matematica e Fisica – Liceo Statale “Volta Fellini” di Riccione (RN)",
   "link": "https://rn.istruzioneer.gov.it/2026/12/21/docenti-interpello-classe-di-concorso-a027-matematica-e-fisica-liceo-statale-volta-fellini-di-riccione/",
@@ -23292,6 +22887,28 @@
   "lon": 12.7372
  },
  {
+  "id": "05f59e3bc4d607fd",
+  "titolo": "Si comunica che, con riferimento all’interpello per supplenze brevi inferiori a 10 giorni su posto comune della Scuola dell’Infanzia, pubblicato da questa Istituzione scolastica in data 1° ottobre 2026, lo stesso deve intendersi privo di efficacia. A causa di un problema tecnico relativo alla pubbli",
+  "link": "https://www.icsvia4novembre.edu.it/categoria/le-notizie/2080/avviso-relativo-all-interpello-per-supplenze-brevi-scuola-dell-infanzia/",
+  "pagina_albo": "https://www.icsvia4novembre.edu.it/",
+  "scuola": "I.C. Via Iv Novembre",
+  "codice": "MIIC8FL00E",
+  "comune": "Cornaredo",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-21",
+  "lat": 45.4916,
+  "lon": 9.0236
+ },
+ {
   "id": "bc3e3e6557a39b53",
   "titolo": "Interpello A041 NEWS",
   "link": "https://www.manzoni.edu.it/pagine/interpello-a041",
@@ -23378,28 +22995,6 @@
   "trovato_il": "2026-12-21",
   "lat": 44.9421,
   "lon": 12.2563
- },
- {
-  "id": "05f59e3bc4d607fd",
-  "titolo": "Si comunica che, con riferimento all’interpello per supplenze brevi inferiori a 10 giorni su posto comune della Scuola dell’Infanzia, pubblicato da questa Istituzione scolastica in data 1° ottobre 2026, lo stesso deve intendersi privo di efficacia. A causa di un problema tecnico relativo alla pubbli",
-  "link": "https://www.icsvia4novembre.edu.it/categoria/le-notizie/2080/avviso-relativo-all-interpello-per-supplenze-brevi-scuola-dell-infanzia/",
-  "pagina_albo": "https://www.icsvia4novembre.edu.it/",
-  "scuola": "I.C. Via Iv Novembre",
-  "codice": "MIIC8FL00E",
-  "comune": "Cornaredo",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-21",
-  "lat": 45.4916,
-  "lon": 9.0236
  },
  {
   "id": "4f77094130a4e05b",
@@ -24684,29 +24279,6 @@
   "assente_dal": "2026-12-26"
  },
  {
-  "id": "b14419cc3bcd09b6",
-  "titolo": "Interpello per per supplenza scuola INFANZIA per 12 ore sostegno fino al 30/06/2027 VII - PERSONALE 0034383 09-12-2026 09-12-2026 24-12-2026",
-  "link": "https://nuvola.madisoft.it/bacheca-digitale/11461/documento/MOIC809003",
-  "pagina_albo": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MOIC809003/1/IN_PUBBLICAZIONE/0/show",
-  "scuola": "I.C. Guinizelli - Castelfranco",
-  "codice": "MOIC809003",
-  "comune": "Castelfranco Emilia",
-  "provincia": "Modena",
-  "regione": "Emilia Romagna",
-  "data_atto": "2027-06-30",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-22",
-  "lat": 44.5981,
-  "lon": 11.0731,
-  "assente_dal": "2026-12-24"
- },
- {
   "id": "92fa674dba5fab20",
   "titolo": "INTERPELLO PER LA COPERTURA DEL POSTO DI D.S.G.A. VACANTE PRESSO L’ISTITUTO DI ISTRUZIONE SUPERIORE “G.B. IMPALLOMENI” DI MILAZZO (MEIS00200X) – A.S. 2026/2027 DAL 21/12/2026 AL 31/08/2027.",
   "link": "https://www.istruzionepiemonte.it/torino/2026/12/22/interpello-per-la-copertura-del-posto-di-d-s-g-a-vacante-presso-listituto-di-istruzione-superiore-g-b-impallomeni-di-milazzo-meis00200x-a-s-2026-2027-dal-21-12-2026-a/",
@@ -25555,90 +25127,6 @@
   "assente_dal": "2026-12-26"
  },
  {
-  "id": "df04a9fb431370d1",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODA1NzAxNiwibmJmIjoxNzk4MDU3MDE2LCJleHAiOjE3OTgwNTg4MTYsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.KYpmdTrL3m7XxzQOJMHrdBhd726I3X7uvktxcXC4AIA",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "1cb21c85116d222b",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODA1NzAyMCwibmJmIjoxNzk4MDU3MDIwLCJleHAiOjE3OTgwNTg4MjAsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.5oP4Hd4MLKl5Z4Zr4s-rjwtG_EswLjbQNQ6ekJ7E6N8",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "2c73f5f514c7ae03",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODA2MzA5MCwibmJmIjoxNzk4MDYzMDkwLCJleHAiOjE3OTgwNjQ4OTAsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.tSPdaen9hZ5zPyjlDWRNdiOKUDHByrDXrwkSCEJ-80U",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "af7131fcd3b05b23",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODA2MzA5MiwibmJmIjoxNzk4MDYzMDkyLCJleHAiOjE3OTgwNjQ4OTIsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.dy3JVVJtr3LY4J8-n9tKMOjZIz76avESmdW5-3-6nkQ",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
   "id": "2b93742687f917a6",
   "titolo": "RIPUBBLICAZIONE Interpello Nazionale – I.C. ”Don Milani Leopardi” di Potenza (PZ) – insegnamento Scuola Primaria – Sostegno ADEE: supplenza per n.24 ore dal 07/01/2027 al 20/01/2027. Il presente interpello annulla e sostituisce …",
   "link": "https://www.istruzionepiemonte.it/biella/ripubblicazione-interpello-nazionale-i-c-don-milani-leopardi-di-potenza-pz-insegnamento-scuola-primaria-sostegno-adee-supplenza-per-n-24-ore-dal-07-01-2027-al-20-01-2027-il-presente/",
@@ -26060,28 +25548,6 @@
   "lon": 9.2425
  },
  {
-  "id": "858c11f6e4bbffb5",
-  "titolo": "Interpello – Docente Scuola Primaria",
-  "link": "https://www.mim.gov.it/web/lodi/-/i-c-casalpusterlengo-51",
-  "pagina_albo": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-  "scuola": "Ufficio scolastico di Lodi",
-  "codice": "",
-  "comune": "",
-  "provincia": "Cremona",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-23",
-  "fonte": "USP",
-  "classi": [
-   "AS2B"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "assente_dal": "2026-12-24"
- },
- {
   "id": "77464b8bb7033e0d",
   "titolo": "INTERPELLO PER 11 ORE + 1 PROGRAMMAZIONE PRIMARIA DAL 28-09-2026 AL 30-06-2027 VII - PERSONALE 0002345 25-09-2026 22-10-2026 22-10-2027",
   "link": "https://nuvola.madisoft.it/bacheca-digitale/3679/documento/BOMM365005",
@@ -26216,6 +25682,28 @@
   "lon": 12.0875
  },
  {
+  "id": "ac5ce694f64e6322",
+  "titolo": "interpello supplenze primaria",
+  "link": "https://www.icgiovannipaoloii.edu.it/argomento/interpello-supplenze-primaria/",
+  "pagina_albo": "https://www.icgiovannipaoloii.edu.it/",
+  "scuola": "I.C.Giovanni Paolo Ii",
+  "codice": "RMIC841006",
+  "comune": "Roma",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-24",
+  "lat": 41.8835,
+  "lon": 12.4619
+ },
+ {
   "id": "baaa8b4fabfee6e9",
   "titolo": "Interpello Nazionale per selezione personale docente Scuola Primaria Sostegno EH",
   "link": "https://www.icrosminialighieri.edu.it/interpello-nazionale-per-selezione-personale-docente-scuola-primaria-sostegno-eh/",
@@ -26328,6 +25816,26 @@
   "lon": 9.1734
  },
  {
+  "id": "8e1032fd3057f3b9",
+  "titolo": "Interpelli Elenco interpelli del personale docente e personale ATA",
+  "link": "https://www.itealberti.edu.it/servizio/interpelli/",
+  "pagina_albo": "https://www.itealberti.edu.it/",
+  "scuola": "Leon Battista Alberti",
+  "codice": "VETD030001",
+  "comune": "San Dona' Di Piave",
+  "provincia": "Venezia",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "ATA",
+  "trovato_il": "2026-12-24",
+  "lat": 45.6273,
+  "lon": 12.5971
+ },
+ {
   "id": "3f61dd0100af6dab",
   "titolo": "Interpello A041 Scienze e tecnologie informatiche dal 07/01/2027 al 08/06/2027 Dettagli",
   "link": "https://web.spaggiari.eu/sdg2/Interpelli/PDLS0001/117abf1d-b5fe-470a-86b5-50c69d1027e4",
@@ -26366,48 +25874,6 @@
   "trovato_il": "2026-12-24",
   "lat": 45.4394,
   "lon": 8.6154
- },
- {
-  "id": "8e1032fd3057f3b9",
-  "titolo": "Interpelli Elenco interpelli del personale docente e personale ATA",
-  "link": "https://www.itealberti.edu.it/servizio/interpelli/",
-  "pagina_albo": "https://www.itealberti.edu.it/",
-  "scuola": "Leon Battista Alberti",
-  "codice": "VETD030001",
-  "comune": "San Dona' Di Piave",
-  "provincia": "Venezia",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "ATA",
-  "trovato_il": "2026-12-24",
-  "lat": 45.6273,
-  "lon": 12.5971
- },
- {
-  "id": "ac5ce694f64e6322",
-  "titolo": "interpello supplenze primaria",
-  "link": "https://www.icgiovannipaoloii.edu.it/argomento/interpello-supplenze-primaria/",
-  "pagina_albo": "https://www.icgiovannipaoloii.edu.it/",
-  "scuola": "I.C.Giovanni Paolo Ii",
-  "codice": "RMIC841006",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 41.8835,
-  "lon": 12.4619
  },
  {
   "id": "c720846361b09cda",
@@ -26450,258 +25916,6 @@
   "lat": 45.4442,
   "lon": 10.7403,
   "assente_dal": "2026-12-25"
- },
- {
-  "id": "1b20f9325e4995ab",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODEyODU3NiwibmJmIjoxNzk4MTI4NTc2LCJleHAiOjE3OTgxMzAzNzYsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.LlT5mQ3ZrZGwJhw389VA1Blo1KbEU-FOmSSyuaSWGsw",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "4c83fa5535d13cee",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODEyODU4MCwibmJmIjoxNzk4MTI4NTgwLCJleHAiOjE3OTgxMzAzODAsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.3SpW9LJ78dpsQpJeHB6b36FrjWblhAtDx-YM3b1HmBA",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "f1671d12e83ee4dd",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODEzMTEzNiwibmJmIjoxNzk4MTMxMTM2LCJleHAiOjE3OTgxMzI5MzYsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.lsICse2XV5SFFUcUWVCgAXlbDfWcaUKKhxB6dKso1e8",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "88d3ccb6cdb9fbd5",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODEzMTEzNywibmJmIjoxNzk4MTMxMTM3LCJleHAiOjE3OTgxMzI5MzcsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.KjbUG8XdYWD9Dh8ZRQwxuMqmAhWozNSIVlshqAb89Pk",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "c191ed13e2e9e8ad",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODEyMDMyOCwibmJmIjoxNzk4MTIwMzI4LCJleHAiOjE3OTgxMjIxMjgsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.XDqvkOFavo9NqBJejPSg2YsR6pO-XTJLQVajDqGqefU",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "cf4f11065b1ee877",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODEyMDMyOSwibmJmIjoxNzk4MTIwMzI5LCJleHAiOjE3OTgxMjIxMjksImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ._wTjk4ecaey6rWMRRPnAIavLw6JdQTRLLvoXXsX-4v8",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "1d5b79dda8343220",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODEwOTU1OCwibmJmIjoxNzk4MTA5NTU4LCJleHAiOjE3OTgxMTEzNTgsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.LAFWCYgkHVY8bJoajkoi3r99xCA8UlvOWTaOdaOLrfk",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "18dbe0aa2c5ffd8b",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODEwOTU1OSwibmJmIjoxNzk4MTA5NTU5LCJleHAiOjE3OTgxMTEzNTksImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.DY1HLnetcXtJePnEqmZ9RMrKusxIU2-CSjV2ykDmu7A",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "2acdfa31ef819f07",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODA5Nzc3MSwibmJmIjoxNzk4MDk3NzcxLCJleHAiOjE3OTgwOTk1NzEsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.2zmJ2K2Jm_MHE3v4GR0MQJlKnzcP57ZzJfNe2jnUABY",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "838d29d1f613f39a",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODA5Nzc3NSwibmJmIjoxNzk4MDk3Nzc1LCJleHAiOjE3OTgwOTk1NzUsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.zkDxNqK_v_DVg9F4VAnRMGzfBev01V6IkpFcLGE62BY",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "69217b9fcb9d866d",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODA2OTAzMywibmJmIjoxNzk4MDY5MDMzLCJleHAiOjE3OTgwNzA4MzMsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.jCjxyXyYanR7n4hXPDcvl_SwZ5U-qLGsTKHCY6-Xxmw",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
- },
- {
-  "id": "1047afe29ec8099a",
-  "titolo": "Chiusura interpello del 21.12.2026 prot.",
-  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODA2OTAzNSwibmJmIjoxNzk4MDY5MDM1LCJleHAiOjE3OTgwNzA4MzUsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.T4NbESGck_koOkErXUpYUT3JaC0MmXwTUxoUqXG0v-c",
-  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
-  "scuola": "IC Castelnuovo Del Garda",
-  "codice": "VRIC837002",
-  "comune": "Castelnuovo Del Garda",
-  "provincia": "Verona",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 45.4442,
-  "lon": 10.7403,
-  "assente_dal": "2026-12-24"
  },
  {
   "id": "6f339908ceb4b775",
@@ -27733,7 +26947,8 @@
   "ata": null,
   "trovato_il": "2026-12-26",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-27"
  },
  {
   "id": "93058f438aa57f64",
@@ -27753,7 +26968,8 @@
   "ata": null,
   "trovato_il": "2026-12-26",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-27"
  },
  {
   "id": "99bdc8d3fa2869ae",
@@ -27945,51 +27161,43 @@
   "trovato_il": "2026-12-26"
  },
  {
-  "id": "571aa4368d6ebda7",
-  "titolo": "Interpello A038 Scienze e tecnologie delle costruzioni aeronautiche – cattedra interna, annuale fino al 31 agosto",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4323",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
-  "scuola": "C. Grassi",
-  "codice": "TOTF14000A",
-  "comune": "Torino",
-  "provincia": "Torino",
-  "regione": "Piemonte",
+  "id": "042f5a5674718546",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODM1NzkzMywibmJmIjoxNzk4MzU3OTMzLCJleHAiOjE3OTgzNTk3MzMsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.Xino2CMNhez30cQ_dOLnOwQmMEwd5d_2expa5QyrbG8",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
   "data_atto": null,
-  "fonte": "USP",
-  "classi": [
-   "A038"
-  ],
+  "classi": [],
   "sostegno": false,
   "gradi": [],
   "scadenza": null,
   "ata": null,
-  "trovato_il": "2026-12-26",
-  "lat": 45.0717,
-  "lon": 7.6781
+  "trovato_il": "2026-12-27",
+  "lat": 45.4442,
+  "lon": 10.7403
  },
  {
-  "id": "a36fab83e4aa49c8",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 10/06/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=3829",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vb.php",
-  "scuola": "IC \"Valtoce\"",
-  "codice": "VBIC80600V",
-  "comune": "Vogogna",
-  "provincia": "Verbano-Cusio-Ossola",
-  "regione": "Piemonte",
-  "data_atto": "2026-10-29",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
+  "id": "cefbfae973b88357",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODM1NzkzNCwibmJmIjoxNzk4MzU3OTM0LCJleHAiOjE3OTgzNTk3MzQsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.r38GuWAkcZGvfEjMOV9cLklOwLH5CpBuMrX7vBv0x6k",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
   "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
+  "gradi": [],
   "scadenza": null,
   "ata": null,
-  "trovato_il": "2026-12-26",
-  "lat": 46.0222,
-  "lon": 8.298
+  "trovato_il": "2026-12-27",
+  "lat": 45.4442,
+  "lon": 10.7403
  }
 ]

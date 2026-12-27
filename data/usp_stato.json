@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -477,7 +477,7 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 37
+  "interpelli": 32
  },
  {
   "provincia": "Bari",
@@ -645,7 +645,7 @@
   "provincia": "Nuoro",
   "url": "https://www.mim.gov.it/web/nuoro/interpelli",
   "esito": "ok",
-  "interpelli": 228
+  "interpelli": 225
  },
  {
   "provincia": "Oristano",
