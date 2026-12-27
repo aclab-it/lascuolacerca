@@ -182,8 +182,8 @@
  {
   "provincia": "L'Aquila",
   "url": "https://lnx.csalaquila.it/wp/category/interpelli/",
-  "esito": "indirizzo inesistente o sito spento",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 5
  },
  {
   "provincia": "La Spezia",
@@ -194,7 +194,7 @@
  {
   "provincia": "Latina",
   "url": "https://lnx.csalatina.it/jclub/",
-  "esito": "indirizzo inesistente o sito spento",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 0
  },
  {
   "provincia": "Macerata",
@@ -494,8 +494,8 @@
  {
   "provincia": "L'Aquila",
   "url": "https://lnx.csalaquila.it/wp/category/interpelli-nazionali/",
-  "esito": "indirizzo inesistente o sito spento",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 11
  },
  {
   "provincia": "Teramo",
@@ -693,7 +693,7 @@
   "provincia": "Lucca",
   "url": "https://ustlucca.it/category/interpelli/",
   "esito": "ok",
-  "interpelli": 10
+  "interpelli": 0
  },
  {
   "provincia": "Massa-Carrara",
