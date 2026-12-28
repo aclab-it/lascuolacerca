@@ -248,7 +248,7 @@
 "visto": "2026-12-21"
 },
 "https://convittonovara.edu.it/": {
-"codice": "NOMM00800G",
+"codice": "NOPS07000Q",
 "comune": "Novara",
 "nome": "\"Carlo Alberto\"",
 "provincia": "Novara",
@@ -469,7 +469,7 @@
 "nome": "IC Via Adua-Seveso",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-27"
+"visto": "2026-12-28"
 },
 "https://icalbavilla.edu.it/": {
 "codice": "COIC816005",
@@ -1879,6 +1879,22 @@
 "regione": "Toscana",
 "visto": "2026-12-28"
 },
+"https://istitutodeandre.edu.it/index.php/bacheca-sindacale/": {
+"codice": "PIIC83900T",
+"comune": "Cascina",
+"nome": "I.C. De Andre' S. Frediano",
+"provincia": "Pisa",
+"regione": "Toscana",
+"visto": "2026-12-28"
+},
+"https://istitutodeandre.edu.it/index.php/tipologia-documento/albo-online/": {
+"codice": "PIIC83900T",
+"comune": "Cascina",
+"nome": "I.C. De Andre' S. Frediano",
+"provincia": "Pisa",
+"regione": "Toscana",
+"visto": "2026-12-28"
+},
 "https://istitutogriselli.edu.it/": {
 "codice": "PIIC823008",
 "comune": "Montescudaio",
@@ -2448,17 +2464,17 @@
 "visto": "2026-12-28"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/1/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-28"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-28"
@@ -2888,9 +2904,9 @@
 "visto": "2026-12-28"
 },
 "https://www.comprensivo2poggibonsi.edu.it/": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Casole D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2026-12-28"
@@ -3184,25 +3200,25 @@
 "visto": "2026-12-28"
 },
 "https://www.convittocanopoleno.edu.it/": {
-"codice": "SSMM05400A",
+"codice": "SSVC010009",
 "comune": "Sassari",
-"nome": "Sassari S.M. Convitto Canopolen",
+"nome": "Canopoleno",
 "provincia": "Sassari",
 "regione": "Sardegna",
 "visto": "2026-12-28"
 },
 "https://www.convittocolletta.edu.it/": {
-"codice": "AVVC01000E",
+"codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-28"
 },
 "https://www.convittocolletta.edu.it/category/avvisi/": {
-"codice": "AVVC01000E",
+"codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-28"
@@ -5119,6 +5135,22 @@
 "regione": "Sardegna",
 "visto": "2026-12-23"
 },
+"https://www.icorosei.edu.it/argomento/albo-sindacale/": {
+"codice": "NUIC877006",
+"comune": "Orosei",
+"nome": "Orosei - \"G.A. Muggianu\"",
+"provincia": "Nuoro",
+"regione": "Sardegna",
+"visto": "2026-12-28"
+},
+"https://www.icorosei.edu.it/argomento/gare-sportive/": {
+"codice": "NUIC877006",
+"comune": "Orosei",
+"nome": "Orosei - \"G.A. Muggianu\"",
+"provincia": "Nuoro",
+"regione": "Sardegna",
+"visto": "2026-12-28"
+},
 "https://www.icovest2brescia.edu.it/novita/albo-pretorio": {
 "codice": "BSIC886005",
 "comune": "Brescia",
@@ -6320,34 +6352,34 @@
 "visto": "2026-12-28"
 },
 "https://www.iisfloriani.edu.it/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-28"
 },
 "https://www.iisfloriani.edu.it/albo-pretorio/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-28"
 },
 "https://www.iisfloriani.edu.it/novita/bacheca-sindacale/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-28"
 },
 "https://www.iisfloriani.edu.it/tipologia-articolo/pon-fse-fesr-pnrr/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2026-12-28"
 },
@@ -6488,17 +6520,17 @@
 "visto": "2026-12-28"
 },
 "https://www.ioleonardodavinci.it/": {
-"codice": "VTIC818007",
-"comune": "San Lorenzo Nuovo",
-"nome": "I.C. Acquapendente",
+"codice": "VTIS01100L",
+"comune": "Acquapendente",
+"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-28"
 },
 "https://www.ioleonardodavinci.it/albo-sindacale/": {
-"codice": "VTIC818007",
-"comune": "San Lorenzo Nuovo",
-"nome": "I.C. Acquapendente",
+"codice": "VTIS01100L",
+"comune": "Acquapendente",
+"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2026-12-28"
@@ -6992,7 +7024,7 @@
 "visto": "2026-12-03"
 },
 "https://www.istitutodelasalle.it/": {
-"codice": "BATD665005",
+"codice": "BAPS035008",
 "comune": "Santeramo In Colle",
 "nome": "San Giovanni Battista De La Salle",
 "provincia": "Bari",
@@ -7512,9 +7544,9 @@
 "visto": "2026-12-28"
 },
 "https://www.luigidellerba.edu.it/": {
-"codice": "BAIS07900L",
-"comune": "Castellana Grotte",
-"nome": "I.I.S.S. \"Luigi Dell'Erba\"",
+"codice": "BAIS08600Q",
+"comune": "Bari",
+"nome": "I.I.S.S. \"G.Cesare-D. Romanazzi\"",
 "provincia": "Bari",
 "regione": "Puglia",
 "visto": "2026-12-28"
@@ -7576,11 +7608,11 @@
 "visto": "2026-12-22"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "NAIC8GH00T",
-"comune": "Marano Di Napoli",
-"nome": "I.C. S.Rocco - D'Azeglio",
-"provincia": "Napoli",
-"regione": "Campania",
+"codice": "VAIC852002",
+"comune": "Origgio",
+"nome": "I.C. Uboldo \" Manzoni\"",
+"provincia": "Varese",
+"regione": "Lombardia",
 "visto": "2026-12-28"
 },
 "https://www.modugno.edu.it/": {
@@ -7688,12 +7720,12 @@
 "visto": "2026-12-28"
 },
 "https://www.polocelli.edu.it": {
-"codice": "PSRH02000X",
-"comune": "Pesaro",
-"nome": "IPSSAR \"S.Marta\"",
+"codice": "PSIS00400V",
+"comune": "Piobbico",
+"nome": "Omnicomprensivo Celli-Michelini Tocci",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
-"visto": "2026-12-27"
+"visto": "2026-12-28"
 },
 "https://www.polocelli.edu.it/": {
 "codice": "PSIC83500A",
@@ -7712,9 +7744,9 @@
 "visto": "2026-12-28"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VARFIU5007",
+"codice": "VATN01500A",
 "comune": "Saronno",
-"nome": "Istituto Professionale Settore Servizi \"Prealpi\"",
+"nome": "Prealpi",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-28"
@@ -7856,9 +7888,9 @@
 "visto": "2026-12-11"
 },
 "https://www.scuolesantateresa.it/": {
-"codice": "PI1E00300B",
+"codice": "PI1A033009",
 "comune": "Cascina",
-"nome": "Scuola Elementare Santa Teresa",
+"nome": "Scuola Materna Santa Teresa Cif",
 "provincia": "Pisa",
 "regione": "Toscana",
 "visto": "2026-12-28"
