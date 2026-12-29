@@ -47,7 +47,8 @@
   "trovato_il": "2026-12-28",
   "scadenza_da": "documento",
   "lat": 44.5277,
-  "lon": 10.4897
+  "lon": 10.4897,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "ecc89337438665bc",
@@ -355,31 +356,6 @@
   "lon": 9.1485
  },
  {
-  "id": "993016914af98510",
-  "titolo": "Interpello per supplenza su posto di sostegno - scuola primaria. Scadenza: 30/12/2026",
-  "link": "https://www.mim.gov.it/web/monza-brianza/-/interpello-per-supplenza-su-posto-di-sostegno-scuola-primaria-244",
-  "pagina_albo": "https://www.mim.gov.it/web/monza-brianza/interpelli-ricerca-supplenti",
-  "scuola": "IC \"DON RINALDO BERETTA\" - GIUSSANO",
-  "codice": "",
-  "comune": "Giussano",
-  "provincia": "Monza E Della Brianza",
-  "regione": "Lombardia",
-  "data_atto": "2026-12-28",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-30",
-  "ata": null,
-  "trovato_il": "2026-12-28",
-  "lat": 45.6935,
-  "lon": 9.211
- },
- {
   "id": "2d3c71618611e88e",
   "titolo": "Interpello per supplenza su posto comune - scuola primaria. Scadenza: 30/12/2026",
   "link": "https://www.mim.gov.it/web/monza-brianza/-/interpello-per-supplenza-su-posto-comune-scuola-primaria-285",
@@ -428,6 +404,32 @@
   "trovato_il": "2026-12-28",
   "lat": 45.601,
   "lon": 9.1213
+ },
+ {
+  "id": "993016914af98510",
+  "titolo": "Interpello per supplenza su posto di sostegno - scuola primaria. Scadenza: 30/12/2026",
+  "link": "https://www.mim.gov.it/web/monza-brianza/-/interpello-per-supplenza-su-posto-di-sostegno-scuola-primaria-244",
+  "pagina_albo": "https://www.mim.gov.it/web/monza-brianza/interpelli-ricerca-supplenti",
+  "scuola": "IC \"DON RINALDO BERETTA\" - GIUSSANO",
+  "codice": "",
+  "comune": "Giussano",
+  "provincia": "Monza E Della Brianza",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-28",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2026-12-30",
+  "ata": null,
+  "trovato_il": "2026-12-28",
+  "lat": 45.6935,
+  "lon": 9.211,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "8c76e59d39a18603",
@@ -542,56 +544,6 @@
   "trovato_il": "2026-12-20"
  },
  {
-  "id": "76da6c7d617d8ace",
-  "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=165",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_bi.php",
-  "scuola": "IC Biella Iii",
-  "codice": "BIIC81300G",
-  "comune": "Biella",
-  "provincia": "Biella",
-  "regione": "Piemonte",
-  "data_atto": "2026-09-09",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2026-12-31",
-  "ata": null,
-  "trovato_il": "2026-12-27",
-  "lat": 45.5925,
-  "lon": 8.02
- },
- {
-  "id": "0d38c8aee86f7fe2",
-  "titolo": "Interpello Infanzia – cattedra interna, disponibile fino a 10 giorni",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=160",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_bi.php",
-  "scuola": "IC Biella Iii",
-  "codice": "BIIC81300G",
-  "comune": "Biella",
-  "provincia": "Biella",
-  "regione": "Piemonte",
-  "data_atto": "2026-09-09",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2026-12-31",
-  "ata": null,
-  "trovato_il": "2026-12-27",
-  "lat": 45.5925,
-  "lon": 8.02
- },
- {
   "id": "6f6ff93e20025bd9",
   "titolo": "IIS Ricasoli – Interpello nazionale supplenza cdc AS2B Lingue e culture straniere",
   "link": "https://www.uspsi.it/28-12-26-iis-ricasoli-interpello-nazionale-supplenza-cdc-as2b-lingue-e-culture-straniere/",
@@ -636,6 +588,31 @@
   "scadenza_da": "documento"
  },
  {
+  "id": "62eeee5123db9474",
+  "titolo": "Interpello per supplenza su posto di sostegno - scuola primaria. Scadenza: 03/01/2027",
+  "link": "https://www.mim.gov.it/web/monza-brianza/-/interpello-per-supplenza-su-posto-di-sostegno-scuola-primaria-245",
+  "pagina_albo": "https://www.mim.gov.it/web/monza-brianza/interpelli-ricerca-supplenti",
+  "scuola": "IC \"GIOVANNI XXIII\" - BESANA IN BRIANZA",
+  "codice": "",
+  "comune": "Besana In Brianza",
+  "provincia": "Monza E Della Brianza",
+  "regione": "Lombardia",
+  "data_atto": "2026-12-29",
+  "fonte": "USP",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": "2027-01-03",
+  "ata": null,
+  "trovato_il": "2026-12-29",
+  "lat": 45.6953,
+  "lon": 9.2736
+ },
+ {
   "id": "653e6de8c1517287",
   "titolo": "INTERPELLO GENERICO PER SUPPLENZE FINO A 10 GIORNI: AAAA ADAA EEEE ADEEE. Inizio candidature: 18/12/2026 ore 13:00 - Termine candidature: 04/01/27 ore 8:00",
   "link": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOqw4zigJkXw5gBwqQEWg%3d%3d",
@@ -660,7 +637,8 @@
   "ata": null,
   "trovato_il": "2026-12-18",
   "lat": 41.8835,
-  "lon": 12.4619
+  "lon": 12.4619,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "e0d989408b5c11c9",
@@ -954,7 +932,8 @@
   "trovato_il": "2026-12-28",
   "scadenza_da": "documento",
   "lat": 44.5277,
-  "lon": 10.4897
+  "lon": 10.4897,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "352b2439c9375e3b",
@@ -1025,6 +1004,31 @@
   "ata": null,
   "trovato_il": "2026-12-28",
   "scadenza_da": "documento"
+ },
+ {
+  "id": "9f8e9b4192c728db",
+  "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 11/01/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4930",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_to.php",
+  "scuola": "I.C. Parri/Vian - To",
+  "codice": "TOIC8BR003",
+  "comune": "Torino",
+  "provincia": "Torino",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-29",
+  "fonte": "USP",
+  "classi": [
+   "AAAA"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-01-04",
+  "ata": null,
+  "trovato_il": "2026-12-29",
+  "lat": 45.0717,
+  "lon": 7.6781
  },
  {
   "id": "96848a29d468d2e7",
@@ -4013,28 +4017,6 @@
   "lon": 8.1946
  },
  {
-  "id": "fa7d3c801ab85d6f",
-  "titolo": "Interpello per n. 1 POSTO fino al 30/06/2027 – Posto sostegno presso la scuola primaria",
-  "link": "https://iclodidue.edu.it/2026/11/04/interpello-per-n-1-posto-fino-al-30-06-2027-posto-sostegno-presso-la-scuola-primaria/",
-  "pagina_albo": "https://iclodidue.edu.it/",
-  "scuola": "I.C. Lodi Ii -G. Spezzaferri-",
-  "codice": "LOIC812009",
-  "comune": "Cavenago D'Adda",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2027-06-30",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-11-24",
-  "lat": 45.281,
-  "lon": 9.5925
- },
- {
   "id": "794c5f879682cf2b",
   "titolo": "N°2 INTERPELLO PER SUPPLENZA/E SU CLASSE DI CONCORSO POSTO COMUNE INFANZIA – 25 ORE SETTIMANALI AL 31/08/2027. 12-10-2026 REGISTRO PROTOCOLLO",
   "link": "https://nuvola.madisoft.it/bacheca-digitale/7468/documento/MOIC82700L/1",
@@ -4215,6 +4197,29 @@
   "trovato_il": "2026-11-24",
   "lat": 46.1406,
   "lon": 12.2192
+ },
+ {
+  "id": "fa7d3c801ab85d6f",
+  "titolo": "Interpello per n. 1 POSTO fino al 30/06/2027 – Posto sostegno presso la scuola primaria",
+  "link": "https://iclodidue.edu.it/2026/11/04/interpello-per-n-1-posto-fino-al-30-06-2027-posto-sostegno-presso-la-scuola-primaria/",
+  "pagina_albo": "https://iclodidue.edu.it/",
+  "scuola": "I.C. Lodi Ii -G. Spezzaferri-",
+  "codice": "LOIC812009",
+  "comune": "Cavenago D'Adda",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2027-06-30",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-11-24",
+  "lat": 45.281,
+  "lon": 9.5925,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "71328810211e3c65",
@@ -4601,7 +4606,8 @@
   "ata": null,
   "trovato_il": "2026-11-28",
   "lat": 44.4415,
-  "lon": 8.8927
+  "lon": 8.8927,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "47fc2b35365ac18a",
@@ -4911,6 +4917,28 @@
   "lon": 7.6781
  },
  {
+  "id": "f7b26d3e7efec815",
+  "titolo": "Servizi Web - Interpello - interpello per supplenza n. 1 posto comune scuola infanzia dal 11-12-2026 al 15-02-2027",
+  "link": "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/",
+  "pagina_albo": "https://www.icbasiano.edu.it/",
+  "scuola": "IC Basiano",
+  "codice": "MIIC8CK007",
+  "comune": "Basiano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": "2027-12-09",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 45.5811,
+  "lon": 9.4636
+ },
+ {
   "id": "6c940185425c1702",
   "titolo": "INTERPELLO SOSTEGNO PRIMARIA IN DEROGA (ADEE) 11H FINO AL 30/06/2027",
   "link": "https://www.icimprunetaprimolevi.edu.it/interpello-sostegno-primaria-in-deroga-adee-11h-fino-al-30-06-2027/",
@@ -4957,28 +4985,6 @@
   "trovato_il": "2026-12-09",
   "lat": 43.6971,
   "lon": 11.2465
- },
- {
-  "id": "f7b26d3e7efec815",
-  "titolo": "Servizi Web - Interpello - interpello per supplenza n. 1 posto comune scuola infanzia dal 11-12-2026 al 15-02-2027",
-  "link": "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/",
-  "pagina_albo": "https://www.icbasiano.edu.it/",
-  "scuola": "IC Basiano",
-  "codice": "MIIC8CK007",
-  "comune": "Basiano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": "2027-12-09",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 45.5811,
-  "lon": 9.4636
  },
  {
   "id": "b6a2cc856ddeb5ec",
@@ -5064,7 +5070,8 @@
   ],
   "scadenza": null,
   "ata": null,
-  "trovato_il": "2026-12-09"
+  "trovato_il": "2026-12-09",
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "f549551747db7248",
@@ -5264,28 +5271,6 @@
   "trovato_il": "2026-12-11"
  },
  {
-  "id": "fe7edc2f93607426",
-  "titolo": "Interpello per n. 1 POSTO fino al 30/06/2027 – Posto sostegno presso la scuola dell’infanzia di San Martino in strada (LO)",
-  "link": "https://iclodidue.edu.it/2026/11/04/interpello-per-n-1-posto-fino-al-30-06-2027-posto-sostegno-presso-la-scuola-dellinfanzia-di-san-martino-in-strada-lo/",
-  "pagina_albo": "https://iclodidue.edu.it/",
-  "scuola": "scuola dell’infanzia",
-  "codice": "LOIC812009",
-  "comune": "Cavenago D'Adda",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2027-06-30",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-13",
-  "lat": 45.281,
-  "lon": 9.5925
- },
- {
   "id": "3d313987af9511b5",
   "titolo": "Interpello per supplenza fino al 30/06/2027, spezzone di 6 ore, Classe di Concorso AJ56 Pianoforte",
   "link": "https://www.iccasteldisangro.it/interpello-per-supplenza-fino-al-30-06-2027-spezzone-di-6-ore-classe-di-concorso-aj56-pianoforte/",
@@ -5306,6 +5291,29 @@
   "trovato_il": "2026-12-13",
   "lat": 41.7817,
   "lon": 14.1204
+ },
+ {
+  "id": "fe7edc2f93607426",
+  "titolo": "Interpello per n. 1 POSTO fino al 30/06/2027 – Posto sostegno presso la scuola dell’infanzia di San Martino in strada (LO)",
+  "link": "https://iclodidue.edu.it/2026/11/04/interpello-per-n-1-posto-fino-al-30-06-2027-posto-sostegno-presso-la-scuola-dellinfanzia-di-san-martino-in-strada-lo/",
+  "pagina_albo": "https://iclodidue.edu.it/",
+  "scuola": "scuola dell’infanzia",
+  "codice": "LOIC812009",
+  "comune": "Cavenago D'Adda",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2027-06-30",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-13",
+  "lat": 45.281,
+  "lon": 9.5925,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "a55922ce14212ffd",
@@ -5664,7 +5672,7 @@
  },
  {
   "id": "657a36f1731338d1",
-  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 7106 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 174300 Tabella",
+  "titolo": "Docenti Interpelli Pubblicato: 27 Ottobre 2026 Visite: 7110 Interpello per supplenza Personale ATA - Profilo Operatore dei Servizi Agrari- OM n. 89/2024 - ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tutto... Docenti Interpelli Pubblicato: 23 Settembre 2026 Visite: 174408 Tabella",
   "link": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli#footer",
   "pagina_albo": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
   "scuola": "ISTITUTO STATALE ISTRUZIONE SUPERIORE A. VEGNI - CAPEZZINE Leggi tut",
@@ -6581,46 +6589,6 @@
   "assente_dal": "2026-12-28"
  },
  {
-  "id": "4c0365c132292df7",
-  "titolo": "Interpelli personale docente e personale ATA",
-  "link": "https://davinciripamonti.edu.it/servizio/interpelli-personale-docente-e-personale-ata/",
-  "pagina_albo": "http://davinciripamonti.edu.it/",
-  "scuola": "Leonardo Da Vinci - Ripamonti",
-  "codice": "COIS009006",
-  "comune": "Como",
-  "provincia": "Como",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "ATA",
-  "trovato_il": "2026-12-15",
-  "lat": 45.8046,
-  "lon": 9.0806
- },
- {
-  "id": "51c4967aeb43f792",
-  "titolo": "INTERPELLO DOCENTI E ATA",
-  "link": "https://icalbavilla.edu.it/servizio/interpello/",
-  "pagina_albo": "https://icalbavilla.edu.it/",
-  "scuola": "I.C. Albavilla",
-  "codice": "COIC816005",
-  "comune": "Albavilla",
-  "provincia": "Como",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "ATA",
-  "trovato_il": "2026-12-15",
-  "lat": 45.8091,
-  "lon": 9.1856
- },
- {
   "id": "bb28d32f347b8014",
   "titolo": "INTERPELLO a norma dell’art. 14, c. 22, O.M. 27/2026 - anno scolastico 2026/2027 – c.d.c A042 Scienze e tecnologie meccaniche NEWS",
   "link": "https://itstkennedy.edu.it/pagine/interpello-a-norma-dellart-14-c-22-om-272026---anno-scolastico-20262027--cdc-a042-scienze-e-tecnologie-meccaniche",
@@ -6683,26 +6651,6 @@
   "trovato_il": "2026-12-15",
   "lat": 45.4394,
   "lon": 8.6154
- },
- {
-  "id": "03cbcf8c397357d4",
-  "titolo": "Supplenze Interpello",
-  "link": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCssOrw4DFkxHDkQHCpAVV",
-  "pagina_albo": "https://www.icaspri.edu.it/",
-  "scuola": "Sottotenente Alfredo Aspri",
-  "codice": "LTIC85700L",
-  "comune": "Fondi",
-  "provincia": "Latina",
-  "regione": "Lazio",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 41.3359,
-  "lon": 13.4096
  },
  {
   "id": "f1fcd8bddd5dbaa6",
@@ -6770,28 +6718,6 @@
   "trovato_il": "2026-12-15",
   "lat": 41.0761,
   "lon": 15.1484
- },
- {
-  "id": "0e7ea3208f1b5bc1",
-  "titolo": "interpello supplenze infanzia",
-  "link": "https://www.icgiovannipaoloii.edu.it/argomento/interpello-supplenze-infanzia/",
-  "pagina_albo": "https://www.icgiovannipaoloii.edu.it/",
-  "scuola": "I.C.Giovanni Paolo Ii",
-  "codice": "RMIC841006",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-15",
-  "lat": 41.8835,
-  "lon": 12.4619
  },
  {
   "id": "341221786d105b77",
@@ -7078,6 +7004,89 @@
   "trovato_il": "2026-12-15",
   "lat": 45.7538,
   "lon": 7.0193
+ },
+ {
+  "id": "4c0365c132292df7",
+  "titolo": "Interpelli personale docente e personale ATA",
+  "link": "https://davinciripamonti.edu.it/servizio/interpelli-personale-docente-e-personale-ata/",
+  "pagina_albo": "http://davinciripamonti.edu.it/",
+  "scuola": "Leonardo Da Vinci - Ripamonti",
+  "codice": "COIS009006",
+  "comune": "Como",
+  "provincia": "Como",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "ATA",
+  "trovato_il": "2026-12-15",
+  "lat": 45.8046,
+  "lon": 9.0806,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "51c4967aeb43f792",
+  "titolo": "INTERPELLO DOCENTI E ATA",
+  "link": "https://icalbavilla.edu.it/servizio/interpello/",
+  "pagina_albo": "https://icalbavilla.edu.it/",
+  "scuola": "I.C. Albavilla",
+  "codice": "COIC816005",
+  "comune": "Albavilla",
+  "provincia": "Como",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "ATA",
+  "trovato_il": "2026-12-15",
+  "lat": 45.8091,
+  "lon": 9.1856
+ },
+ {
+  "id": "03cbcf8c397357d4",
+  "titolo": "Supplenze Interpello",
+  "link": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCssOrw4DFkxHDkQHCpAVV",
+  "pagina_albo": "https://www.icaspri.edu.it/",
+  "scuola": "Sottotenente Alfredo Aspri",
+  "codice": "LTIC85700L",
+  "comune": "Fondi",
+  "provincia": "Latina",
+  "regione": "Lazio",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 41.3359,
+  "lon": 13.4096
+ },
+ {
+  "id": "0e7ea3208f1b5bc1",
+  "titolo": "interpello supplenze infanzia",
+  "link": "https://www.icgiovannipaoloii.edu.it/argomento/interpello-supplenze-infanzia/",
+  "pagina_albo": "https://www.icgiovannipaoloii.edu.it/",
+  "scuola": "I.C.Giovanni Paolo Ii",
+  "codice": "RMIC841006",
+  "comune": "Roma",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-15",
+  "lat": 41.8835,
+  "lon": 12.4619
  },
  {
   "id": "a74e7e34b7190bf0",
@@ -8157,50 +8166,6 @@
   "lon": 12.0981
  },
  {
-  "id": "b9230015714fe5d8",
-  "titolo": "Interpello preventivo SOSTEGNO primaria",
-  "link": "https://www.icgussago.edu.it/albo-pretorio/interpello-preventivo-sostegno-primaria",
-  "pagina_albo": "https://www.icgussago.edu.it/novita/albo-pretorio",
-  "scuola": "IC Gussago",
-  "codice": "BSIC88900L",
-  "comune": "Gussago",
-  "provincia": "Brescia",
-  "regione": "Lombardia",
-  "data_atto": "2027-01-30",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 45.5905,
-  "lon": 10.151
- },
- {
-  "id": "0f77faf1581e4d0a",
-  "titolo": "Interpello preventivo posto comune primaria",
-  "link": "https://www.icgussago.edu.it/albo-pretorio/interpello-preventivo-posto-comune-primaria-0",
-  "pagina_albo": "https://www.icgussago.edu.it/novita/albo-pretorio",
-  "scuola": "IC Gussago",
-  "codice": "BSIC88900L",
-  "comune": "Gussago",
-  "provincia": "Brescia",
-  "regione": "Lombardia",
-  "data_atto": "2027-01-30",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-16",
-  "lat": 45.5905,
-  "lon": 10.151
- },
- {
   "id": "3093a35bf377b18e",
   "titolo": "annotazione Individua docente scuola Primaria CLAUDIA SORESSI da interpello",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/PCME0003/qdu2mda22d",
@@ -8440,6 +8405,50 @@
   "trovato_il": "2026-12-16",
   "lat": 40.3038,
   "lon": 16.5751
+ },
+ {
+  "id": "b9230015714fe5d8",
+  "titolo": "Interpello preventivo SOSTEGNO primaria",
+  "link": "https://www.icgussago.edu.it/albo-pretorio/interpello-preventivo-sostegno-primaria",
+  "pagina_albo": "https://www.icgussago.edu.it/novita/albo-pretorio",
+  "scuola": "IC Gussago",
+  "codice": "BSIC88900L",
+  "comune": "Gussago",
+  "provincia": "Brescia",
+  "regione": "Lombardia",
+  "data_atto": "2027-01-30",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 45.5905,
+  "lon": 10.151
+ },
+ {
+  "id": "0f77faf1581e4d0a",
+  "titolo": "Interpello preventivo posto comune primaria",
+  "link": "https://www.icgussago.edu.it/albo-pretorio/interpello-preventivo-posto-comune-primaria-0",
+  "pagina_albo": "https://www.icgussago.edu.it/novita/albo-pretorio",
+  "scuola": "IC Gussago",
+  "codice": "BSIC88900L",
+  "comune": "Gussago",
+  "provincia": "Brescia",
+  "regione": "Lombardia",
+  "data_atto": "2027-01-30",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-16",
+  "lat": 45.5905,
+  "lon": 10.151
  },
  {
   "id": "2d3454e851214c99",
@@ -9234,27 +9243,6 @@
   "trovato_il": "2026-12-17"
  },
  {
-  "id": "6925232951f67b2f",
-  "titolo": "IC CAMIGLIANO- INTERPELLO SCUOLA PRIMARIA POSTO COMUNE 24H DAL 17.12.2026 IC CAMIGLIANO INTERPELLO INSEGNAMENTO SCUOLA PRIMARIA 24 H POSTO COMUNE DAL 17. Categorie docenti Interpelli Notizie Notizie in primo piano",
-  "link": "https://ustlucca.it/ic-camigliano-interpello-scuola-primaria-posto-comune-24h-dal-17-12-2026/",
-  "pagina_albo": "https://ustlucca.it/category/interpelli/",
-  "scuola": "IC CAMIGLIANO- INTERPELLO SCUOLA PRIMARIA POSTO COMUNE 24H DAL",
-  "codice": "",
-  "comune": "",
-  "provincia": "Lucca",
-  "regione": "Toscana",
-  "data_atto": "2026-12-17",
-  "fonte": "USP",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-17"
- },
- {
   "id": "91c5b5cb34670c34",
   "titolo": "Interpello dell’IC \"Centro 3\" di Brescia, 2 posti comuni, scuola primaria, 24 h",
   "link": "https://www.mim.gov.it/web/brescia/-/avviso-di-interpello-per-conferimento-di-una-supplenza-fuori-graduatoria-2584",
@@ -9352,6 +9340,28 @@
   "trovato_il": "2026-12-17"
  },
  {
+  "id": "6925232951f67b2f",
+  "titolo": "IC CAMIGLIANO- INTERPELLO SCUOLA PRIMARIA POSTO COMUNE 24H DAL 17.12.2026 IC CAMIGLIANO INTERPELLO INSEGNAMENTO SCUOLA PRIMARIA 24 H POSTO COMUNE DAL 17. Categorie docenti Interpelli Notizie Notizie in primo piano",
+  "link": "https://ustlucca.it/ic-camigliano-interpello-scuola-primaria-posto-comune-24h-dal-17-12-2026/",
+  "pagina_albo": "https://ustlucca.it/category/interpelli/",
+  "scuola": "IC CAMIGLIANO- INTERPELLO SCUOLA PRIMARIA POSTO COMUNE 24H DAL",
+  "codice": "",
+  "comune": "",
+  "provincia": "Lucca",
+  "regione": "Toscana",
+  "data_atto": "2026-12-17",
+  "fonte": "USP",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-17",
+  "assente_dal": "2026-12-29"
+ },
+ {
   "id": "0eb593ca9fd610f7",
   "titolo": "Interpello EEEE – \"Magiotti\"",
   "link": "https://web.spaggiari.eu/sdg2/Interpelli/ARME0028",
@@ -9404,26 +9414,6 @@
   "lat": 43.6384,
   "lon": 11.5596,
   "assente_dal": "2026-12-28"
- },
- {
-  "id": "29e4573114aa7b44",
-  "titolo": "Interpelli personale docente e ATA",
-  "link": "https://davinciripamonti.edu.it/chiamate-per-interpello/",
-  "pagina_albo": "http://davinciripamonti.edu.it/",
-  "scuola": "Leonardo Da Vinci - Ripamonti",
-  "codice": "COIS009006",
-  "comune": "Como",
-  "provincia": "Como",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "ATA",
-  "trovato_il": "2026-12-18",
-  "lat": 45.8046,
-  "lon": 9.0806
  },
  {
   "id": "1672d1e6bd8a50e3",
@@ -9607,94 +9597,6 @@
   "lon": 9.5058
  },
  {
-  "id": "66d1a04533d07fd9",
-  "titolo": "Interpello n. 7/2026 – supplenza breve ADEE dal 23/10 al 10/03/2027",
-  "link": "https://icpegli.edu.it/circolare/interpello-n-7-2026-supplenza-breve-adee-dal-23-10-al-10-03-2027/",
-  "pagina_albo": "https://icpegli.edu.it/",
-  "scuola": "I.C. Pegli",
-  "codice": "GEIC85000P",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": "2027-03-10",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
-  "id": "2dc0f84fa0bb251d",
-  "titolo": "Interpello n. 6/2026 – Attività Alternativa Scuola Primaria",
-  "link": "https://icpegli.edu.it/circolare/interpello-n-6-2026-attivita-alternativa-scuola-primaria/",
-  "pagina_albo": "https://icpegli.edu.it/",
-  "scuola": "I.C. Pegli",
-  "codice": "GEIC85000P",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
-  "id": "0272012b78e60421",
-  "titolo": "Interpello n. 5/2026 suppl. breve AM2A – FRANCESE",
-  "link": "https://icpegli.edu.it/circolare/interpello-n-5-2026-suppl-breve-am2a-francese/",
-  "pagina_albo": "https://icpegli.edu.it/",
-  "scuola": "I.C. Pegli",
-  "codice": "GEIC85000P",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": null,
-  "classi": [
-   "AM2A"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
-  "id": "777b4de0ff1b9992",
-  "titolo": "Interpello n. 4/2026 – supplenze brevi inf. gg. 10",
-  "link": "https://icpegli.edu.it/circolare/interpello-n-4-2026-supplenze-brevi-inf-gg-10/",
-  "pagina_albo": "https://icpegli.edu.it/",
-  "scuola": "I.C. Pegli",
-  "codice": "GEIC85000P",
-  "comune": "Genova",
-  "provincia": "Genova",
-  "regione": "Liguria",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 44.4415,
-  "lon": 8.8927
- },
- {
   "id": "77a1df00dc586e4c",
   "titolo": "AVVISO DI INTERPELLO per la classe di concorso A041 SCIENZE E TECNOLOGIE INFORMATICHE",
   "link": "https://isisfermi.edu.it/notizie/255-avviso-di-interpello-per-la-classe-di-concorso-a041-scienze-e-tecnologie-informatiche",
@@ -9715,72 +9617,6 @@
   "trovato_il": "2026-12-18",
   "lat": 43.7308,
   "lon": 11.8487
- },
- {
-  "id": "9d7c2fab2e0af254",
-  "titolo": "Interpello per supplenza classe di concorso A040",
-  "link": "https://istitutotecnicomarconipilla.edu.it/documento/interpello-per-supplenza-classe-di-concorso-a040/",
-  "pagina_albo": "https://iti-marconi.edu.it/",
-  "scuola": "Istituto Tecnico G. Marconi L. Pilla",
-  "codice": "CBIS02700B",
-  "comune": "Campobasso",
-  "provincia": "Campobasso",
-  "regione": "Molise",
-  "data_atto": null,
-  "classi": [
-   "A040"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 41.5646,
-  "lon": 14.666
- },
- {
-  "id": "0b6f46a7da2de321",
-  "titolo": "Interpello per supplenza classe di concorso A040 Documento Generico Interpello per n. 1 supplenza fino al termine delle attività didattiche classe di concorso A040 - Scienze e Tecnologie Elettroniche ed Elettrotecniche.",
-  "link": "https://istitutotecnicomarconipilla.edu.it/tipologia-documento/documento-generico/",
-  "pagina_albo": "https://iti-marconi.edu.it/",
-  "scuola": "Istituto Tecnico G. Marconi L. Pilla",
-  "codice": "CBIS02700B",
-  "comune": "Campobasso",
-  "provincia": "Campobasso",
-  "regione": "Molise",
-  "data_atto": null,
-  "classi": [
-   "A040"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 41.5646,
-  "lon": 14.666
- },
- {
-  "id": "8cce3deca1116cf4",
-  "titolo": "Interpello Domande di Interpello per supplenze",
-  "link": "https://liceoporta.edu.it/servizio/interpello/",
-  "pagina_albo": "https://liceoporta.edu.it/",
-  "scuola": "Liceo Statale \" Carlo Porta \" Erba",
-  "codice": "COPM030002",
-  "comune": "Erba",
-  "provincia": "Como",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "secondaria II grado"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 45.8118,
-  "lon": 9.2183
  },
  {
   "id": "3275c962e210e794",
@@ -10022,26 +9858,6 @@
   "trovato_il": "2026-12-18",
   "lat": 45.0717,
   "lon": 7.6781
- },
- {
-  "id": "3a50ad73ab295cdd",
-  "titolo": "INTERPELLO Comunicazione delle disponibilità di incarichi di supplenza nell'Istituto Comprensivo Raffaello",
-  "link": "https://www.icraffaello.edu.it/servizio/interpello/",
-  "pagina_albo": "https://www.icraffaello.edu.it/",
-  "scuola": "\"Raffaello\"",
-  "codice": "RMIC83700E",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 41.8835,
-  "lon": 12.4619
  },
  {
   "id": "64c3ac0d1f1dcc6d",
@@ -10845,49 +10661,6 @@
   "lon": 9.1734
  },
  {
-  "id": "747056f54e465686",
-  "titolo": "Interpello n 2 supplenza scienze tecnologiche ed informatiche",
-  "link": "https://www.itealberti.edu.it/interpello-n-2-supplenza-scienze-tecnologiche-ed-informatiche/",
-  "pagina_albo": "https://www.itealberti.edu.it/",
-  "scuola": "Leon Battista Alberti",
-  "codice": "VETD030001",
-  "comune": "San Dona' Di Piave",
-  "provincia": "Venezia",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 45.6273,
-  "lon": 12.5971
- },
- {
-  "id": "c2014701967fa089",
-  "titolo": "Interpello n 1 Supplenza classe di concorso Ao41",
-  "link": "https://www.itealberti.edu.it/interpello-n-1-supplenza-classe-di-concorso-ao41/",
-  "pagina_albo": "https://www.itealberti.edu.it/",
-  "scuola": "Leon Battista Alberti",
-  "codice": "VETD030001",
-  "comune": "San Dona' Di Piave",
-  "provincia": "Venezia",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [
-   "A041",
-   "AO41"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 45.6273,
-  "lon": 12.5971
- },
- {
   "id": "3cb02f77dd143e14",
   "titolo": "Interpelli per reperimento Docenti e Ata NEWS",
   "link": "https://www.itismarconipadova.edu.it/pagine/interpello-per-reperimento-docenti---supplenze-a-s-202425",
@@ -10952,26 +10725,6 @@
   "lon": 13.331
  },
  {
-  "id": "8fc1784d2f543d28",
-  "titolo": "INTERPELLO SU POSTI DI SOSTEGNO",
-  "link": "https://www.nuovadirezionedidatticavasto.edu.it/20261130150842unidos/",
-  "pagina_albo": "https://www.nuovadirezionedidatticavasto.edu.it/",
-  "scuola": "C.D. Vasto Nuova Direz.Did.",
-  "codice": "CHEE07200Q",
-  "comune": "Vasto",
-  "provincia": "Chieti",
-  "regione": "Abruzzo",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-18",
-  "lat": 42.1208,
-  "lon": 14.6946
- },
- {
   "id": "0f26e663e0e9a980",
   "titolo": "ricevimento insegnanti infanzia e primaria !!!! INTERPELLO INSEGNANTI SCUOLA dell' INFANZIA e SCUOLA PRIMARIA !!!! INTERPELLO INSEGNANTI SCUOLA dell' INFANZIA e SCUOLA PRIMARIA !!! !!!! INTERPELLO INSEGNANTI SCUOLA dell' INFANZIA e SCUOLA PRIMARIA !!!",
   "link": "https://www.scuolesantateresa.it/OPEN%20DAY%202021%202022.htm",
@@ -11016,6 +10769,272 @@
   "trovato_il": "2026-12-18",
   "lat": 43.664,
   "lon": 10.4988
+ },
+ {
+  "id": "29e4573114aa7b44",
+  "titolo": "Interpelli personale docente e ATA",
+  "link": "https://davinciripamonti.edu.it/chiamate-per-interpello/",
+  "pagina_albo": "http://davinciripamonti.edu.it/",
+  "scuola": "Leonardo Da Vinci - Ripamonti",
+  "codice": "COIS009006",
+  "comune": "Como",
+  "provincia": "Como",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "ATA",
+  "trovato_il": "2026-12-18",
+  "lat": 45.8046,
+  "lon": 9.0806,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "66d1a04533d07fd9",
+  "titolo": "Interpello n. 7/2026 – supplenza breve ADEE dal 23/10 al 10/03/2027",
+  "link": "https://icpegli.edu.it/circolare/interpello-n-7-2026-supplenza-breve-adee-dal-23-10-al-10-03-2027/",
+  "pagina_albo": "https://icpegli.edu.it/",
+  "scuola": "I.C. Pegli",
+  "codice": "GEIC85000P",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": "2027-03-10",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 44.4415,
+  "lon": 8.8927,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "2dc0f84fa0bb251d",
+  "titolo": "Interpello n. 6/2026 – Attività Alternativa Scuola Primaria",
+  "link": "https://icpegli.edu.it/circolare/interpello-n-6-2026-attivita-alternativa-scuola-primaria/",
+  "pagina_albo": "https://icpegli.edu.it/",
+  "scuola": "I.C. Pegli",
+  "codice": "GEIC85000P",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 44.4415,
+  "lon": 8.8927,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "0272012b78e60421",
+  "titolo": "Interpello n. 5/2026 suppl. breve AM2A – FRANCESE",
+  "link": "https://icpegli.edu.it/circolare/interpello-n-5-2026-suppl-breve-am2a-francese/",
+  "pagina_albo": "https://icpegli.edu.it/",
+  "scuola": "I.C. Pegli",
+  "codice": "GEIC85000P",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": null,
+  "classi": [
+   "AM2A"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 44.4415,
+  "lon": 8.8927,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "777b4de0ff1b9992",
+  "titolo": "Interpello n. 4/2026 – supplenze brevi inf. gg. 10",
+  "link": "https://icpegli.edu.it/circolare/interpello-n-4-2026-supplenze-brevi-inf-gg-10/",
+  "pagina_albo": "https://icpegli.edu.it/",
+  "scuola": "I.C. Pegli",
+  "codice": "GEIC85000P",
+  "comune": "Genova",
+  "provincia": "Genova",
+  "regione": "Liguria",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 44.4415,
+  "lon": 8.8927,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "9d7c2fab2e0af254",
+  "titolo": "Interpello per supplenza classe di concorso A040",
+  "link": "https://istitutotecnicomarconipilla.edu.it/documento/interpello-per-supplenza-classe-di-concorso-a040/",
+  "pagina_albo": "https://iti-marconi.edu.it/",
+  "scuola": "Istituto Tecnico G. Marconi L. Pilla",
+  "codice": "CBIS02700B",
+  "comune": "Campobasso",
+  "provincia": "Campobasso",
+  "regione": "Molise",
+  "data_atto": null,
+  "classi": [
+   "A040"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 41.5646,
+  "lon": 14.666,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "0b6f46a7da2de321",
+  "titolo": "Interpello per supplenza classe di concorso A040 Documento Generico Interpello per n. 1 supplenza fino al termine delle attività didattiche classe di concorso A040 - Scienze e Tecnologie Elettroniche ed Elettrotecniche.",
+  "link": "https://istitutotecnicomarconipilla.edu.it/tipologia-documento/documento-generico/",
+  "pagina_albo": "https://iti-marconi.edu.it/",
+  "scuola": "Istituto Tecnico G. Marconi L. Pilla",
+  "codice": "CBIS02700B",
+  "comune": "Campobasso",
+  "provincia": "Campobasso",
+  "regione": "Molise",
+  "data_atto": null,
+  "classi": [
+   "A040"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 41.5646,
+  "lon": 14.666,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "8cce3deca1116cf4",
+  "titolo": "Interpello Domande di Interpello per supplenze",
+  "link": "https://liceoporta.edu.it/servizio/interpello/",
+  "pagina_albo": "https://liceoporta.edu.it/",
+  "scuola": "Liceo Statale \" Carlo Porta \" Erba",
+  "codice": "COPM030002",
+  "comune": "Erba",
+  "provincia": "Como",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "secondaria II grado"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 45.8118,
+  "lon": 9.2183
+ },
+ {
+  "id": "3a50ad73ab295cdd",
+  "titolo": "INTERPELLO Comunicazione delle disponibilità di incarichi di supplenza nell'Istituto Comprensivo Raffaello",
+  "link": "https://www.icraffaello.edu.it/servizio/interpello/",
+  "pagina_albo": "https://www.icraffaello.edu.it/",
+  "scuola": "\"Raffaello\"",
+  "codice": "RMIC83700E",
+  "comune": "Roma",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 41.8835,
+  "lon": 12.4619,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "747056f54e465686",
+  "titolo": "Interpello n 2 supplenza scienze tecnologiche ed informatiche",
+  "link": "https://www.itealberti.edu.it/interpello-n-2-supplenza-scienze-tecnologiche-ed-informatiche/",
+  "pagina_albo": "https://www.itealberti.edu.it/",
+  "scuola": "Leon Battista Alberti",
+  "codice": "VETD030001",
+  "comune": "San Dona' Di Piave",
+  "provincia": "Venezia",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 45.6273,
+  "lon": 12.5971
+ },
+ {
+  "id": "c2014701967fa089",
+  "titolo": "Interpello n 1 Supplenza classe di concorso Ao41",
+  "link": "https://www.itealberti.edu.it/interpello-n-1-supplenza-classe-di-concorso-ao41/",
+  "pagina_albo": "https://www.itealberti.edu.it/",
+  "scuola": "Leon Battista Alberti",
+  "codice": "VETD030001",
+  "comune": "San Dona' Di Piave",
+  "provincia": "Venezia",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [
+   "A041",
+   "AO41"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 45.6273,
+  "lon": 12.5971
+ },
+ {
+  "id": "8fc1784d2f543d28",
+  "titolo": "INTERPELLO SU POSTI DI SOSTEGNO",
+  "link": "https://www.nuovadirezionedidatticavasto.edu.it/20261130150842unidos/",
+  "pagina_albo": "https://www.nuovadirezionedidatticavasto.edu.it/",
+  "scuola": "C.D. Vasto Nuova Direz.Did.",
+  "codice": "CHEE07200Q",
+  "comune": "Vasto",
+  "provincia": "Chieti",
+  "regione": "Abruzzo",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-18",
+  "lat": 42.1208,
+  "lon": 14.6946,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "24617985aedd4b68",
@@ -11422,10 +11441,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 19924 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6412 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 19953 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6427 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 6412 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 6427 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -13457,7 +13476,8 @@
   "ata": "ATA",
   "trovato_il": "2026-12-19",
   "lat": 45.3698,
-  "lon": 8.647
+  "lon": 8.647,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "4622bf5d88ae916a",
@@ -13865,342 +13885,6 @@
   "lon": 11.0928
  },
  {
-  "id": "523be1f03b50a16f",
-  "titolo": "Interpello Supplenze per l’A.S. Corrente",
-  "link": "https://icadua.edu.it/servizio/interpello-supplenze-per-la-s-corrente/",
-  "pagina_albo": "https://icadua.edu.it/",
-  "scuola": "IC Via Adua-Seveso",
-  "codice": "MBIC86300B",
-  "comune": "Seveso",
-  "provincia": "Monza E Della Brianza",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.6437,
-  "lon": 9.1451
- },
- {
-  "id": "c62806e18923cde8",
-  "titolo": "Interpello Preventivo docente Scuola Primaria posto Comune Sostegno a.s. 2026-27 del 12/11/26. Interpello Preventivo docente Scuola Primaria posto Comune Sostegno a.s 26-27 del 12/11/26. Maria Grazia Russo Personale amministrativo",
-  "link": "https://icadua.edu.it/author/personale-1/",
-  "pagina_albo": "https://icadua.edu.it/",
-  "scuola": "IC Via Adua-Seveso",
-  "codice": "MBIC86300B",
-  "comune": "Seveso",
-  "provincia": "Monza E Della Brianza",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.6437,
-  "lon": 9.1451
- },
- {
-  "id": "ed6de2d18731b1ee",
-  "titolo": "Interpello scuola PRIMARIA – Alternativa IRC",
-  "link": "https://icadua.edu.it/interpello-scuola-primaria-alternativa-irc/",
-  "pagina_albo": "https://icadua.edu.it/servizio/interpello-supplenze-per-la-s-corrente/",
-  "scuola": "IC Via Adua-Seveso",
-  "codice": "MBIC86300B",
-  "comune": "Seveso",
-  "provincia": "Monza E Della Brianza",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.6437,
-  "lon": 9.1451
- },
- {
-  "id": "37fe4ba33e79c7c2",
-  "titolo": "Interpello supplenza breve scuola primaria posto comune",
-  "link": "https://iclodidue.edu.it/2026/11/09/interpello-supplenza-breve-scuola-primaria-posto-comune/",
-  "pagina_albo": "https://iclodidue.edu.it/",
-  "scuola": "I.C. Lodi Ii -G. Spezzaferri-",
-  "codice": "LOIC812009",
-  "comune": "Cavenago D'Adda",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-11-28",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.281,
-  "lon": 9.5925
- },
- {
-  "id": "283fde95da8283a7",
-  "titolo": "Interpello: supplenza breve scuola dell’infanzia",
-  "link": "https://iclodidue.edu.it/2026/11/02/interpello-supplenza-breve-scuola-dellinfanzia/",
-  "pagina_albo": "https://iclodidue.edu.it/",
-  "scuola": "I.C. Lodi Ii -G. Spezzaferri-",
-  "codice": "LOIC812009",
-  "comune": "Cavenago D'Adda",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-11-28",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.281,
-  "lon": 9.5925
- },
- {
-  "id": "c1dba5b5462d95c5",
-  "titolo": "Interpello del 14/10/2026 – n. 12,5 h sostegno scuola dell’infanzia",
-  "link": "https://iclodidue.edu.it/2026/10/14/interpello-del-14-10-2026-n-125-h-sostegno-scuola-dellinfanzia/",
-  "pagina_albo": "https://iclodidue.edu.it/",
-  "scuola": "I.C. Lodi Ii -G. Spezzaferri-",
-  "codice": "LOIC812009",
-  "comune": "Cavenago D'Adda",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-10-28",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.281,
-  "lon": 9.5925
- },
- {
-  "id": "3ac2e7b6d744f620",
-  "titolo": "Interpello supplenza breve sc.primaria Ossago Lodigiano",
-  "link": "https://iclodidue.edu.it/2026/11/27/interpello-supplenza-breve-sc-primaria-ossago-lodigiano/",
-  "pagina_albo": "https://iclodidue.edu.it/",
-  "scuola": "I.C. Lodi Ii -G. Spezzaferri-",
-  "codice": "LOIC812009",
-  "comune": "Cavenago D'Adda",
-  "provincia": "Lodi",
-  "regione": "Lombardia",
-  "data_atto": "2026-11-28",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.281,
-  "lon": 9.5925
- },
- {
-  "id": "3a6d16503302bd1b",
-  "titolo": "Interpello primaria posto comune Si pubblica quanto in oggetto Lara Pipitone Docente e referente",
-  "link": "https://icmorosinimanara.edu.it/author/lara/",
-  "pagina_albo": "https://icmorosinimanara.edu.it/",
-  "scuola": "IC Morosini Manara",
-  "codice": "MIIC8B9003",
-  "comune": "Milano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.4685,
-  "lon": 9.1734
- },
- {
-  "id": "ee781f88a437af6f",
-  "titolo": "INTERPELLO SCUOLA PRIMARIA – POSTO SOSTEGNO",
-  "link": "https://ictrilussa.edu.it/interpello-scuola-primaria-posto-sostegno-3/",
-  "pagina_albo": "https://ictrilussa.edu.it/",
-  "scuola": "IC Trilussa",
-  "codice": "MIIC8AF001",
-  "comune": "Milano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.4685,
-  "lon": 9.1734
- },
- {
-  "id": "353fc88dce27416d",
-  "titolo": "INTERPELLO SCUOLA PRIMARIA – POSTO COMUNE",
-  "link": "https://ictrilussa.edu.it/2754-2/",
-  "pagina_albo": "https://ictrilussa.edu.it/",
-  "scuola": "IC Trilussa",
-  "codice": "MIIC8AF001",
-  "comune": "Milano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.4685,
-  "lon": 9.1734
- },
- {
-  "id": "28758b112003f711",
-  "titolo": "INTERPELLO DOCENTI – SCUOLA PRIMARIA CLASSE DI CONCORSO EEEE INTERPELLO DOCENTI – SCUOLA PRIMARIA CLASSE DI CONCORSO EEEE Roberta Bertini Direttore amministrativo",
-  "link": "https://istituto-marconi.edu.it/author/direzione-sga/",
-  "pagina_albo": "https://istituto-marconi.edu.it/",
-  "scuola": "\"G.Marconi\"",
-  "codice": "LIIC81000C",
-  "comune": "Campiglia Marittima",
-  "provincia": "Livorno",
-  "regione": "Toscana",
-  "data_atto": "2026-11-17",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 43.0349,
-  "lon": 10.6143
- },
- {
-  "id": "46128808ab0b1b81",
-  "titolo": "INTERPELLO GENERICO POSTO COMUNE PRIMARIA",
-  "link": "https://istitutodeandre.edu.it/index.php/2026/12/14/interpello-generico-posto-comune-primaria/",
-  "pagina_albo": "https://istitutodeandre.edu.it/",
-  "scuola": "I.C. De Andre' S. Frediano",
-  "codice": "PIIC83900T",
-  "comune": "Cascina",
-  "provincia": "Pisa",
-  "regione": "Toscana",
-  "data_atto": "2026-12-28",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 43.664,
-  "lon": 10.4988
- },
- {
-  "id": "e424321c4a5ab292",
-  "titolo": "INTERPELLO EEEE Conferimento di una supplenza per la classe di concorso \"Insegnante posto comune scuola Primaria\" Cosimo Iacoviello Docente 0",
-  "link": "https://istitutogriselli.edu.it/interpello-eeee-2/",
-  "pagina_albo": "https://istitutogriselli.edu.it/",
-  "scuola": "I.C. Griselli Montescudaio",
-  "codice": "PIIC823008",
-  "comune": "Montescudaio",
-  "provincia": "Pisa",
-  "regione": "Toscana",
-  "data_atto": null,
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 43.3303,
-  "lon": 10.5921
- },
- {
-  "id": "151cc3274a9676b8",
-  "titolo": "INTERPELLO EEEE Conferimento di una supplenza per la classe di concorso \"Insegnante posto comune scuola Primaria\" Cosimo Iacoviello Docente 0",
-  "link": "https://istitutogriselli.edu.it/author/cosimo-iacoviello/",
-  "pagina_albo": "https://istitutogriselli.edu.it/",
-  "scuola": "I.C. Griselli Montescudaio",
-  "codice": "PIIC823008",
-  "comune": "Montescudaio",
-  "provincia": "Pisa",
-  "regione": "Toscana",
-  "data_atto": null,
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 43.3303,
-  "lon": 10.5921
- },
- {
-  "id": "7d5a6616b1e46382",
-  "titolo": "Interpello reclutamento CL A011",
-  "link": "https://liceovoltacomo.edu.it/interpello-reclutamento-cl-a011-3/",
-  "pagina_albo": "https://liceovoltacomo.edu.it/",
-  "scuola": "Alessandro Volta",
-  "codice": "COPC020007",
-  "comune": "Como",
-  "provincia": "Como",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [
-   "A011"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "secondaria II grado"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 45.8046,
-  "lon": 9.0806
- },
- {
   "id": "a204150750dd4d1b",
   "titolo": "IC GAVORRANO SCARLINO- PUBBLICAZIONE PROCEDURA DI INTERPELLO PER SELEZIONE PERSONALE DOCENTE SCUOLA SECONDARIA I GRADO CLASSE DI CONCORSO AM12 10-11-2026 REGISTRO PROTOCOLLO",
   "link": "https://nuvola.madisoft.it/bacheca-digitale/7761/documento/GRIC81800E/1",
@@ -14503,19 +14187,17 @@
   "lon": 10.7782
  },
  {
-  "id": "7d6c0a906f1c3f49",
-  "titolo": "Interpello ADEE sostegno scuola primaria a.s. 2026/27",
-  "link": "https://www.icalvaromegali.edu.it/interpello-adee-sostegno-scuola-primaria-a-s-2026-27/",
-  "pagina_albo": "https://www.icalvaromegali.edu.it/",
-  "scuola": "IC Corrado Alvaro-P. Megali",
-  "codice": "RCIC841003",
-  "comune": "Roghudi",
-  "provincia": "Reggio Calabria",
-  "regione": "Calabria",
-  "data_atto": null,
-  "classi": [
-   "ADEE"
-  ],
+  "id": "f50216955c5e7be9",
+  "titolo": "Interpello per supplenza n. 1 ore 8 di insegnamento posto comune e 24 ore sostegno primaria",
+  "link": "https://www.icbasiano.edu.it/notizia/interpello-per-supplenza-n-1-ore-8-di-insegnamento-posto-comune-e-24-ore-sostegno-primaria-227/",
+  "pagina_albo": "https://www.icbasiano.edu.it/",
+  "scuola": "IC Basiano",
+  "codice": "MIIC8CK007",
+  "comune": "Basiano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": "2026-10-23",
+  "classi": [],
   "sostegno": true,
   "gradi": [
    "primaria"
@@ -14523,28 +14205,8 @@
   "scadenza": null,
   "ata": null,
   "trovato_il": "2026-12-20",
-  "lat": 38.0778,
-  "lon": 15.9174
- },
- {
-  "id": "8a2ed52414ba2f11",
-  "titolo": "REGOLAMENTO PER INTERPELLO AI FINI DEL CONFERIMENTO DI SUPPLENZE BREVI E TEMPORANEE AI SENSI DELL’O.M. 27/2026 Approvato con delibera n. 16 del Consiglio di Istituto del 15-12-2026",
-  "link": "https://www.iccarduccigramsci.edu.it/la-scuola/regolamenti-di-istituto/907-regolamento-per-interpello-ai-fini-del-conferimento-di-supplenze-brevi-e-temporanee-ai-sensi-dell-o-m-27-2026-approvato-con-delibera-n-16-del-consiglio-di-istituto-del-15-12-2026",
-  "pagina_albo": "https://www.iccarduccigramsci.edu.it/",
-  "scuola": "Carducci Gramsci",
-  "codice": "PAIC8BA00V",
-  "comune": "Bagheria",
-  "provincia": "Palermo",
-  "regione": "Sicilia",
-  "data_atto": "2026-12-15",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 38.0764,
-  "lon": 13.4973
+  "lat": 45.5811,
+  "lon": 9.4636
  },
  {
   "id": "548273b0a1ed2a7e",
@@ -14745,28 +14407,6 @@
   "lon": 12.6788
  },
  {
-  "id": "650d6e1d793ebade",
-  "titolo": "Decreto incarico interpello scuola primaria",
-  "link": "https://www.icscastelvolturnocentro.edu.it/categoria/le-circolari/3838/decreto-incarico-interpello-scuola-primaria/",
-  "pagina_albo": "https://www.icscastelvolturnocentro.edu.it/",
-  "scuola": "Castel Volturno Centro",
-  "codice": "CEIC88000X",
-  "comune": "Castel Volturno",
-  "provincia": "Caserta",
-  "regione": "Campania",
-  "data_atto": "2026-11-17",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 41.0254,
-  "lon": 13.9718
- },
- {
   "id": "c4e95cfab0a5dd11",
   "titolo": "0000023/2026 INTERPELLO PROVINCIALE - AVVISO FINALIZZATO AL RECLUTAMENTO DI N. 1 DOCENTE ADEE (POSTO SOSTEGNO PRIMARIA) E DI N. 1 DOCENTE EEEE (POSTO COMUNE PRIMARIA). 26/10/2026 09/11/2026 Interpelli",
   "link": "https://www.icscastenedolo.edu.it/novita/albo-online/albo-storico/?action=visatto&id=100",
@@ -14908,54 +14548,6 @@
   "trovato_il": "2026-12-20",
   "lat": 45.3825,
   "lon": 9.2803
- },
- {
-  "id": "272bec3ea36284b4",
-  "titolo": "Interpello Classe di Concorso ADEE",
-  "link": "https://www.icviafabiola.edu.it/categoria/news/3940/interpello-classe-di-concorso-adee/",
-  "pagina_albo": "https://www.icviafabiola.edu.it/",
-  "scuola": "I.C. Via Fabiola",
-  "codice": "RMIC8FV00P",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": "2026-11-13",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 41.8835,
-  "lon": 12.4619
- },
- {
-  "id": "48c41a422542915c",
-  "titolo": "Interpello Classe di Concorso ADEE",
-  "link": "https://www.icviafabiola.edu.it/categoria/le-circolari/3940/interpello-classe-di-concorso-adee/",
-  "pagina_albo": "https://www.icviafabiola.edu.it/",
-  "scuola": "I.C. Via Fabiola",
-  "codice": "RMIC8FV00P",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": "2026-11-13",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 41.8835,
-  "lon": 12.4619
  },
  {
   "id": "8801da8a9b2de207",
@@ -15134,64 +14726,6 @@
   "lon": 12.2966
  },
  {
-  "id": "d5877afad688ba38",
-  "titolo": "Interpello nazionale per il conferimento di supplenze per l’insegnamento di Scienze e tecnologie elettriche ed elettroniche nelle scuole secondarie di secondo grado – Classe Concorso A040 a.s. 2026-27",
-  "link": "https://www.iocmaurodelgiudice.edu.it/interpello-nazionale-per-il-conferimento-di-supplenze-per-linsegnamento-di-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-classe-concorso-a040-a-s/",
-  "pagina_albo": "https://www.iocmaurodelgiudice.edu.it/",
-  "scuola": "I.Oc. \"M. Del Giudice\"",
-  "codice": "",
-  "comune": "",
-  "provincia": "Messina",
-  "regione": "Sicilia",
-  "data_atto": null,
-  "classi": [
-   "A040"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "338217f816a77e9f",
-  "titolo": "Interpello nazionale per il conferimento di supplenze per l’insegnamento di Scienze e tecnologie elettriche ed elettroniche nelle scuole secondarie di secondo grado – Classe Concorso A040 a.s. 2026-27 DSGA 0",
-  "link": "https://www.iocmaurodelgiudice.edu.it/author/cinzia/",
-  "pagina_albo": "https://www.iocmaurodelgiudice.edu.it/",
-  "scuola": "I.Oc. \"M. Del Giudice\"",
-  "codice": "",
-  "comune": "",
-  "provincia": "Messina",
-  "regione": "Sicilia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "DSGA",
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "831f55855508c316",
-  "titolo": "Interpello nazionale per il conferimento di supplenze per l’insegnamento di Scienze e Tecnologie nautiche – Classe di concorso A043 – a.s. 2026/27",
-  "link": "https://www.iocmaurodelgiudice.edu.it/interpello-nazionale-per-il-conferimento-di-supplenze-per-linsegnamento-di-scienze-e-tecnologie-nautiche-classe-di-concorso-a043-a-s-2026-27/",
-  "pagina_albo": "https://www.iocmaurodelgiudice.edu.it/",
-  "scuola": "I.Oc. \"M. Del Giudice\"",
-  "codice": "",
-  "comune": "",
-  "provincia": "Messina",
-  "regione": "Sicilia",
-  "data_atto": null,
-  "classi": [
-   "A043"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
   "id": "4883371814413f8d",
   "titolo": "Notizie Slide 14/10/2026 Interpello Classe di Concorso A027 Matematica e Fisica Si pubblica il materiale per l'interpello su classe di concorso A027 di Francesco Calautti",
   "link": "https://www.iscsmontalegenova.it/interpello-classe-di-concorso-a027-matematica-e-fisica/",
@@ -15282,26 +14816,6 @@
   "trovato_il": "2026-12-20",
   "lat": 45.4026,
   "lon": 8.11
- },
- {
-  "id": "1ae17d281e580757",
-  "titolo": "Interpello Inoltro delle autocandidature per svolgere servizio di supplenza",
-  "link": "https://www.istitutocomprensivobudduso.edu.it/servizio/interpello-messa-a-disposizione/",
-  "pagina_albo": "https://www.istitutocomprensivobudduso.edu.it/",
-  "scuola": "D.A.Azuni - Budduso'",
-  "codice": "SSIC80600X",
-  "comune": "Pattada",
-  "provincia": "Sassari",
-  "regione": "Sardegna",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20",
-  "lat": 40.5914,
-  "lon": 9.1221
  },
  {
   "id": "cdc0b985839dab5c",
@@ -15508,30 +15022,6 @@
   "lon": 10.2255
  },
  {
-  "id": "fcf12ab479d1acb5",
-  "titolo": "Interpello ATA - Assistente Tecnico AR16",
-  "link": "https://www.liceoscientificogalilei.edu.it/categoria/le-notizie/2602/interpello-ata-assistente-tecnico-ar16/",
-  "pagina_albo": "https://www.liceoscientificogalilei.edu.it/",
-  "scuola": "Galilei - Civitavecchia",
-  "codice": "RMPS130006",
-  "comune": "Civitavecchia",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": "2026-10-29",
-  "classi": [
-   "AR16",
-   "AR16",
-   "AR16"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "Assistente tecnico",
-  "trovato_il": "2026-12-20",
-  "lat": 42.1163,
-  "lon": 11.8107
- },
- {
   "id": "10b6c0355af2b927",
   "titolo": "Interpello nazionale per supplenza temporanea Cdc A044",
   "link": "https://www.modugno.edu.it/2026/11/13/interpello-nazionale-per-supplenza-temporanea-cdc-a044/",
@@ -15576,16 +15066,37 @@
   "lon": 17.1036
  },
  {
-  "id": "f50216955c5e7be9",
-  "titolo": "Interpello per supplenza n. 1 ore 8 di insegnamento posto comune e 24 ore sostegno primaria",
-  "link": "https://www.icbasiano.edu.it/notizia/interpello-per-supplenza-n-1-ore-8-di-insegnamento-posto-comune-e-24-ore-sostegno-primaria-227/",
-  "pagina_albo": "https://www.icbasiano.edu.it/",
-  "scuola": "IC Basiano",
-  "codice": "MIIC8CK007",
-  "comune": "Basiano",
-  "provincia": "Milano",
+  "id": "523be1f03b50a16f",
+  "titolo": "Interpello Supplenze per l’A.S. Corrente",
+  "link": "https://icadua.edu.it/servizio/interpello-supplenze-per-la-s-corrente/",
+  "pagina_albo": "https://icadua.edu.it/",
+  "scuola": "IC Via Adua-Seveso",
+  "codice": "MBIC86300B",
+  "comune": "Seveso",
+  "provincia": "Monza E Della Brianza",
   "regione": "Lombardia",
-  "data_atto": "2026-10-23",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.6437,
+  "lon": 9.1451,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "c62806e18923cde8",
+  "titolo": "Interpello Preventivo docente Scuola Primaria posto Comune Sostegno a.s. 2026-27 del 12/11/26. Interpello Preventivo docente Scuola Primaria posto Comune Sostegno a.s 26-27 del 12/11/26. Maria Grazia Russo Personale amministrativo",
+  "link": "https://icadua.edu.it/author/personale-1/",
+  "pagina_albo": "https://icadua.edu.it/",
+  "scuola": "IC Via Adua-Seveso",
+  "codice": "MBIC86300B",
+  "comune": "Seveso",
+  "provincia": "Monza E Della Brianza",
+  "regione": "Lombardia",
+  "data_atto": null,
   "classi": [],
   "sostegno": true,
   "gradi": [
@@ -15594,8 +15105,538 @@
   "scadenza": null,
   "ata": null,
   "trovato_il": "2026-12-20",
-  "lat": 45.5811,
-  "lon": 9.4636
+  "lat": 45.6437,
+  "lon": 9.1451,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "ed6de2d18731b1ee",
+  "titolo": "Interpello scuola PRIMARIA – Alternativa IRC",
+  "link": "https://icadua.edu.it/interpello-scuola-primaria-alternativa-irc/",
+  "pagina_albo": "https://icadua.edu.it/servizio/interpello-supplenze-per-la-s-corrente/",
+  "scuola": "IC Via Adua-Seveso",
+  "codice": "MBIC86300B",
+  "comune": "Seveso",
+  "provincia": "Monza E Della Brianza",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.6437,
+  "lon": 9.1451,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "37fe4ba33e79c7c2",
+  "titolo": "Interpello supplenza breve scuola primaria posto comune",
+  "link": "https://iclodidue.edu.it/2026/11/09/interpello-supplenza-breve-scuola-primaria-posto-comune/",
+  "pagina_albo": "https://iclodidue.edu.it/",
+  "scuola": "I.C. Lodi Ii -G. Spezzaferri-",
+  "codice": "LOIC812009",
+  "comune": "Cavenago D'Adda",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-11-28",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.281,
+  "lon": 9.5925,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "283fde95da8283a7",
+  "titolo": "Interpello: supplenza breve scuola dell’infanzia",
+  "link": "https://iclodidue.edu.it/2026/11/02/interpello-supplenza-breve-scuola-dellinfanzia/",
+  "pagina_albo": "https://iclodidue.edu.it/",
+  "scuola": "I.C. Lodi Ii -G. Spezzaferri-",
+  "codice": "LOIC812009",
+  "comune": "Cavenago D'Adda",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-11-28",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.281,
+  "lon": 9.5925,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "c1dba5b5462d95c5",
+  "titolo": "Interpello del 14/10/2026 – n. 12,5 h sostegno scuola dell’infanzia",
+  "link": "https://iclodidue.edu.it/2026/10/14/interpello-del-14-10-2026-n-125-h-sostegno-scuola-dellinfanzia/",
+  "pagina_albo": "https://iclodidue.edu.it/",
+  "scuola": "I.C. Lodi Ii -G. Spezzaferri-",
+  "codice": "LOIC812009",
+  "comune": "Cavenago D'Adda",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-10-28",
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.281,
+  "lon": 9.5925,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "3ac2e7b6d744f620",
+  "titolo": "Interpello supplenza breve sc.primaria Ossago Lodigiano",
+  "link": "https://iclodidue.edu.it/2026/11/27/interpello-supplenza-breve-sc-primaria-ossago-lodigiano/",
+  "pagina_albo": "https://iclodidue.edu.it/",
+  "scuola": "I.C. Lodi Ii -G. Spezzaferri-",
+  "codice": "LOIC812009",
+  "comune": "Cavenago D'Adda",
+  "provincia": "Lodi",
+  "regione": "Lombardia",
+  "data_atto": "2026-11-28",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.281,
+  "lon": 9.5925,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "3a6d16503302bd1b",
+  "titolo": "Interpello primaria posto comune Si pubblica quanto in oggetto Lara Pipitone Docente e referente",
+  "link": "https://icmorosinimanara.edu.it/author/lara/",
+  "pagina_albo": "https://icmorosinimanara.edu.it/",
+  "scuola": "IC Morosini Manara",
+  "codice": "MIIC8B9003",
+  "comune": "Milano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.4685,
+  "lon": 9.1734,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "ee781f88a437af6f",
+  "titolo": "INTERPELLO SCUOLA PRIMARIA – POSTO SOSTEGNO",
+  "link": "https://ictrilussa.edu.it/interpello-scuola-primaria-posto-sostegno-3/",
+  "pagina_albo": "https://ictrilussa.edu.it/",
+  "scuola": "IC Trilussa",
+  "codice": "MIIC8AF001",
+  "comune": "Milano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.4685,
+  "lon": 9.1734,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "353fc88dce27416d",
+  "titolo": "INTERPELLO SCUOLA PRIMARIA – POSTO COMUNE",
+  "link": "https://ictrilussa.edu.it/2754-2/",
+  "pagina_albo": "https://ictrilussa.edu.it/",
+  "scuola": "IC Trilussa",
+  "codice": "MIIC8AF001",
+  "comune": "Milano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.4685,
+  "lon": 9.1734,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "28758b112003f711",
+  "titolo": "INTERPELLO DOCENTI – SCUOLA PRIMARIA CLASSE DI CONCORSO EEEE INTERPELLO DOCENTI – SCUOLA PRIMARIA CLASSE DI CONCORSO EEEE Roberta Bertini Direttore amministrativo",
+  "link": "https://istituto-marconi.edu.it/author/direzione-sga/",
+  "pagina_albo": "https://istituto-marconi.edu.it/",
+  "scuola": "\"G.Marconi\"",
+  "codice": "LIIC81000C",
+  "comune": "Campiglia Marittima",
+  "provincia": "Livorno",
+  "regione": "Toscana",
+  "data_atto": "2026-11-17",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 43.0349,
+  "lon": 10.6143,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "46128808ab0b1b81",
+  "titolo": "INTERPELLO GENERICO POSTO COMUNE PRIMARIA",
+  "link": "https://istitutodeandre.edu.it/index.php/2026/12/14/interpello-generico-posto-comune-primaria/",
+  "pagina_albo": "https://istitutodeandre.edu.it/",
+  "scuola": "I.C. De Andre' S. Frediano",
+  "codice": "PIIC83900T",
+  "comune": "Cascina",
+  "provincia": "Pisa",
+  "regione": "Toscana",
+  "data_atto": "2026-12-28",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 43.664,
+  "lon": 10.4988,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "e424321c4a5ab292",
+  "titolo": "INTERPELLO EEEE Conferimento di una supplenza per la classe di concorso \"Insegnante posto comune scuola Primaria\" Cosimo Iacoviello Docente 0",
+  "link": "https://istitutogriselli.edu.it/interpello-eeee-2/",
+  "pagina_albo": "https://istitutogriselli.edu.it/",
+  "scuola": "I.C. Griselli Montescudaio",
+  "codice": "PIIC823008",
+  "comune": "Montescudaio",
+  "provincia": "Pisa",
+  "regione": "Toscana",
+  "data_atto": null,
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 43.3303,
+  "lon": 10.5921,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "151cc3274a9676b8",
+  "titolo": "INTERPELLO EEEE Conferimento di una supplenza per la classe di concorso \"Insegnante posto comune scuola Primaria\" Cosimo Iacoviello Docente 0",
+  "link": "https://istitutogriselli.edu.it/author/cosimo-iacoviello/",
+  "pagina_albo": "https://istitutogriselli.edu.it/",
+  "scuola": "I.C. Griselli Montescudaio",
+  "codice": "PIIC823008",
+  "comune": "Montescudaio",
+  "provincia": "Pisa",
+  "regione": "Toscana",
+  "data_atto": null,
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 43.3303,
+  "lon": 10.5921,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "7d5a6616b1e46382",
+  "titolo": "Interpello reclutamento CL A011",
+  "link": "https://liceovoltacomo.edu.it/interpello-reclutamento-cl-a011-3/",
+  "pagina_albo": "https://liceovoltacomo.edu.it/",
+  "scuola": "Alessandro Volta",
+  "codice": "COPC020007",
+  "comune": "Como",
+  "provincia": "Como",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [
+   "A011"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "secondaria II grado"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 45.8046,
+  "lon": 9.0806,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "7d6c0a906f1c3f49",
+  "titolo": "Interpello ADEE sostegno scuola primaria a.s. 2026/27",
+  "link": "https://www.icalvaromegali.edu.it/interpello-adee-sostegno-scuola-primaria-a-s-2026-27/",
+  "pagina_albo": "https://www.icalvaromegali.edu.it/",
+  "scuola": "IC Corrado Alvaro-P. Megali",
+  "codice": "RCIC841003",
+  "comune": "Roghudi",
+  "provincia": "Reggio Calabria",
+  "regione": "Calabria",
+  "data_atto": null,
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 38.0778,
+  "lon": 15.9174,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "8a2ed52414ba2f11",
+  "titolo": "REGOLAMENTO PER INTERPELLO AI FINI DEL CONFERIMENTO DI SUPPLENZE BREVI E TEMPORANEE AI SENSI DELL’O.M. 27/2026 Approvato con delibera n. 16 del Consiglio di Istituto del 15-12-2026",
+  "link": "https://www.iccarduccigramsci.edu.it/la-scuola/regolamenti-di-istituto/907-regolamento-per-interpello-ai-fini-del-conferimento-di-supplenze-brevi-e-temporanee-ai-sensi-dell-o-m-27-2026-approvato-con-delibera-n-16-del-consiglio-di-istituto-del-15-12-2026",
+  "pagina_albo": "https://www.iccarduccigramsci.edu.it/",
+  "scuola": "Carducci Gramsci",
+  "codice": "PAIC8BA00V",
+  "comune": "Bagheria",
+  "provincia": "Palermo",
+  "regione": "Sicilia",
+  "data_atto": "2026-12-15",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 38.0764,
+  "lon": 13.4973,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "650d6e1d793ebade",
+  "titolo": "Decreto incarico interpello scuola primaria",
+  "link": "https://www.icscastelvolturnocentro.edu.it/categoria/le-circolari/3838/decreto-incarico-interpello-scuola-primaria/",
+  "pagina_albo": "https://www.icscastelvolturnocentro.edu.it/",
+  "scuola": "Castel Volturno Centro",
+  "codice": "CEIC88000X",
+  "comune": "Castel Volturno",
+  "provincia": "Caserta",
+  "regione": "Campania",
+  "data_atto": "2026-11-17",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 41.0254,
+  "lon": 13.9718
+ },
+ {
+  "id": "272bec3ea36284b4",
+  "titolo": "Interpello Classe di Concorso ADEE",
+  "link": "https://www.icviafabiola.edu.it/categoria/news/3940/interpello-classe-di-concorso-adee/",
+  "pagina_albo": "https://www.icviafabiola.edu.it/",
+  "scuola": "I.C. Via Fabiola",
+  "codice": "RMIC8FV00P",
+  "comune": "Roma",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": "2026-11-13",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 41.8835,
+  "lon": 12.4619
+ },
+ {
+  "id": "48c41a422542915c",
+  "titolo": "Interpello Classe di Concorso ADEE",
+  "link": "https://www.icviafabiola.edu.it/categoria/le-circolari/3940/interpello-classe-di-concorso-adee/",
+  "pagina_albo": "https://www.icviafabiola.edu.it/",
+  "scuola": "I.C. Via Fabiola",
+  "codice": "RMIC8FV00P",
+  "comune": "Roma",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": "2026-11-13",
+  "classi": [
+   "ADEE"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 41.8835,
+  "lon": 12.4619
+ },
+ {
+  "id": "d5877afad688ba38",
+  "titolo": "Interpello nazionale per il conferimento di supplenze per l’insegnamento di Scienze e tecnologie elettriche ed elettroniche nelle scuole secondarie di secondo grado – Classe Concorso A040 a.s. 2026-27",
+  "link": "https://www.iocmaurodelgiudice.edu.it/interpello-nazionale-per-il-conferimento-di-supplenze-per-linsegnamento-di-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-classe-concorso-a040-a-s/",
+  "pagina_albo": "https://www.iocmaurodelgiudice.edu.it/",
+  "scuola": "I.Oc. \"M. Del Giudice\"",
+  "codice": "",
+  "comune": "",
+  "provincia": "Messina",
+  "regione": "Sicilia",
+  "data_atto": null,
+  "classi": [
+   "A040"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "338217f816a77e9f",
+  "titolo": "Interpello nazionale per il conferimento di supplenze per l’insegnamento di Scienze e tecnologie elettriche ed elettroniche nelle scuole secondarie di secondo grado – Classe Concorso A040 a.s. 2026-27 DSGA 0",
+  "link": "https://www.iocmaurodelgiudice.edu.it/author/cinzia/",
+  "pagina_albo": "https://www.iocmaurodelgiudice.edu.it/",
+  "scuola": "I.Oc. \"M. Del Giudice\"",
+  "codice": "",
+  "comune": "",
+  "provincia": "Messina",
+  "regione": "Sicilia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "DSGA",
+  "trovato_il": "2026-12-20",
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "831f55855508c316",
+  "titolo": "Interpello nazionale per il conferimento di supplenze per l’insegnamento di Scienze e Tecnologie nautiche – Classe di concorso A043 – a.s. 2026/27",
+  "link": "https://www.iocmaurodelgiudice.edu.it/interpello-nazionale-per-il-conferimento-di-supplenze-per-linsegnamento-di-scienze-e-tecnologie-nautiche-classe-di-concorso-a043-a-s-2026-27/",
+  "pagina_albo": "https://www.iocmaurodelgiudice.edu.it/",
+  "scuola": "I.Oc. \"M. Del Giudice\"",
+  "codice": "",
+  "comune": "",
+  "provincia": "Messina",
+  "regione": "Sicilia",
+  "data_atto": null,
+  "classi": [
+   "A043"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "1ae17d281e580757",
+  "titolo": "Interpello Inoltro delle autocandidature per svolgere servizio di supplenza",
+  "link": "https://www.istitutocomprensivobudduso.edu.it/servizio/interpello-messa-a-disposizione/",
+  "pagina_albo": "https://www.istitutocomprensivobudduso.edu.it/",
+  "scuola": "D.A.Azuni - Budduso'",
+  "codice": "SSIC80600X",
+  "comune": "Pattada",
+  "provincia": "Sassari",
+  "regione": "Sardegna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20",
+  "lat": 40.5914,
+  "lon": 9.1221,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "fcf12ab479d1acb5",
+  "titolo": "Interpello ATA - Assistente Tecnico AR16",
+  "link": "https://www.liceoscientificogalilei.edu.it/categoria/le-notizie/2602/interpello-ata-assistente-tecnico-ar16/",
+  "pagina_albo": "https://www.liceoscientificogalilei.edu.it/",
+  "scuola": "Galilei - Civitavecchia",
+  "codice": "RMPS130006",
+  "comune": "Civitavecchia",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": "2026-10-29",
+  "classi": [
+   "AR16",
+   "AR16",
+   "AR16"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "Assistente tecnico",
+  "trovato_il": "2026-12-20",
+  "lat": 42.1163,
+  "lon": 11.8107
  },
  {
   "id": "0c226338961df4db",
@@ -22680,50 +22721,6 @@
   "lon": 12.7372
  },
  {
-  "id": "05f59e3bc4d607fd",
-  "titolo": "Si comunica che, con riferimento all’interpello per supplenze brevi inferiori a 10 giorni su posto comune della Scuola dell’Infanzia, pubblicato da questa Istituzione scolastica in data 1° ottobre 2026, lo stesso deve intendersi privo di efficacia. A causa di un problema tecnico relativo alla pubbli",
-  "link": "https://www.icsvia4novembre.edu.it/categoria/le-notizie/2080/avviso-relativo-all-interpello-per-supplenze-brevi-scuola-dell-infanzia/",
-  "pagina_albo": "https://www.icsvia4novembre.edu.it/",
-  "scuola": "I.C. Via Iv Novembre",
-  "codice": "MIIC8FL00E",
-  "comune": "Cornaredo",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-21",
-  "lat": 45.4916,
-  "lon": 9.0236
- },
- {
-  "id": "e7b5e2a49efc2988",
-  "titolo": "Interpello per il conferimento di n. 1 supplenza – Classe di concorso A003 – Design della ceramica – a.s. 2026/2027-",
-  "link": "https://www.isiscuocomanuppella.edu.it/20261013150258unidos/",
-  "pagina_albo": "https://www.isiscuocomanuppella.edu.it/",
-  "scuola": "ISIS \" Cuoco/Manuppella\"",
-  "codice": "ISIS01400C",
-  "comune": "Isernia",
-  "provincia": "Isernia",
-  "regione": "Molise",
-  "data_atto": null,
-  "classi": [
-   "A003"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-21",
-  "lat": 41.6072,
-  "lon": 14.2163
- },
- {
   "id": "bc3e3e6557a39b53",
   "titolo": "Interpello A041 NEWS",
   "link": "https://www.manzoni.edu.it/pagine/interpello-a041",
@@ -22810,6 +22807,51 @@
   "trovato_il": "2026-12-21",
   "lat": 44.9421,
   "lon": 12.2563
+ },
+ {
+  "id": "05f59e3bc4d607fd",
+  "titolo": "Si comunica che, con riferimento all’interpello per supplenze brevi inferiori a 10 giorni su posto comune della Scuola dell’Infanzia, pubblicato da questa Istituzione scolastica in data 1° ottobre 2026, lo stesso deve intendersi privo di efficacia. A causa di un problema tecnico relativo alla pubbli",
+  "link": "https://www.icsvia4novembre.edu.it/categoria/le-notizie/2080/avviso-relativo-all-interpello-per-supplenze-brevi-scuola-dell-infanzia/",
+  "pagina_albo": "https://www.icsvia4novembre.edu.it/",
+  "scuola": "I.C. Via Iv Novembre",
+  "codice": "MIIC8FL00E",
+  "comune": "Cornaredo",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-21",
+  "lat": 45.4916,
+  "lon": 9.0236
+ },
+ {
+  "id": "e7b5e2a49efc2988",
+  "titolo": "Interpello per il conferimento di n. 1 supplenza – Classe di concorso A003 – Design della ceramica – a.s. 2026/2027-",
+  "link": "https://www.isiscuocomanuppella.edu.it/20261013150258unidos/",
+  "pagina_albo": "https://www.isiscuocomanuppella.edu.it/",
+  "scuola": "ISIS \" Cuoco/Manuppella\"",
+  "codice": "ISIS01400C",
+  "comune": "Isernia",
+  "provincia": "Isernia",
+  "regione": "Molise",
+  "data_atto": null,
+  "classi": [
+   "A003"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-21",
+  "lat": 41.6072,
+  "lon": 14.2163,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "4f77094130a4e05b",
@@ -23564,50 +23606,6 @@
   "trovato_il": "2026-12-21"
  },
  {
-  "id": "0941f55502abce56",
-  "titolo": "Interpello docenti su posti n.2 di Sostegno Scuola Primaria a.s. 2026/2027 Interpello docenti su posti n. 2 di Sostegno Scuola Primaria a.s. 2026/2027 Carmela Nastasi Personale amministrativo",
-  "link": "https://icadua.edu.it/author/personale/",
-  "pagina_albo": "https://icadua.edu.it/",
-  "scuola": "IC Via Adua-Seveso",
-  "codice": "MBIC86300B",
-  "comune": "Seveso",
-  "provincia": "Monza E Della Brianza",
-  "regione": "Lombardia",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-22",
-  "lat": 45.6437,
-  "lon": 9.1451
- },
- {
-  "id": "e1979b8598411fde",
-  "titolo": "INTERPELLO SUPPLENZA BREVE PRIMARIA POSTO COMUNE",
-  "link": "https://icgonnelli.edu.it/interpello-supplenza-breve-primaria-posto-comune/",
-  "pagina_albo": "https://icgonnelli.edu.it/",
-  "scuola": "Giovanni F. Gonnelli",
-  "codice": "FIIC809007",
-  "comune": "Montaione",
-  "provincia": "Firenze",
-  "regione": "Toscana",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-22",
-  "lat": 43.5595,
-  "lon": 10.882
- },
- {
   "id": "3115e07a7bbf3f13",
   "titolo": "annotazione Interpello ADEE 24H - DAL 17.12.26 AL 10.01.27",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/TSME0005/etitjfkccs",
@@ -24050,6 +24048,52 @@
   "trovato_il": "2026-12-22",
   "lat": 42.4378,
   "lon": 12.0633
+ },
+ {
+  "id": "0941f55502abce56",
+  "titolo": "Interpello docenti su posti n.2 di Sostegno Scuola Primaria a.s. 2026/2027 Interpello docenti su posti n. 2 di Sostegno Scuola Primaria a.s. 2026/2027 Carmela Nastasi Personale amministrativo",
+  "link": "https://icadua.edu.it/author/personale/",
+  "pagina_albo": "https://icadua.edu.it/",
+  "scuola": "IC Via Adua-Seveso",
+  "codice": "MBIC86300B",
+  "comune": "Seveso",
+  "provincia": "Monza E Della Brianza",
+  "regione": "Lombardia",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": true,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-22",
+  "lat": 45.6437,
+  "lon": 9.1451,
+  "assente_dal": "2026-12-29"
+ },
+ {
+  "id": "e1979b8598411fde",
+  "titolo": "INTERPELLO SUPPLENZA BREVE PRIMARIA POSTO COMUNE",
+  "link": "https://icgonnelli.edu.it/interpello-supplenza-breve-primaria-posto-comune/",
+  "pagina_albo": "https://icgonnelli.edu.it/",
+  "scuola": "Giovanni F. Gonnelli",
+  "codice": "FIIC809007",
+  "comune": "Montaione",
+  "provincia": "Firenze",
+  "regione": "Toscana",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-22",
+  "lat": 43.5595,
+  "lon": 10.882,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "25f538eef78820d5",
@@ -24753,28 +24797,6 @@
   "lon": 11.476
  },
  {
-  "id": "d314f3c1608bca2e",
-  "titolo": "CONVITTO NAZIONALE CANOPOLENO – AVVISO INTERPELLO CLASSE DI CONCORSO BC02 – CONVERSAZIONE IN LINGUA STRANIERA (SPAGNOLO)",
-  "link": "https://www.convittocanopoleno.edu.it/convitto-nazionale-canopoleno-avviso-interpello-classe-di-concorso-bc02-conversazione-in-lingua-straniera-spagnolo/",
-  "pagina_albo": "https://www.convittocanopoleno.edu.it/",
-  "scuola": "Canopoleno",
-  "codice": "SSVC010009",
-  "comune": "Sassari",
-  "provincia": "Sassari",
-  "regione": "Sardegna",
-  "data_atto": null,
-  "classi": [
-   "BC02"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-23",
-  "lat": 40.7447,
-  "lon": 8.3643
- },
- {
   "id": "a3c7da484ba647d7",
   "titolo": "Interpello per n. 2 posti sostegno primaria Galli fino al 30/06/2027",
   "link": "https://www.icbredasesto.edu.it/interpello-per-n-2-posti-sostegno-primaria-galli-fino-al-30-06-2027/",
@@ -24969,6 +24991,29 @@
   "trovato_il": "2026-12-23",
   "lat": 40.3038,
   "lon": 16.5751
+ },
+ {
+  "id": "d314f3c1608bca2e",
+  "titolo": "CONVITTO NAZIONALE CANOPOLENO – AVVISO INTERPELLO CLASSE DI CONCORSO BC02 – CONVERSAZIONE IN LINGUA STRANIERA (SPAGNOLO)",
+  "link": "https://www.convittocanopoleno.edu.it/convitto-nazionale-canopoleno-avviso-interpello-classe-di-concorso-bc02-conversazione-in-lingua-straniera-spagnolo/",
+  "pagina_albo": "https://www.convittocanopoleno.edu.it/",
+  "scuola": "Canopoleno",
+  "codice": "SSVC010009",
+  "comune": "Sassari",
+  "provincia": "Sassari",
+  "regione": "Sardegna",
+  "data_atto": null,
+  "classi": [
+   "BC02"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-23",
+  "lat": 40.7447,
+  "lon": 8.3643,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "aa3d5a9bfbc04301",
@@ -25524,28 +25569,6 @@
   "lon": 12.0875
  },
  {
-  "id": "ac5ce694f64e6322",
-  "titolo": "interpello supplenze primaria",
-  "link": "https://www.icgiovannipaoloii.edu.it/argomento/interpello-supplenze-primaria/",
-  "pagina_albo": "https://www.icgiovannipaoloii.edu.it/",
-  "scuola": "I.C.Giovanni Paolo Ii",
-  "codice": "RMIC841006",
-  "comune": "Roma",
-  "provincia": "Roma",
-  "regione": "Lazio",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-24",
-  "lat": 41.8835,
-  "lon": 12.4619
- },
- {
   "id": "baaa8b4fabfee6e9",
   "titolo": "Interpello Nazionale per selezione personale docente Scuola Primaria Sostegno EH",
   "link": "https://www.icrosminialighieri.edu.it/interpello-nazionale-per-selezione-personale-docente-scuola-primaria-sostegno-eh/",
@@ -25658,26 +25681,6 @@
   "lon": 9.1734
  },
  {
-  "id": "8e1032fd3057f3b9",
-  "titolo": "Interpelli Elenco interpelli del personale docente e personale ATA",
-  "link": "https://www.itealberti.edu.it/servizio/interpelli/",
-  "pagina_albo": "https://www.itealberti.edu.it/",
-  "scuola": "Leon Battista Alberti",
-  "codice": "VETD030001",
-  "comune": "San Dona' Di Piave",
-  "provincia": "Venezia",
-  "regione": "Veneto",
-  "data_atto": null,
-  "classi": [],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": "ATA",
-  "trovato_il": "2026-12-24",
-  "lat": 45.6273,
-  "lon": 12.5971
- },
- {
   "id": "3f61dd0100af6dab",
   "titolo": "Interpello A041 Scienze e tecnologie informatiche dal 07/01/2027 al 08/06/2027 Dettagli",
   "link": "https://web.spaggiari.eu/sdg2/Interpelli/PDLS0001/117abf1d-b5fe-470a-86b5-50c69d1027e4",
@@ -25716,6 +25719,48 @@
   "trovato_il": "2026-12-24",
   "lat": 45.4394,
   "lon": 8.6154
+ },
+ {
+  "id": "ac5ce694f64e6322",
+  "titolo": "interpello supplenze primaria",
+  "link": "https://www.icgiovannipaoloii.edu.it/argomento/interpello-supplenze-primaria/",
+  "pagina_albo": "https://www.icgiovannipaoloii.edu.it/",
+  "scuola": "I.C.Giovanni Paolo Ii",
+  "codice": "RMIC841006",
+  "comune": "Roma",
+  "provincia": "Roma",
+  "regione": "Lazio",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-24",
+  "lat": 41.8835,
+  "lon": 12.4619
+ },
+ {
+  "id": "8e1032fd3057f3b9",
+  "titolo": "Interpelli Elenco interpelli del personale docente e personale ATA",
+  "link": "https://www.itealberti.edu.it/servizio/interpelli/",
+  "pagina_albo": "https://www.itealberti.edu.it/",
+  "scuola": "Leon Battista Alberti",
+  "codice": "VETD030001",
+  "comune": "San Dona' Di Piave",
+  "provincia": "Venezia",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": "ATA",
+  "trovato_il": "2026-12-24",
+  "lat": 45.6273,
+  "lon": 12.5971
  },
  {
   "id": "6f339908ceb4b775",
@@ -26751,28 +26796,6 @@
   "assente_dal": "2026-12-27"
  },
  {
-  "id": "fbeb9d31d5af199d",
-  "titolo": "Interpello generico posto comune infanzia",
-  "link": "https://istitutodeandre.edu.it/index.php/2026/10/20/interpello-generico-posto-comune-infanzia-2/",
-  "pagina_albo": "https://istitutodeandre.edu.it/",
-  "scuola": "I.C. De Andre' S. Frediano",
-  "codice": "PIIC83900T",
-  "comune": "Cascina",
-  "provincia": "Pisa",
-  "regione": "Toscana",
-  "data_atto": "2026-10-28",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-28",
-  "lat": 43.664,
-  "lon": 10.4988
- },
- {
   "id": "39c183f9d305f6ea",
   "titolo": "Interpelli 11112/2026 28-12-2026 Interpello Classe di concorso A040 28-12-2026 28-01-2027",
   "link": "https://www.ettoreconti.edu.it/public/albo/1/modulodomandainterpello28_12_2026_a040_p.pdf",
@@ -27097,6 +27120,29 @@
   "trovato_il": "2026-12-28",
   "lat": 44.9421,
   "lon": 12.2563
+ },
+ {
+  "id": "fbeb9d31d5af199d",
+  "titolo": "Interpello generico posto comune infanzia",
+  "link": "https://istitutodeandre.edu.it/index.php/2026/10/20/interpello-generico-posto-comune-infanzia-2/",
+  "pagina_albo": "https://istitutodeandre.edu.it/",
+  "scuola": "I.C. De Andre' S. Frediano",
+  "codice": "PIIC83900T",
+  "comune": "Cascina",
+  "provincia": "Pisa",
+  "regione": "Toscana",
+  "data_atto": "2026-10-28",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-28",
+  "lat": 43.664,
+  "lon": 10.4988,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "daffa97a23b12983",
@@ -28200,6 +28246,50 @@
   "trovato_il": "2026-12-28"
  },
  {
+  "id": "7ee02bc968f09756",
+  "titolo": "annotazione INTERPELLO supplenza infanzia tertenia DAL 07-01-27 al 21-04-27",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/NUME0044/908ga44acd",
+  "pagina_albo": "https://www.icbarisardo.edu.it/albo-online",
+  "scuola": "I.C. \"Bari Sardo Tertenia\"",
+  "codice": "NUIC86200C",
+  "comune": "Bari Sardo",
+  "provincia": "Ogliastra",
+  "regione": "Sardegna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-29",
+  "lat": 39.8371,
+  "lon": 9.6551
+ },
+ {
+  "id": "2b56132092c05f2a",
+  "titolo": "annotazione INTERPELLO supplenza infanzia tertenia DAL 07-01-27 al 21-04-27",
+  "link": "https://web.spaggiari.eu/sdg2/Documenti/NUME0044/908ga44acd?download=1",
+  "pagina_albo": "https://www.icbarisardo.edu.it/albo-online",
+  "scuola": "I.C. \"Bari Sardo Tertenia\"",
+  "codice": "NUIC86200C",
+  "comune": "Bari Sardo",
+  "provincia": "Ogliastra",
+  "regione": "Sardegna",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-29",
+  "lat": 39.8371,
+  "lon": 9.6551
+ },
+ {
   "id": "ba270fd39c73c076",
   "titolo": "INTERPELLO POSTO COMUNE 2 posti brevi",
   "link": "https://web.spaggiari.eu/sdg2/Documenti/PDME0024/oq1qtqt9nm",
@@ -28240,6 +28330,46 @@
   "lon": 11.802
  },
  {
+  "id": "1405144f98ee8466",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODUzMDc0MSwibmJmIjoxNzk4NTMwNzQxLCJleHAiOjE3OTg1MzI1NDEsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.SvUp3EO4hfcXn7l6Cfh4-YPbfYpcIiYHofWLsAWHyM0",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-29",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
+  "id": "22fc17afd8ea0339",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODUzMDc0MiwibmJmIjoxNzk4NTMwNzQyLCJleHAiOjE3OTg1MzI1NDIsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.8P-iosOVB-qNR1M5gy8Z-KS--yrIwGVN4Tc6YjcIYM0",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-29",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
   "id": "ccac8e3e50b6f894",
   "titolo": "Chiusura interpello del 21.12.2026 prot.",
   "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODUxMDI0MywibmJmIjoxNzk4NTEwMjQzLCJleHAiOjE3OTg1MTIwNDMsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.LgVzlE_wQX3lPwDsQsbC6zEeq_qwRZs-vnLYtZZ7qNU",
@@ -28257,7 +28387,8 @@
   "ata": null,
   "trovato_il": "2026-12-29",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "6b058fb44d745c83",
@@ -28277,7 +28408,8 @@
   "ata": null,
   "trovato_il": "2026-12-29",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2026-12-29"
  },
  {
   "id": "c10c6466bdd99e49",
@@ -28301,5 +28433,30 @@
   "scadenza": null,
   "ata": null,
   "trovato_il": "2026-12-29"
+ },
+ {
+  "id": "a36fab83e4aa49c8",
+  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 10/06/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=3829",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vb.php",
+  "scuola": "IC \"Valtoce\"",
+  "codice": "VBIC80600V",
+  "comune": "Vogogna",
+  "provincia": "Verbano-Cusio-Ossola",
+  "regione": "Piemonte",
+  "data_atto": "2026-10-29",
+  "fonte": "USP",
+  "classi": [
+   "EEEE"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-29",
+  "lat": 46.0222,
+  "lon": 8.298
  }
 ]
