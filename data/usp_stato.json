@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 0
  },
  {
   "provincia": "Macerata",
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -464,7 +464,7 @@
  {
   "provincia": "Vicenza",
   "url": "https://vicenza.istruzioneveneto.gov.it/avvisi-interpelli-docenti-vicenza/",
-  "esito": "ok",
+  "esito": "pagina non leggibile",
   "interpelli": 0
  },
  {
@@ -506,8 +506,8 @@
  {
   "provincia": "Potenza",
   "url": "https://www.istruzionepotenza.it/interpelli-nazionali-docenti/",
-  "esito": "ok",
-  "interpelli": 1
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Vibo Valentia",
@@ -681,7 +681,7 @@
   "provincia": "Firenze",
   "url": "https://www.ust.fi.it/mese/interpelli/",
   "esito": "ok",
-  "interpelli": 24
+  "interpelli": 23
  },
  {
   "provincia": "Grosseto",
@@ -693,7 +693,7 @@
   "provincia": "Lucca",
   "url": "https://ustlucca.it/category/interpelli/",
   "esito": "ok",
-  "interpelli": 10
+  "interpelli": 0
  },
  {
   "provincia": "Massa-Carrara",
@@ -723,7 +723,7 @@
   "provincia": "Perugia/Terni",
   "url": "https://istruzione.umbria.it/interpelli/interpelli-aperti/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 1
  },
  {
   "provincia": "Treviso",
