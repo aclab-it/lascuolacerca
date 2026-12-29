@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 2
  },
  {
   "provincia": "Macerata",
@@ -242,7 +242,7 @@
  {
   "provincia": "Modena",
   "url": "https://mo.istruzioneer.gov.it/category/interpelli-personale-docente-2024-25/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -284,7 +284,7 @@
  {
   "provincia": "Parma",
   "url": "https://pr.istruzioneer.gov.it/interpelli-2/",
-  "esito": "pagina non leggibile",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -302,8 +302,8 @@
  {
   "provincia": "Piacenza",
   "url": "https://pc.istruzioneer.gov.it/interpelli/",
-  "esito": "ok",
-  "interpelli": 50
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Pisa",
@@ -332,19 +332,19 @@
  {
   "provincia": "Ravenna",
   "url": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
-  "esito": "ok",
-  "interpelli": 179
+  "esito": "il sito non risponde (troppo lento)",
+  "interpelli": 0
  },
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
   "provincia": "Reggio Emilia",
   "url": "https://re.istruzioneer.gov.it/category/docenti/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -356,7 +356,7 @@
  {
   "provincia": "Rimini",
   "url": "https://rn.istruzioneer.gov.it/category/personale-docente/interpelli_docenti/",
-  "esito": "pagina non leggibile",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -524,7 +524,7 @@
  {
   "provincia": "Forli'-Cesena",
   "url": "https://fc.istruzioneer.gov.it/category/interpelli-a-s-2026-27/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -693,7 +693,7 @@
   "provincia": "Lucca",
   "url": "https://ustlucca.it/category/interpelli/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 10
  },
  {
   "provincia": "Massa-Carrara",
