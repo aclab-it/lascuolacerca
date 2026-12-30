@@ -137,7 +137,7 @@ BO1A106001;http://www.parrocchiasantospirito.com/;ricerca
 BO1ADI500D;https://gessercoop.it/;ricerca
 BO1EL9500N;https://amicidimariele.it/;ricerca
 BOIC882007;https://ic2sanlazzaro.edu.it/;IPA
-BOSL02000A;https://www.liceoarcangeli.edu.it/;IPA
+BOSL02000A;;IPA-no
 BR1A01300A;;ricerca-no
 BR1A03800P;;ricerca-no
 BR1E001002;https://comprensivoantonianebrindisi.edu.it/;ricerca
@@ -330,7 +330,7 @@ CTIC84500V;https://www.donmilanipaterno.edu.it/;IPA
 CTIC86200L;https://www.iopestalozzi.edu.it/;IPA
 CTIC864008;https://www.icdusmetdoria.edu.it/;IPA
 CTIC86700Q;https://www.icsritaatria.edu.it/;ricerca
-CTIC886005;https://www.icbrancati.edu.it/;IPA
+CTIC886005;;IPA-no
 CTIC8A4007;https://www.icrodarinosengo.edu.it/;IPA
 CTIC8AH00E;https://www.icvespuccict.edu.it/;IPA
 CTIC8AV003;https://www.icgalileiacireale.edu.it/;IPA
@@ -1030,6 +1030,7 @@ RM1M110001;https://www.scuolamontecalvario.it/;ricerca
 RM1M128006;https://villaflaminia.net/;ricerca
 RMIC80600V;https://www.icvirgilioroma.edu.it/;ricerca
 RMIC82300L;https://www.icgbvalente.edu.it/;IPA
+RMIC85300C;https://www.icmlking.edu.it/;IPA
 RMIC86400V;https://icluciofontana.edu.it/;IPA
 RMIC87300N;https://www.comprensivomanziana.edu.it/;IPA
 RMIC88700G;https://www.loredanacampanari.edu.it/;IPA
