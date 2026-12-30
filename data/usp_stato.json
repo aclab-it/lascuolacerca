@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 0
  },
  {
   "provincia": "Macerata",
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -477,7 +477,7 @@
   "provincia": "Arezzo",
   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2159-tabella-degli-avvisi-di-interpello-o-m-n-27-2026-art-14-comma-22",
   "esito": "ok",
-  "interpelli": 25
+  "interpelli": 26
  },
  {
   "provincia": "Bari",
@@ -614,7 +614,7 @@
  {
   "provincia": "Ancona",
   "url": "https://www.istruzione-ancona.it/category/docenti/interpelli/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -693,7 +693,7 @@
   "provincia": "Lucca",
   "url": "https://ustlucca.it/category/interpelli/",
   "esito": "ok",
-  "interpelli": 10
+  "interpelli": 0
  },
  {
   "provincia": "Massa-Carrara",
@@ -711,7 +711,7 @@
   "provincia": "Prato",
   "url": "https://www.ufficioscolasticoprovinciale.prato.it/news/",
   "esito": "ok",
-  "interpelli": 11
+  "interpelli": 7
  },
  {
   "provincia": "Siena",
