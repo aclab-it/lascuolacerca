@@ -101,13 +101,30 @@ def documento_vecchio(testo, oggi, altro=""):
     return len(testo or "") >= 800 and len(anni) >= 2 and max(anni) < corrente and not re.search(r"20[23]\d\s?[/-]\s?" + str(corrente + 1)[2:], testo)
 
 
-def _testo_pdf(dati):
+def _testo_pdf(dati, pagine=4):
     try:
         from pypdf import PdfReader
         r = PdfReader(io.BytesIO(dati))
-        return " ".join((p.extract_text() or "") for p in r.pages[:4])
+        return " ".join((p.extract_text() or "") for p in r.pages[:pagine])
     except Exception:
         return ""
+
+
+def _testo_file(dati, tipo, pagine):
+    """Testo di un allegato: PDF, PDF firmato (.p7m) o Word (.docx). Stringa vuota se non e' leggibile."""
+    i = dati.find(b"%PDF-", 0, 4096)
+    if i >= 0:
+        return _pulito(_testo_pdf(dati[i:], pagine))
+    if dati[:2] == b"PK":
+        try:
+            import zipfile
+            z = zipfile.ZipFile(io.BytesIO(dati))
+            if "word/document.xml" in z.namelist():
+                x = z.read("word/document.xml").decode("utf-8", "ignore")
+                return _pulito(re.sub(r"<[^>]+>", "", re.sub(r"</w:p>|<w:tab/>|<w:br/>", " ", x)))
+        except Exception:
+            pass
+    return ""
 
 
 def _scarica(sessione, url):
@@ -126,14 +143,15 @@ def _pulito(t):
     return " ".join((t or "").replace("\xa0", " ").split())
 
 
-def leggi_documento(sessione, url):
-    """Testo dell'interpello: PDF diretto, oppure pagina + primo PDF allegato."""
+def leggi_documento(sessione, url, pagine=4, quanti=1, basta=None):
+    """Testo dell'interpello: PDF diretto, oppure pagina + primo PDF allegato.
+    Per gli avvisi si leggono piu' pagine e fino a `quanti` allegati, finche' basta(testo) e' vero."""
     from bs4 import BeautifulSoup
     stato, finale, tipo, dati = _scarica(sessione, url)
     if stato >= 400:
         return ""
-    if "pdf" in tipo or dati[:5] == b"%PDF-":
-        return _pulito(_testo_pdf(dati))
+    if "pdf" in tipo or dati[:5] == b"%PDF-" or dati[:2] == b"PK" or "pkcs7" in tipo:
+        return _testo_file(dati, tipo, pagine)
     soup = BeautifulSoup(dati, "html.parser")
     for x in soup(["script", "style", "nav", "header", "footer", "aside", "form"]):
         x.decompose()
@@ -150,14 +168,23 @@ def leggi_documento(sessione, url):
                     3 if re.search(r"domanda|istanz|modul|modell|griglia|privacy|informativa|autovalut|curricul", etichetta) else
                     1 if re.search(r"avviso|bando|selezion", etichetta) else 2)
             links.append((voto, urljoin(finale, h)))
-    for _, link in sorted(links)[:2]:
+    letti, provati = 0, set()
+    for _, link in sorted(links, key=lambda x: x[0]):
+        if letti >= quanti or len(provati) >= quanti + 1:
+            break
+        if link in provati or link == finale:
+            continue
+        provati.add(link)
         try:
             s2, _, t2, d2 = _scarica(sessione, link)
-            if s2 < 400 and ("pdf" in t2 or d2[:5] == b"%PDF-"):
-                testo += " " + _pulito(_testo_pdf(d2))
-                break
+            nuovo = _testo_file(d2, t2, pagine) if s2 < 400 else ""
         except Exception:
             continue
+        if nuovo:
+            testo += " " + nuovo
+            letti += 1
+            if basta and basta(testo):
+                break
     return testo
 
 

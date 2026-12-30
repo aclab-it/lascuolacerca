@@ -8,22 +8,28 @@ s=requests.Session(); s.headers['User-Agent']='LaScuolaCercaBot/1.0 (+https://la
 A=[x for x in json.load(open('../data/avvisi.json')) if not x.get('scadenza')]
 sp=[x for x in A if 'web.spaggiari.eu/' in (x['link'] or '')]; print('@totale senza',len(A),'spaggiari',len(sp),'senza link',sum(not x['link'] for x in A))
 A=[x for x in A if x['link'] and x not in sp]
-random.seed(3012); C=random.sample(A,160)
+random.seed(77); C=random.sample(A,350)
+oggi=dt.date.today().isoformat()
 def f(x):
-    o={'t':x['titolo'][:160],'u':x['link'],'d':x.get('data_atto'),'tr':x['trovato_il'],'c':x['codice']}
+    o={'t':x['titolo'][:140],'u':x['link'],'d':x.get('data_atto'),'tr':x['trovato_il']}
+    rif=x['data_atto'] if x.get('data_atto') and x['data_atto']<=oggi else x['trovato_il']
     try:
-        st,fin,tipo,dati=S._scarica(s,x['link']); o['st']=st;o['tipo']=tipo[:40];o['n']=len(dati);o['fin']=fin
-        if st<400 and not('pdf' in tipo or dati[:5]==b'%PDF-'):
-            o['magic']=dati[:8].hex() if 'html' not in tipo else ''
-            sp=BeautifulSoup(dati,'html.parser')
-            for z in sp(['script','style','nav','header','footer','aside','form']): z.decompose()
-            co=sp.find('article') or sp.find('main') or sp.body or sp
-            o['link']=[(a.get_text(' ',strip=True)[:70],urljoin(fin,a['href'])[:170]) for a in co.find_all('a',href=True)][:25]
-        t=S.leggi_documento(s,x['link']); o['len']=len(t); o['testo']=t[:14000]
-        o['s']=S.scadenza_avviso(t,x.get('data_atto') if x.get('data_atto') and x['data_atto']<=dt.date.today().isoformat() else x['trovato_il'])
+        st=S._scarica(s,x['link'])[0]; o['st']=st
+        if st>=400: return o
+        v=S.leggi_documento(s,x['link']); o['v']=S.scadenza_avviso(v,rif)
+        t=S.leggi_documento(s,x['link'],14,3,lambda z:S.scadenza_avviso(z,rif)); o['s']=S.scadenza_avviso(t,rif); o['lv']=len(v); o['l']=len(t)
+        o['anni']=dict(collections.Counter(re.findall(r'20[12]\d',t)).most_common(4)); o['vec']=S.documento_vecchio(t,oggi,f"{x['titolo']} {x['link']} {x.get('data_atto')}")
+        if o['s']:
+            for m in S.RE_SCAD_AVVISO.finditer(t):
+                if S.scadenza_avviso(t[max(0,m.start()-180):m.end()+80],rif)==o['s']: o['ctx']=t[max(0,m.start()-90):m.end()+30]; break
+        else:
+            P=[]
+            for m in re.finditer(r'(?i)(pervenire|presentare|presentazione|inviat[ae]|inoltr|trasmett|consegn|far pervenir|entro|non oltre|scaden|termine|giorni)',t):
+                w=t[max(0,m.start()-60):m.start()+190]
+                if re.search(r'(?i)domand|candidatur|istanz|offert|curricul|busta',w) and re.search(r'(?i)entro|oltre|scaden|giorni|termine|ore',w) and re.search(r'\d',w) and (not P or m.start()-P[-1][0]>200): P.append((m.start(),w))
+            o['P']=[w for _,w in P[:4]]
     except Exception as e: o['err']=repr(e)[:150]
     return o
-with ThreadPoolExecutor(8) as ex: R=list(ex.map(f,C))
+with ThreadPoolExecutor(10) as ex: R=list(ex.map(f,C))
 b=base64.b64encode(gzip.compress(json.dumps(R,ensure_ascii=False).encode(),9)).decode()
-print('@DIM',len(b))
 for i in range(0,len(b),4000): print('@B',b[i:i+4000])
