@@ -405,7 +405,7 @@
   "provincia": "Taranto",
   "url": "https://www.usptaranto.it/",
   "esito": "ok",
-  "interpelli": 6
+  "interpelli": 7
  },
  {
   "provincia": "Teramo",
@@ -495,7 +495,7 @@
   "provincia": "L'Aquila",
   "url": "https://lnx.csalaquila.it/wp/category/interpelli-nazionali/",
   "esito": "ok",
-  "interpelli": 11
+  "interpelli": 12
  },
  {
   "provincia": "Teramo",
@@ -645,7 +645,7 @@
   "provincia": "Nuoro",
   "url": "https://www.mim.gov.it/web/nuoro/interpelli",
   "esito": "ok",
-  "interpelli": 222
+  "interpelli": 224
  },
  {
   "provincia": "Oristano",
@@ -657,7 +657,7 @@
   "provincia": "Caltanissetta/Enna",
   "url": "https://cl-en.usr.sicilia.it/interpelli-nazionali/",
   "esito": "ok",
-  "interpelli": 16
+  "interpelli": 17
  },
  {
   "provincia": "Catania",
@@ -681,7 +681,7 @@
   "provincia": "Firenze",
   "url": "https://www.ust.fi.it/mese/interpelli/",
   "esito": "ok",
-  "interpelli": 26
+  "interpelli": 27
  },
  {
   "provincia": "Grosseto",
