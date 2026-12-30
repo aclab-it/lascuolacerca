@@ -94,7 +94,7 @@ def _pagina(base, profondita, titolo, descrizione, h1, intro, avvisi, correlati,
 <style>{CSS}</style></head><body>
 <header><div class="w"><a href="{su}"><img src="{su}favicon.svg" width="20" height="20" alt="" style="vertical-align:-4px;margin-right:6px">{NOME_SITO}</a></div></header>
 <main><h1>{_e(h1)}</h1><p class="intro">{_e(intro)}</p>
-<a class="cta" href="{su}{_e(cta[0])}">{_e(cta[1])}</a>
+<a class="cta" href="{su}{_e(cta[0])}"{' rel="nofollow"' if "?" in cta[0] else ""}>{_e(cta[1])}</a>
 {"".join(righe)}
 <nav class="rel">{"".join(blocchi)}</nav></main>
 <footer>Avvisi raccolti automaticamente dagli albi online delle scuole: verifica sempre requisiti e scadenze sul documento ufficiale.
@@ -236,7 +236,8 @@ PICCOLE = {"Nell'", "Di", "E", "Del", "Della", "D'", "In"}
 
 def _bel_nome(nome):
     parti = re.split(r"(\s+|-)", nome.strip().title())
-    return "".join(p.lower() if i and p in PICCOLE else p for i, p in enumerate(parti)).replace("Nell'emilia", "nell'Emilia").replace("Forli'", "Forlì")
+    return "".join(p.lower() if i and p in PICCOLE else p for i, p in enumerate(parti)).replace("Nell'emilia", "nell'Emilia").replace("Forli'", "Forlì")\
+        .replace("Monza e della Brianza", "Monza e Brianza")  # come la cerca la gente
 
 
 def _ni(n):
@@ -341,7 +342,7 @@ def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_n
                  ("Tutte le province", [("interpelli-docenti/", "Elenco completo")])],
             f"interpelli-docenti/{k}/",
             righe=[_riga_interpello(a, "../../") for a in lista[:200]],
-            cta=(f"interpelli.html?provincia={filtro.get(k, n)}", f"🔍 Filtra gli interpelli di {n} per classe di concorso"),
+            cta=(f"interpelli?provincia={filtro.get(k, n)}", f"🔍 Filtra gli interpelli di {n} per classe di concorso"),
             vuoto=f'<p class="vuoto">In questo momento non ci sono interpelli aperti nella provincia di {_e(n)}. '
                   'La pagina si aggiorna più volte al giorno.</p>')
 
@@ -363,7 +364,7 @@ def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_n
                  ("Altre classi di concorso", [x for x in link_cl_top if x[1] != c])],
             f"interpelli-docenti/classe/{c.lower()}/",
             righe=[_riga_interpello(a, "../../../") for a in lista[:200]],
-            cta=(f"interpelli.html?cdc={c}", f"🔍 Filtra gli interpelli {c} per regione e provincia"),
+            cta=(f"interpelli?cdc={c}", f"🔍 Filtra gli interpelli {c} per regione e provincia"),
             vuoto=f'<p class="vuoto">In questo momento non ci sono interpelli aperti per {_e(c)}. '
                   'La pagina si aggiorna più volte al giorno.</p>')
 

@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Interpelli docenti e ATA in tutta Italia, gratis e senza registrazione – La Scuola Cerca</title>
-<link rel="canonical" href="https://lascuolacerca.it/interpelli">
+<script>/* indirizzo principale per Google: con un solo filtro (provincia o classe) vale la pagina statica dedicata, cosi' non ci facciamo concorrenza da soli */
+(function(){var p=new URLSearchParams(location.search),k=[],u="interpelli";p.forEach(function(v,n){if(v)k.push(n)});
+if(k.length===1&&(k[0]==="cdc"||k[0]==="provincia")&&p.get(k[0]).indexOf(",")<0){var s=p.get(k[0]).normalize("NFKD").replace(/[^\x00-\x7f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+if(s)u="interpelli-docenti/"+(k[0]==="cdc"?"classe/":"")+s+"/";}
+var l=document.createElement("link");l.rel="canonical";l.href="https://lascuolacerca.it/"+u;document.head.appendChild(l);})();</script>
 <meta name="description" content="Tutti gli interpelli per supplenze di docenti e personale ATA pubblicati dalle scuole italiane: filtra per classe di concorso, sostegno, profilo ATA, regione e provincia. Aggiornato più volte al giorno, gratis, senza registrazione.">
 <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="icon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#0f5c4d">
 <style>
@@ -252,7 +256,7 @@
 <a href="interpelli-docenti/lodi/">Lodi</a>
 <a href="interpelli-docenti/mantova/">Mantova</a>
 <a href="interpelli-docenti/milano/">Milano</a>
-<a href="interpelli-docenti/monza-e-della-brianza/">Monza e della Brianza</a>
+<a href="interpelli-docenti/monza-e-della-brianza/">Monza e Brianza</a>
 <a href="interpelli-docenti/pavia/">Pavia</a>
 <a href="interpelli-docenti/sondrio/">Sondrio</a>
 <a href="interpelli-docenti/varese/">Varese</a></p>
