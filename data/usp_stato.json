@@ -141,7 +141,7 @@
   "provincia": "Foggia",
   "url": "https://www.ustfoggia.it/",
   "esito": "ok",
-  "interpelli": 178
+  "interpelli": 74
  },
  {
   "provincia": "Frosinone",
@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 2
  },
  {
   "provincia": "Macerata",
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -393,7 +393,7 @@
   "provincia": "Siena",
   "url": "https://www.uspsi.it/?cat=264",
   "esito": "ok",
-  "interpelli": 3
+  "interpelli": 4
  },
  {
   "provincia": "Siracusa",
@@ -614,7 +614,7 @@
  {
   "provincia": "Ancona",
   "url": "https://www.istruzione-ancona.it/category/docenti/interpelli/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -681,7 +681,7 @@
   "provincia": "Firenze",
   "url": "https://www.ust.fi.it/mese/interpelli/",
   "esito": "ok",
-  "interpelli": 23
+  "interpelli": 26
  },
  {
   "provincia": "Grosseto",
@@ -693,7 +693,7 @@
   "provincia": "Lucca",
   "url": "https://ustlucca.it/category/interpelli/",
   "esito": "ok",
-  "interpelli": 0
+  "interpelli": 10
  },
  {
   "provincia": "Massa-Carrara",
@@ -717,7 +717,7 @@
   "provincia": "Siena",
   "url": "https://www.uspsi.it/uspsiena/interpelli-docenti/",
   "esito": "ok",
-  "interpelli": 24
+  "interpelli": 25
  },
  {
   "provincia": "Perugia/Terni",
