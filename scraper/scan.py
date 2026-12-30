@@ -919,7 +919,7 @@ def main():
     try:  # scadenza dal titolo o dal documento; gli avvisi gia' scaduti si tolgono
         import scadenze
         lista = list(trovati.values())
-        scadenze.completa(lista, SESSION, DATA, oggi, nome_cache="scadenze_avvisi.json", massimo=500, avvisi=True)
+        scadenze.completa(lista, SESSION, DATA, oggi, nome_cache="scadenze_avvisi.json", massimo=1000, avvisi=True)
         scaduti = [k for k, it in trovati.items() if it.pop("vecchio", False) or (it.get("scadenza") and it["scadenza"] < oggi)]
         for k in scaduti:
             del trovati[k]
