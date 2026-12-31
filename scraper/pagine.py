@@ -103,6 +103,17 @@ Sito non affiliato al Ministero dell'Istruzione e del Merito. · <a href="{su}ch
 {CF_ANALYTICS}</body></html>"""
 
 
+# Motori di ricerca: tutto, compresi i dati (Google li usa per vedere la pagina come un visitatore).
+# Assistenti che citano il sito e mandano visite (ChatGPT, Gemini, Claude...): le pagine.
+# Raccolta di massa e addestramento delle IA: niente. Vale solo per i programmi che rispettano robots.txt.
+ROBOTS = "".join(f"User-agent: {b}\n" for b in ("Googlebot", "Bingbot", "DuckDuckBot", "Applebot")) + "Allow: /\n\n" + "".join(
+    f"User-agent: {b}\n" for b in (
+        "GPTBot", "CCBot", "ClaudeBot", "anthropic-ai", "Google-Extended", "Applebot-Extended", "Bytespider", "Amazonbot",
+        "meta-externalagent", "FacebookBot", "cohere-ai", "Diffbot", "omgili", "omgilibot", "ImagesiftBot", "Scrapy",
+        "AhrefsBot", "SemrushBot", "MJ12bot", "DotBot", "DataForSeoBot", "PetalBot")) + "Disallow: /\n\n" + (
+    "User-agent: *\nDisallow: /data/\n\n")
+
+
 def scrivi_sitemap(root: Path, base: str, oggi: str):
     """sitemap con le pagine principali + tutte le pagine statiche presenti su disco"""
     if not base:
@@ -114,7 +125,7 @@ def scrivi_sitemap(root: Path, base: str, oggi: str):
     (root / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{voci}</urlset>\n', encoding="utf-8")
-    (root / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
+    (root / "robots.txt").write_text(ROBOTS + f"Sitemap: {base}sitemap.xml\n", encoding="utf-8")
 
 
 # ---------------------------------------------------------------- blocchi statici in index.html e interpelli.html

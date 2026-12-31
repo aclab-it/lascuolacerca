@@ -1,0 +1,5 @@
+# I dati servono solo alle pagine del sito: niente indicizzazione e niente uso diretto da altri siti
+/data/*
+  ! Access-Control-Allow-Origin
+  X-Robots-Tag: noindex
+  Cross-Origin-Resource-Policy: same-origin
