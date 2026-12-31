@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head><script>(function(h,p){if(h.endsWith("github.io")||h.endsWith("pages.dev")||h==="www.lascuolacerca.it")location.replace("https://lascuolacerca.it"+(h.endsWith("github.io")?p.replace(/^\/lascuolacerca/,""):p)+location.search+location.hash);})(location.hostname,location.pathname);</script>
+<meta charset="utf-8"><base href="/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bandi DPO e privacy nelle scuole – Toscana | La Scuola Cerca</title>
+
+<meta name="description" content="0 avvisi delle scuole in Toscana per DPO e privacy. Aggiornato ogni giorno, gratis."><link rel="canonical" href="https://lascuolacerca.it/avvisi/toscana/dpo/">
+<link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="icon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#0f5c4d">
+<link rel="stylesheet" href="esperti.css">
+</head>
+<body class="mirata"><script>window.FILTRO="regione=Toscana&cat=dpo";window.LISTA="/";window.TITOLO_LISTA="Avvisi per esperti esterni";</script>
+<header class="sito"><div class="w">
+  <a class="brand" href="./"><img src="favicon.svg" width="22" height="22" alt="" style="vertical-align:-4px;margin-right:6px">La Scuola Cerca</a>
+  
+  <nav><a href="./" class="on">🧑‍🏫 Esperti esterni</a><a href="interpelli.html" class="">📚 Interpelli</a><a href="mappa.html" class="">🗺️ Mappa</a></nav>
+</div></header>
+<section class="intro"><h1>Avvisi per DPO e privacy nelle scuole in Toscana</h1>
+  <p>0 avvisi, raccolti dagli albi delle scuole e aggiornati ogni mattina.</p>
+  <div class="stats" id="stats">Caricamento…</div>
+  </section>
+
+<main>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Cerca: scuola, comune, materia, PNRR…" autocomplete="off">
+    <div class="row">
+      <select id="regione"><option value="">Tutte le regioni</option></select>
+      <select id="provincia"><option value="">Tutte le province</option></select>
+    </div>
+    <div class="row">
+      <input id="vicino" type="search" list="comuni-lista" placeholder="📍 Vicino a… (scrivi un comune)" autocomplete="off">
+      <select id="raggio" hidden><option value="10">entro 10 km</option><option value="20">entro 20 km</option><option value="30" selected>entro 30 km</option><option value="50">entro 50 km</option><option value="80">entro 80 km</option></select>
+    </div>
+    <datalist id="comuni-lista"></datalist>
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <div class="avviso" id="tgp" hidden></div>
+
+  <div class="barra"><div class="count" id="count"></div><div class="vista" role="group" aria-label="Vista"><button data-v="estesa">Estesa</button><button data-v="compatta">Compatta</button></div></div>
+  <div id="list">
+<p class="empty">In questo momento non ci sono avvisi aperti. La pagina si aggiorna ogni mattina.</p>
+</div>
+  <script>if(location.search)document.getElementById("list").innerHTML="";</script>
+  <button class="more" id="more" hidden>Mostra altri</button>
+  <section class="indice">
+
+<h3>Tutti gli avvisi in Toscana</h3><p><a href="avvisi/toscana/">Toscana</a></p>
+<h3>Dpo e privacy in altre regioni</h3><p><a href="avvisi/basilicata/dpo/">Basilicata</a>
+<a href="avvisi/campania/dpo/">Campania</a>
+<a href="avvisi/liguria/dpo/">Liguria</a>
+<a href="avvisi/sardegna/dpo/">Sardegna</a></p>
+
+  </section>
+</main>
+
+<footer>
+  <p><a href="avvisi/" style="color:#0f5c4d;font-weight:600">Sfoglia gli avvisi per regione e figura →</a><br>
+  <a href="interpelli.html" style="color:#0f5c4d;font-weight:600">Interpelli docenti →</a><br>
+  <a href="mappa.html" style="color:#0f5c4d;font-weight:600">Mappa degli avvisi →</a><br>
+  <a href="copertura.html" style="color:#0f5c4d;font-weight:600">Quali scuole controlliamo (copertura) →</a></p>
+  Gli avvisi sono raccolti automaticamente dagli albi online delle scuole e possono contenere errori o essere già scaduti.
+  Verifica sempre requisiti e scadenze sul documento ufficiale della scuola prima di candidarti.
+  Questo sito non è affiliato al Ministero dell'Istruzione e del Merito.
+  · <a href="chi-siamo.html" style="color:#0f5c4d">Chi siamo</a> · <a href="privacy.html" style="color:#0f5c4d">Privacy e cookie</a>
+  <br>© 2026 La Scuola Cerca – tutti i diritti riservati
+</footer>
+
+<script src="vicino.js"></script>
+<script src="filtri.js"></script>
+<script src="avviso.js"></script>
+<script src="esperti.js"></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
+<script src="installa.js" defer></script>
+</body>
+</html>

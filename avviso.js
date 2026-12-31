@@ -30,6 +30,9 @@ function mostraAvvisi(bot, o, nRisultati) {
   document.querySelectorAll(".avviso").forEach(b => {
     // senza risultati resta solo quello al posto della lista
     b.hidden = !bot || (b.id === "tgp" && !nRisultati && o.attivo);
-    if (!b.hidden) b.innerHTML = htmlAvviso(bot, o, b.classList.contains("vuoto"));
+    if (!b.hidden && b.id === "tgp" && FISSO && o.attivo && o.payload.length <= 64)   // pagine dedicate: una riga sola
+      b.innerHTML = `<span>🔔 Avvisami quando ne esce uno${/^[A-Z0-9, ]{2,14}$/.test(o.voci || "") ? " per " + esc(o.voci) : " nuovo"}</span>
+        <a class="avv-b" href="https://t.me/${esc(bot)}?start=${encodeURIComponent(o.payload)}" target="_blank" rel="noopener">Attiva</a>`;
+    else if (!b.hidden) b.innerHTML = htmlAvviso(bot, o, b.classList.contains("vuoto"));
   });
 }

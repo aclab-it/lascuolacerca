@@ -4,108 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Interpelli docenti e ATA in tutta Italia, gratis e senza registrazione – La Scuola Cerca</title>
-<script>/* indirizzo principale per Google: con un solo filtro (provincia o classe) vale la pagina statica dedicata, cosi' non ci facciamo concorrenza da soli */
+<!--SOLO-PRINCIPALE--><script>/* indirizzo principale per Google: con un solo filtro (provincia o classe) vale la pagina statica dedicata, cosi' non ci facciamo concorrenza da soli */
 (function(){var p=new URLSearchParams(location.search),k=[],u="interpelli";p.forEach(function(v,n){if(v)k.push(n)});
 if(k.length===1&&(k[0]==="cdc"||k[0]==="provincia")&&p.get(k[0]).indexOf(",")<0){var s=p.get(k[0]).normalize("NFKD").replace(/[^\x00-\x7f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
 if(s)u="interpelli-docenti/"+(k[0]==="cdc"?"classe/":"")+s+"/";}
-var l=document.createElement("link");l.rel="canonical";l.href="https://lascuolacerca.it/"+u;document.head.appendChild(l);})();</script>
+var l=document.createElement("link");l.rel="canonical";l.href="https://lascuolacerca.it/"+u;document.head.appendChild(l);})();</script><!--/SOLO-PRINCIPALE-->
 <meta name="description" content="Tutti gli interpelli per supplenze di docenti e personale ATA pubblicati dalle scuole italiane: filtra per classe di concorso, sostegno, profilo ATA, regione e provincia. Aggiornato più volte al giorno, gratis, senza registrazione.">
 <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="icon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#0f5c4d">
-<style>
-  :root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1f;--muted:#6b6b70;--line:#e4e2dc;--accent:#24456b;--accent-soft:#e6edf5;--red:#b42318;--red-soft:#fde8e6;--org:#a15c00;--org-soft:#fdf0dc}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
-  main{max-width:860px;margin:auto;padding:16px}
-  .filters{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:8px;position:sticky;top:0;z-index:5}
-  .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.row:has(#raggio[hidden]){grid-template-columns:1fr}
-  input,select{width:100%;padding:10px 11px;border:1px solid var(--line);border-radius:10px;font-size:.96rem;background:#fff;color:var(--ink)}
-  .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
-  .chip{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:.84rem;cursor:pointer;white-space:nowrap}
-  .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
-  .count{color:var(--muted);font-size:.9rem;margin:14px 2px 8px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin-bottom:10px}
-  .tags{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
-  .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:.75rem;font-weight:700;border-radius:6px;padding:2px 8px}
-  .tagn{font-weight:500}
-  .tag.sost{background:#efe7f7;color:#5b2d8a}
-  .tag.ata{background:#fdf0dc;color:#8a4b00}
-  .tag.gr{background:#f1f0ec;color:#55555a;font-weight:600}
-  .scad{margin-left:auto;font-size:.76rem;font-weight:700;border-radius:6px;padding:2px 8px;background:#f1f0ec;color:#55555a}
-  .scad.oggi{background:var(--red-soft);color:var(--red)} .scad.dom{background:var(--org-soft);color:var(--org)}
-  .card h2{font-size:.98rem;margin:8px 0 6px;font-weight:600}
-  .meta{color:var(--muted);font-size:.86rem}
-  .links{margin-top:9px;display:flex;gap:14px;flex-wrap:wrap;font-size:.9rem}
-  .links a{color:var(--accent);font-weight:600;text-decoration:none}
-  .empty{text-align:center;color:var(--muted);padding:36px 10px}
-  .more{display:block;margin:10px auto 0;padding:10px 18px;border:1px solid var(--accent);color:var(--accent);background:#fff;border-radius:10px;font-size:.95rem;cursor:pointer}
-  .more[hidden]{display:none}
-  .info{background:var(--accent-soft);border-radius:12px;padding:10px 12px;font-size:.84rem;color:#33475e;margin-top:12px}
-  footer{max-width:860px;margin:26px auto;padding:0 16px 30px;color:var(--muted);font-size:.8rem}
-  footer a{color:var(--accent)}
-  @media(max-width:520px){.row{grid-template-columns:1fr}h1{font-size:1.3rem}}
-
-  /* testata comune a tutte le sezioni */
-  header.sito{background:#0f5c4d;color:#fff;padding:16px 16px 0}
-  header.sito .w{max-width:860px;margin:auto}
-  header.sito .brand{color:#fff;font-weight:800;font-size:1.3rem;text-decoration:none;letter-spacing:-.01em}
-  header.sito .claim{margin:4px 0 12px;opacity:.9;font-size:.9rem;line-height:1.4}
-  header.sito nav{display:flex;gap:4px}
-  header.sito nav a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:600;font-size:.88rem;padding:10px 6px;border-radius:10px 10px 0 0;opacity:.85;white-space:nowrap}
-  header.sito nav a.on{background:#f6f5f1;color:#0f5c4d;opacity:1}
-  header.sito nav a.on.ip{color:#24456b}
-  .intro{max-width:860px;margin:auto;padding:16px 16px 0}
-  .intro h1{font-size:1.35rem;margin:0 0 4px;letter-spacing:-.01em}
-  .intro p{margin:0;color:#4a4a50;font-size:.95rem}
-  .intro .stats{color:#6b6b70;font-size:.84rem;margin-top:6px}
-  .intro .stats a{color:#0f5c4d;font-weight:600}
-  @media(max-width:420px){header.sito nav a{font-size:.8rem;padding:9px 3px}}
-
-  .barra{display:flex;align-items:center;gap:8px;margin:12px 2px 8px}.barra .count{margin:0}
-  .vista{margin-left:auto;display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--card)}
-  .vista button{border:0;background:none;padding:5px 10px;font-size:.8rem;color:var(--muted);cursor:pointer;font-family:inherit}
-  .vista button.on{background:var(--ink);color:#fff}
-  #list:not(.compatta) .riga{display:none}
-  #list.compatta .card{padding:9px 12px;margin-bottom:6px;cursor:pointer}
-  #list.compatta .card:not(.aperta) .det{display:none}
-  #list.compatta .card.aperta .det{margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
-  .riga{display:flex;align-items:center;gap:8px;font-size:.88rem;min-width:0}
-  .riga .r1{font-weight:700;flex:none}.riga .r2{color:var(--muted);flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .riga .rs{flex:none;font-size:.74rem;font-weight:700;border-radius:6px;padding:2px 7px;background:#f1f0ec;color:#55555a}
-  .riga .rs.oggi{background:#fde8e6;color:#b42318}.riga .rs.dom{background:#fdf0dc;color:#a15c00}
-  .riga .fr{flex:none;color:var(--muted);transition:transform .15s}.card.aperta .riga .fr{transform:rotate(90deg)}
-
-  .avviso{background:#eaf6f2;border:1px solid #bfe3d7;color:#0f4f43;border-radius:14px;padding:12px 14px;margin:12px 0;font-size:.9rem;line-height:1.4}
-  .avviso[hidden]{display:none}.avviso p{margin:0}.avviso .avv-t{font-weight:700;font-size:.98rem;margin-bottom:3px}
-  .avviso .avv-b{display:inline-block;margin-top:10px;background:#0f5c4d;color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:10px 16px}
-  .avviso .avv-can{margin-top:10px;font-size:.84rem}.avviso .avv-can a{color:#0f5c4d;font-weight:600}
-  @media(max-width:520px){.avviso .avv-b{display:block;text-align:center}}
-  .scelte{display:flex;flex-wrap:wrap;gap:6px}.scelte[hidden]{display:none}
-  .scelta{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:5px 10px;font-size:.82rem;font-family:inherit;cursor:pointer}
-  .scelta b{font-weight:700}.scelta i{font-style:normal;opacity:.8}
-  .ftesta,.fvai{display:none}
-  @media(max-width:520px){
-    .filters{position:static}
-    .filters.chiusi{position:sticky;top:0;padding:8px 12px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
-    .filters.chiusi > :not(.ftesta){display:none}
-    .ftesta{display:flex;align-items:center;gap:8px;width:100%;min-width:0;overflow:hidden;background:none;border:0;padding:2px;font:inherit;font-size:.9rem;color:var(--ink);text-align:left;cursor:pointer}
-    .ftesta span{flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .ftesta b{flex:none;white-space:nowrap;color:var(--accent);font-size:.85rem}
-    .fvai{display:block;width:100%;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:700;padding:11px;cursor:pointer}
-    .scelta span{display:none}
-  }
-  .indice{margin-top:26px}.indice h2{font-size:1.1rem;margin:0 0 6px}.indice h3{font-size:.95rem;margin:16px 0 6px}.indice p{margin:0 0 8px;font-size:.9rem}
-  .indice p a{display:inline-block;margin:0 4px 6px 0;padding:4px 9px;background:var(--card);border:1px solid var(--line);border-radius:999px;color:var(--accent);text-decoration:none;font-size:.82rem}
-  .indice p.t a{display:inline;padding:0;border:0;background:none;text-decoration:underline;font-size:inherit}
-</style>
+<link rel="stylesheet" href="interpelli.css">
 </head>
 <body>
 <header class="sito"><div class="w">
   <a class="brand" href="./"><img src="favicon.svg" width="22" height="22" alt="" style="vertical-align:-4px;margin-right:6px">La Scuola Cerca</a>
-  <p class="claim">Le scuole d'Italia che cercano te: avvisi per esperti esterni e interpelli per docenti e ATA. Gratis, senza registrazione.</p>
+  <!--SOLO-PRINCIPALE--><p class="claim">Le scuole d'Italia che cercano te: avvisi per esperti esterni e interpelli per docenti e ATA. Gratis, senza registrazione.</p><!--/SOLO-PRINCIPALE-->
   <nav><a href="./" class="">🧑‍🏫 Esperti esterni</a><a href="interpelli.html" class="on ip">📚 Interpelli</a><a href="mappa.html" class="">🗺️ Mappa</a></nav>
 </div></header>
-<section class="intro"><h1>Interpelli docenti e ATA</h1>
-  <p>Tutti gli interpelli per supplenze delle scuole italiane: docenti (classe di concorso, sostegno) e personale ATA. Ricerche illimitate, senza registrazione.</p>
+<section class="intro"><!--TITOLO--><h1>Interpelli docenti e ATA</h1>
+  <p>Tutti gli interpelli per supplenze delle scuole italiane: docenti (classe di concorso, sostegno) e personale ATA. Ricerche illimitate, senza registrazione.</p><!--/TITOLO-->
   <div class="stats" id="stats">Caricamento…</div></section>
 
 <main>
@@ -136,8 +51,8 @@ var l=document.createElement("link");l.rel="canonical";l.href="https://lascuolac
     </div>
   </div>
   <div class="avviso" id="tgp" hidden></div>
-  <div class="info">Gli interpelli scadono spesso in 24–48 ore: questa pagina si aggiorna più volte al giorno.
-    Verifica sempre requisiti e scadenza sul documento della scuola.</div>
+  <!--SOLO-PRINCIPALE--><div class="info">Gli interpelli scadono spesso in 24–48 ore: questa pagina si aggiorna più volte al giorno.
+    Verifica sempre requisiti e scadenza sul documento della scuola.</div><!--/SOLO-PRINCIPALE-->
   <div class="barra"><div class="count" id="count"></div><div class="vista" role="group" aria-label="Vista"><button data-v="estesa">Estesa</button><button data-v="compatta">Compatta</button></div></div>
   <div id="list"><!--ANNUNCI-->
 <article class="card"><span class="tag">ADAA · sostegno</span><h2><a href="https://lascuolacerca.it/apri-piemonte.html?a=2026&amp;p=4933" rel="nofollow noopener" target="_blank">Interpello Sostegno scuola infanzia – cattedra interna, supplenza temporanea fino al 08/01/2027</a></h2><div class="meta">🏫 I.C. Parri/Vian - To · 📍 Torino (Torino) · scade il 4 gen 2027</div></article>
@@ -174,11 +89,11 @@ var l=document.createElement("link");l.rel="canonical";l.href="https://lascuolac
   <script>if(location.search)document.getElementById("list").innerHTML="";</script>
   <button class="more" id="more" hidden>Mostra altri</button>
   <section class="indice">
-  <h2>Cos'è un interpello e come si risponde</h2>
+<!--SOLO-PRINCIPALE-->  <h2>Cos'è un interpello e come si risponde</h2>
   <p class="t">L'interpello è l'avviso con cui una scuola cerca un supplente quando le graduatorie non bastano a coprire il posto. Per i docenti ha preso il posto delle vecchie domande di messa a disposizione (MAD).</p>
   <p class="t"><b>Chi può rispondere.</b> Chi ha l'abilitazione per quella classe di concorso (o la specializzazione, per il sostegno) e, in subordine, chi ha il titolo di studio che vi dà accesso. In generale è escluso chi ha già un contratto a tempo determinato per l'anno in corso, salvo le eccezioni previste dal Ministero, ad esempio per chi è su una supplenza breve.</p>
   <p class="t"><b>Come si fa.</b> Apri l'interpello, controlla requisiti e scadenza, poi invia la candidatura nel modo indicato dalla scuola: modulo online, email o PEC. Spesso ci sono solo 24–48 ore. Fa sempre fede il documento della scuola.</p>
-<!--LINK-->
+<!--/SOLO-PRINCIPALE--><!--LINK-->
 <h3>Interpelli per classe di concorso</h3><p><a href="interpelli-docenti/classe/a020/">A020</a>
 <a href="interpelli-docenti/classe/a023/">A023</a>
 <a href="interpelli-docenti/classe/a026/">A026</a>
@@ -334,201 +249,7 @@ var l=document.createElement("link");l.rel="canonical";l.href="https://lascuolac
 <script src="vicino.js"></script>
 <script src="filtri.js"></script>
 <script src="avviso.js"></script>
-<script>
-const PAGINA = 30;
-let tutti = [], filtrati = [], mostrati = 0, tipi = [], scelte = [], canali = {};
-fetch("data/telegram_canali.csv", {cache:"no-store"}).then(r => r.text()).then(t => {
-  t.split(/\r?\n/).slice(1).forEach(riga => { const [sez, reg, can] = riga.split(";");
-    if (sez === "interpelli" && reg && can && can.trim()) canali[reg.trim()] = can.trim(); });
-  elencoCanali(); aggiornaPersonale();
-}).catch(() => {});
-function elencoCanali(){
-  const nomi = Object.keys(canali).sort(); if (!nomi.length) return;
-  $("canali").innerHTML = "Tutti gli interpelli di una regione, sui canali Telegram: " + nomi.map(n => `<a href="${esc(urlCanale(canali[n]))}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ");
-}
-
-// avvisi personali: link al bot con i filtri scelti (provincia/regione + classe o categoria)
-let BOT = "";
-const slugJs = t => (t || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-fetch("data/telegram_bot.json", {cache: "no-store"}).then(r => r.json()).then(j => { BOT = j.username || ""; aggiornaPersonale(); }).catch(() => {});
-function aggiornaPersonale(){
-  const r = $("regione").value, p = $("provincia").value;
-  const TIPO = {"secondaria I grado": "media", "secondaria II grado": "superiori"};
-  const voci = [...scelte, ...tipi.map(t => TIPO[t] || t)];
-  mostraAvvisi(BOT, {
-    cosa: "un interpello", scegli: "provincia e classe di concorso",
-    voci: [...scelte, ...tipi.map(t => t === "ata" ? "personale ATA" : t)].join(", "),
-    luogo: luogoFrase(r, p), attivo: !!(VICINO.pos || r || p || voci.length),
-    payload: "i_" + (luogoVicino() || (p ? "p-" + slugJs(p) : r ? "r-" + slugJs(r) : "it")) + "_" + voci.join("-"),
-    canale: r && canali[r] ? {url: urlCanale(canali[r]), testo: "Canale Telegram: " + r} : null
-  }, filtrati.length);
-}
-const $ = id => document.getElementById(id);
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const oggiD = new Date(); const iso = d => d.toISOString().slice(0,10);
-const oggi = iso(oggiD), domani = iso(new Date(oggiD.getTime() + 864e5));
-const fmt = d => new Date(d + "T12:00").toLocaleDateString("it-IT", {day:"numeric", month:"short"});
-
-let CDC = {};
-const LINGUE = {A:"francese", B:"inglese", C:"spagnolo", D:"tedesco"};
-const STRUMENTI = {AA:"arpa", AB:"chitarra", AC:"clarinetto", AG:"flauto", AI:"percussioni", AJ:"pianoforte", AN:"violino", AR:"trombone"};
-// cosa vuol dire un codice: tabella ufficiale, piu' le varianti con le lettere (AB24 = inglese, AJ56 = pianoforte...)
-function nomeCdc(c){
-  if (CDC[c]) return CDC[c];
-  let m = c.match(/^A([A-D])(24|25)$/);
-  if (m) return `${m[2] === "24" ? "Lingua e cultura" : "Lingua"} ${LINGUE[m[1]]} (${m[2] === "24" ? "II" : "I"} grado)`;
-  m = c.match(/^B([A-D])02$/);
-  if (m) return `Conversazione in lingua ${LINGUE[m[1]]}`;
-  if (/^B[A-Z]02$/.test(c)) return "Conversazione in lingua straniera";
-  m = c.match(/^(A[A-Z])(55|56)$/);
-  if (m) return `Strumento musicale${STRUMENTI[m[1]] ? " – " + STRUMENTI[m[1]] : ""} (${m[2] === "55" ? "II" : "I"} grado)`;
-  m = c.match(/^A[A-Z](\d\d)$/);
-  if (m && CDC["A0" + m[1]]) return CDC["A0" + m[1]];
-  return "";
-}
-
-let aggiornaFiltri = () => {};
-async function carica(){
-  let stato = {};
-  CDC = await fetch("data/classi_concorso.json").then(r => r.json()).catch(() => ({}));
-  try {
-    const [a, s] = await Promise.all([fetch("data/interpelli.json",{cache:"no-store"}), fetch("data/interpelli_stato.json",{cache:"no-store"})]);
-    tutti = await a.json(); stato = await s.json().catch(() => ({}));
-    tutti = tutti.filter(x => !x.scadenza || x.scadenza >= oggi);   // nascondi quelli scaduti dopo l'ultimo controllo
-  } catch(e) { tutti = []; }
-  $("stats").textContent = stato.aggiornato
-    ? `${tutti.length} interpelli aperti · ultimo controllo ${new Date(stato.aggiornato).toLocaleString("it-IT",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}`
-    : "Il primo controllo degli interpelli è in arrivo.";
-  [...new Set(tutti.map(a => a.regione).filter(Boolean))].sort().forEach(r => $("regione").add(new Option(r, r)));
-  const POSTI = {AAAA:"Infanzia – posto comune", EEEE:"Primaria – posto comune", ADAA:"Sostegno infanzia",
-                 ADEE:"Sostegno primaria", ADMM:"Sostegno secondaria I grado", ADSS:"Sostegno secondaria II grado"};
-  // tutte le classi della tabella ufficiale, anche quelle senza interpelli aperti in questo momento
-  const conteggio = {}; tutti.forEach(a => (a.classi || []).forEach(c => conteggio[c] = (conteggio[c] || 0) + 1));
-  const cdcTutte = [...new Set([...Object.keys(conteggio), ...Object.keys(CDC)])];
-  const ePosto = c => /^[A-Z]{4}$/.test(c);
-  // prima i posti di infanzia/primaria/sostegno, poi le classi di concorso
-  cdcTutte.filter(ePosto).sort((a, b) => (POSTI[a] ? 0 : 1) - (POSTI[b] ? 0 : 1) || a.localeCompare(b))
-    .concat(cdcTutte.filter(c => !ePosto(c)).sort())
-    .forEach(c => $("cdc").add(new Option((nomeCdc(c) ? `${c} – ${nomeCdc(c)}` : c) + ` (${conteggio[c] || 0})`, c)));
-  const p = new URLSearchParams(location.search);
-  if (p.get("regione")) $("regione").value = p.get("regione");
-  aggiornaProvince();
-  if (p.get("provincia")) $("provincia").value = p.get("provincia");
-  if (p.get("cdc")) scelte = p.get("cdc").split(",").filter(Boolean);
-  if (p.get("q")) $("q").value = p.get("q");
-  if (p.get("tipo")) tipi = p.get("tipo").split(",").filter(Boolean);
-  segna(); mostraScelte();
-  aggiornaFiltri = initFiltriMobile(() => {
-    const luogo = VICINO.pos ? `${VICINO.nome} ${VICINO.km} km` : $("provincia").value || $("regione").value;
-    const cosa = [...scelte, ...tipi.map(t => t === "ata" ? "ATA" : t)];
-    const testo = [luogo, cosa.length > 4 ? cosa.slice(0, 4).join(", ") + ` +${cosa.length - 4}` : cosa.join(", "), $("q").value.trim() && `"${$("q").value.trim()}"`].filter(Boolean).join(" · ");
-    return { testo, n: filtrati.length };
-  });
-  await initVicino(cambioVicino);
-  filtra();
-}
-function cambioVicino(nuovo){
-  if (nuovo) { $("regione").value = ""; aggiornaProvince(); $("provincia").value = ""; }  // la distanza sostituisce regione/provincia
-  filtra();
-}
-const kmTxt = a => { const d = distanzaKm(a); return d == null ? "" : ` · ${d < 1 ? "<1" : Math.round(d)} km`; };
-
-function aggiornaProvince(){
-  const r = $("regione").value, sel = $("provincia"); sel.length = 1;
-  [...new Set(tutti.filter(a => !r || a.regione === r).map(a => a.provincia).filter(Boolean))].sort().forEach(p => sel.add(new Option(p, p)));
-}
-function segna(){ document.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c.dataset.k ? tipi.includes(c.dataset.k) : !tipi.length)); }
-// classi di concorso scelte (piu' di una): pastiglie rimovibili, il menu serve ad aggiungerne
-function mostraScelte(){
-  const box = $("scelte");
-  box.innerHTML = scelte.map(c => `<button class="scelta" data-c="${esc(c)}" title="Togli"><b>${esc(c)}</b>${nomeCdc(c) ? `<span>${esc(nomeCdc(c))}</span>` : ""}<i>✕</i></button>`).join("");
-  box.hidden = !scelte.length;
-  $("cdc").options[0].text = scelte.length ? "+ Aggiungi un'altra classe di concorso" : "Tutte le classi di concorso";
-  $("cdc").value = "";
-}
-const vaTipo = (t, a) => t === "sostegno" ? a.sostegno : t === "ata" ? !!a.ata : (a.gradi || []).includes(t);
-
-function filtra(){
-  const q = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const r = $("regione").value, p = $("provincia").value;
-  // classi e tipi scelti: basta che l'interpello corrisponda a uno di essi
-  const nessuna = !scelte.length && !tipi.length;
-  filtrati = tutti.filter(a =>
-    (!r || a.regione === r) && (!p || a.provincia === p) && entroRaggio(a) &&
-    (nessuna || scelte.some(c => (a.classi || []).includes(c)) || tipi.some(t => vaTipo(t, a))) &&
-    q.every(w => (a.titolo + " " + a.scuola + " " + a.comune + " " + a.provincia + " " + (a.classi || []).map(c => c + " " + nomeCdc(c)).join(" ") + " " + (a.ata ? "ata " + a.ata : "")).toLowerCase().includes(w)));
-  if ($("ordine").value === "vicini" && VICINO.pos) filtrati.sort((x, y) => (distanzaKm(x) ?? 1e9) - (distanzaKm(y) ?? 1e9));
-  else if ($("ordine").value === "nuovi") filtrati.sort((x, y) => (y.trovato_il || "").localeCompare(x.trovato_il || ""));
-  else filtrati.sort((x, y) => (x.scadenza || "9999").localeCompare(y.scadenza || "9999"));
-  const u = new URLSearchParams();
-  if (r) u.set("regione", r); if (p) u.set("provincia", p); if (scelte.length) u.set("cdc", scelte.join(",")); if (tipi.length) u.set("tipo", tipi.join(","));
-  if ($("q").value.trim()) u.set("q", $("q").value.trim());
-  if (VICINO.pos) { u.set("vicino", $("vicino").value); u.set("km", VICINO.km); }
-  history.replaceState(null, "", u.toString() ? "?" + u : location.pathname);
-  $("list").innerHTML = ""; mostrati = 0; altri(); aggiornaPersonale();
-  $("count").textContent = filtrati.length === 1 ? "1 interpello" : `${filtrati.length} interpelli`;
-  aggiornaFiltri();
-}
-
-function badgeScadenza(a){
-  if (!a.scadenza) return `<span class="scad">Scadenza nel documento</span>`;
-  if (a.scadenza === oggi) return `<span class="scad oggi">Scade oggi</span>`;
-  if (a.scadenza === domani) return `<span class="scad dom">Scade domani</span>`;
-  return `<span class="scad">Scade il ${fmt(a.scadenza)}</span>`;
-}
-
-function rigaScad(a){
-  if (!a.scadenza) return "";
-  if (a.scadenza === oggi) return `<span class="rs oggi">scade oggi</span>`;
-  if (a.scadenza === domani) return `<span class="rs dom">scade domani</span>`;
-  return `<span class="rs">scade ${fmt(a.scadenza).replace(/ \d{4}$/, "")}</span>`;
-}
-
-function altri(){
-  $("list").insertAdjacentHTML("beforeend", filtrati.slice(mostrati, mostrati + PAGINA).map(a => `
-    <article class="card">
-      <div class="riga">${rigaScad(a)}<span class="r1">${esc(a.ata ? "ATA" : ((a.classi || []).join(", ") || (a.sostegno ? "Sostegno" : "Interpello")))}</span><span class="r2">${esc(a.comune || a.provincia || "")}${a.comune && a.provincia && a.provincia !== a.comune ? " (" + esc(a.provincia) + ")" : ""}${kmTxt(a)} · ${esc(a.ata || (a.classi || []).map(nomeCdc).filter(Boolean)[0] || a.scuola)}</span><span class="fr">›</span></div>
-      <div class="det">
-      <div class="tags">${a.ata ? `<span class="tag ata">ATA · ${esc(a.ata)}</span>` : ""}${(a.classi || []).map(c => `<span class="tag" title="${esc(nomeCdc(c))}">${esc(c)}${nomeCdc(c) ? `<span class="tagn"> · ${esc(nomeCdc(c))}</span>` : ""}</span>`).join("")}
-        ${a.sostegno ? '<span class="tag sost">Sostegno</span>' : ""}
-        ${(a.gradi || []).map(g => `<span class="tag gr">${esc(g)}</span>`).join("")}
-        ${badgeScadenza(a)}</div>
-      <h2>${esc(a.titolo)}</h2>
-      <div class="meta">🏫 ${esc(a.scuola)}<br>📍 ${a.comune ? esc(a.comune) + (a.provincia ? " (" + esc(a.provincia) + ")" : "") : "Provincia di " + esc(a.provincia)}${kmTxt(a)} · trovato il ${fmt(a.trovato_il)}${a.fonte === "USP" ? "<br>Segnalato dall'Ufficio scolastico provinciale" : ""}</div>
-      <div class="links"><a href="${esc(a.link)}" target="_blank" rel="noopener nofollow">Apri l'interpello →</a><a href="${esc(a.pagina_albo)}" target="_blank" rel="noopener nofollow">${a.fonte === "USP" ? "Pagina dell'Ufficio scolastico" : "Albo della scuola"}</a></div>
-      </div>
-    </article>`).join(""));
-  if (!mostrati && filtrati.length > AVVISO_DOPO)   // richiamo dopo i primi annunci
-    $("list").querySelectorAll(".card")[AVVISO_DOPO - 1].insertAdjacentHTML("afterend", '<div class="avviso" hidden></div>');
-  mostrati += PAGINA;
-  $("more").hidden = mostrati >= filtrati.length;
-  if (!filtrati.length) $("list").innerHTML = `<div class="empty">Nessun interpello aperto con questi filtri.<br>Prova ad allargare la ricerca.</div><div class="avviso vuoto" hidden></div>`;
-}
-
-let t;
-$("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(filtra, 200); });
-$("regione").addEventListener("change", () => { aggiornaProvince(); filtra(); });
-["provincia", "ordine"].forEach(id => $(id).addEventListener("change", filtra));
-$("cdc").addEventListener("change", () => { const c = $("cdc").value; if (c && !scelte.includes(c)) scelte.push(c); mostraScelte(); filtra(); });
-$("scelte").addEventListener("click", e => { const b = e.target.closest(".scelta"); if (!b) return; scelte = scelte.filter(c => c !== b.dataset.c); mostraScelte(); filtra(); });
-$("chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return;
-  const k = b.dataset.k; tipi = !k ? [] : tipi.includes(k) ? tipi.filter(x => x !== k) : [...tipi, k]; segna(); filtra(); });
-$("more").addEventListener("click", altri);
-// vista estesa / compatta (ricordata sul dispositivo)
-(function(){
-  let v = "estesa"; try { v = localStorage.getItem("lsc-vista") || "estesa"; } catch (e) {}
-  const lista = $("list");
-  function applica(){ lista.classList.toggle("compatta", v === "compatta");
-    document.querySelectorAll(".vista button").forEach(b => b.classList.toggle("on", b.dataset.v === v)); }
-  document.querySelector(".vista").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
-    v = b.dataset.v; try { localStorage.setItem("lsc-vista", v); } catch (e) {} applica(); });
-  lista.addEventListener("click", e => { if (!lista.classList.contains("compatta") || e.target.closest("a")) return;
-    const c = e.target.closest(".card"); if (c) c.classList.toggle("aperta"); });
-  applica();
-})();
-
-carica();
-</script>
+<script src="interpelli.js"></script>
 <script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
 <script src="installa.js" defer></script>
 </body>
