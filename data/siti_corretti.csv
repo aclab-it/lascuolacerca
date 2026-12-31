@@ -457,6 +457,7 @@ GE1M7D500P;;ricerca-no
 GEEE02200L;;ricerca-no
 GEIC80700C;https://www.iccentrostoricoge.edu.it/;ricerca
 GEIC833001;https://www.icquezzi.edu.it/;IPA
+GEIC840004;http://www.iccertosa.edu.it/;IPA
 GEIC84800P;https://www.iccogorno.it/;IPA
 GEIC86800X;;ricerca-no
 GEMM02000X;;ricerca-no
@@ -697,6 +698,7 @@ NAEE14300T;https://www.circolodidatticogrumonevano.edu.it/;IPA
 NAEE15800G;https://www.secondocircolopoggiomarino.edu.it/;IPA
 NAIC80300C;https://www.icdonofrio.edu.it/;IPA
 NAIC812007;https://www.icmoricino-borsellino.edu.it/;IPA
+NAIC833008;https://www.scuolacimarosa.edu.it/;IPA
 NAIC85100T;https://www.icvittorinodafeltre.edu.it/;ricerca
 NAIC892004;https://www.istitutocomprensivocapuozzo.edu.it/;ricerca
 NAIC898003;https://www.icdenicola.edu.it/;IPA
@@ -1055,7 +1057,7 @@ RM1M110001;https://www.scuolamontecalvario.it/;ricerca
 RM1M128006;https://villaflaminia.net/;ricerca
 RMIC80600V;https://www.icvirgilioroma.edu.it/;ricerca
 RMIC82300L;https://www.icgbvalente.edu.it/;IPA
-RMIC85300C;https://www.icmlking.edu.it/;IPA
+RMIC85300C;;IPA-no
 RMIC86400V;https://icluciofontana.edu.it/;IPA
 RMIC87300N;https://www.comprensivomanziana.edu.it/;IPA
 RMIC88700G;https://www.loredanacampanari.edu.it/;IPA

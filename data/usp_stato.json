@@ -213,7 +213,7 @@
   "provincia": "Lucca",
   "url": "http://www.ustlucca.it/",
   "esito": "ok",
-  "interpelli": 2
+  "interpelli": 0
  },
  {
   "provincia": "Macerata",
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "ok",
+  "esito": "il sito non risponde (troppo lento)",
   "interpelli": 0
  },
  {
@@ -596,8 +596,8 @@
  {
   "provincia": "Genova",
   "url": "https://www.istruzionegenova.gov.it/pagine/interpelli-ge---as-2025-2026",
-  "esito": "ok",
-  "interpelli": 21
+  "esito": "indirizzo inesistente o sito spento",
+  "interpelli": 0
  },
  {
   "provincia": "La Spezia",
@@ -693,7 +693,7 @@
   "provincia": "Lucca",
   "url": "https://ustlucca.it/category/interpelli/",
   "esito": "ok",
-  "interpelli": 10
+  "interpelli": 0
  },
  {
   "provincia": "Massa-Carrara",

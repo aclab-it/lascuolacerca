@@ -589,7 +589,7 @@
 "nome": "I.C. Bertacchi - Chiavenna",
 "provincia": "Sondrio",
 "regione": "Lombardia",
-"visto": "2026-12-31"
+"visto": "2026-12-30"
 },
 "https://icbobbionovaro.edu.it/": {
 "codice": "TOIC8CF006",
@@ -2847,6 +2847,22 @@
 "regione": "Toscana",
 "visto": "2026-12-18"
 },
+"https://www.cgex.edu.it/albo-online": {
+"codice": "AORR01000A",
+"comune": "Aosta",
+"nome": "Istituto Tecnico-Professionale Regionale",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"visto": "2026-12-31"
+},
+"https://www.cgex.edu.it/amministrazione-trasparente": {
+"codice": "AORR01000A",
+"comune": "Aosta",
+"nome": "Istituto Tecnico-Professionale Regionale",
+"provincia": "Aosta",
+"regione": "Valle d'Aosta",
+"visto": "2026-12-31"
+},
 "https://www.chinochini.edu.it/": {
 "codice": "FIIS02300N",
 "comune": "Borgo San Lorenzo",
@@ -3186,7 +3202,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-31"
@@ -3194,7 +3210,7 @@
 "https://www.convittocolletta.edu.it/category/avvisi/": {
 "codice": "AVVC01000E",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "P Colletta",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2026-12-31"
@@ -3501,7 +3517,7 @@
 "nome": "IC Gabelli-Colletta",
 "provincia": "Napoli",
 "regione": "Campania",
-"visto": "2026-12-31"
+"visto": "2026-12-30"
 },
 "https://www.giovannifalcone.edu.it/": {
 "codice": "MNIS00800P",
@@ -5271,6 +5287,14 @@
 "regione": "Basilicata",
 "visto": "2026-12-15"
 },
+"https://www.icpieraccini.edu.it/": {
+"codice": "FIIC84800T",
+"comune": "Firenze",
+"nome": "Pieraccini",
+"provincia": "Firenze",
+"regione": "Toscana",
+"visto": "2026-12-31"
+},
 "https://www.icpietraligure.edu.it/": {
 "codice": "SVIC817004",
 "comune": "Giustenice",
@@ -5285,7 +5309,7 @@
 "nome": "\"Pio La Torre\"",
 "provincia": "Roma",
 "regione": "Lazio",
-"visto": "2026-12-30"
+"visto": "2026-12-31"
 },
 "https://www.icpiombinodese.edu.it/novita/albo-pretorio": {
 "codice": "PDIC86300R",
@@ -5712,25 +5736,25 @@
 "visto": "2026-12-31"
 },
 "https://www.icsenatoremdu.it/": {
-"codice": "SAIC8CA003",
-"comune": "Scafati",
-"nome": "IC \"Senatore Martiri\" Scafati",
+"codice": "SAIC8CE00A",
+"comune": "Salerno",
+"nome": "IC \"Barra - Mari\" Salerno",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-31"
 },
 "https://www.icsenatoremdu.it/albo-sindacale/": {
-"codice": "SAIC8CA003",
-"comune": "Scafati",
-"nome": "IC \"Senatore Martiri\" Scafati",
+"codice": "SAIC8CE00A",
+"comune": "Salerno",
+"nome": "IC \"Barra - Mari\" Salerno",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-31"
 },
 "https://www.icsenatoremdu.it/servizio/la-segreteria-comunica/": {
-"codice": "SAIC8CA003",
-"comune": "Scafati",
-"nome": "IC \"Senatore Martiri\" Scafati",
+"codice": "SAIC8CE00A",
+"comune": "Salerno",
+"nome": "IC \"Barra - Mari\" Salerno",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2026-12-31"
@@ -6336,34 +6360,34 @@
 "visto": "2026-12-31"
 },
 "https://www.iisfloriani.edu.it/": {
-"codice": "MBIS024001",
-"comune": "Vimercate",
-"nome": "IIS \"Virgilio Floriani\"",
-"provincia": "Monza E Della Brianza",
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
 "regione": "Lombardia",
 "visto": "2026-12-31"
 },
 "https://www.iisfloriani.edu.it/albo-pretorio/": {
-"codice": "MBIS024001",
-"comune": "Vimercate",
-"nome": "IIS \"Virgilio Floriani\"",
-"provincia": "Monza E Della Brianza",
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
 "regione": "Lombardia",
 "visto": "2026-12-31"
 },
 "https://www.iisfloriani.edu.it/novita/bacheca-sindacale/": {
-"codice": "MBIS024001",
-"comune": "Vimercate",
-"nome": "IIS \"Virgilio Floriani\"",
-"provincia": "Monza E Della Brianza",
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
 "regione": "Lombardia",
 "visto": "2026-12-31"
 },
 "https://www.iisfloriani.edu.it/tipologia-articolo/pon-fse-fesr-pnrr/": {
-"codice": "MBIS024001",
-"comune": "Vimercate",
-"nome": "IIS \"Virgilio Floriani\"",
-"provincia": "Monza E Della Brianza",
+"codice": "MIIS02600Q",
+"comune": "Milano",
+"nome": "L. Cremona",
+"provincia": "Milano",
 "regione": "Lombardia",
 "visto": "2026-12-31"
 },
@@ -6984,7 +7008,7 @@
 "visto": "2026-12-03"
 },
 "https://www.istitutodelasalle.it/": {
-"codice": "BATD665005",
+"codice": "BAPS035008",
 "comune": "Santeramo In Colle",
 "nome": "San Giovanni Battista De La Salle",
 "provincia": "Bari",
@@ -7504,9 +7528,9 @@
 "visto": "2026-12-31"
 },
 "https://www.luigidellerba.edu.it/": {
-"codice": "BAIS08600Q",
-"comune": "Bari",
-"nome": "I.I.S.S. \"G.Cesare-D. Romanazzi\"",
+"codice": "BAIS07900L",
+"comune": "Castellana Grotte",
+"nome": "I.I.S.S. \"Luigi Dell'Erba\"",
 "provincia": "Bari",
 "regione": "Puglia",
 "visto": "2026-12-31"
@@ -7568,11 +7592,11 @@
 "visto": "2026-12-22"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "VAIC852002",
-"comune": "Origgio",
-"nome": "I.C. Uboldo \" Manzoni\"",
-"provincia": "Varese",
-"regione": "Lombardia",
+"codice": "LEIC85600E",
+"comune": "Vernole",
+"nome": "I.C. \"A.Diaz\"",
+"provincia": "Lecce",
+"regione": "Puglia",
 "visto": "2026-12-31"
 },
 "https://www.modugno.edu.it/": {
@@ -7685,7 +7709,7 @@
 "nome": "IPSSAR \"S.Marta\"",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
-"visto": "2026-12-30"
+"visto": "2026-12-31"
 },
 "https://www.polocelli.edu.it/": {
 "codice": "PSIC83500A",
@@ -7693,6 +7717,14 @@
 "nome": "Cagli - F.Michelini Tocci",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
+"visto": "2026-12-31"
+},
+"https://www.polocorese.edu.it/": {
+"codice": "RIIS001009",
+"comune": "Fara In Sabina",
+"nome": "I.I.S. \"Statista Aldo Moro\"",
+"provincia": "Rieti",
+"regione": "Lazio",
 "visto": "2026-12-31"
 },
 "https://www.polofinalese.edu.it/": {
@@ -7704,9 +7736,9 @@
 "visto": "2026-12-31"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VATN01500A",
+"codice": "VAPS6M5003",
 "comune": "Saronno",
-"nome": "Prealpi",
+"nome": "Liceo Scientifico Sezione Ad Indrizzo Sportivo \"Prealpi\"",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2026-12-31"
@@ -7847,6 +7879,14 @@
 "regione": "Lazio",
 "visto": "2026-12-11"
 },
+"https://www.scuolarobbiate.edu.it/": {
+"codice": "LCIC81600V",
+"comune": "Robbiate",
+"nome": "I.C. Robbiate",
+"provincia": "Lecco",
+"regione": "Lombardia",
+"visto": "2026-12-31"
+},
 "https://www.scuoleasso.edu.it/albo-online": {
 "codice": "COIC803003",
 "comune": "Bellagio",
@@ -7856,9 +7896,9 @@
 "visto": "2026-12-31"
 },
 "https://www.scuolesantateresa.it/": {
-"codice": "PI1E00300B",
+"codice": "PI1A033009",
 "comune": "Cascina",
-"nome": "Scuola Elementare Santa Teresa",
+"nome": "Scuola Materna Santa Teresa Cif",
 "provincia": "Pisa",
 "regione": "Toscana",
 "visto": "2026-12-31"
