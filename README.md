@@ -58,4 +58,4 @@ Con la pubblicità servono anche un banner cookie e una privacy policy (obbligo 
   Le regole sono in cima a `scan.py` (`CATEGORIE`, `RE_ESCLUDI`) e si possono affinare.
 
 ## Licenza
-© 2026 La Scuola Cerca (aclab-it) – tutti i diritti riservati. Il codice è visibile per trasparenza ma non è riutilizzabile senza autorizzazione: vedi il file `LICENSE`.
+© 2026–2027 La Scuola Cerca (aclab-it). Gli elenchi si possono riprendere citando La Scuola Cerca con un link visibile a https://lascuolacerca.it/. Il codice è visibile per trasparenza ma non è riutilizzabile senza autorizzazione: vedi il file `LICENSE`.
