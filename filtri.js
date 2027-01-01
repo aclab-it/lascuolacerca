@@ -22,6 +22,8 @@ function scriviIndirizzo(u) {
   if (_titoloMio === null) _titoloMio = h.textContent;
   h.textContent = mio ? _titoloMio : window.TITOLO_LISTA;
   p.hidden = !mio;
+  const chiusi = document.getElementById("chiusi");
+  if (chiusi) chiusi.hidden = !mio;
 }
 
 /* Su telefono i filtri occupano tutto lo schermo: si possono chiudere in una barra sottile

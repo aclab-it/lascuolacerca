@@ -125,7 +125,7 @@ def _tra(s, nome, contenuto):
     return s[:s.index(a) + len(a)] + contenuto + s[s.index(b):]
 
 
-def _dedicata(modello, base, titolo, descrizione, h1, intro, righe, correlati, url, filtro, vuoto):
+def _dedicata(modello, base, titolo, descrizione, h1, intro, righe, correlati, url, filtro, vuoto, extra=""):
     """Pagina di una provincia, classe, figura o regione: e' la pagina della lista (index.html o interpelli.html)
     con titolo, annunci e filtro propri. Cosi' chi arriva da Google trova il sito intero, non una pagina a parte."""
     interpelli = "interpelli.js" in modello
@@ -140,6 +140,7 @@ def _dedicata(modello, base, titolo, descrizione, h1, intro, righe, correlati, u
         f"window.{k}={json.dumps(v, ensure_ascii=False)};".replace("<", "\\u003c") for k, v in dati.items()) + "</script>", 1)
     s = _tra(s, "TITOLO", f"<h1>{_e(h1)}</h1>\n  <p>{_e(intro)}</p>")
     s = _tra(s, "ANNUNCI", "\n" + "\n".join(righe or [vuoto]) + "\n")
+    s = s.replace('<section class="indice">', extra.strip() + '<section class="indice">', 1)
     s = _tra(s, "LINK", "".join(_links(t, l) for t, l in correlati if l) + "\n")
     return re.sub(r"<!--/?(?:TITOLO|ANNUNCI|LINK)-->", "", s)
 
@@ -335,7 +336,21 @@ def _riga_interpello(a, su):
             f'{" (" + _e(a["provincia"]) + ")" if a.get("provincia") else ""}{scad}</div></article>')
 
 
-def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_nomi=None):
+def _chiusi(titolo, lista, aperti):
+    """Ultimi interpelli gia' chiusi: si mostrano quando quelli aperti sono pochi."""
+    if not lista or aperti >= 10:
+        return ""
+    righe = []
+    for x in sorted(lista, key=lambda x: x["s"] or x["t"], reverse=True)[:10]:
+        cosa = ", ".join(x["classi"]) or "ATA – " + x["ata"]
+        luogo = (x["comune"] + (f" ({x['provincia']})" if x["provincia"] and x["provincia"] != x["comune"] else "")) or x["provincia"]
+        quando = f"scaduto il {_data(x['s'])}" if x["s"] else f"trovato il {_data(x['t'])}, ora chiuso"
+        righe.append(f"<li><b>{_e(cosa)}</b> · {_e(x['scuola'])}{' · ' + _e(luogo) if luogo else ''} <span>{quando}</span></li>")
+    return (f'\n<section class="chiusi" id="chiusi"><h2>{_e(titolo)}</h2><p>Non si può più rispondere: servono per vedere dove e quando escono.</p>'
+            f'<ul>{"".join(righe)}</ul></section>\n')
+
+
+def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_nomi=None, chiusi=None):
     base = (base_url or "").rstrip("/") + "/" if base_url else ""
     out = root / "interpelli-docenti"
     modello = (root / "interpelli.html").read_text(encoding="utf-8")
@@ -358,6 +373,12 @@ def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_n
                     ("bolzano", "Bolzano", "Trentino-Alto Adige")):
         prov.setdefault(k, (n, r))
     per_prov, per_cl = defaultdict(list), defaultdict(list)
+    ch_prov, ch_cl = defaultdict(list), defaultdict(list)
+    for x in chiusi or []:
+        if x["provincia"]:
+            ch_prov[slug(x["provincia"])].append(x)
+        for c in x["classi"]:
+            ch_cl[c].append(x)
     for a in aperti:
         if a.get("provincia"):
             k = slug(a["provincia"])
@@ -366,7 +387,7 @@ def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_n
             per_prov[k].append(a)
         for c in a.get("classi") or []:
             per_cl[c.upper()].append(a)
-    codici = sorted(set(classi_nomi) | set(per_cl))
+    codici = sorted(set(classi_nomi) | set(per_cl) | set(ch_cl))
 
     nuovi = {}  # percorso relativo -> html
 
@@ -401,7 +422,8 @@ def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_n
                  ("Tutte le province", [("interpelli-docenti/", "Elenco completo")])],
             f"interpelli-docenti/{k}/", {"provincia": filtro.get(k, n)},
             f'<p class="empty">In questo momento non ci sono interpelli aperti nella provincia di {_e(n)}. '
-            'La pagina si aggiorna più volte al giorno.</p>')
+            'La pagina si aggiorna più volte al giorno.</p>',
+            _chiusi(f"Ultimi interpelli chiusi in provincia di {n}", ch_prov[k], len(lista)))
 
     for c in codici:
         lista = per_cl.get(c, [])
@@ -422,7 +444,8 @@ def genera_interpelli(interpelli, root: Path, base_url: str, oggi: str, classi_n
                  ("Altre classi di concorso", [x for x in link_cl_top if x[1] != c])],
             f"interpelli-docenti/classe/{c.lower()}/", {"cdc": c},
             f'<p class="empty">In questo momento non ci sono interpelli aperti per {_e(c)}. '
-            'La pagina si aggiorna più volte al giorno.</p>')
+            'La pagina si aggiorna più volte al giorno.</p>',
+            _chiusi(f"Ultimi interpelli {c} chiusi", ch_cl[c], len(lista)))
 
     nuovi["interpelli-docenti/"] = _pagina(
         base, 1,
