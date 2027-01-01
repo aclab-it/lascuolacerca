@@ -1057,6 +1057,31 @@
   "lon": 10.4897
  },
  {
+  "id": "41932314707c5795",
+  "titolo": "INTERPELLO AAAA POSTO COMUNE INFANZIA VII - PERSONALE 0010175 30-12-2026 01-01-2027 16-01-2027",
+  "link": "https://nuvola.madisoft.it/bacheca-digitale/3271/documento/BGIC8AE00E",
+  "pagina_albo": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BGIC8AE00E/5/IN_PUBBLICAZIONE/0/show",
+  "scuola": "Treviglio \"De Amicis\"",
+  "codice": "BGIC8AE00E",
+  "comune": "Treviglio",
+  "provincia": "Bergamo",
+  "regione": "Lombardia",
+  "data_atto": "2027-01-16",
+  "classi": [
+   "AAAA"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-01-04",
+  "ata": null,
+  "trovato_il": "2027-01-01",
+  "scadenza_da": "documento",
+  "lat": 45.5305,
+  "lon": 9.5941
+ },
+ {
   "id": "bddff7b9253a3652",
   "titolo": "Interpello per supplenza n. 1 posto sostegno primaria 30-06-2027 24 ore, supplenza n. 1 posto sostegno primaria 30-06-2027 12 ore",
   "link": "https://www.icbasiano.edu.it/notizia/-interpello-per-supplenza-n-1-posto-sostegno-primaria-30-06-2027-24-ore-supplenza-n-1-posto-sostegno-primaria-30-06-2027-12-ore-249/",
@@ -1101,6 +1126,56 @@
   "scadenza_da": "titolo",
   "lat": 42.2636,
   "lon": 12.6618
+ },
+ {
+  "id": "99c17b86046ce1f8",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, supplenza temporanea fino al 07/02/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4953",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
+  "scuola": "Alessandria Spinetta M.Go",
+  "codice": "ALIC81700X",
+  "comune": "Alessandria",
+  "provincia": "Alessandria",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-30",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-01-04",
+  "ata": null,
+  "trovato_il": "2027-01-01",
+  "lat": 44.909,
+  "lon": 8.6446
+ },
+ {
+  "id": "950a610cb47f7548",
+  "titolo": "Interpello Infanzia – Spezzone per numero ore: 5 ore settimanali, supplenza temporanea fino al 10/05/2027",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4938",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
+  "scuola": "Istituto Comprensivo 4 - At",
+  "codice": "ATIC81900L",
+  "comune": "Asti",
+  "provincia": "Asti",
+  "regione": "Piemonte",
+  "data_atto": "2026-12-29",
+  "fonte": "USP",
+  "classi": [
+   "AAAA"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-01-04",
+  "ata": null,
+  "trovato_il": "2027-01-01",
+  "lat": 44.9134,
+  "lon": 8.1946
  },
  {
   "id": "20610959afced93a",
@@ -4990,6 +5065,31 @@
   "trovato_il": "2026-12-07",
   "lat": 45.1601,
   "lon": 7.9436
+ },
+ {
+  "id": "30a7de401da75a51",
+  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
+  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4415",
+  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
+  "scuola": "I.C. 2 Asti",
+  "codice": "ATIC817001",
+  "comune": "Asti",
+  "provincia": "Asti",
+  "regione": "Piemonte",
+  "data_atto": "2026-11-23",
+  "fonte": "USP",
+  "classi": [
+   "ADAA"
+  ],
+  "sostegno": true,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": "2027-11-24",
+  "ata": null,
+  "trovato_il": "2027-01-01",
+  "lat": 44.9134,
+  "lon": 8.1946
  },
  {
   "id": "fa7d3c801ab85d6f",
@@ -11729,10 +11829,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 20708 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6781 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 20743 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6795 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 6781 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 6795 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -19185,7 +19285,7 @@
  },
  {
   "id": "de736cb7e343f4dc",
-  "titolo": "Docenti , In primo piano , Interpelli 12/11/2026 IC MORATTI BONOMI: Interpello c.d.c. EEEE – sede Monzone timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2525 Download Anteprima timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2525 Downl",
+  "titolo": "Docenti , In primo piano , Interpelli 12/11/2026 IC MORATTI BONOMI: Interpello c.d.c. EEEE – sede Monzone timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2526 Download Anteprima timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2526 Downl",
   "link": "https://www.ustms.it/ic-moratti-bonomi-interpello-c-d-c-eeee-sede-monzone/",
   "pagina_albo": "https://www.ustms.it/category/docenti/interpelli/",
   "scuola": "Ufficio scolastico di Massa-Carrara",
@@ -29789,6 +29889,46 @@
   "lon": 8.7524
  },
  {
+  "id": "fedfdff300c16e96",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODgyMjMzMywibmJmIjoxNzk4ODIyMzMzLCJleHAiOjE3OTg4MjQxMzMsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.M4v7VzKXNqGc_QHY3OMk31MAIO90hHrEAs0v0k9BZQI",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2027-01-01",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
+  "id": "f290e607ad7a51ab",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODgyMjMzNSwibmJmIjoxNzk4ODIyMzM1LCJleHAiOjE3OTg4MjQxMzUsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.9mdR4U_qnJgn74obNO5Q9ymv76Cxg08mUDKSisG6nyc",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2027-01-01",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
   "id": "581da4abaaca925f",
   "titolo": "Chiusura interpello del 21.12.2026 prot.",
   "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODgxMTUyMiwibmJmIjoxNzk4ODExNTIyLCJleHAiOjE3OTg4MTMzMjIsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.LZLkxO3N6GyuEVYymxOYehJH1trHz84oxoYMlulxI60",
@@ -29806,7 +29946,8 @@
   "ata": null,
   "trovato_il": "2027-01-01",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2027-01-01"
  },
  {
   "id": "26c4e283d9ba1944",
@@ -29826,7 +29967,8 @@
   "ata": null,
   "trovato_il": "2027-01-01",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2027-01-01"
  },
  {
   "id": "bdeba43d88356baa",
