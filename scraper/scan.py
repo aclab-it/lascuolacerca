@@ -303,7 +303,7 @@ def applica_correzioni(istituti, siti_ipa):
 
 def carica_istituti():
     scarica_anagrafe()
-    istituti, senza_sito = {}, {}
+    istituti, senza_sito, sedi = {}, {}, {}
     for path in sorted(DATA.glob("scuole*.csv")):
         raw = path.read_bytes().decode("utf-8-sig", errors="replace")
         delim = ";" if raw[:2000].count(";") > raw[:2000].count(",") else ","
@@ -311,6 +311,8 @@ def carica_istituti():
             regione = _col(row, "REGIONE").upper()
             if REGIONE != "TUTTE" and regione not in REGIONE.split(","):
                 continue
+            if _col(row, "INDICAZIONESEDEDIRETTIVO").upper() == "SI":  # comune della segreteria, non di un plesso
+                sedi.setdefault(_col(row, "CODICEISTITUTORIFERIMENTO"), _col(row, "DESCRIZIONECOMUNE").title())
             sito = normalizza_url(_col(row, "SITOWEBSCUOLA"))
             codice = _col(row, "CODICEISTITUTORIFERIMENTO") or _col(row, "CODICESCUOLA")
             nome = (_col(row, "DENOMINAZIONEISTITUTORIFERIMENTO")
@@ -332,6 +334,9 @@ def carica_istituti():
                 "regione": re.sub(r"\bD'", "d'", regione.title()),
                 "sito": sito,
             }
+    for codice, comune in sedi.items():
+        if comune and codice in istituti:
+            istituti[codice]["comune"] = comune
     # (le statali senza indirizzo provate su <codice>.edu.it non rispondevano mai: tolte)
     extra = DATA / "siti_extra.txt"
     if extra.exists():
@@ -967,6 +972,9 @@ def main():
 INTERPELLI = DATA / "interpelli.json"
 
 
+RE_CHIUSURA = re.compile(r"(?i)^[\W\d]*(?:avviso (?:di )?)?(?:chiusura|annullamento|revoca|esito)\b.{0,25}\binterpell|^(?:(?!\binterpello\b).)*?\bchiusura interpello\b")
+
+
 def salva_interpelli(trovati_lista, n_scuole, completo):
     import interpelli as ip_mod
     oggi = dt.date.today().isoformat()
@@ -996,7 +1004,20 @@ def salva_interpelli(trovati_lista, n_scuole, completo):
         scadenze.completa(list(trovati.values()), SESSION, DATA, oggi)
     except Exception as e:
         print(f"  [interpelli] scadenze dai documenti non lette: {type(e).__name__}: {e}")
-    validi = togli_doppioni([rilocalizza(it) for it in trovati.values() if ip_mod.ancora_valido(it)])
+    aggiorna_pagine_interpelli(trovati_lista, oggi)  # prima delle correzioni: la pagina e' della scuola che la pubblica
+    try:
+        import attribuzione
+        if not _ist_per_codice:
+            _ist_per_codice.update({i["codice"]: i for i in carica_istituti() if i.get("codice")})
+        attribuzione.prepara(_ist_per_codice.values())
+        correggi = attribuzione.correggi
+    except Exception as e:
+        print(f"  [interpelli] scuole non riconosciute dai titoli: {type(e).__name__}: {e}")
+        correggi = lambda it: it
+    for it in {**vecchi, **trovati}.values():
+        correggi(rilocalizza(it))
+    validi = togli_doppioni([it for it in trovati.values()
+                             if ip_mod.ancora_valido(it) and not RE_CHIUSURA.search(it.get("titolo", ""))])
     validi.sort(key=lambda a: (a.get("scadenza") or "9999", a["trovato_il"]))
     try:
         import geo
@@ -1004,11 +1025,12 @@ def salva_interpelli(trovati_lista, n_scuole, completo):
     except Exception as e:
         print(f"  [interpelli] coordinate non aggiunte: {type(e).__name__}: {e}")
     INTERPELLI.write_text(json.dumps(validi, ensure_ascii=False, indent=1), encoding="utf-8")
-    aggiorna_pagine_interpelli(trovati_lista, oggi)
     chiusi = []
     try:  # quelli usciti dalla lista, per le pagine di classe e provincia
         import archivio
-        chiusi = archivio.aggiorna(DATA, trovati_lista + list(vecchi.values()), validi, oggi)
+        scaduti = [it for it in trovati.values() if it.get("scadenza") and it["id"] not in vecchi]
+        chiusi = archivio.aggiorna(DATA, [it for it in scaduti + list(vecchi.values()) if not RE_CHIUSURA.search(it.get("titolo", ""))],
+                                   validi, oggi)
     except Exception as e:
         print(f"  [interpelli] archivio dei chiusi non aggiornato: {type(e).__name__}: {e}")
     try:  # pagine statiche per provincia e classe (SEO): non devono mai bloccare l'aggiornamento
@@ -1465,12 +1487,18 @@ def togli_doppioni(lista):
                 tuple(a.get("gradi") or []))
     host = lambda a: urlparse(a.get("pagina_albo") or a.get("link", "")).netloc.lower().removeprefix("www.")
     siti, out = {}, []
+    # lo stesso documento con e senza ?download=1
+    interi = {a.get("link") for a in lista}
+    lista = [a for a in lista if not (re.search(r"[?&]download=1$", a.get("link", ""))
+                                      and re.sub(r"[?&]download=1$", "", a["link"]) in interi)]
     for a in sorted(lista, key=lambda a: a.get("fonte") == "USP"):  # prima le versioni delle scuole
         kk = k(a)
         generico = kk[1].startswith("ufficioscolastico") or not (kk[2] or kk[3])
-        if not generico and kk in siti and host(a) not in siti[kk]:
+        # scadenze diverse = interpelli diversi della stessa scuola
+        if not generico and any(h != host(a) and (not s or not a.get("scadenza") or s == a["scadenza"])
+                                for h, s in siti.get(kk, ())) and not any(h == host(a) for h, _ in siti[kk]):
             continue
-        siti.setdefault(kk, set()).add(host(a))
+        siti.setdefault(kk, set()).add((host(a), a.get("scadenza") or ""))
         out.append(a)
     return out
 

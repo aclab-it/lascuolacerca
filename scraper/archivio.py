@@ -29,10 +29,14 @@ def leggi(data: Path):
 def aggiorna(data: Path, candidati, aperti, oggi: str):
     """candidati = interpelli visti (in questo giro o nel precedente); chi non e' tra gli aperti va in archivio."""
     vivi = {a["id"] for a in aperti}
+    # un doppione tolto dalla lista non e' chiuso se la stessa scuola ha ancora aperta la stessa classe
+    uguali = {(a.get("scuola"), ",".join(sorted({c.upper() for c in a.get("classi") or []}))) for a in aperti}
     arch = {_chiave(x): x for x in leggi(data) if x["id"] not in vivi}
     for a in candidati:
         classi = sorted({c.upper() for c in a.get("classi") or []})
         if a["id"] in vivi or not (classi or a.get("ata")) or (a.get("scadenza") or "") >= oggi:
+            continue
+        if not a.get("scadenza") and (a.get("scuola"), ",".join(classi)) in uguali:
             continue
         x = {"id": a["id"], "scuola": a.get("scuola") or "", "comune": a.get("comune") or "", "provincia": a.get("provincia") or "",
              "classi": classi, "ata": a.get("ata") or "", "s": a.get("scadenza") or "", "t": a.get("trovato_il") or oggi}
