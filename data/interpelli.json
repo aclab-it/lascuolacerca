@@ -286,54 +286,6 @@
   "lon": 8.1379
  },
  {
-  "id": "1f436c5a79609b08",
-  "titolo": "Interpello A028 Matematica e scienze – cattedra interna, supplenza temporanea fino al 22/01/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4963",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Saluzzo",
-  "codice": "CNIC862006",
-  "comune": "Pagno",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-30",
-  "fonte": "USP",
-  "classi": [
-   "A028"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": "2027-01-03",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.6082,
-  "lon": 7.4282
- },
- {
-  "id": "5e9572fed13af444",
-  "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 05/02/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4954",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Saluzzo",
-  "codice": "CNIC862006",
-  "comune": "Pagno",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-30",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2027-01-03",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.6082,
-  "lon": 7.4282
- },
- {
   "id": "1a994960345d66ae",
   "titolo": "Interpello Primaria – cattedra interna, disponibile fino a 10 giorni",
   "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4943",
@@ -1082,29 +1034,6 @@
   "lon": 9.5941
  },
  {
-  "id": "bddff7b9253a3652",
-  "titolo": "Interpello per supplenza n. 1 posto sostegno primaria 30-06-2027 24 ore, supplenza n. 1 posto sostegno primaria 30-06-2027 12 ore",
-  "link": "https://www.icbasiano.edu.it/notizia/-interpello-per-supplenza-n-1-posto-sostegno-primaria-30-06-2027-24-ore-supplenza-n-1-posto-sostegno-primaria-30-06-2027-12-ore-249/",
-  "pagina_albo": "https://www.icbasiano.edu.it/",
-  "scuola": "IC Basiano",
-  "codice": "MIIC8CK007",
-  "comune": "Basiano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": "2027-06-30",
-  "classi": [],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2027-01-04",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "scadenza_da": "documento",
-  "lat": 45.5811,
-  "lon": 9.4636
- },
- {
   "id": "a475e94068904767",
   "titolo": "Interpello c.d.c A027 - MATEMATICA E FISICA - scadenza 04/01/2027 ore 8.00 Dettagli",
   "link": "https://www.iisgregoriodacatino.edu.it/wp-content/uploads/2026/12/timbro_Interpello-CDC-A027-MATEMATICA-E-FISICA-dall11.01.27-signed.pdf",
@@ -1128,93 +1057,17 @@
   "lon": 12.6618
  },
  {
-  "id": "99c17b86046ce1f8",
-  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, supplenza temporanea fino al 07/02/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4953",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_al.php",
-  "scuola": "Alessandria Spinetta M.Go",
-  "codice": "ALIC81700X",
-  "comune": "Alessandria",
-  "provincia": "Alessandria",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-30",
-  "fonte": "USP",
-  "classi": [
-   "ADAA"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2027-01-04",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.909,
-  "lon": 8.6446
- },
- {
-  "id": "950a610cb47f7548",
-  "titolo": "Interpello Infanzia – Spezzone per numero ore: 5 ore settimanali, supplenza temporanea fino al 10/05/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4938",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
-  "scuola": "Istituto Comprensivo 4 - At",
-  "codice": "ATIC81900L",
-  "comune": "Asti",
-  "provincia": "Asti",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-29",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2027-01-04",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.9134,
-  "lon": 8.1946
- },
- {
-  "id": "20610959afced93a",
-  "titolo": "Interpello A027 Matematica e fisica – Spezzone per numero ore: 5, supplenza temporanea fino al 15/02/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4965",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Cuneo \"Pellico - Peano\"",
-  "codice": "CNPS02000N",
-  "comune": "Cuneo",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-31",
-  "fonte": "USP",
-  "classi": [
-   "A027"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": "2027-01-04",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.4163,
-  "lon": 7.5529
- },
- {
-  "id": "7022210b9bf3e264",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, supplenza temporanea fino al 02/05/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4964",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Sommariva Del Bosco",
-  "codice": "CNIC817008",
-  "comune": "Sommariva Del Bosco",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-30",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
+  "id": "bddff7b9253a3652",
+  "titolo": "Interpello per supplenza n. 1 posto sostegno primaria 30-06-2027 24 ore, supplenza n. 1 posto sostegno primaria 30-06-2027 12 ore",
+  "link": "https://www.icbasiano.edu.it/notizia/-interpello-per-supplenza-n-1-posto-sostegno-primaria-30-06-2027-24-ore-supplenza-n-1-posto-sostegno-primaria-30-06-2027-12-ore-249/",
+  "pagina_albo": "https://www.icbasiano.edu.it/",
+  "scuola": "IC Basiano",
+  "codice": "MIIC8CK007",
+  "comune": "Basiano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": "2027-06-30",
+  "classi": [],
   "sostegno": true,
   "gradi": [
    "primaria"
@@ -1222,133 +1075,9 @@
   "scadenza": "2027-01-04",
   "ata": null,
   "trovato_il": "2027-01-01",
-  "lat": 44.7735,
-  "lon": 7.781
- },
- {
-  "id": "fb6494f5681634c4",
-  "titolo": "Interpello Infanzia – cattedra interna, supplenza temporanea fino al 18/04/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4936",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Savigliano\"Papa Giovanni Xxiii\"",
-  "codice": "CNIC85200G",
-  "comune": "Savigliano",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-29",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2027-01-04",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.6215,
-  "lon": 7.6369
- },
- {
-  "id": "e4bb7217d8c44c02",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, supplenza temporanea fino al 21/02/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4932",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Robilante",
-  "codice": "CNIC81000D",
-  "comune": "Robilante",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-29",
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2027-01-04",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.2826,
-  "lon": 7.517
- },
- {
-  "id": "e4f7e8cbb504c56a",
-  "titolo": "Interpello Infanzia – Spezzone per numero ore: 15, supplenza temporanea fino al 30/06/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4903",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Sommariva Del Bosco",
-  "codice": "CNIC817008",
-  "comune": "Sommariva Del Bosco",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-22",
-  "fonte": "USP",
-  "classi": [
-   "AAAA"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2027-01-04",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.7735,
-  "lon": 7.781
- },
- {
-  "id": "c4d6ecdf10e1d18a",
-  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4899",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Cuneo Corso Soleri",
-  "codice": "CNIC85700P",
-  "comune": "Cuneo",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-22",
-  "fonte": "USP",
-  "classi": [
-   "ADAA"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2027-01-04",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.4163,
-  "lon": 7.5529
- },
- {
-  "id": "3534a597b6eb68c4",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 10/06/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4896",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Alba Quartiere Piave S.Cassiano",
-  "codice": "CNIC854007",
-  "comune": "Alba",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-21",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2027-01-04",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.6878,
-  "lon": 8.0304
+  "scadenza_da": "documento",
+  "lat": 45.5811,
+  "lon": 9.4636
  },
  {
   "id": "37e6d6867464aa15",
@@ -1746,31 +1475,6 @@
   "scadenza_da": "documento"
  },
  {
-  "id": "53988654ea65fdc7",
-  "titolo": "Interpello Primaria – Spezzone per numero ore: 22 (20+2), supplenza temporanea fino al 24/03/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4951",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Cuneo Viale Angeli",
-  "codice": "CNIC86000E",
-  "comune": "Cuneo",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-29",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2027-01-06",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.4163,
-  "lon": 7.5529
- },
- {
   "id": "507d318b3e845a6f",
   "titolo": "Interpelli 11112/2026 28-12-2026 Interpello Classe di concorso A040 28-12-2026 28-01-2027",
   "link": "https://www.ettoreconti.edu.it/public/albo/1/firmato_interpello28_12_2026_classea040_.pdf",
@@ -1838,31 +1542,6 @@
   "trovato_il": "2027-01-01",
   "lat": 45.6424,
   "lon": 8.0594
- },
- {
-  "id": "a094c371299cc09f",
-  "titolo": "Interpello Sostegno scuola primaria – cattedra interna, supplenza temporanea fino al 05/02/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4956",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Canale",
-  "codice": "CNIC82200Q",
-  "comune": "Guarene",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": null,
-  "fonte": "USP",
-  "classi": [
-   "ADEE"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2027-01-07",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.7357,
-  "lon": 8.0328
  },
  {
   "id": "94d1f9a2a2012429",
@@ -2031,31 +1710,6 @@
   "trovato_il": "2026-12-16",
   "lat": 43.3924,
   "lon": 11.0949
- },
- {
-  "id": "e2700b8331cecac7",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 14/02/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4929",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_cn.php",
-  "scuola": "Santa Vittoria D'Alba",
-  "codice": "CNIC820004",
-  "comune": "Monticello D'Alba",
-  "provincia": "Cuneo",
-  "regione": "Piemonte",
-  "data_atto": "2026-12-28",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": "2027-01-12",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.7124,
-  "lon": 7.9467
  },
  {
   "id": "d447778cf94dc49d",
@@ -5067,31 +4721,6 @@
   "lon": 7.9436
  },
  {
-  "id": "30a7de401da75a51",
-  "titolo": "Interpello Sostegno scuola infanzia – cattedra interna, fino al 30 giugno",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=4415",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_at.php",
-  "scuola": "I.C. 2 Asti",
-  "codice": "ATIC817001",
-  "comune": "Asti",
-  "provincia": "Asti",
-  "regione": "Piemonte",
-  "data_atto": "2026-11-23",
-  "fonte": "USP",
-  "classi": [
-   "ADAA"
-  ],
-  "sostegno": true,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": "2027-11-24",
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 44.9134,
-  "lon": 8.1946
- },
- {
   "id": "fa7d3c801ab85d6f",
   "titolo": "Interpello per n. 1 POSTO fino al 30/06/2027 – Posto sostegno presso la scuola primaria",
   "link": "https://iclodidue.edu.it/2026/11/04/interpello-per-n-1-posto-fino-al-30-06-2027-posto-sostegno-presso-la-scuola-primaria/",
@@ -5907,28 +5536,6 @@
   "lon": 7.6781
  },
  {
-  "id": "f7b26d3e7efec815",
-  "titolo": "Servizi Web - Interpello - interpello per supplenza n. 1 posto comune scuola infanzia dal 11-12-2026 al 15-02-2027",
-  "link": "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/",
-  "pagina_albo": "https://www.icbasiano.edu.it/",
-  "scuola": "IC Basiano",
-  "codice": "MIIC8CK007",
-  "comune": "Basiano",
-  "provincia": "Milano",
-  "regione": "Lombardia",
-  "data_atto": "2027-12-09",
-  "classi": [],
-  "sostegno": false,
-  "gradi": [
-   "infanzia"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-09",
-  "lat": 45.5811,
-  "lon": 9.4636
- },
- {
   "id": "6c940185425c1702",
   "titolo": "INTERPELLO SOSTEGNO PRIMARIA IN DEROGA (ADEE) 11H FINO AL 30/06/2027",
   "link": "https://www.icimprunetaprimolevi.edu.it/interpello-sostegno-primaria-in-deroga-adee-11h-fino-al-30-06-2027/",
@@ -5975,6 +5582,28 @@
   "trovato_il": "2026-12-09",
   "lat": 43.6971,
   "lon": 11.2465
+ },
+ {
+  "id": "f7b26d3e7efec815",
+  "titolo": "Servizi Web - Interpello - interpello per supplenza n. 1 posto comune scuola infanzia dal 11-12-2026 al 15-02-2027",
+  "link": "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/",
+  "pagina_albo": "https://www.icbasiano.edu.it/",
+  "scuola": "IC Basiano",
+  "codice": "MIIC8CK007",
+  "comune": "Basiano",
+  "provincia": "Milano",
+  "regione": "Lombardia",
+  "data_atto": "2027-12-09",
+  "classi": [],
+  "sostegno": false,
+  "gradi": [
+   "infanzia"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-09",
+  "lat": 45.5811,
+  "lon": 9.4636
  },
  {
   "id": "b6a2cc856ddeb5ec",
@@ -11829,10 +11458,10 @@
  },
  {
   "id": "88935b90d5f7ad7a",
-  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 20743 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6795 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
+  "titolo": "Interpelli Docenti Lista degli articoli nella categoria Interpelli Docenti Titolo Visite Interpelli Docenti - Piattaforma dedicata Visite: 20767 INTERPELLO CLASSE DI CONCORSO A026 - MATEMATICA - ISIS M. Polo Cecina Visite: 6805 INTERPELLO SU CLASSI DI CONCORSO A040 - A020 - A026 - ISIS Foresi di Por",
   "link": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli#footer",
   "pagina_albo": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli",
-  "scuola": "ISIS M. Polo Cecina Visite: 6795 INTERPELLO SU CLASSI DI CONCORS",
+  "scuola": "ISIS M. Polo Cecina Visite: 6805 INTERPELLO SU CLASSI DI CONCORS",
   "codice": "",
   "comune": "",
   "provincia": "Livorno",
@@ -16318,92 +15947,6 @@
   "trovato_il": "2026-12-20"
  },
  {
-  "id": "cbc6e36f540aca4d",
-  "titolo": "Interpelli Docenti 20 Nov 2026 I.C. CETRARO CENTRO – INTERPELLO – Avviso di selezione, ai sensi dell’articolo 14, comma 22 dell’O.M. 16 febbraio 2026, n. 27 finalizzato al reclutamento di personale docente (posto di insegnamento della lingua inglese nella scuola primaria – EEIL) Ministero dell’Istr",
-  "link": "https://www.istruzione.calabria.it/cosenza/i-c-cetraro-centro-interpello/",
-  "pagina_albo": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
-  "scuola": "Ufficio scolastico di Cosenza",
-  "codice": "",
-  "comune": "",
-  "provincia": "Cosenza",
-  "regione": "Calabria",
-  "data_atto": "2026-11-20",
-  "fonte": "USP",
-  "classi": [
-   "EEIL"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "94d00f97ff2834d6",
-  "titolo": "Interpelli Docenti 16 Ott 2026 INTERPELLO PER SUPPLENZA SU CLASSE DI CONCORSO A042 – SCIENZE E TECNOLOGIE MECCANICHE. Ministero dell’Istruzione Ufficio Scolastico Regionale per la Calabria – Direzione Generale Ufficio V – Ambito Territoriale di Cosenza Via Romualdo Montagna, 13 – 87100 Cosenza e mai",
-  "link": "https://www.istruzione.calabria.it/cosenza/interpello-per-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche/",
-  "pagina_albo": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
-  "scuola": "Ufficio scolastico di Cosenza",
-  "codice": "",
-  "comune": "",
-  "provincia": "Cosenza",
-  "regione": "Calabria",
-  "data_atto": "2026-10-16",
-  "fonte": "USP",
-  "classi": [
-   "A042"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "028c20924c331051",
-  "titolo": "INTERPELLI PER SUPPLENZE , Prima pagina 18 Nov 2026 Interpello A042",
-  "link": "https://www.istruzione.calabria.it/crotone/interpello-a042/",
-  "pagina_albo": "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/",
-  "scuola": "Ufficio scolastico di Crotone",
-  "codice": "",
-  "comune": "",
-  "provincia": "Crotone",
-  "regione": "Calabria",
-  "data_atto": "2026-11-18",
-  "fonte": "USP",
-  "classi": [
-   "A042"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "7f7c7c56438f99d8",
-  "titolo": "INTERPELLI PER SUPPLENZE , Prima pagina 29 Ott 2026 Interpello classe concorso AN56 Violoncello",
-  "link": "https://www.istruzione.calabria.it/crotone/interpello-classe-concorso-an56-violoncello/",
-  "pagina_albo": "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/",
-  "scuola": "Ufficio scolastico di Crotone",
-  "codice": "",
-  "comune": "",
-  "provincia": "Crotone",
-  "regione": "Calabria",
-  "data_atto": "2026-10-29",
-  "fonte": "USP",
-  "classi": [
-   "AN56"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
   "id": "4c1b8ff3fe4820c3",
   "titolo": "Interpello per supplenza classe di concorso A042",
   "link": "https://www.ustfoggia.it/2026/11/30/interpello-per-supplenza-classe-di-concorso-a042-3/",
@@ -17084,27 +16627,6 @@
   "fonte": "USP",
   "classi": [
    "A040"
-  ],
-  "sostegno": false,
-  "gradi": [],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-20"
- },
- {
-  "id": "a6a810c76ea3d157",
-  "titolo": "Atti di notifica , Circolari - Comunicazioni - Notizie , Docenti , INTERPELLI , Reclutamento 6 Ott 2026 Personale Docente – Interpello per supplenza a Tempo Determinato su classe di concorso AT55- BASSO TUBA",
-  "link": "https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato-su-classe-di-concorso-at55-basso-tuba/",
-  "pagina_albo": "https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-interpelli-3/",
-  "scuola": "Ufficio scolastico di Vibo Valentia",
-  "codice": "",
-  "comune": "",
-  "provincia": "Vibo Valentia",
-  "regione": "Calabria",
-  "data_atto": "2026-10-06",
-  "fonte": "USP",
-  "classi": [
-   "AT55"
   ],
   "sostegno": false,
   "gradi": [],
@@ -19264,7 +18786,7 @@
  },
  {
   "id": "f825d9d66a477cf3",
-  "titolo": "Docenti , In primo piano , Interpelli 30/11/2026 Immissioni in ruolo personale docente da GM a.s. 2026/2027 – ASSEGNAZIONE PROVINCIA AK56 Si pubblica il D.D.G. n. 970/2026. m pi.AOODRTO.Registro regionale dei decreti direttoriali(R).0000970.29-11-2026 AK56 Dimensione file: 244.55 KB Risultati: 209 D",
+  "titolo": "Docenti , In primo piano , Interpelli 30/11/2026 Immissioni in ruolo personale docente da GM a.s. 2026/2027 – ASSEGNAZIONE PROVINCIA AK56 Si pubblica il D.D.G. n. 970/2026. m pi.AOODRTO.Registro regionale dei decreti direttoriali(R).0000970.29-11-2026 AK56 Dimensione file: 244.55 KB Risultati: 210 D",
   "link": "https://www.ustms.it/immissioni-in-ruolo-personale-docente-da-gm-a-s-2026-2027-assegnazione-provincia-ak56/",
   "pagina_albo": "https://www.ustms.it/category/docenti/interpelli/",
   "scuola": "Ufficio scolastico di Massa-Carrara",
@@ -19285,7 +18807,7 @@
  },
  {
   "id": "de736cb7e343f4dc",
-  "titolo": "Docenti , In primo piano , Interpelli 12/11/2026 IC MORATTI BONOMI: Interpello c.d.c. EEEE – sede Monzone timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2526 Download Anteprima timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2526 Downl",
+  "titolo": "Docenti , In primo piano , Interpelli 12/11/2026 IC MORATTI BONOMI: Interpello c.d.c. EEEE – sede Monzone timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2529 Download Anteprima timbro INTERPELLO ALLA SCUOLA PRIMARIA (1) Dimensione file: 57.84 KB Risultati: 2529 Downl",
   "link": "https://www.ustms.it/ic-moratti-bonomi-interpello-c-d-c-eeee-sede-monzone/",
   "pagina_albo": "https://www.ustms.it/category/docenti/interpelli/",
   "scuola": "Ufficio scolastico di Massa-Carrara",
@@ -21923,6 +21445,113 @@
   "trovato_il": "2026-12-20"
  },
  {
+  "id": "cbc6e36f540aca4d",
+  "titolo": "Interpelli Docenti 20 Nov 2026 I.C. CETRARO CENTRO – INTERPELLO – Avviso di selezione, ai sensi dell’articolo 14, comma 22 dell’O.M. 16 febbraio 2026, n. 27 finalizzato al reclutamento di personale docente (posto di insegnamento della lingua inglese nella scuola primaria – EEIL) Ministero dell’Istr",
+  "link": "https://www.istruzione.calabria.it/cosenza/i-c-cetraro-centro-interpello/",
+  "pagina_albo": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
+  "scuola": "Ufficio scolastico di Cosenza",
+  "codice": "",
+  "comune": "",
+  "provincia": "Cosenza",
+  "regione": "Calabria",
+  "data_atto": "2026-11-20",
+  "fonte": "USP",
+  "classi": [
+   "EEIL"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "primaria"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "94d00f97ff2834d6",
+  "titolo": "Interpelli Docenti 16 Ott 2026 INTERPELLO PER SUPPLENZA SU CLASSE DI CONCORSO A042 – SCIENZE E TECNOLOGIE MECCANICHE. Ministero dell’Istruzione Ufficio Scolastico Regionale per la Calabria – Direzione Generale Ufficio V – Ambito Territoriale di Cosenza Via Romualdo Montagna, 13 – 87100 Cosenza e mai",
+  "link": "https://www.istruzione.calabria.it/cosenza/interpello-per-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche/",
+  "pagina_albo": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
+  "scuola": "Ufficio scolastico di Cosenza",
+  "codice": "",
+  "comune": "",
+  "provincia": "Cosenza",
+  "regione": "Calabria",
+  "data_atto": "2026-10-16",
+  "fonte": "USP",
+  "classi": [
+   "A042"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "028c20924c331051",
+  "titolo": "INTERPELLI PER SUPPLENZE , Prima pagina 18 Nov 2026 Interpello A042",
+  "link": "https://www.istruzione.calabria.it/crotone/interpello-a042/",
+  "pagina_albo": "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/",
+  "scuola": "Ufficio scolastico di Crotone",
+  "codice": "",
+  "comune": "",
+  "provincia": "Crotone",
+  "regione": "Calabria",
+  "data_atto": "2026-11-18",
+  "fonte": "USP",
+  "classi": [
+   "A042"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "7f7c7c56438f99d8",
+  "titolo": "INTERPELLI PER SUPPLENZE , Prima pagina 29 Ott 2026 Interpello classe concorso AN56 Violoncello",
+  "link": "https://www.istruzione.calabria.it/crotone/interpello-classe-concorso-an56-violoncello/",
+  "pagina_albo": "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/",
+  "scuola": "Ufficio scolastico di Crotone",
+  "codice": "",
+  "comune": "",
+  "provincia": "Crotone",
+  "regione": "Calabria",
+  "data_atto": "2026-10-29",
+  "fonte": "USP",
+  "classi": [
+   "AN56"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
+  "id": "a6a810c76ea3d157",
+  "titolo": "Atti di notifica , Circolari - Comunicazioni - Notizie , Docenti , INTERPELLI , Reclutamento 6 Ott 2026 Personale Docente – Interpello per supplenza a Tempo Determinato su classe di concorso AT55- BASSO TUBA",
+  "link": "https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato-su-classe-di-concorso-at55-basso-tuba/",
+  "pagina_albo": "https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-interpelli-3/",
+  "scuola": "Ufficio scolastico di Vibo Valentia",
+  "codice": "",
+  "comune": "",
+  "provincia": "Vibo Valentia",
+  "regione": "Calabria",
+  "data_atto": "2026-10-06",
+  "fonte": "USP",
+  "classi": [
+   "AT55"
+  ],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-20"
+ },
+ {
   "id": "afd3e1d0b9705278",
   "titolo": "ARIC812007 I.C. ALTO ALTO CASENTINO AAAA ADAA EEEE ADEE LINK",
   "link": "https://icaltocasentino.edu.it/notizie/291-interpello-per-selezione-personale-docente-scuola-infanziaprimaria-su-posto-comunesostegno-supplenze-brevi-di-carattere-urgente",
@@ -22416,30 +22045,6 @@
   "lat": 45.6298,
   "lon": 10.1242,
   "assente_dal": "2026-12-30"
- },
- {
-  "id": "d18080498c9f2900",
-  "titolo": "Docenti: interpello classe di concorso A027 Matematica e Fisica – Liceo Statale “Volta Fellini” di Riccione (RN)",
-  "link": "https://rn.istruzioneer.gov.it/2026/12/21/docenti-interpello-classe-di-concorso-a027-matematica-e-fisica-liceo-statale-volta-fellini-di-riccione/",
-  "pagina_albo": "https://www.centrostorico.edu.it/wordpress2/",
-  "scuola": "Centro Storico",
-  "codice": "RNIC817007",
-  "comune": "Rimini",
-  "provincia": "Rimini",
-  "regione": "Emilia Romagna",
-  "data_atto": "2026-12-28",
-  "classi": [
-   "A027"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "secondaria II grado"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2026-12-21",
-  "lat": 44.0388,
-  "lon": 12.5308
  },
  {
   "id": "b97b12d65670ee87",
@@ -22940,6 +22545,30 @@
   "trovato_il": "2026-12-21",
   "lat": 44.9421,
   "lon": 12.2563
+ },
+ {
+  "id": "d18080498c9f2900",
+  "titolo": "Docenti: interpello classe di concorso A027 Matematica e Fisica – Liceo Statale “Volta Fellini” di Riccione (RN)",
+  "link": "https://rn.istruzioneer.gov.it/2026/12/21/docenti-interpello-classe-di-concorso-a027-matematica-e-fisica-liceo-statale-volta-fellini-di-riccione/",
+  "pagina_albo": "https://www.centrostorico.edu.it/wordpress2/",
+  "scuola": "Centro Storico",
+  "codice": "RNIC817007",
+  "comune": "Rimini",
+  "provincia": "Rimini",
+  "regione": "Emilia Romagna",
+  "data_atto": "2026-12-28",
+  "classi": [
+   "A027"
+  ],
+  "sostegno": false,
+  "gradi": [
+   "secondaria II grado"
+  ],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2026-12-21",
+  "lat": 44.0388,
+  "lon": 12.5308
  },
  {
   "id": "8023743891059472",
@@ -29889,6 +29518,46 @@
   "lon": 8.7524
  },
  {
+  "id": "5d67c8488037778a",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODgzMzE5NywibmJmIjoxNzk4ODMzMTk3LCJleHAiOjE3OTg4MzQ5OTcsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.uDFK7D35qtrdo02HxG4XKHCrjWK2KWFBkLMLFpWky_U",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3080&sezioneNovita=albo",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2027-01-01",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
+  "id": "f1b1380a2aa1106a",
+  "titolo": "Chiusura interpello del 21.12.2026 prot.",
+  "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODgzMzE5OCwibmJmIjoxNzk4ODMzMTk4LCJleHAiOjE3OTg4MzQ5OTgsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.kzWIk6M6fl_Q4bh-hZJWRb2s1y_tI9UCiQt8WXcVFiU",
+  "pagina_albo": "https://www.scuolacastelnuovodg.edu.it/index.php?idpag=3082",
+  "scuola": "IC Castelnuovo Del Garda",
+  "codice": "VRIC837002",
+  "comune": "Castelnuovo Del Garda",
+  "provincia": "Verona",
+  "regione": "Veneto",
+  "data_atto": null,
+  "classi": [],
+  "sostegno": false,
+  "gradi": [],
+  "scadenza": null,
+  "ata": null,
+  "trovato_il": "2027-01-01",
+  "lat": 45.4442,
+  "lon": 10.7403
+ },
+ {
   "id": "fedfdff300c16e96",
   "titolo": "Chiusura interpello del 21.12.2026 prot.",
   "link": "https://www.scuolacastelnuovodg.edu.it/downloadAllegatiSito.php?acs=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3N1aXRlLnNvZ2lzY3VvbGEuY29tIiwiYXVkIjoiaHR0cHM6Ly9zdWl0ZS5zb2dpc2N1b2xhLmNvbSIsImlhdCI6MTc5ODgyMjMzMywibmJmIjoxNzk4ODIyMzMzLCJleHAiOjE3OTg4MjQxMzMsImRhdGEiOnsiaWRGaWxlIjoiMTAzMjkwMSJ9fQ.M4v7VzKXNqGc_QHY3OMk31MAIO90hHrEAs0v0k9BZQI",
@@ -29906,7 +29575,8 @@
   "ata": null,
   "trovato_il": "2027-01-01",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2027-01-01"
  },
  {
   "id": "f290e607ad7a51ab",
@@ -29926,7 +29596,8 @@
   "ata": null,
   "trovato_il": "2027-01-01",
   "lat": 45.4442,
-  "lon": 10.7403
+  "lon": 10.7403,
+  "assente_dal": "2027-01-01"
  },
  {
   "id": "581da4abaaca925f",
@@ -30076,30 +29747,5 @@
   "trovato_il": "2027-01-01",
   "lat": 45.0717,
   "lon": 7.6781
- },
- {
-  "id": "a36fab83e4aa49c8",
-  "titolo": "Interpello Primaria – cattedra interna, supplenza temporanea fino al 10/06/2027",
-  "link": "https://lascuolacerca.it/apri-piemonte.html?a=2026&p=3829",
-  "pagina_albo": "https://servizi.istruzionepiemonte.it/interpello2026/ric_interpello_ambito_vb.php",
-  "scuola": "IC \"Valtoce\"",
-  "codice": "VBIC80600V",
-  "comune": "Vogogna",
-  "provincia": "Verbano-Cusio-Ossola",
-  "regione": "Piemonte",
-  "data_atto": "2026-10-29",
-  "fonte": "USP",
-  "classi": [
-   "EEEE"
-  ],
-  "sostegno": false,
-  "gradi": [
-   "primaria"
-  ],
-  "scadenza": null,
-  "ata": null,
-  "trovato_il": "2027-01-01",
-  "lat": 46.0222,
-  "lon": 8.298
  }
 ]
