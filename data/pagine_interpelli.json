@@ -248,9 +248,9 @@
 "visto": "2026-12-21"
 },
 "https://convittonovara.edu.it/": {
-"codice": "NOVC010008",
+"codice": "NOPS07000Q",
 "comune": "Novara",
-"nome": "C. Alberto",
+"nome": "\"Carlo Alberto\"",
 "provincia": "Novara",
 "regione": "Piemonte",
 "visto": "2027-01-01"
@@ -469,7 +469,7 @@
 "nome": "IC Via Adua-Seveso",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2026-12-30"
+"visto": "2027-01-01"
 },
 "https://icalbavilla.edu.it/": {
 "codice": "COIC816005",
@@ -2432,9 +2432,9 @@
 "visto": "2026-12-30"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC828001",
-"comune": "Casole D'Elsa",
-"nome": "2 - Arnolfo Di Cambio - Colle V",
+"codice": "SIIC826009",
+"comune": "Poggibonsi",
+"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2027-01-01"
@@ -2880,9 +2880,9 @@
 "visto": "2027-01-01"
 },
 "https://www.comprensivo2poggibonsi.edu.it/": {
-"codice": "SIIC828001",
-"comune": "Casole D'Elsa",
-"nome": "2 - Arnolfo Di Cambio - Colle V",
+"codice": "SIIC826009",
+"comune": "Poggibonsi",
+"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2027-01-01"
@@ -3013,7 +3013,7 @@
 "nome": "IC Puos D'Alpago",
 "provincia": "Belluno",
 "regione": "Veneto",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "https://www.comprensivosamugheo.edu.it/": {
 "codice": "ORIC803004",
@@ -3168,25 +3168,25 @@
 "visto": "2027-01-01"
 },
 "https://www.convittocanopoleno.edu.it/": {
-"codice": "SSVC010009",
+"codice": "SSEE01100D",
 "comune": "Sassari",
-"nome": "Canopoleno",
+"nome": "Scuol Primaria Convitto Canopol",
 "provincia": "Sassari",
 "regione": "Sardegna",
 "visto": "2027-01-01"
 },
 "https://www.convittocolletta.edu.it/": {
-"codice": "AVVC01000E",
+"codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2027-01-01"
 },
 "https://www.convittocolletta.edu.it/category/avvisi/": {
-"codice": "AVVC01000E",
+"codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2027-01-01"
@@ -3943,6 +3943,22 @@
 "regione": "Sicilia",
 "visto": "2027-01-01"
 },
+"https://www.iccarminenicosia.edu.it/argomento/albo-sindacale/": {
+"codice": "ENIC82700L",
+"comune": "Sperlinga",
+"nome": "I.C. \"Carmine-San Felice\"",
+"provincia": "Enna",
+"regione": "Sicilia",
+"visto": "2027-01-01"
+},
+"https://www.iccarminenicosia.edu.it/argomento/bacheca-sindacale/": {
+"codice": "ENIC82700L",
+"comune": "Sperlinga",
+"nome": "I.C. \"Carmine-San Felice\"",
+"provincia": "Enna",
+"regione": "Sicilia",
+"visto": "2027-01-01"
+},
 "https://www.iccarpineticasina.edu.it/": {
 "codice": "REIC826006",
 "comune": "Casina",
@@ -4469,7 +4485,7 @@
 "nome": "Statale Di Gardone V.T.",
 "provincia": "Brescia",
 "regione": "Lombardia",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "https://www.icgaribaldipipitonemarsala.edu.it/": {
 "codice": "TPIC83900G",
@@ -4637,7 +4653,7 @@
 "nome": "IC Gussago",
 "provincia": "Brescia",
 "regione": "Lombardia",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "https://www.icgussago.edu.it/novita/albo-pretorio": {
 "codice": "BSIC88900L",
@@ -4645,7 +4661,7 @@
 "nome": "IC Gussago",
 "provincia": "Brescia",
 "regione": "Lombardia",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "https://www.icimprunetaprimolevi.edu.it/": {
 "codice": "FIIC824009",
@@ -5277,7 +5293,7 @@
 "nome": "IC Di Piombino Dese",
 "provincia": "Padova",
 "regione": "Veneto",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "https://www.icpiossasco1.edu.it/": {
 "codice": "TOIC8AE005",
@@ -5688,25 +5704,25 @@
 "visto": "2027-01-01"
 },
 "https://www.icsenatoremdu.it/": {
-"codice": "SAIC8CE00A",
-"comune": "Salerno",
-"nome": "IC \"Barra - Mari\" Salerno",
+"codice": "SAIC8CA003",
+"comune": "Scafati",
+"nome": "IC \"Senatore Martiri\" Scafati",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2027-01-01"
 },
 "https://www.icsenatoremdu.it/albo-sindacale/": {
-"codice": "SAIC8CE00A",
-"comune": "Salerno",
-"nome": "IC \"Barra - Mari\" Salerno",
+"codice": "SAIC8CA003",
+"comune": "Scafati",
+"nome": "IC \"Senatore Martiri\" Scafati",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2027-01-01"
 },
 "https://www.icsenatoremdu.it/servizio/la-segreteria-comunica/": {
-"codice": "SAIC8CE00A",
-"comune": "Salerno",
-"nome": "IC \"Barra - Mari\" Salerno",
+"codice": "SAIC8CA003",
+"comune": "Scafati",
+"nome": "IC \"Senatore Martiri\" Scafati",
 "provincia": "Salerno",
 "regione": "Campania",
 "visto": "2027-01-01"
@@ -5917,7 +5933,7 @@
 "nome": "I.C. T.Olivelli Villa Carcina",
 "provincia": "Brescia",
 "regione": "Lombardia",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "https://www.icsona.edu.it/": {
 "codice": "VRIC814009",
@@ -5934,6 +5950,14 @@
 "provincia": "Bergamo",
 "regione": "Lombardia",
 "visto": "2026-12-22"
+},
+"https://www.icspinodadda.edu.it/novita/albo-pretorio": {
+"codice": "CRIC817004",
+"comune": "Dovera",
+"nome": "\"Luigi Chiesa\"",
+"provincia": "Cremona",
+"regione": "Lombardia",
+"visto": "2027-01-01"
 },
 "https://www.icsrizzoli.edu.it/": {
 "codice": "MIIC810002",
@@ -6472,17 +6496,17 @@
 "visto": "2027-01-01"
 },
 "https://www.ioleonardodavinci.it/": {
-"codice": "VTIC818007",
-"comune": "San Lorenzo Nuovo",
-"nome": "I.C. Acquapendente",
+"codice": "VTIS01100L",
+"comune": "Acquapendente",
+"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2027-01-01"
 },
 "https://www.ioleonardodavinci.it/albo-sindacale/": {
-"codice": "VTIC818007",
-"comune": "San Lorenzo Nuovo",
-"nome": "I.C. Acquapendente",
+"codice": "VTIS01100L",
+"comune": "Acquapendente",
+"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2027-01-01"
@@ -6960,7 +6984,7 @@
 "visto": "2026-12-03"
 },
 "https://www.istitutodelasalle.it/": {
-"codice": "BAPS035008",
+"codice": "BATD665005",
 "comune": "Santeramo In Colle",
 "nome": "San Giovanni Battista De La Salle",
 "provincia": "Bari",
@@ -7536,11 +7560,11 @@
 "visto": "2026-12-22"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "LEIC85600E",
-"comune": "Vernole",
-"nome": "I.C. \"A.Diaz\"",
-"provincia": "Lecce",
-"regione": "Puglia",
+"codice": "ANIC80400C",
+"comune": "Ancona",
+"nome": "Ancona - Ancona Nord",
+"provincia": "Ancona",
+"regione": "Marche",
 "visto": "2027-01-01"
 },
 "https://www.modugno.edu.it/": {
@@ -7653,7 +7677,7 @@
 "nome": "IPSSAR \"S.Marta\"",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "https://www.polocelli.edu.it/": {
 "codice": "PSIC83500A",
@@ -7680,9 +7704,9 @@
 "visto": "2027-01-01"
 },
 "https://www.prealpiscuole.com/copia-di-colloqui-esami-stato-2019": {
-"codice": "VAPS6M5003",
+"codice": "VATN01500A",
 "comune": "Saronno",
-"nome": "Liceo Scientifico Sezione Ad Indrizzo Sportivo \"Prealpi\"",
+"nome": "Prealpi",
 "provincia": "Varese",
 "regione": "Lombardia",
 "visto": "2027-01-01"
@@ -7840,9 +7864,9 @@
 "visto": "2027-01-01"
 },
 "https://www.scuolesantateresa.it/": {
-"codice": "PI1A033009",
+"codice": "PI1E00300B",
 "comune": "Cascina",
-"nome": "Scuola Materna Santa Teresa Cif",
+"nome": "Scuola Elementare Santa Teresa",
 "provincia": "Pisa",
 "regione": "Toscana",
 "visto": "2027-01-01"
