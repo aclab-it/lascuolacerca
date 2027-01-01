@@ -102,7 +102,7 @@ def _pagina(base, profondita, titolo, descrizione, h1, intro, avvisi, correlati,
 {"".join(righe)}
 <nav class="rel">{"".join(blocchi)}</nav></main>
 <footer>Avvisi raccolti automaticamente dagli albi online delle scuole: verifica sempre requisiti e scadenze sul documento ufficiale.
-Sito non affiliato al Ministero dell'Istruzione e del Merito. · <a href="{su}chi-siamo.html">Chi siamo</a> · <a href="{su}privacy.html">Privacy e cookie</a><br>© 2026–2027 La Scuola Cerca · <a href="{su}chi-siamo.html#riuso">Riuso degli elenchi: citaci con un link</a></footer>
+Sito non affiliato al Ministero dell'Istruzione e del Merito. · <a href="{su}chi-siamo.html">Chi siamo</a> · <a href="{su}privacy.html">Privacy e cookie</a><br>© 2026–2027 La Scuola Cerca · <a href="{su}chi-siamo.html#riuso">Citare e linkare il sito</a></footer>
 <script>if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(()=>{{}});</script><script src="/installa.js" defer></script>
 {CF_ANALYTICS}</body></html>"""
 
