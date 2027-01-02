@@ -29,7 +29,7 @@
 "nome": "IC - Zelo Buon Persico",
 "provincia": "Lodi",
 "regione": "Lombardia",
-"visto": "2027-01-01"
+"visto": "2027-01-02"
 },
 "http://www.istitutopisacaneponza.edu.it/": {
 "codice": "LTIC826001",
@@ -2049,7 +2049,7 @@
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BGIC84900N/7/IN_PUBBLICAZIONE/0/show": {
 "codice": "BGIC84900N",
-"comune": "Gorlago",
+"comune": "Montello",
 "nome": "Gorlago - Aldo Moro",
 "provincia": "Bergamo",
 "regione": "Lombardia",
@@ -2169,7 +2169,7 @@
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CNIC825007/3": {
 "codice": "CNIC825007",
-"comune": "Cherasco",
+"comune": "Narzole",
 "nome": "Cherasco \"Sebastiano Taricco\"",
 "provincia": "Cuneo",
 "regione": "Piemonte",
@@ -2425,7 +2425,7 @@
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
 "codice": "SIIC828001",
-"comune": "Colle Di Val D'Elsa",
+"comune": "Casole D'Elsa",
 "nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
@@ -2521,7 +2521,7 @@
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/VIIC87300R/4/IN_PUBBLICAZIONE/0/show": {
 "codice": "VIIC87300R",
-"comune": "Barbarano Mossano",
+"comune": "Villaga",
 "nome": "Ic\"R. Fabiani\"Barbarano-Mossano",
 "provincia": "Vicenza",
 "regione": "Veneto",
@@ -2865,7 +2865,7 @@
 },
 "https://www.comprensivo2poggibonsi.edu.it/": {
 "codice": "SIIC828001",
-"comune": "Colle Di Val D'Elsa",
+"comune": "Casole D'Elsa",
 "nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
@@ -3297,7 +3297,7 @@
 },
 "https://www.cpiavenezia.edu.it/argomento/bacheca-sindacale/": {
 "codice": "VEMM161005",
-"comune": "Dolo",
+"comune": "Venezia",
 "nome": "CPIA Di Venezia",
 "provincia": "Venezia",
 "regione": "Veneto",
@@ -6161,7 +6161,7 @@
 },
 "https://www.iczelobp.edu.it/neo/": {
 "codice": "LOIC805006",
-"comune": "Zelo Buon Persico",
+"comune": "Comazzo",
 "nome": "IC - Zelo Buon Persico",
 "provincia": "Lodi",
 "regione": "Lombardia",
@@ -6585,7 +6585,7 @@
 },
 "https://www.istcomazzate.edu.it/novita/albo-online/": {
 "codice": "VAIC806008",
-"comune": "Cazzago Brabbia",
+"comune": "Azzate",
 "nome": "I.C. Azzate \"L. Da Vinci\"",
 "provincia": "Varese",
 "regione": "Lombardia",
@@ -6849,7 +6849,7 @@
 },
 "https://www.istitutocomprensivonovi2.edu.it/amministrazione-trasparente": {
 "codice": "ALIC83000A",
-"comune": "Novi Ligure",
+"comune": "Basaluzzo",
 "nome": "Novi Ligure 2 - IST. Compr.",
 "provincia": "Alessandria",
 "regione": "Piemonte",

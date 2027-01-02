@@ -92,7 +92,7 @@
  {
   "provincia": "Catanzaro",
   "url": "https://www.istruzione.calabria.it/catanzaro/category/nca/",
-  "esito": "certificato di sicurezza del sito non valido",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -104,14 +104,14 @@
  {
   "provincia": "Cosenza",
   "url": "https://www.istruzione.calabria.it/cosenza/category/interdoc/",
-  "esito": "certificato di sicurezza del sito non valido",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 6
  },
  {
   "provincia": "Crotone",
   "url": "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/",
-  "esito": "certificato di sicurezza del sito non valido",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 8
  },
  {
   "provincia": "Cuneo",
@@ -338,7 +338,7 @@
  {
   "provincia": "Reggio Calabria",
   "url": "https://www.istruzioneatprc.it/category/recl/int/",
-  "esito": "il sito non risponde (troppo lento)",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -458,7 +458,7 @@
  {
   "provincia": "Vibo Valentia",
   "url": "https://www.istruzione.calabria.it/vibovalentia/",
-  "esito": "certificato di sicurezza del sito non valido",
+  "esito": "ok",
   "interpelli": 0
  },
  {
@@ -512,8 +512,8 @@
  {
   "provincia": "Vibo Valentia",
   "url": "https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-interpelli-3/",
-  "esito": "certificato di sicurezza del sito non valido",
-  "interpelli": 0
+  "esito": "ok",
+  "interpelli": 1
  },
  {
   "provincia": "Caserta",
