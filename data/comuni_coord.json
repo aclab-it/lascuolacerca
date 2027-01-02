@@ -95,6 +95,10 @@
 37.3224,
 13.5654
 ],
+"agropoli|salerno": [
+40.3509,
+15.0085
+],
 "aidone|enna": [
 37.4215,
 14.4979
@@ -162,6 +166,10 @@
 "alghero|sassari": [
 40.5999,
 8.2992
+],
+"alleghe|belluno": [
+46.4043,
+12.0368
 ],
 "allumiere|roma": [
 42.1413,
@@ -411,6 +419,10 @@
 44.9134,
 8.1946
 ],
+"attigliano|terni": [
+42.5254,
+12.2909
+],
 "auronzo di cadore|belluno": [
 46.5652,
 12.3391
@@ -475,6 +487,10 @@
 "bagnasco|cuneo": [
 44.2926,
 8.0474
+],
+"bagnatica|bergamo": [
+45.6541,
+9.7709
 ],
 "bagno a ripoli|firenze": [
 43.7333,
@@ -1501,6 +1517,10 @@
 40.8686,
 17.1857
 ],
+"castellaneta|taranto": [
+40.583,
+16.8964
+],
 "castellanza|varese": [
 45.611,
 8.8985
@@ -1689,6 +1709,10 @@
 38.7335,
 16.3908
 ],
+"cencenighe agordino|belluno": [
+46.3463,
+11.9692
+],
 "cene|bergamo": [
 45.7803,
 9.8459
@@ -1736,6 +1760,10 @@
 "cerro maggiore|milano": [
 45.5896,
 8.9655
+],
+"cervarese santa croce|padova": [
+45.402,
+11.6931
 ],
 "cervasca|cuneo": [
 44.3855,
@@ -1828,6 +1856,10 @@
 "chiesina uzzanese|pistoia": [
 43.8411,
 10.7206
+],
+"chignolo po|pavia": [
+45.147,
+9.5004
 ],
 "chioggia|venezia": [
 45.2179,
@@ -2267,6 +2299,10 @@
 45.5523,
 9.1837
 ],
+"cuveglio|varese": [
+45.909,
+8.7445
+],
 "dal 17/12/2026 al 22/12/2026 - i.c. \"a. de gasperi\" caronno pertusella|varese": null,
 "dalmine|bergamo": [
 45.6464,
@@ -2568,6 +2604,10 @@
 44.5441,
 7.6926
 ],
+"fosso'|venezia": [
+45.3764,
+12.0458
+],
 "fossombrone|pesaro e urbino": [
 43.6652,
 12.8016
@@ -2748,6 +2788,10 @@
 38.8115,
 16.4283
 ],
+"gissi|chieti": [
+42.0409,
+14.5586
+],
 "giugliano in campania|napoli": [
 40.9292,
 14.102
@@ -2811,6 +2855,10 @@
 "grazzanise|caserta": [
 41.0936,
 14.0823
+],
+"grosio|sondrio": [
+46.3476,
+10.2234
 ],
 "grosotto|sondrio": [
 46.2963,
@@ -2964,6 +3012,10 @@
 43.6971,
 11.2465
 ],
+"incisa scapaccino|asti": [
+44.8146,
+8.3877
+],
 "induno olona|varese": [
 45.857,
 8.8359
@@ -2971,6 +3023,10 @@
 "interpello adaa posto in deroga sostegno scuola infanzia 12, 5 ore fino al 30-06-2027|varese": null,
 "interpello per la selezione di personale docente destinato a svolgere l’attività di docente nella scuola secondaria di i grado – per l’anno scolastico 2026/2027 - tipologia di posto: sostegno.|varese": null,
 "interpello per supplenza ore alternativa irc scuola primaria - avviso 14|varese": null,
+"irgoli|nuoro": [
+40.4667,
+9.6434
+],
 "ischia|napoli": [
 40.7275,
 13.9476
@@ -3302,6 +3358,10 @@
 41.4977,
 15.3516
 ],
+"lucignano|arezzo": [
+43.2794,
+11.7331
+],
 "lugagnano val d'arda|piacenza": [
 44.812,
 9.7784
@@ -3429,6 +3489,10 @@
 "manfredonia|foggia": [
 41.5369,
 15.8203
+],
+"mangone|cosenza": [
+39.2069,
+16.3249
 ],
 "mantova|mantova": [
 45.1493,
@@ -3923,6 +3987,10 @@
 43.3055,
 13.6325
 ],
+"montegiorgio|fermo": [
+43.1352,
+13.5403
+],
 "montello|bergamo": [
 45.6719,
 9.8006
@@ -4018,6 +4086,10 @@
 "montopoli in val d'arno|pisa": [
 43.6666,
 10.738
+],
+"montorio al vomano|teramo": [
+42.5854,
+13.6282
 ],
 "montoro|avellino": [
 40.8245,
@@ -4587,6 +4659,10 @@
 43.0637,
 11.6948
 ],
+"pietramontecorvino|foggia": [
+41.5462,
+15.1556
+],
 "pietraperzia|enna": [
 37.4088,
 14.1308
@@ -4714,6 +4790,10 @@
 "polignano a mare|bari": [
 40.9726,
 17.1916
+],
+"polistena|reggio calabria": [
+38.4125,
+16.0605
 ],
 "pollenza|macerata": [
 43.2623,
@@ -4855,6 +4935,10 @@
 40.8501,
 14.1023
 ],
+"pozzuolo del friuli|udine": [
+45.995,
+13.2053
+],
 "pozzuolo martesana|milano": [
 45.5126,
 9.4604
@@ -4910,6 +4994,10 @@
 "priverno|latina": [
 41.4718,
 13.1662
+],
+"pula|cagliari": [
+39.0075,
+8.9229
 ],
 "quarto|napoli": [
 40.8837,
@@ -5679,6 +5767,10 @@
 46.5752,
 12.6107
 ],
+"santo stefano di camastra|messina": [
+37.9912,
+14.3688
+],
 "santo stefano di magra|la spezia": [
 44.1536,
 9.9293
@@ -6049,6 +6141,10 @@
 45.7757,
 12.2743
 ],
+"squillace|catanzaro": [
+38.7896,
+16.5239
+],
 "stezzano|bergamo": [
 45.6448,
 9.6514
@@ -6193,6 +6289,10 @@
 "terracina|latina": [
 41.3158,
 13.191
+],
+"terranova da sibari|cosenza": [
+39.6628,
+16.3602
 ],
 "terranuova bracciolini|arezzo": [
 43.5552,

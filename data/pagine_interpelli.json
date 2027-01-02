@@ -248,7 +248,7 @@
 "visto": "2026-12-21"
 },
 "https://convittonovara.edu.it/": {
-"codice": "NOPS07000Q",
+"codice": "NOMM00800G",
 "comune": "Novara",
 "nome": "\"Carlo Alberto\"",
 "provincia": "Novara",
@@ -321,7 +321,7 @@
 },
 "https://ic-cadorago.edu.it/": {
 "codice": "COIC83000B",
-"comune": "Guanzate",
+"comune": "Cadorago",
 "nome": "I.C. Cadorago",
 "provincia": "Como",
 "regione": "Lombardia",
@@ -329,7 +329,7 @@
 },
 "https://ic-lamorra.edu.it/": {
 "codice": "CNIC81900X",
-"comune": "Novello",
+"comune": "La Morra",
 "nome": "La Morra",
 "provincia": "Cuneo",
 "regione": "Piemonte",
@@ -469,7 +469,7 @@
 "nome": "IC Via Adua-Seveso",
 "provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
-"visto": "2027-01-01"
+"visto": "2027-01-02"
 },
 "https://icalbavilla.edu.it/": {
 "codice": "COIC816005",
@@ -745,7 +745,7 @@
 },
 "https://iccivitellasanpaolo.edu.it/": {
 "codice": "RMIC870006",
-"comune": "Filacciano",
+"comune": "Civitella San Paolo",
 "nome": "I.C. Piero Angela",
 "provincia": "Roma",
 "regione": "Lazio",
@@ -945,7 +945,7 @@
 },
 "https://icgaressio.edu.it/": {
 "codice": "CNIC83600N",
-"comune": "Bagnasco",
+"comune": "Garessio",
 "nome": "Garessio",
 "provincia": "Cuneo",
 "regione": "Piemonte",
@@ -985,7 +985,7 @@
 },
 "https://icgonnelli.edu.it/": {
 "codice": "FIIC809007",
-"comune": "Montaione",
+"comune": "Gambassi Terme",
 "nome": "Giovanni F. Gonnelli",
 "provincia": "Firenze",
 "regione": "Toscana",
@@ -1089,7 +1089,7 @@
 },
 "https://iclf.edu.it/": {
 "codice": "VCIC80500N",
-"comune": "Tronzano Vercellese",
+"comune": "Livorno Ferraris",
 "nome": "I. C. Livorno - Tronzano",
 "provincia": "Vercelli",
 "regione": "Piemonte",
@@ -1097,7 +1097,7 @@
 },
 "https://iclodidue.edu.it/": {
 "codice": "LOIC812009",
-"comune": "Cavenago D'Adda",
+"comune": "Lodi",
 "nome": "I.C. Lodi Ii -G. Spezzaferri-",
 "provincia": "Lodi",
 "regione": "Lombardia",
@@ -1105,7 +1105,7 @@
 },
 "https://iclodidue.edu.it/tipologia-articolo/albo-sindacale/": {
 "codice": "LOIC812009",
-"comune": "Cavenago D'Adda",
+"comune": "Lodi",
 "nome": "I.C. Lodi Ii -G. Spezzaferri-",
 "provincia": "Lodi",
 "regione": "Lombardia",
@@ -1113,7 +1113,7 @@
 },
 "https://iclodidue.edu.it/tipologia-documento/albo-online/": {
 "codice": "LOIC812009",
-"comune": "Cavenago D'Adda",
+"comune": "Lodi",
 "nome": "I.C. Lodi Ii -G. Spezzaferri-",
 "provincia": "Lodi",
 "regione": "Lombardia",
@@ -1225,7 +1225,7 @@
 },
 "https://icmoretta.edu.it/": {
 "codice": "CNIC83100E",
-"comune": "Casalgrasso",
+"comune": "Moretta",
 "nome": "Moretta",
 "provincia": "Cuneo",
 "regione": "Piemonte",
@@ -1297,7 +1297,7 @@
 },
 "https://icportalurago.edu.it/": {
 "codice": "COIC84100T",
-"comune": "Alserio",
+"comune": "Lurago D'Erba",
 "nome": "I.C. Lurago D'Erba",
 "provincia": "Como",
 "regione": "Lombardia",
@@ -1489,7 +1489,7 @@
 },
 "https://icslendinara.edu.it/": {
 "codice": "ROIC81700X",
-"comune": "Lusia",
+"comune": "Lendinara",
 "nome": "IC Di Lendinara",
 "provincia": "Rovigo",
 "regione": "Veneto",
@@ -1625,7 +1625,7 @@
 },
 "https://ictremezzina.edu.it/": {
 "codice": "COIC84900C",
-"comune": "Argegno",
+"comune": "Tremezzina",
 "nome": "I.C. Della Tremezzina",
 "provincia": "Como",
 "regione": "Lombardia",
@@ -2049,7 +2049,7 @@
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BGIC84900N/7/IN_PUBBLICAZIONE/0/show": {
 "codice": "BGIC84900N",
-"comune": "Montello",
+"comune": "Gorlago",
 "nome": "Gorlago - Aldo Moro",
 "provincia": "Bergamo",
 "regione": "Lombardia",
@@ -2129,7 +2129,7 @@
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BOMM365005/1/IN_PUBBLICAZIONE/0/show": {
 "codice": "BOMM365005",
-"comune": "Castiglione Dei Pepoli",
+"comune": "Castel Di Casio",
 "nome": "CPIA Castiglione D.P. - Vergato",
 "provincia": "Bologna",
 "regione": "Emilia Romagna",
@@ -2169,7 +2169,7 @@
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CNIC825007/3": {
 "codice": "CNIC825007",
-"comune": "Narzole",
+"comune": "Cherasco",
 "nome": "Cherasco \"Sebastiano Taricco\"",
 "provincia": "Cuneo",
 "regione": "Piemonte",
@@ -2289,7 +2289,7 @@
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MOIC80700B/3": {
 "codice": "MOIC80700B",
-"comune": "Fanano",
+"comune": "Sestola",
 "nome": "I.C. Sestola",
 "provincia": "Modena",
 "regione": "Emilia Romagna",
@@ -2424,9 +2424,9 @@
 "visto": "2026-12-30"
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SIIC826009/4/IN_PUBBLICAZIONE/0/show": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Colle Di Val D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2027-01-02"
@@ -2521,7 +2521,7 @@
 },
 "https://nuvola.madisoft.it/bacheca-digitale/bacheca/VIIC87300R/4/IN_PUBBLICAZIONE/0/show": {
 "codice": "VIIC87300R",
-"comune": "Villaga",
+"comune": "Barbarano Mossano",
 "nome": "Ic\"R. Fabiani\"Barbarano-Mossano",
 "provincia": "Vicenza",
 "regione": "Veneto",
@@ -2777,7 +2777,7 @@
 },
 "https://www.castiglioneuno.edu.it/interpelli-avvisi-e-regolamento-per-il-reclutamento-dei-supplenti/": {
 "codice": "MNIC80800E",
-"comune": "Medole",
+"comune": "Castiglione Delle Stiviere",
 "nome": "I.C. Castiglione Stiviere 1",
 "provincia": "Mantova",
 "regione": "Lombardia",
@@ -2864,9 +2864,9 @@
 "visto": "2027-01-02"
 },
 "https://www.comprensivo2poggibonsi.edu.it/": {
-"codice": "SIIC826009",
-"comune": "Poggibonsi",
-"nome": "Folgore Da S.Gim.No-N.2 Poggibo",
+"codice": "SIIC828001",
+"comune": "Colle Di Val D'Elsa",
+"nome": "2 - Arnolfo Di Cambio - Colle V",
 "provincia": "Siena",
 "regione": "Toscana",
 "visto": "2027-01-02"
@@ -3152,9 +3152,9 @@
 "visto": "2027-01-02"
 },
 "https://www.convittocanopoleno.edu.it/": {
-"codice": "SSEE01100D",
+"codice": "SSPC010002",
 "comune": "Sassari",
-"nome": "Scuol Primaria Convitto Canopol",
+"nome": "L.Classico Conv.Nazionale",
 "provincia": "Sassari",
 "regione": "Sardegna",
 "visto": "2027-01-02"
@@ -3162,7 +3162,7 @@
 "https://www.convittocolletta.edu.it/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2027-01-02"
@@ -3170,7 +3170,7 @@
 "https://www.convittocolletta.edu.it/category/avvisi/": {
 "codice": "AVEE007003",
 "comune": "Avellino",
-"nome": "Istituzione Educativa P. COLLETTA",
+"nome": "Scuola Prim. Annessa Conv. Naz.",
 "provincia": "Avellino",
 "regione": "Campania",
 "visto": "2027-01-02"
@@ -3209,7 +3209,7 @@
 },
 "https://www.cpia-agrigento.edu.it/servizio/albo-online/": {
 "codice": "AGMM083009",
-"comune": "Realmonte",
+"comune": "Agrigento",
 "nome": "CPIA - Agrigento",
 "provincia": "Agrigento",
 "regione": "Sicilia",
@@ -3225,7 +3225,7 @@
 },
 "https://www.cpia4torino.edu.it/": {
 "codice": "TOMM326007",
-"comune": "Settimo Torinese",
+"comune": "Chivasso",
 "nome": "CPIA 4 Torino - A. Olivetti",
 "provincia": "Torino",
 "regione": "Piemonte",
@@ -3273,7 +3273,7 @@
 },
 "https://www.cpiavenezia.edu.it/": {
 "codice": "VEMM161005",
-"comune": "Dolo",
+"comune": "Venezia",
 "nome": "CPIA Di Venezia",
 "provincia": "Venezia",
 "regione": "Veneto",
@@ -3281,7 +3281,7 @@
 },
 "https://www.cpiavenezia.edu.it/argomento/albo-sindacale/": {
 "codice": "VEMM161005",
-"comune": "Dolo",
+"comune": "Venezia",
 "nome": "CPIA Di Venezia",
 "provincia": "Venezia",
 "regione": "Veneto",
@@ -3289,7 +3289,7 @@
 },
 "https://www.cpiavenezia.edu.it/argomento/albo/": {
 "codice": "VEMM161005",
-"comune": "Dolo",
+"comune": "Venezia",
 "nome": "CPIA Di Venezia",
 "provincia": "Venezia",
 "regione": "Veneto",
@@ -3305,7 +3305,7 @@
 },
 "https://www.cpiavenezia.edu.it/novita/albo-online/": {
 "codice": "VEMM161005",
-"comune": "Dolo",
+"comune": "Venezia",
 "nome": "CPIA Di Venezia",
 "provincia": "Venezia",
 "regione": "Veneto",
@@ -3369,7 +3369,7 @@
 },
 "https://www.donmilanipertinimorante.edu.it/": {
 "codice": "TAIS04700T",
-"comune": "Crispiano",
+"comune": "Grottaglie",
 "nome": "I.I.S.S. \"Don Milani-Pertini-E.Morante\"",
 "provincia": "Taranto",
 "regione": "Puglia",
@@ -3657,7 +3657,7 @@
 },
 "https://www.icalvaromegali.edu.it/": {
 "codice": "RCIC841003",
-"comune": "Roghudi",
+"comune": "Melito Di Porto Salvo",
 "nome": "IC Corrado Alvaro-P. Megali",
 "provincia": "Reggio Calabria",
 "regione": "Calabria",
@@ -3665,7 +3665,7 @@
 },
 "https://www.icalvaromegali.edu.it/affidamento-dellincarico-in-qualita-di-esperto-esterno-r-p-d-responsabile-della-protezione-dei-dati-supporto-al-cad-amministrazione-trasparente-accessibilita-triennio/": {
 "codice": "RCIC841003",
-"comune": "Roghudi",
+"comune": "Melito Di Porto Salvo",
 "nome": "IC Corrado Alvaro-P. Megali",
 "provincia": "Reggio Calabria",
 "regione": "Calabria",
@@ -3673,7 +3673,7 @@
 },
 "https://www.icalvaromegali.edu.it/argomento/bacheca-sindacale/": {
 "codice": "RCIC841003",
-"comune": "Roghudi",
+"comune": "Melito Di Porto Salvo",
 "nome": "IC Corrado Alvaro-P. Megali",
 "provincia": "Reggio Calabria",
 "regione": "Calabria",
@@ -3681,7 +3681,7 @@
 },
 "https://www.icalvaromegali.edu.it/argomento/bandi-e-avvisi/": {
 "codice": "RCIC841003",
-"comune": "Roghudi",
+"comune": "Melito Di Porto Salvo",
 "nome": "IC Corrado Alvaro-P. Megali",
 "provincia": "Reggio Calabria",
 "regione": "Calabria",
@@ -3769,7 +3769,7 @@
 },
 "https://www.icbasiano.edu.it/": {
 "codice": "MIIC8CK007",
-"comune": "Basiano",
+"comune": "Masate",
 "nome": "IC Basiano",
 "provincia": "Milano",
 "regione": "Lombardia",
@@ -3777,7 +3777,7 @@
 },
 "https://www.icbattelli.edu.it/servizio/albo-online/": {
 "codice": "RNIC811008",
-"comune": "Talamello",
+"comune": "Novafeltria",
 "nome": "IC Novafeltria \"A. Battelli\"",
 "provincia": "Rimini",
 "regione": "Emilia Romagna",
@@ -3849,7 +3849,7 @@
 },
 "https://www.icbrusasco.edu.it/amministrazione-trasparente": {
 "codice": "TOIC86300E",
-"comune": "San Sebastiano Da Po",
+"comune": "Brusasco",
 "nome": "I.C. Brusasco",
 "provincia": "Torino",
 "regione": "Piemonte",
@@ -3897,7 +3897,7 @@
 },
 "https://www.iccarminenicosia.edu.it/": {
 "codice": "ENIC82700L",
-"comune": "Sperlinga",
+"comune": "Nicosia",
 "nome": "I.C. \"Carmine-San Felice\"",
 "provincia": "Enna",
 "regione": "Sicilia",
@@ -3905,7 +3905,7 @@
 },
 "https://www.iccarminenicosia.edu.it/argomento/albo-sindacale/": {
 "codice": "ENIC82700L",
-"comune": "Sperlinga",
+"comune": "Nicosia",
 "nome": "I.C. \"Carmine-San Felice\"",
 "provincia": "Enna",
 "regione": "Sicilia",
@@ -3913,7 +3913,7 @@
 },
 "https://www.iccarminenicosia.edu.it/argomento/bacheca-sindacale/": {
 "codice": "ENIC82700L",
-"comune": "Sperlinga",
+"comune": "Nicosia",
 "nome": "I.C. \"Carmine-San Felice\"",
 "provincia": "Enna",
 "regione": "Sicilia",
@@ -3921,7 +3921,7 @@
 },
 "https://www.iccarpineticasina.edu.it/": {
 "codice": "REIC826006",
-"comune": "Casina",
+"comune": "Carpineti",
 "nome": "Carpineti-Casina",
 "provincia": "Reggio Emilia",
 "regione": "Emilia Romagna",
@@ -4041,7 +4041,7 @@
 },
 "https://www.iccencenighe.edu.it/": {
 "codice": "BLIC82600G",
-"comune": "Canale D'Agordo",
+"comune": "Cencenighe Agordino",
 "nome": "IC Cencenighe Agordino",
 "provincia": "Belluno",
 "regione": "Veneto",
@@ -4049,7 +4049,7 @@
 },
 "https://www.iccencenighe.edu.it/index.php/tipologia-documento/albo-online/": {
 "codice": "BLIC82600G",
-"comune": "Canale D'Agordo",
+"comune": "Cencenighe Agordino",
 "nome": "IC Cencenighe Agordino",
 "provincia": "Belluno",
 "regione": "Veneto",
@@ -4057,7 +4057,7 @@
 },
 "https://www.iccencenighe.edu.it/index.php/tipologia-documento/albo_sindacale/": {
 "codice": "BLIC82600G",
-"comune": "Canale D'Agordo",
+"comune": "Cencenighe Agordino",
 "nome": "IC Cencenighe Agordino",
 "provincia": "Belluno",
 "regione": "Veneto",
@@ -4161,7 +4161,7 @@
 },
 "https://www.iccodogne.edu.it/": {
 "codice": "TVIC84800R",
-"comune": "Fontanelle",
+"comune": "Codogne'",
 "nome": "IC Codogne' E Gaiarine",
 "provincia": "Treviso",
 "regione": "Veneto",
@@ -4169,7 +4169,7 @@
 },
 "https://www.iccollodi.edu.it/": {
 "codice": "LOIC81500R",
-"comune": "Valera Fratta",
+"comune": "Sant'Angelo Lodigiano",
 "nome": "IC Carlo Collodi S. Angelo L.No",
 "provincia": "Lodi",
 "regione": "Lombardia",
@@ -4353,7 +4353,7 @@
 },
 "https://www.icfonzasoelamon.edu.it/": {
 "codice": "BLIC82000L",
-"comune": "Arsie'",
+"comune": "Fonzaso",
 "nome": "IC Fonzaso E Lamon",
 "provincia": "Belluno",
 "regione": "Veneto",
@@ -4497,7 +4497,7 @@
 },
 "https://www.icgazzaniga.edu.it/": {
 "codice": "BGIC84800T",
-"comune": "Cene",
+"comune": "Gazzaniga",
 "nome": "Gazzaniga",
 "provincia": "Bergamo",
 "regione": "Lombardia",
@@ -4505,7 +4505,7 @@
 },
 "https://www.icgazzaniga.edu.it/argomento/albo-sindacale/": {
 "codice": "BGIC84800T",
-"comune": "Cene",
+"comune": "Gazzaniga",
 "nome": "Gazzaniga",
 "provincia": "Bergamo",
 "regione": "Lombardia",
@@ -4513,7 +4513,7 @@
 },
 "https://www.icgazzaniga.edu.it/argomento/albo/": {
 "codice": "BGIC84800T",
-"comune": "Cene",
+"comune": "Gazzaniga",
 "nome": "Gazzaniga",
 "provincia": "Bergamo",
 "regione": "Lombardia",
@@ -4521,7 +4521,7 @@
 },
 "https://www.icgazzaniga.edu.it/servizio/albo-pretorio-online/": {
 "codice": "BGIC84800T",
-"comune": "Cene",
+"comune": "Gazzaniga",
 "nome": "Gazzaniga",
 "provincia": "Bergamo",
 "regione": "Lombardia",
@@ -4529,7 +4529,7 @@
 },
 "https://www.icgazzaniga.edu.it/servizio/albo-sindacale-rsu/": {
 "codice": "BGIC84800T",
-"comune": "Cene",
+"comune": "Gazzaniga",
 "nome": "Gazzaniga",
 "provincia": "Bergamo",
 "regione": "Lombardia",
@@ -4785,7 +4785,7 @@
 },
 "https://www.icloiri.edu.it/": {
 "codice": "SSIC825009",
-"comune": "Olbia",
+"comune": "Loiri Porto San Paolo",
 "nome": "Loiri",
 "provincia": "Gallura Nord-Est Sardegna",
 "regione": "Sardegna",
@@ -4817,7 +4817,7 @@
 },
 "https://www.iclugagnanovaldarda.edu.it/": {
 "codice": "PCIC80400A",
-"comune": "Vernasca",
+"comune": "Lugagnano Val D'Arda",
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
@@ -4825,7 +4825,7 @@
 },
 "https://www.iclugagnanovaldarda.edu.it/albo-online": {
 "codice": "PCIC80400A",
-"comune": "Vernasca",
+"comune": "Lugagnano Val D'Arda",
 "nome": "IC Lugagnano",
 "provincia": "Piacenza",
 "regione": "Emilia Romagna",
@@ -4889,7 +4889,7 @@
 },
 "https://www.icmede.edu.it/": {
 "codice": "PVIC80400C",
-"comune": "Pieve Del Cairo",
+"comune": "Mede",
 "nome": "IC Mede",
 "provincia": "Pavia",
 "regione": "Lombardia",
@@ -4977,7 +4977,7 @@
 },
 "https://www.icmorra.edu.it/": {
 "codice": "MTIC83400D",
-"comune": "Rotondella",
+"comune": "Valsinni",
 "nome": "I.C. Valsinni - Tursi",
 "provincia": "Matera",
 "regione": "Basilicata",
@@ -5137,7 +5137,7 @@
 },
 "https://www.icpennabilli.edu.it/": {
 "codice": "RNIC812004",
-"comune": "Maiolo",
+"comune": "Pennabilli",
 "nome": "IC Pennabilli",
 "provincia": "Rimini",
 "regione": "Emilia Romagna",
@@ -5233,7 +5233,7 @@
 },
 "https://www.icpietraligure.edu.it/": {
 "codice": "SVIC817004",
-"comune": "Giustenice",
+"comune": "Pietra Ligure",
 "nome": "I. C. Pietra Ligure",
 "provincia": "Savona",
 "regione": "Liguria",
@@ -5497,7 +5497,7 @@
 },
 "https://www.icsandemetrio-roccadimezzo.edu.it/": {
 "codice": "AQIC82700A",
-"comune": "Rocca Di Mezzo",
+"comune": "San Demetrio Ne' Vestini",
 "nome": "IC S.Demetrio -Rocca Di Mezzo",
 "provincia": "L'Aquila",
 "regione": "Abruzzo",
@@ -5529,7 +5529,7 @@
 },
 "https://www.icsangiulio.edu.it/": {
 "codice": "NOIC804007",
-"comune": "Miasino",
+"comune": "San Maurizio D'Opaglio",
 "nome": "Istituto Comprensivo San Giulio",
 "provincia": "Novara",
 "regione": "Piemonte",
@@ -5633,7 +5633,7 @@
 },
 "https://www.icscurti.edu.it/": {
 "codice": "VAIC827009",
-"comune": "Cittiglio",
+"comune": "Gemonio",
 "nome": "I.C. Gemonio \"E. Curti\"",
 "provincia": "Varese",
 "regione": "Lombardia",
@@ -5889,7 +5889,7 @@
 },
 "https://www.icspinodadda.edu.it/novita/albo-pretorio": {
 "codice": "CRIC817004",
-"comune": "Dovera",
+"comune": "Spino D'Adda",
 "nome": "\"Luigi Chiesa\"",
 "provincia": "Cremona",
 "regione": "Lombardia",
@@ -6145,7 +6145,7 @@
 },
 "https://www.icvillanterio.edu.it/": {
 "codice": "PVIC813007",
-"comune": "Miradolo Terme",
+"comune": "Villanterio",
 "nome": "IC Villanterio",
 "provincia": "Pavia",
 "regione": "Lombardia",
@@ -6161,7 +6161,7 @@
 },
 "https://www.iczelobp.edu.it/neo/": {
 "codice": "LOIC805006",
-"comune": "Comazzo",
+"comune": "Zelo Buon Persico",
 "nome": "IC - Zelo Buon Persico",
 "provincia": "Lodi",
 "regione": "Lombardia",
@@ -6264,34 +6264,34 @@
 "visto": "2027-01-02"
 },
 "https://www.iisfloriani.edu.it/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2027-01-02"
 },
 "https://www.iisfloriani.edu.it/albo-pretorio/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2027-01-02"
 },
 "https://www.iisfloriani.edu.it/novita/bacheca-sindacale/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2027-01-02"
 },
 "https://www.iisfloriani.edu.it/tipologia-articolo/pon-fse-fesr-pnrr/": {
-"codice": "MIIS02600Q",
-"comune": "Milano",
-"nome": "L. Cremona",
-"provincia": "Milano",
+"codice": "MBIS024001",
+"comune": "Vimercate",
+"nome": "IIS \"Virgilio Floriani\"",
+"provincia": "Monza E Della Brianza",
 "regione": "Lombardia",
 "visto": "2027-01-02"
 },
@@ -6408,25 +6408,25 @@
 "visto": "2026-12-31"
 },
 "https://www.iocmaurodelgiudice.edu.it/": {
-"codice": "",
-"comune": "",
+"codice": "FGIC88600X",
+"comune": "Rodi Garganico",
 "nome": "I.Oc. \"M. Del Giudice\"",
-"provincia": "Messina",
-"regione": "Sicilia",
+"provincia": "Foggia",
+"regione": "Puglia",
 "visto": "2027-01-02"
 },
 "https://www.ioleonardodavinci.it/": {
-"codice": "VTIS01100L",
-"comune": "Acquapendente",
-"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
+"codice": "VTIC818007",
+"comune": "San Lorenzo Nuovo",
+"nome": "I.C. Acquapendente",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2027-01-02"
 },
 "https://www.ioleonardodavinci.it/albo-sindacale/": {
-"codice": "VTIS01100L",
-"comune": "Acquapendente",
-"nome": "IST. Omnicomprensivo \"L. Da Vinci\"",
+"codice": "VTIC818007",
+"comune": "San Lorenzo Nuovo",
+"nome": "I.C. Acquapendente",
 "provincia": "Viterbo",
 "regione": "Lazio",
 "visto": "2027-01-02"
@@ -6521,7 +6521,7 @@
 },
 "https://www.ispira.edu.it/": {
 "codice": "NUIS01800E",
-"comune": "Dorgali",
+"comune": "Siniscola",
 "nome": "I.I.S. Siniscola",
 "provincia": "Nuoro",
 "regione": "Sardegna",
@@ -6569,7 +6569,7 @@
 },
 "https://www.istcomazzate.edu.it/": {
 "codice": "VAIC806008",
-"comune": "Cazzago Brabbia",
+"comune": "Azzate",
 "nome": "I.C. Azzate \"L. Da Vinci\"",
 "provincia": "Varese",
 "regione": "Lombardia",
@@ -6577,7 +6577,7 @@
 },
 "https://www.istcomazzate.edu.it/amministrazione-trasparente/": {
 "codice": "VAIC806008",
-"comune": "Cazzago Brabbia",
+"comune": "Azzate",
 "nome": "I.C. Azzate \"L. Da Vinci\"",
 "provincia": "Varese",
 "regione": "Lombardia",
@@ -6593,7 +6593,7 @@
 },
 "https://www.istcomazzate.edu.it/tipologia-documento/albo-online/": {
 "codice": "VAIC806008",
-"comune": "Cazzago Brabbia",
+"comune": "Azzate",
 "nome": "I.C. Azzate \"L. Da Vinci\"",
 "provincia": "Varese",
 "regione": "Lombardia",
@@ -6705,7 +6705,7 @@
 },
 "https://www.istitutocomprensivobroni.edu.it/": {
 "codice": "PVIC821006",
-"comune": "Redavalle",
+"comune": "Broni",
 "nome": "IC Broni - Paolo Baffi",
 "provincia": "Pavia",
 "regione": "Lombardia",
@@ -6713,7 +6713,7 @@
 },
 "https://www.istitutocomprensivobroni.edu.it/argomento/albo-sindacale/": {
 "codice": "PVIC821006",
-"comune": "Redavalle",
+"comune": "Broni",
 "nome": "IC Broni - Paolo Baffi",
 "provincia": "Pavia",
 "regione": "Lombardia",
@@ -6721,7 +6721,7 @@
 },
 "https://www.istitutocomprensivobroni.edu.it/argomento/bacheca-sindacale/": {
 "codice": "PVIC821006",
-"comune": "Redavalle",
+"comune": "Broni",
 "nome": "IC Broni - Paolo Baffi",
 "provincia": "Pavia",
 "regione": "Lombardia",
@@ -6729,7 +6729,7 @@
 },
 "https://www.istitutocomprensivobudduso.edu.it/": {
 "codice": "SSIC80600X",
-"comune": "Pattada",
+"comune": "Budduso'",
 "nome": "D.A.Azuni - Budduso'",
 "provincia": "Sassari",
 "regione": "Sardegna",
@@ -6849,7 +6849,7 @@
 },
 "https://www.istitutocomprensivonovi2.edu.it/amministrazione-trasparente": {
 "codice": "ALIC83000A",
-"comune": "Basaluzzo",
+"comune": "Novi Ligure",
 "nome": "Novi Ligure 2 - IST. Compr.",
 "provincia": "Alessandria",
 "regione": "Piemonte",
@@ -6968,11 +6968,11 @@
 "visto": "2026-12-04"
 },
 "https://www.istitutoguala.edu.it/": {
-"codice": "",
-"comune": "Isernia",
-"nome": "ISIS Majorana – Fascitelli",
-"provincia": "Isernia",
-"regione": "Molise",
+"codice": "CNIS01600L",
+"comune": "Bra",
+"nome": "Bra - \"E. Guala\"",
+"provincia": "Cuneo",
+"regione": "Piemonte",
 "visto": "2027-01-02"
 },
 "https://www.istitutoleardi.edu.it/": {
@@ -7361,7 +7361,7 @@
 },
 "https://www.liceoimperia.edu.it/albo-online": {
 "codice": "IMPS010009",
-"comune": "Pieve Di Teco",
+"comune": "Imperia",
 "nome": "\"G.P.Vieusseux\"",
 "provincia": "Imperia",
 "regione": "Liguria",
@@ -7480,16 +7480,16 @@
 "visto": "2026-12-22"
 },
 "https://www.mim.gov.it/web/guest/avvisi-per-incarichi-dirigenziali-generali-e-non-generali": {
-"codice": "ANIC80400C",
-"comune": "Ancona",
-"nome": "Ancona - Ancona Nord",
-"provincia": "Ancona",
-"regione": "Marche",
+"codice": "LEIC85600E",
+"comune": "Vernole",
+"nome": "I.C. \"A.Diaz\"",
+"provincia": "Lecce",
+"regione": "Puglia",
 "visto": "2027-01-02"
 },
 "https://www.modugno.edu.it/": {
 "codice": "BARH120005",
-"comune": "Conversano",
+"comune": "Polignano A Mare",
 "nome": "I.P. \"Domenico Modugno\"",
 "provincia": "Bari",
 "regione": "Puglia",
@@ -7585,19 +7585,19 @@
 },
 "https://www.pisticcimontalbano.edu.it/": {
 "codice": "MTIS011001",
-"comune": "Montalbano Jonico",
+"comune": "Pisticci",
 "nome": "I.I.S. Pisticci - Montalbano",
 "provincia": "Matera",
 "regione": "Basilicata",
 "visto": "2027-01-02"
 },
 "https://www.polocelli.edu.it": {
-"codice": "PSRH02000X",
-"comune": "Pesaro",
-"nome": "IPSSAR \"S.Marta\"",
+"codice": "PSIS00400V",
+"comune": "Cagli",
+"nome": "Omnicomprensivo Celli-Michelini Tocci",
 "provincia": "Pesaro E Urbino",
 "regione": "Marche",
-"visto": "2027-01-01"
+"visto": "2027-01-02"
 },
 "https://www.polocelli.edu.it/": {
 "codice": "PSIC83500A",
@@ -7697,7 +7697,7 @@
 },
 "https://www.ramati.edu.it/servizio/albo-sindacale/": {
 "codice": "NOIC80900A",
-"comune": "Nibbiola",
+"comune": "Cerano",
 "nome": "P. Ramati - Cerano",
 "provincia": "Novara",
 "regione": "Piemonte",
@@ -7777,16 +7777,16 @@
 },
 "https://www.scuoleasso.edu.it/albo-online": {
 "codice": "COIC803003",
-"comune": "Bellagio",
+"comune": "Asso",
 "nome": "I.C. Asso",
 "provincia": "Como",
 "regione": "Lombardia",
 "visto": "2027-01-02"
 },
 "https://www.scuolesantateresa.it/": {
-"codice": "PI1E00300B",
+"codice": "PI1A033009",
 "comune": "Cascina",
-"nome": "Scuola Elementare Santa Teresa",
+"nome": "Scuola Materna Santa Teresa Cif",
 "provincia": "Pisa",
 "regione": "Toscana",
 "visto": "2027-01-02"
